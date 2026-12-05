@@ -1,0 +1,209 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "mathe",
+ "lehrplan": "M 1/2 Lernbereich 1: Zahlen und Operationen",
+ "id": "k1-zahlen-20",
+ "titel": "Zahlen bis 20",
+ "icon": "🔟",
+ "passtZu": "Zahlenraum bis 20",
+ "merksatz": "Die Zahlen bis 20 bestehen aus einem Zehner und Einern: 14 = 10 + 4. Vorgänger ist eins weniger, Nachfolger eins mehr.",
+ "beispiele": [
+  "14 = 10 + 4",
+  "Vorgänger von 8: 7",
+  "12 > 9"
+ ],
+ "erzieherHinweis": "Mit Zwanzigerfeld oder Rechenschiffchen arbeiten: 5er- und 10er-Struktur erkennen statt einzeln zu zählen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-zaehlen"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   },
+   {
+    "typ": "gen",
+    "gen": "zr20-vgl"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Rechnen",
+ "reihe": 16
+}

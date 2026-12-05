@@ -1,0 +1,450 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-food",
+ "titel": "Food – Essen und Trinken",
+ "icon": "🍎",
+ "merksatz": "I like apples. = Ich mag Äpfel. I don't like cheese. = Ich mag keinen Käse. Do you like pizza? – Yes, I do. / No, I don't.",
+ "beispiele": [
+  "🍎 apple – Apfel",
+  "🍌 banana – Banane",
+  "🍊 orange – Orange",
+  "🍐 pear – Birne"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "apple",
+    "lang": "en-GB",
+    "optionen": [
+     "🍰",
+     "🍐",
+     "🍎"
+    ],
+    "loesung": "🍎",
+    "tipp": "Hör noch einmal hin (🔊). apple heißt auf Deutsch: Apfel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "banana",
+    "lang": "en-GB",
+    "optionen": [
+     "🥕",
+     "🍐",
+     "🍌"
+    ],
+    "loesung": "🍌",
+    "tipp": "Hör noch einmal hin (🔊). banana heißt auf Deutsch: Banane."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "orange",
+    "lang": "en-GB",
+    "optionen": [
+     "🍎",
+     "🍊",
+     "🍓"
+    ],
+    "loesung": "🍊",
+    "tipp": "Hör noch einmal hin (🔊). orange heißt auf Deutsch: Orange."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "pear",
+    "lang": "en-GB",
+    "optionen": [
+     "🍰",
+     "🥛",
+     "🍐"
+    ],
+    "loesung": "🍐",
+    "tipp": "Hör noch einmal hin (🔊). pear heißt auf Deutsch: Birne."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "strawberry",
+    "lang": "en-GB",
+    "optionen": [
+     "🍓",
+     "🍕",
+     "🍎"
+    ],
+    "loesung": "🍓",
+    "tipp": "Hör noch einmal hin (🔊). strawberry heißt auf Deutsch: Erdbeere."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "bread",
+    "lang": "en-GB",
+    "optionen": [
+     "🍞",
+     "🍐",
+     "🍕"
+    ],
+    "loesung": "🍞",
+    "tipp": "Hör noch einmal hin (🔊). bread heißt auf Deutsch: Brot."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "cheese",
+    "lang": "en-GB",
+    "optionen": [
+     "🥕",
+     "🧀",
+     "🍊"
+    ],
+    "loesung": "🧀",
+    "tipp": "Hör noch einmal hin (🔊). cheese heißt auf Deutsch: Käse."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "milk",
+    "lang": "en-GB",
+    "optionen": [
+     "🍎",
+     "🥕",
+     "🥛"
+    ],
+    "loesung": "🥛",
+    "tipp": "Hör noch einmal hin (🔊). milk heißt auf Deutsch: Milch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "egg",
+    "lang": "en-GB",
+    "optionen": [
+     "🥚",
+     "🥛",
+     "🍐"
+    ],
+    "loesung": "🥚",
+    "tipp": "Hör noch einmal hin (🔊). egg heißt auf Deutsch: Ei."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "pizza",
+    "lang": "en-GB",
+    "optionen": [
+     "🥛",
+     "🥚",
+     "🍕"
+    ],
+    "loesung": "🍕",
+    "tipp": "Hör noch einmal hin (🔊). pizza heißt auf Deutsch: Pizza."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "cake",
+    "lang": "en-GB",
+    "optionen": [
+     "🍰",
+     "🍌",
+     "🍎"
+    ],
+    "loesung": "🍰",
+    "tipp": "Hör noch einmal hin (🔊). cake heißt auf Deutsch: Kuchen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "carrot",
+    "lang": "en-GB",
+    "optionen": [
+     "🥕",
+     "🍕",
+     "🍎"
+    ],
+    "loesung": "🥕",
+    "tipp": "Hör noch einmal hin (🔊). carrot heißt auf Deutsch: Karotte."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Apfel)",
+    "bild": "🍎",
+    "optionen": [
+     "cheese",
+     "strawberry",
+     "apple"
+    ],
+    "loesung": "apple",
+    "tipp": "Apfel heißt auf Englisch „apple“.",
+    "sprichRichtig": "apple"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Banane)",
+    "bild": "🍌",
+    "optionen": [
+     "banana",
+     "carrot",
+     "strawberry"
+    ],
+    "loesung": "banana",
+    "tipp": "Banane heißt auf Englisch „banana“.",
+    "sprichRichtig": "banana"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Orange)",
+    "bild": "🍊",
+    "optionen": [
+     "pear",
+     "milk",
+     "orange"
+    ],
+    "loesung": "orange",
+    "tipp": "Orange heißt auf Englisch „orange“.",
+    "sprichRichtig": "orange"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Birne)",
+    "bild": "🍐",
+    "optionen": [
+     "cake",
+     "strawberry",
+     "pear"
+    ],
+    "loesung": "pear",
+    "tipp": "Birne heißt auf Englisch „pear“.",
+    "sprichRichtig": "pear"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Erdbeere)",
+    "bild": "🍓",
+    "optionen": [
+     "cheese",
+     "strawberry",
+     "cake"
+    ],
+    "loesung": "strawberry",
+    "tipp": "Erdbeere heißt auf Englisch „strawberry“.",
+    "sprichRichtig": "strawberry"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Brot)",
+    "bild": "🍞",
+    "optionen": [
+     "cake",
+     "bread",
+     "cheese"
+    ],
+    "loesung": "bread",
+    "tipp": "Brot heißt auf Englisch „bread“.",
+    "sprichRichtig": "bread"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Käse)",
+    "bild": "🧀",
+    "optionen": [
+     "cheese",
+     "strawberry",
+     "banana"
+    ],
+    "loesung": "cheese",
+    "tipp": "Käse heißt auf Englisch „cheese“.",
+    "sprichRichtig": "cheese"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Milch)",
+    "bild": "🥛",
+    "optionen": [
+     "milk",
+     "banana",
+     "apple"
+    ],
+    "loesung": "milk",
+    "tipp": "Milch heißt auf Englisch „milk“.",
+    "sprichRichtig": "milk"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Ei)",
+    "bild": "🥚",
+    "optionen": [
+     "apple",
+     "orange",
+     "egg"
+    ],
+    "loesung": "egg",
+    "tipp": "Ei heißt auf Englisch „egg“.",
+    "sprichRichtig": "egg"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Pizza)",
+    "bild": "🍕",
+    "optionen": [
+     "bread",
+     "carrot",
+     "pizza"
+    ],
+    "loesung": "pizza",
+    "tipp": "Pizza heißt auf Englisch „pizza“.",
+    "sprichRichtig": "pizza"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Kuchen)",
+    "bild": "🍰",
+    "optionen": [
+     "cake",
+     "orange",
+     "carrot"
+    ],
+    "loesung": "cake",
+    "tipp": "Kuchen heißt auf Englisch „cake“.",
+    "sprichRichtig": "cake"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Karotte)",
+    "bild": "🥕",
+    "optionen": [
+     "egg",
+     "cheese",
+     "carrot"
+    ],
+    "loesung": "carrot",
+    "tipp": "Karotte heißt auf Englisch „carrot“.",
+    "sprichRichtig": "carrot"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I ___ apples. 😋",
+    "optionen": [
+     "am",
+     "is",
+     "like"
+    ],
+    "loesung": "like",
+    "tipp": "Ich mag … heißt: I like …",
+    "sprichRichtig": "I like apples. 😋"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I don't ___ carrots. 😖",
+    "optionen": [
+     "have",
+     "are",
+     "like"
+    ],
+    "loesung": "like",
+    "tipp": "Ich mag nicht … heißt: I don't like …",
+    "sprichRichtig": "I don't like carrots. 😖"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Do you like pizza? – Yes, I ___.",
+    "optionen": [
+     "am",
+     "do",
+     "like"
+    ],
+    "loesung": "do",
+    "tipp": "Kurze Antwort: Yes, I do.",
+    "sprichRichtig": "Do you like pizza? – Yes, I do."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Do you like cake? – No, I ___.",
+    "optionen": [
+     "don't",
+     "do",
+     "am"
+    ],
+    "loesung": "don't",
+    "tipp": "Kurze Antwort mit Nein: No, I don't.",
+    "sprichRichtig": "Do you like cake? – No, I don't."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ is yellow. 🍌",
+    "optionen": [
+     "banana",
+     "carrot",
+     "strawberry"
+    ],
+    "loesung": "banana",
+    "tipp": "Welches Obst ist gelb?",
+    "sprichRichtig": "A banana is yellow. 🍌"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A cow gives ___. 🥛",
+    "optionen": [
+     "bread",
+     "egg",
+     "milk"
+    ],
+    "loesung": "milk",
+    "tipp": "Was gibt die Kuh?",
+    "sprichRichtig": "A cow gives milk. 🥛"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A hen lays an ___. 🥚",
+    "optionen": [
+     "egg",
+     "apple",
+     "cake"
+    ],
+    "loesung": "egg",
+    "tipp": "Was legt das Huhn?",
+    "sprichRichtig": "A hen lays an egg. 🥚"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ is red and small. 🍓",
+    "optionen": [
+     "pear",
+     "bread",
+     "strawberry"
+    ],
+    "loesung": "strawberry",
+    "tipp": "Was ist klein und rot?",
+    "sprichRichtig": "A strawberry is red and small. 🍓"
+   }
+  ]
+ },
+ "gruppe": "Englisch: Alltag",
+ "reihe": 74
+}

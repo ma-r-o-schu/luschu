@@ -1,0 +1,292 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "hsu",
+ "id": "k1-haustiere",
+ "titel": "Haustiere",
+ "icon": "🐶",
+ "vorlesen": true,
+ "lehrplan": "HSU 1/2 Lernbereich 3: Natur und Umwelt",
+ "passtZu": "Haustiere und Tierpflege",
+ "merksatz": "Haustiere brauchen jeden Tag Futter, frisches Wasser, einen sauberen Platz und Zuwendung. Ein Tier ist kein Spielzeug.",
+ "beispiele": [
+  "🐶 Hund",
+  "🐱 Katze",
+  "🐰 Kaninchen"
+ ],
+ "erzieherHinweis": "Verantwortung für Tiere: Pflege, Futter, Ruhe. Viele Kinder erzählen gern von eigenen Tieren – guter Gesprächsanlass.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Pferd",
+     "Kaninchen",
+     "Hund"
+    ],
+    "loesung": "Hund",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐶"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Fisch",
+     "Hamster",
+     "Katze"
+    ],
+    "loesung": "Katze",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐱"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Kaninchen",
+     "Wellensittich",
+     "Katze"
+    ],
+    "loesung": "Kaninchen",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐰"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Katze",
+     "Hamster",
+     "Pferd"
+    ],
+    "loesung": "Hamster",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐹"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Katze",
+     "Hund",
+     "Fisch"
+    ],
+    "loesung": "Fisch",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐠"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Pferd",
+     "Fisch",
+     "Wellensittich"
+    ],
+    "loesung": "Wellensittich",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🦜"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Hamster",
+     "Schildkröte",
+     "Wellensittich"
+    ],
+    "loesung": "Schildkröte",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Tier ist das?",
+    "optionen": [
+     "Wellensittich",
+     "Hund",
+     "Pferd"
+    ],
+    "loesung": "Pferd",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐴"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐶 Hund",
+     "🐢 Schildkröte",
+     "🦜 Wellensittich"
+    ],
+    "loesung": "🐶 Hund",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Er braucht Auslauf und muss Gassi gehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐠 Fisch",
+     "🦜 Wellensittich",
+     "🐱 Katze"
+    ],
+    "loesung": "🐱 Katze",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Sie putzt sich selbst und mag Kratzbäume."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐹 Hamster",
+     "🐰 Kaninchen",
+     "🦜 Wellensittich"
+    ],
+    "loesung": "🐰 Kaninchen",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Es frisst Heu und Gemüse und braucht einen Partner."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐢 Schildkröte",
+     "🐹 Hamster",
+     "🐱 Katze"
+    ],
+    "loesung": "🐹 Hamster",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Er schläft am Tag und ist nachts wach."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐢 Schildkröte",
+     "🐹 Hamster",
+     "🐠 Fisch"
+    ],
+    "loesung": "🐠 Fisch",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Er lebt im Aquarium."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐴 Pferd",
+     "🦜 Wellensittich",
+     "🐱 Katze"
+    ],
+    "loesung": "🦜 Wellensittich",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Er lebt am liebsten zu zweit im Käfig mit Freiflug."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐠 Fisch",
+     "🐰 Kaninchen",
+     "🐢 Schildkröte"
+    ],
+    "loesung": "🐢 Schildkröte",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Sie hat einen harten Panzer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zu welchem Tier passt das?",
+    "optionen": [
+     "🐴 Pferd",
+     "🐠 Fisch",
+     "🐱 Katze"
+    ],
+    "loesung": "🐴 Pferd",
+    "tipp": "Lies genau und denk an das Tier.",
+    "satz": "Es lebt im Stall und auf der Koppel."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Was braucht jedes Haustier jeden Tag?",
+    "optionen": [
+     "ein Handy",
+     "Futter und frisches Wasser",
+     "Schokolade"
+    ],
+    "loesung": "Futter und frisches Wasser",
+    "tipp": "Wie du braucht auch ein Tier Essen und Trinken."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was frisst ein Kaninchen?",
+    "optionen": [
+     "🍕 Pizza",
+     "🍫 Schokolade",
+     "🥕 Heu, Gemüse und Kräuter"
+    ],
+    "loesung": "🥕 Heu, Gemüse und Kräuter",
+    "tipp": "Kaninchen sind Pflanzenfresser."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann darf man einen Hamster nicht stören?",
+    "optionen": [
+     "nie",
+     "nachts",
+     "am Tag, wenn er schläft"
+    ],
+    "loesung": "am Tag, wenn er schläft",
+    "tipp": "Hamster sind nachtaktiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum sollte ein Kaninchen nicht allein leben?",
+    "optionen": [
+     "Weil es sonst zu dick wird",
+     "Es braucht einen Artgenossen.",
+     "Weil es sonst fliegt"
+    ],
+    "loesung": "Es braucht einen Artgenossen.",
+    "tipp": "Kaninchen leben in der Natur in Gruppen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie streichelst du ein fremdes Tier?",
+    "optionen": [
+     "erst den Besitzer fragen",
+     "am Schwanz ziehen",
+     "einfach hinlangen"
+    ],
+    "loesung": "erst den Besitzer fragen",
+    "tipp": "Nicht jedes Tier mag Fremde."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört NICHT zur Tierpflege?",
+    "optionen": [
+     "Käfig sauber machen",
+     "laut schreien und das Tier jagen",
+     "frisches Wasser geben"
+    ],
+    "loesung": "laut schreien und das Tier jagen",
+    "tipp": "Tiere brauchen Ruhe."
+   }
+  ]
+ },
+ "gruppe": "Ich und meine Welt",
+ "reihe": 22
+}

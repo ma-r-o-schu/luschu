@@ -14,18 +14,18 @@
  "titel": "Buchstaben A bis Z",
  "icon": "🐒",
  "passtZu": "Alphabet mit Anlautbildern",
- "merksatz": "Jeder Buchstabe hat ein Bild: A wie Affe, B wie Ball, M wie Maus. Sprich den Laut, nicht den Namen: „mmm“ statt „Em“.",
+ "merksatz": "Jeder Buchstabe hat ein Bild: A wie Affe, B wie Baum, M wie Maus. Sprich den Laut, nicht den Namen: „mmm“ statt „Em“.",
  "beispiele": [
   "A 🐒 Affe",
-  "B ⚽ Ball",
-  "C 🤡 Clown",
+  "B 🌳 Baum",
+  "C 💻 Computer",
   "D 🦕 Dino",
   "E 🦆 Ente",
   "F 🐟 Fisch",
-  "G 🦒 Giraffe",
-  "H 🐶 Hund"
+  "G 🍴 Gabel",
+  "H 👒 Hut"
  ],
- "erzieherHinweis": "Anlauttabelle mit eigenen Bildern (Emoji). Groß- und Kleinbuchstaben gemeinsam zeigen (A a). Bei X steht der Laut nicht am Anfang (Taxi), bei Y ist Yoga gewählt.",
+ "erzieherHinweis": "Dieselben Anlautwörter wie in der Anlauttabelle der Fibel „Frohes Lernen 1“ (Affe, Baum, Dino, Gabel …), aber mit eigenen Bildern (Emoji). So kennen die Kinder die Wörter schon, wenn sie in die 1. Klasse kommen. Groß- und Kleinbuchstaben gemeinsam zeigen (A a). Bei X steht der Laut nicht am Anfang (Taxi).",
  "bereiche": {
   "ueben": [
    {
@@ -43,29 +43,29 @@
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Ball an?",
+    "frage": "Mit welchem Buchstaben fängt Baum an?",
     "optionen": [
      "B b",
      "T t",
      "J j"
     ],
     "loesung": "B b",
-    "tipp": "Ball fängt mit B an: B wie Ball.",
-    "bild": "⚽",
-    "satz": "Ball"
+    "tipp": "Baum fängt mit B an: B wie Baum.",
+    "bild": "🌳",
+    "satz": "Baum"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Clown an?",
+    "frage": "Mit welchem Buchstaben fängt Computer an?",
     "optionen": [
      "C c",
      "Ä ä",
      "T t"
     ],
     "loesung": "C c",
-    "tipp": "Clown fängt mit C an: C wie Clown.",
-    "bild": "🤡",
-    "satz": "Clown"
+    "tipp": "Computer fängt mit C an: C wie Computer.",
+    "bild": "💻",
+    "satz": "Computer"
    },
    {
     "typ": "auswahl",
@@ -108,29 +108,29 @@
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Giraffe an?",
+    "frage": "Mit welchem Buchstaben fängt Gabel an?",
     "optionen": [
      "Ö ö",
      "G g",
      "N n"
     ],
     "loesung": "G g",
-    "tipp": "Giraffe fängt mit G an: G wie Giraffe.",
-    "bild": "🦒",
-    "satz": "Giraffe"
+    "tipp": "Gabel fängt mit G an: G wie Gabel.",
+    "bild": "🍴",
+    "satz": "Gabel"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Hund an?",
+    "frage": "Mit welchem Buchstaben fängt Hut an?",
     "optionen": [
      "H h",
      "I i",
      "Z z"
     ],
     "loesung": "H h",
-    "tipp": "Hund fängt mit H an: H wie Hund.",
-    "bild": "🐶",
-    "satz": "Hund"
+    "tipp": "Hut fängt mit H an: H wie Hut.",
+    "bild": "👒",
+    "satz": "Hut"
    },
    {
     "typ": "auswahl",
@@ -147,29 +147,29 @@
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Jojo an?",
+    "frage": "Mit welchem Buchstaben fängt Jacke an?",
     "optionen": [
      "F f",
      "J j",
      "Qu qu"
     ],
     "loesung": "J j",
-    "tipp": "Jojo fängt mit J an: J wie Jojo.",
-    "bild": "🪀",
-    "satz": "Jojo"
+    "tipp": "Jacke fängt mit J an: J wie Jacke.",
+    "bild": "🧥",
+    "satz": "Jacke"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Katze an?",
+    "frage": "Mit welchem Buchstaben fängt Känguru an?",
     "optionen": [
      "K k",
      "V v",
      "P p"
     ],
     "loesung": "K k",
-    "tipp": "Katze fängt mit K an: K wie Katze.",
-    "bild": "🐱",
-    "satz": "Katze"
+    "tipp": "Känguru fängt mit K an: K wie Känguru.",
+    "bild": "🦘",
+    "satz": "Känguru"
    },
    {
     "typ": "auswahl",
@@ -199,29 +199,29 @@
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Nase an?",
+    "frage": "Mit welchem Buchstaben fängt Nashorn an?",
     "optionen": [
      "N n",
      "H h",
      "D d"
     ],
     "loesung": "N n",
-    "tipp": "Nase fängt mit N an: N wie Nase.",
-    "bild": "👃",
-    "satz": "Nase"
+    "tipp": "Nashorn fängt mit N an: N wie Nashorn.",
+    "bild": "🦏",
+    "satz": "Nashorn"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Ohr an?",
+    "frage": "Mit welchem Buchstaben fängt Ordner an?",
     "optionen": [
      "R r",
      "O o",
      "C c"
     ],
     "loesung": "O o",
-    "tipp": "Ohr fängt mit O an: O wie Ohr.",
-    "bild": "👂",
-    "satz": "Ohr"
+    "tipp": "Ordner fängt mit O an: O wie Ordner.",
+    "bild": "📁",
+    "satz": "Ordner"
    },
    {
     "typ": "auswahl",
@@ -238,29 +238,29 @@
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Quadrat an?",
+    "frage": "Mit welchem Buchstaben fängt Qualle an?",
     "optionen": [
      "A a",
      "Qu qu",
      "I i"
     ],
     "loesung": "Qu qu",
-    "tipp": "Quadrat fängt mit Qu an: Qu wie Quadrat.",
-    "bild": "🟥",
-    "satz": "Quadrat"
+    "tipp": "Qualle fängt mit Qu an: Qu wie Qualle.",
+    "bild": "🪼",
+    "satz": "Qualle"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Rakete an?",
+    "frage": "Mit welchem Buchstaben fängt Rabe an?",
     "optionen": [
      "A a",
      "Z z",
      "R r"
     ],
     "loesung": "R r",
-    "tipp": "Rakete fängt mit R an: R wie Rakete.",
-    "bild": "🚀",
-    "satz": "Rakete"
+    "tipp": "Rabe fängt mit R an: R wie Rabe.",
+    "bild": "🐦",
+    "satz": "Rabe"
    },
    {
     "typ": "auswahl",
@@ -277,55 +277,55 @@
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Tomate an?",
+    "frage": "Mit welchem Buchstaben fängt Tiger an?",
     "optionen": [
      "T t",
      "Y y",
      "G g"
     ],
     "loesung": "T t",
-    "tipp": "Tomate fängt mit T an: T wie Tomate.",
-    "bild": "🍅",
-    "satz": "Tomate"
+    "tipp": "Tiger fängt mit T an: T wie Tiger.",
+    "bild": "🐯",
+    "satz": "Tiger"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Uhr an?",
+    "frage": "Mit welchem Buchstaben fängt Ufo an?",
     "optionen": [
      "S s",
      "M m",
      "U u"
     ],
     "loesung": "U u",
-    "tipp": "Uhr fängt mit U an: U wie Uhr.",
-    "bild": "⌚",
-    "satz": "Uhr"
+    "tipp": "Ufo fängt mit U an: U wie Ufo.",
+    "bild": "🛸",
+    "satz": "Ufo"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Vogel an?",
+    "frage": "Mit welchem Buchstaben fängt Vase an?",
     "optionen": [
      "J j",
      "V v",
      "Ä ä"
     ],
     "loesung": "V v",
-    "tipp": "Vogel fängt mit V an: V wie Vogel.",
-    "bild": "🐦",
-    "satz": "Vogel"
+    "tipp": "Vase fängt mit V an: V wie Vase.",
+    "bild": "🏺",
+    "satz": "Vase"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Wal an?",
+    "frage": "Mit welchem Buchstaben fängt Wolf an?",
     "optionen": [
      "K k",
      "G g",
      "W w"
     ],
     "loesung": "W w",
-    "tipp": "Wal fängt mit W an: W wie Wal.",
-    "bild": "🐳",
-    "satz": "Wal"
+    "tipp": "Wolf fängt mit W an: W wie Wolf.",
+    "bild": "🐺",
+    "satz": "Wolf"
    },
    {
     "typ": "auswahl",
@@ -342,29 +342,29 @@
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Yoga an?",
+    "frage": "Mit welchem Buchstaben fängt Yak an?",
     "optionen": [
      "Y y",
      "T t",
      "C c"
     ],
     "loesung": "Y y",
-    "tipp": "Yoga fängt mit Y an: Y wie Yoga.",
-    "bild": "🧘",
-    "satz": "Yoga"
+    "tipp": "Yak fängt mit Y an: Y wie Yak.",
+    "bild": "🐃",
+    "satz": "Yak"
    },
    {
     "typ": "auswahl",
-    "frage": "Mit welchem Buchstaben fängt Zebra an?",
+    "frage": "Mit welchem Buchstaben fängt Zirkus an?",
     "optionen": [
      "Z z",
      "A a",
      "O o"
     ],
     "loesung": "Z z",
-    "tipp": "Zebra fängt mit Z an: Z wie Zebra.",
-    "bild": "🦓",
-    "satz": "Zebra"
+    "tipp": "Zirkus fängt mit Z an: Z wie Zirkus.",
+    "bild": "🎪",
+    "satz": "Zirkus"
    },
    {
     "typ": "auswahl",
@@ -413,7 +413,7 @@
     "optionen": [
      "🎁 Überraschung",
      "🐒 Affe",
-     "🤡 Clown"
+     "💻 Computer"
     ],
     "loesung": "🐒 Affe",
     "tipp": "Affe fängt mit A an: A wie Affe.",
@@ -423,31 +423,31 @@
     "typ": "auswahl",
     "frage": "Welches Bild passt zu B?",
     "optionen": [
-     "🧘 Yoga",
+     "🐃 Yak",
      "🦔 Igel",
-     "⚽ Ball"
+     "🌳 Baum"
     ],
-    "loesung": "⚽ Ball",
-    "tipp": "Ball fängt mit B an: B wie Ball.",
+    "loesung": "🌳 Baum",
+    "tipp": "Baum fängt mit B an: B wie Baum.",
     "bild": "B b"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu C?",
     "optionen": [
-     "🟥 Quadrat",
+     "🪼 Qualle",
      "🐭 Maus",
-     "🤡 Clown"
+     "💻 Computer"
     ],
-    "loesung": "🤡 Clown",
-    "tipp": "Clown fängt mit C an: C wie Clown.",
+    "loesung": "💻 Computer",
+    "tipp": "Computer fängt mit C an: C wie Computer.",
     "bild": "C c"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu D?",
     "optionen": [
-     "🐱 Katze",
+     "🦘 Känguru",
      "🦕 Dino",
      "🍎 Äpfel"
     ],
@@ -471,7 +471,7 @@
     "typ": "auswahl",
     "frage": "Welches Bild passt zu F?",
     "optionen": [
-     "🐦 Vogel",
+     "🏺 Vase",
      "🛢️ Öl",
      "🐟 Fisch"
     ],
@@ -483,31 +483,31 @@
     "typ": "auswahl",
     "frage": "Welches Bild passt zu G?",
     "optionen": [
-     "👃 Nase",
+     "🦏 Nashorn",
      "☀️ Sonne",
-     "🦒 Giraffe"
+     "🍴 Gabel"
     ],
-    "loesung": "🦒 Giraffe",
-    "tipp": "Giraffe fängt mit G an: G wie Giraffe.",
+    "loesung": "🍴 Gabel",
+    "tipp": "Gabel fängt mit G an: G wie Gabel.",
     "bild": "G g"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu H?",
     "optionen": [
-     "🧘 Yoga",
-     "🐶 Hund",
-     "⌚ Uhr"
+     "🐃 Yak",
+     "👒 Hut",
+     "🛸 Ufo"
     ],
-    "loesung": "🐶 Hund",
-    "tipp": "Hund fängt mit H an: H wie Hund.",
+    "loesung": "👒 Hut",
+    "tipp": "Hut fängt mit H an: H wie Hut.",
     "bild": "H h"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu I?",
     "optionen": [
-     "🧘 Yoga",
+     "🐃 Yak",
      "☀️ Sonne",
      "🦔 Igel"
     ],
@@ -520,11 +520,11 @@
     "frage": "Welches Bild passt zu J?",
     "optionen": [
      "🛢️ Öl",
-     "👃 Nase",
-     "🪀 Jojo"
+     "🦏 Nashorn",
+     "🧥 Jacke"
     ],
-    "loesung": "🪀 Jojo",
-    "tipp": "Jojo fängt mit J an: J wie Jojo.",
+    "loesung": "🧥 Jacke",
+    "tipp": "Jacke fängt mit J an: J wie Jacke.",
     "bild": "J j"
    },
    {
@@ -533,10 +533,10 @@
     "optionen": [
      "🎁 Überraschung",
      "🐟 Fisch",
-     "🐱 Katze"
+     "🦘 Känguru"
     ],
-    "loesung": "🐱 Katze",
-    "tipp": "Katze fängt mit K an: K wie Katze.",
+    "loesung": "🦘 Känguru",
+    "tipp": "Känguru fängt mit K an: K wie Känguru.",
     "bild": "K k"
    },
    {
@@ -556,7 +556,7 @@
     "frage": "Welches Bild passt zu M?",
     "optionen": [
      "🐧 Pinguin",
-     "🧘 Yoga",
+     "🐃 Yak",
      "🐭 Maus"
     ],
     "loesung": "🐭 Maus",
@@ -567,12 +567,12 @@
     "typ": "auswahl",
     "frage": "Welches Bild passt zu N?",
     "optionen": [
-     "👃 Nase",
-     "🦓 Zebra",
+     "🦏 Nashorn",
+     "🎪 Zirkus",
      "🎁 Überraschung"
     ],
-    "loesung": "👃 Nase",
-    "tipp": "Nase fängt mit N an: N wie Nase.",
+    "loesung": "🦏 Nashorn",
+    "tipp": "Nashorn fängt mit N an: N wie Nashorn.",
     "bild": "N n"
    },
    {
@@ -581,19 +581,19 @@
     "optionen": [
      "🦕 Dino",
      "🐭 Maus",
-     "👂 Ohr"
+     "📁 Ordner"
     ],
-    "loesung": "👂 Ohr",
-    "tipp": "Ohr fängt mit O an: O wie Ohr.",
+    "loesung": "📁 Ordner",
+    "tipp": "Ordner fängt mit O an: O wie Ordner.",
     "bild": "O o"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu P?",
     "optionen": [
-     "👂 Ohr",
+     "📁 Ordner",
      "🐧 Pinguin",
-     "🟥 Quadrat"
+     "🪼 Qualle"
     ],
     "loesung": "🐧 Pinguin",
     "tipp": "Pinguin fängt mit P an: P wie Pinguin.",
@@ -603,12 +603,12 @@
     "typ": "auswahl",
     "frage": "Welches Bild passt zu Qu?",
     "optionen": [
-     "👃 Nase",
+     "🦏 Nashorn",
      "🐧 Pinguin",
-     "🟥 Quadrat"
+     "🪼 Qualle"
     ],
-    "loesung": "🟥 Quadrat",
-    "tipp": "Quadrat fängt mit Qu an: Qu wie Quadrat.",
+    "loesung": "🪼 Qualle",
+    "tipp": "Qualle fängt mit Qu an: Qu wie Qualle.",
     "bild": "Qu qu"
    },
    {
@@ -616,18 +616,18 @@
     "frage": "Welches Bild passt zu R?",
     "optionen": [
      "🦔 Igel",
-     "🦒 Giraffe",
-     "🚀 Rakete"
+     "🍴 Gabel",
+     "🐦 Rabe"
     ],
-    "loesung": "🚀 Rakete",
-    "tipp": "Rakete fängt mit R an: R wie Rakete.",
+    "loesung": "🐦 Rabe",
+    "tipp": "Rabe fängt mit R an: R wie Rabe.",
     "bild": "R r"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu S?",
     "optionen": [
-     "🪀 Jojo",
+     "🧥 Jacke",
      "☀️ Sonne",
      "🛢️ Öl"
     ],
@@ -640,23 +640,23 @@
     "frage": "Welches Bild passt zu T?",
     "optionen": [
      "🦔 Igel",
-     "🍅 Tomate",
+     "🐯 Tiger",
      "☀️ Sonne"
     ],
-    "loesung": "🍅 Tomate",
-    "tipp": "Tomate fängt mit T an: T wie Tomate.",
+    "loesung": "🐯 Tiger",
+    "tipp": "Tiger fängt mit T an: T wie Tiger.",
     "bild": "T t"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu U?",
     "optionen": [
-     "⌚ Uhr",
-     "🟥 Quadrat",
+     "🛸 Ufo",
+     "🪼 Qualle",
      "🦕 Dino"
     ],
-    "loesung": "⌚ Uhr",
-    "tipp": "Uhr fängt mit U an: U wie Uhr.",
+    "loesung": "🛸 Ufo",
+    "tipp": "Ufo fängt mit U an: U wie Ufo.",
     "bild": "U u"
    },
    {
@@ -664,23 +664,23 @@
     "frage": "Welches Bild passt zu V?",
     "optionen": [
      "🦁 Löwe",
-     "🐦 Vogel",
-     "🧘 Yoga"
+     "🏺 Vase",
+     "🐃 Yak"
     ],
-    "loesung": "🐦 Vogel",
-    "tipp": "Vogel fängt mit V an: V wie Vogel.",
+    "loesung": "🏺 Vase",
+    "tipp": "Vase fängt mit V an: V wie Vase.",
     "bild": "V v"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu W?",
     "optionen": [
-     "🐳 Wal",
+     "🐺 Wolf",
      "🐧 Pinguin",
-     "🪀 Jojo"
+     "🧥 Jacke"
     ],
-    "loesung": "🐳 Wal",
-    "tipp": "Wal fängt mit W an: W wie Wal.",
+    "loesung": "🐺 Wolf",
+    "tipp": "Wolf fängt mit W an: W wie Wolf.",
     "bild": "W w"
    },
    {
@@ -688,32 +688,32 @@
     "frage": "Welches Bild passt zu Y?",
     "optionen": [
      "🦆 Ente",
-     "🧘 Yoga",
+     "🐃 Yak",
      "🎁 Überraschung"
     ],
-    "loesung": "🧘 Yoga",
-    "tipp": "Yoga fängt mit Y an: Y wie Yoga.",
+    "loesung": "🐃 Yak",
+    "tipp": "Yak fängt mit Y an: Y wie Yak.",
     "bild": "Y y"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu Z?",
     "optionen": [
-     "🦓 Zebra",
-     "🤡 Clown",
-     "🐱 Katze"
+     "🎪 Zirkus",
+     "💻 Computer",
+     "🦘 Känguru"
     ],
-    "loesung": "🦓 Zebra",
-    "tipp": "Zebra fängt mit Z an: Z wie Zebra.",
+    "loesung": "🎪 Zirkus",
+    "tipp": "Zirkus fängt mit Z an: Z wie Zirkus.",
     "bild": "Z z"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Bild passt zu Ä?",
     "optionen": [
-     "🪀 Jojo",
+     "🧥 Jacke",
      "🍎 Äpfel",
-     "🍅 Tomate"
+     "🐯 Tiger"
     ],
     "loesung": "🍎 Äpfel",
     "tipp": "Äpfel fängt mit Ä an: Ä wie Äpfel.",
@@ -724,7 +724,7 @@
     "frage": "Welches Bild passt zu Ö?",
     "optionen": [
      "🛢️ Öl",
-     "🐱 Katze",
+     "🦘 Känguru",
      "🦆 Ente"
     ],
     "loesung": "🛢️ Öl",
@@ -735,9 +735,9 @@
     "typ": "auswahl",
     "frage": "Welches Bild passt zu Ü?",
     "optionen": [
-     "🦓 Zebra",
+     "🎪 Zirkus",
      "🎁 Überraschung",
-     "🪀 Jojo"
+     "🧥 Jacke"
     ],
     "loesung": "🎁 Überraschung",
     "tipp": "Überraschung fängt mit Ü an: Ü wie Überraschung.",

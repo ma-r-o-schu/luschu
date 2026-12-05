@@ -1,0 +1,392 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "motorik",
+ "vorlesen": true,
+ "lehrplan": "D 1/2 Lernbereich 3.1: Schreiben – eine verbundene Schrift entwickeln",
+ "passtZu": "Schreibschrift lernen mit dem Drachen Fumi (Schulausgangsschrift)",
+ "erzieherHinweis": "Die Formen sind an die Schulausgangsschrift (SAS) angelehnt, aber vereinfacht und nicht aus dem Fumi-Heft übernommen. Im Zweifel gilt die Form im Heft. Auf dem Tablet wird mit dem Finger nachgespurt, die Druckblätter üben dieselben Formen mit dem Stift. Tipp: groß in die Luft schreiben, dann auf dem Tisch, dann auf Papier.",
+ "id": "k2-schreibschrift-lesen",
+ "titel": "Schreibschrift lesen und schreiben",
+ "icon": "📜",
+ "merksatz": "Schreibschrift lesen: Fahre mit dem Finger am Wort entlang und such die einzelnen Buchstaben. Achte auf Schleifen oben (l, h, b, k) und unten (g, j, y, f).",
+ "beispiele": [
+  "Schleife oben: l, h, b, k",
+  "Schleife unten: g, j, y",
+  "Punkt auf i und j"
+ ],
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L35 170 M80 30 L80 170 M35 100 L80 100 M96 165 Q116 150 140 104 C130 96 110 104 109 135 C108 168 136 170 142 132 L144 104 L144 158 Q146 170 158 166 L160 165 Q172 145 178 102 L178 150 Q180 172 195 168 Q205 160 208 102 L208 158 Q210 170 222 166 L224 165 Q242 140 252 100 Q268 140 266 156 Q260 174 240 166 Q256 172 274 166",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Haus",
+     "Hase",
+     "Hals"
+    ],
+    "loesung": "Haus",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M30 170 L35 30 L60 120 L85 30 L90 170 M102 165 Q122 150 146 104 C136 96 116 104 115 135 C114 168 142 170 148 132 L150 104 L150 158 Q152 170 164 166 L166 165 Q178 145 184 102 L184 150 Q186 172 201 168 Q211 160 214 102 L214 158 Q216 170 228 166 L230 165 Q248 140 258 100 Q274 140 272 156 Q266 174 246 166 Q262 172 280 166",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Maus",
+     "Moos",
+     "Mais"
+    ],
+    "loesung": "Maus",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M60 30 Q20 30 25 100 Q30 170 60 170 Q90 170 92 100 Q90 30 60 30 M100 165 Q112 145 118 102 L118 170 L118 128 Q128 98 138 105 Q146 112 146 130 L146 170 L146 128 Q156 98 166 105 Q174 112 174 130 L174 158 Q176 170 188 166 L190 165 Q210 150 234 104 C224 96 204 104 203 135 C202 168 230 170 236 132 L238 104 L238 158 Q240 170 252 166",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Opa",
+     "Ohr",
+     "Oma"
+    ],
+    "loesung": "Oma",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L35 170 M35 30 Q80 30 75 65 Q70 98 35 98 Q85 98 80 135 Q75 170 35 170 M90 165 Q110 150 134 104 C124 96 104 104 103 135 C102 168 130 170 136 132 L138 104 L138 158 Q140 170 152 166 L154 165 Q184 120 186 60 Q186 28 176 35 Q168 45 172 100 L172 158 Q174 170 188 166 L190 165 Q220 120 222 60 Q222 28 212 35 Q204 45 208 100 L208 158 Q210 170 224 166",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Bild",
+     "Bell",
+     "Ball"
+    ],
+    "loesung": "Ball",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M82 45 Q60 22 40 40 Q25 70 60 98 Q92 125 75 158 Q55 182 28 155 M92 165 Q107 150 122 103 C102 100 100 160 122 170 C144 172 146 108 122 103 Q134 98 147 102 Q161 145 167 102 L167 170 L167 128 Q179 98 191 105 Q199 112 199 130 L199 158 Q201 170 213 166 L215 165 Q227 145 233 102 L233 170 L233 128 Q245 98 257 105 Q265 112 265 130 L265 158 Q267 170 279 166 L281 165 Q301 158 321 135 C333 118 323 98 311 102 C295 108 291 150 306 165 Q321 175 336 160",
+    "schriftBox": "0 0 356 250",
+    "optionen": [
+     "Senne",
+     "Sahne",
+     "Sonne"
+    ],
+    "loesung": "Sonne",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M40 40 Q55 25 60 40 L60 170 M72 165 Q92 150 116 104 C106 96 86 104 85 135 C84 168 112 170 118 132 L120 104 L120 220 Q118 240 104 236 Q94 228 112 195 Q122 180 134 166 L136 165 Q156 158 176 135 C188 118 178 98 166 102 C150 108 146 150 161 165 Q176 175 191 160 L193 165 Q223 120 225 60 Q225 28 215 35 Q207 45 211 100 L211 158 Q213 170 227 166",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Engel",
+     "Insel",
+     "Igel"
+    ],
+    "loesung": "Igel",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L35 170 M80 30 L80 170 M35 100 L80 100 M96 165 Q108 145 114 102 L114 150 Q116 172 131 168 Q141 160 144 102 L144 158 Q146 170 158 166 L160 165 Q172 145 178 102 L178 170 L178 128 Q190 98 202 105 Q210 112 210 130 L210 158 Q212 170 224 166 L226 165 Q246 150 270 104 C260 96 240 104 239 135 C238 168 266 170 272 132 L274 30 L274 158 Q276 170 288 166",
+    "schriftBox": "0 0 308 250",
+    "optionen": [
+     "Hand",
+     "Hund",
+     "Mund"
+    ],
+    "loesung": "Hund",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L35 170 M80 30 L35 105 L82 170 M92 165 Q112 150 136 104 C126 96 106 104 105 135 C104 168 132 170 138 132 L140 104 L140 158 Q142 170 154 166 L156 165 Q171 140 180 58 L180 158 Q182 170 196 166 L198 165 Q208 110 213 104 L246 104 L213 168 L248 168 Q252 168 256 166 L258 165 Q278 158 298 135 C310 118 300 98 288 102 C272 108 268 150 283 165 Q298 175 313 160 M166 100 L194 100",
+    "schriftBox": "0 0 333 250",
+    "optionen": [
+     "Katze",
+     "Tatze",
+     "Kette"
+    ],
+    "loesung": "Katze",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L35 170 M35 30 Q80 30 75 65 Q70 98 35 98 Q85 98 80 135 Q75 170 35 170 M90 165 Q110 150 134 104 C124 96 104 104 103 135 C102 168 130 170 136 132 L138 104 L138 158 Q140 170 152 166 L154 165 Q166 145 172 102 L172 150 Q174 172 189 168 Q199 160 202 102 L202 158 Q204 170 216 166 L218 165 Q230 145 236 102 L236 170 L236 128 Q246 98 256 105 Q264 112 264 130 L264 170 L264 128 Q274 98 284 105 Q292 112 292 130 L292 158 Q294 170 306 166",
+    "schriftBox": "0 0 326 250",
+    "optionen": [
+     "Bein",
+     "Raum",
+     "Baum"
+    ],
+    "loesung": "Baum",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L85 30 M50 30 L50 170 M40 100 L75 100 M90 165 Q105 145 112 102 L112 158 Q114 170 126 166 L128 165 Q146 140 156 100 Q172 140 170 156 Q164 174 144 166 Q160 172 178 166 L180 165 Q212 150 226 108 Q224 96 210 101 C192 108 190 160 208 168 Q224 174 236 160 L238 165 Q268 120 270 60 Q270 28 260 35 Q252 45 256 100 L256 170 L256 128 Q268 98 280 105 Q288 112 288 130 L288 158 Q290 170 302 166 M112 78 L112 82",
+    "schriftBox": "0 0 322 250",
+    "optionen": [
+     "Fuchs",
+     "Tisch",
+     "Fisch"
+    ],
+    "loesung": "Fisch",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L35 170 M80 30 L35 105 L82 170 M92 165 Q104 145 110 102 L110 150 Q112 172 127 168 Q137 160 140 102 L140 158 Q142 170 154 166 L156 165 Q186 120 188 60 Q188 28 178 35 Q170 45 174 100 L174 170 L174 128 Q186 98 198 105 Q206 112 206 130 L206 158 Q208 170 220 166",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Schuh",
+     "Kuh",
+     "Uhu"
+    ],
+    "loesung": "Kuh",
+    "tipp": "Such zuerst den ersten Buchstaben, dann die Schleifen."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M25 170 L55 30 L85 170 M38 115 L72 115 M94 165 Q106 145 112 102 L112 150 Q114 172 129 168 Q139 160 142 102 L142 158 Q144 170 156 166 L158 165 Q173 140 182 58 L182 158 Q184 170 198 166 L200 165 Q215 150 230 103 C210 100 208 160 230 170 C252 172 254 108 230 103 Q242 98 255 102 M168 100 L196 100",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Alt",
+     "Auto",
+     "Atom"
+    ],
+    "loesung": "Auto",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M80 40 Q60 22 45 45 Q40 75 65 98 Q30 105 35 145 Q45 178 85 155 M92 165 Q104 145 110 102 L110 150 Q112 172 127 168 Q137 160 140 102 L140 158 Q142 170 154 166 L156 165 Q186 120 188 60 Q188 28 178 35 Q170 45 174 100 L174 158 Q176 170 190 166 L192 165 Q212 158 232 135 C244 118 234 98 222 102 C206 108 202 150 217 165 Q232 175 247 160",
+    "schriftBox": "0 0 300 250",
+    "optionen": [
+     "Elfe",
+     "Ente",
+     "Eule"
+    ],
+    "loesung": "Eule",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M30 170 L35 30 L60 120 L85 30 L90 170 M102 165 Q117 150 132 103 C112 100 110 160 132 170 C154 172 156 108 132 103 Q144 98 157 102 Q171 145 177 102 L177 170 L177 128 Q189 98 201 105 Q209 112 209 130 L209 158 Q211 170 223 166 L225 165 Q245 150 269 104 C259 96 239 104 238 135 C237 168 265 170 271 132 L273 30 L273 158 Q275 170 287 166",
+    "schriftBox": "0 0 307 250",
+    "optionen": [
+     "Mord",
+     "Mond",
+     "Mund"
+    ],
+    "loesung": "Mond",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M82 45 Q60 22 40 40 Q25 70 60 98 Q92 125 75 158 Q55 182 28 155 M92 165 Q124 150 138 108 Q136 96 122 101 C104 108 102 160 120 168 Q136 174 148 160 L150 165 Q180 120 182 60 Q182 28 172 35 Q164 45 168 100 L168 170 L168 128 Q180 98 192 105 Q200 112 200 130 L200 158 Q202 170 214 166 L216 165 Q228 145 234 102 L234 150 Q236 172 251 168 Q261 160 264 102 L264 158 Q266 170 278 166 L280 165 Q310 120 312 60 Q312 28 302 35 Q294 45 298 100 L298 158 Q300 170 314 166 L316 165 Q336 158 356 135 C368 118 358 98 346 102 C330 108 326 150 341 165 Q356 175 371 160",
+    "schriftBox": "0 0 391 250",
+    "optionen": [
+     "Schaufel",
+     "Sache",
+     "Schule"
+    ],
+    "loesung": "Schule",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M25 30 L42 170 L60 70 L78 170 L95 30 M104 165 Q119 145 126 102 L126 158 Q128 170 140 166 L142 165 Q154 145 160 102 L160 170 L160 128 Q172 98 184 105 Q192 112 192 130 L192 158 Q194 170 206 166 L208 165 Q223 140 232 58 L232 158 Q234 170 248 166 L250 165 Q270 158 290 135 C302 118 292 98 280 102 C264 108 260 150 275 165 Q290 175 305 160 L307 165 Q319 140 325 102 L325 170 L325 132 Q332 102 352 104 M126 78 L126 82 M218 100 L246 100",
+    "schriftBox": "0 0 372 250",
+    "optionen": [
+     "Zimmer",
+     "Wunder",
+     "Winter"
+    ],
+    "loesung": "Winter",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M25 170 L55 30 L85 170 M38 115 L72 115 M94 165 Q106 140 112 102 L112 235 L112 140 Q116 102 134 104 Q149 110 146 140 Q142 172 116 165 Q134 170 152 166 L154 165 Q184 120 186 60 Q186 28 176 35 Q168 45 172 100 L172 222 Q170 240 163 232 Q160 212 194 166 L198 165 Q218 158 238 135 C250 118 240 98 228 102 C212 108 208 150 223 165 Q238 175 253 160 L255 165 Q285 120 287 60 Q287 28 277 35 Q269 45 273 100 L273 158 Q275 170 289 166 M160 108 L186 108",
+    "schriftBox": "0 0 309 250",
+    "optionen": [
+     "Abend",
+     "Affe",
+     "Apfel"
+    ],
+    "loesung": "Apfel",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L35 170 M35 30 Q80 30 75 65 Q70 98 35 98 Q85 98 80 135 Q75 170 35 170 M90 165 Q120 120 122 60 Q122 28 112 35 Q104 45 108 100 L108 158 Q110 170 124 166 L126 165 Q138 145 144 102 L144 150 Q146 172 161 168 Q171 160 174 102 L174 158 Q176 170 188 166 L190 165 Q202 145 208 102 L208 170 L208 128 Q218 98 228 105 Q236 112 236 130 L236 170 L236 128 Q246 98 256 105 Q264 112 264 130 L264 158 Q266 170 278 166 L280 165 Q300 158 320 135 C332 118 322 98 310 102 C294 108 290 150 305 165 Q320 175 335 160",
+    "schriftBox": "0 0 355 250",
+    "optionen": [
+     "Biene",
+     "Bluse",
+     "Blume"
+    ],
+    "loesung": "Blume",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M20 165 Q50 120 52 60 Q52 28 42 35 Q34 45 38 100 L38 158 Q40 170 54 166 L56 165 Q76 158 96 135 C108 118 98 98 86 102 C70 108 66 150 81 165 Q96 175 111 160 L113 165 Q131 140 141 100 Q157 140 155 156 Q149 174 129 166 Q145 172 163 166 L165 165 Q185 158 205 135 C217 118 207 98 195 102 C179 108 175 150 190 165 Q205 175 220 160 L222 165 Q234 145 240 102 L240 170 L240 128 Q252 98 264 105 Q272 112 272 130 L272 158 Q274 170 286 166",
+    "schriftBox": "0 0 306 250",
+    "optionen": [
+     "legen",
+     "laufen",
+     "lesen"
+    ],
+    "loesung": "lesen",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M20 165 Q32 145 38 102 L38 170 L38 128 Q48 98 58 105 Q66 112 66 130 L66 170 L66 128 Q76 98 86 105 Q94 112 94 130 L94 158 Q96 170 108 166 L110 165 Q130 150 154 104 C144 96 124 104 123 135 C122 168 150 170 156 132 L158 104 L158 158 Q160 170 172 166 L174 165 Q204 120 206 60 Q206 28 196 35 Q188 45 192 100 L192 158 Q194 170 208 166 L210 165 Q230 158 250 135 C262 118 252 98 240 102 C224 108 220 150 235 165 Q250 175 265 160 L267 165 Q279 145 285 102 L285 170 L285 128 Q297 98 309 105 Q317 112 317 130 L317 158 Q319 170 331 166",
+    "schriftBox": "0 0 351 250",
+    "optionen": [
+     "melken",
+     "malen",
+     "mahlen"
+    ],
+    "loesung": "malen",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M20 165 Q38 140 48 100 Q64 140 62 156 Q56 174 36 166 Q52 172 70 166 L72 165 Q84 140 90 102 L90 235 L90 140 Q94 102 112 104 Q127 110 124 140 Q120 172 94 165 Q112 170 130 166 L132 165 Q147 145 154 102 L154 158 Q156 170 168 166 L170 165 Q190 158 210 135 C222 118 212 98 200 102 C184 108 180 150 195 165 Q210 175 225 160 L227 165 Q257 120 259 60 Q259 28 249 35 Q241 45 245 100 L245 158 Q247 170 261 166 L263 165 Q283 158 303 135 C315 118 305 98 293 102 C277 108 273 150 288 165 Q303 175 318 160 L320 165 Q332 145 338 102 L338 170 L338 128 Q350 98 362 105 Q370 112 370 130 L370 158 Q372 170 384 166 M154 78 L154 82",
+    "schriftBox": "0 0 404 250",
+    "optionen": [
+     "spielen",
+     "sparen",
+     "spülen"
+    ],
+    "loesung": "spielen",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort steht in Schreibschrift da?",
+    "schrift": "M35 30 L85 30 M50 30 L50 170 M40 100 L75 100 M90 165 Q102 140 108 102 L108 170 L108 132 Q115 102 135 104 Q157 158 177 135 C189 118 179 98 167 102 C151 108 147 150 162 165 Q177 175 192 160 L194 165 Q206 145 212 102 L212 150 Q214 172 229 168 Q239 160 242 102 L242 158 Q244 170 256 166 L258 165 Q270 145 276 102 L276 170 L276 128 Q288 98 300 105 Q308 112 308 130 L308 158 Q310 170 322 166 L324 165 Q344 150 368 104 C358 96 338 104 337 135 C336 168 364 170 370 132 L372 30 L372 158 Q374 170 386 166",
+    "schriftBox": "0 0 406 250",
+    "optionen": [
+     "Freund",
+     "Feuer",
+     "Fremd"
+    ],
+    "loesung": "Freund",
+    "tipp": "Fahre mit dem Finger am Wort entlang."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Maus“ nach. Starte beim grünen Punkt.",
+    "pfad": "M180 170 L185 30 L210 120 L235 30 L240 170 M252 165 Q272 150 296 104 C286 96 266 104 265 135 C264 168 292 170 298 132 L300 104 L300 158 Q302 170 314 166 L316 165 Q328 145 334 102 L334 150 Q336 172 351 168 Q361 160 364 102 L364 158 Q366 170 378 166 L380 165 Q398 140 408 100 Q424 140 422 156 Q416 174 396 166 Q412 172 430 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Haus“ nach. Starte beim grünen Punkt.",
+    "pfad": "M188 30 L188 170 M233 30 L233 170 M188 100 L233 100 M249 165 Q269 150 293 104 C283 96 263 104 262 135 C261 168 289 170 295 132 L297 104 L297 158 Q299 170 311 166 L313 165 Q325 145 331 102 L331 150 Q333 172 348 168 Q358 160 361 102 L361 158 Q363 170 375 166 L377 165 Q395 140 405 100 Q421 140 419 156 Q413 174 393 166 Q409 172 427 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Sonne“ nach. Starte beim grünen Punkt.",
+    "pfad": "M204 45 Q182 22 162 40 Q147 70 182 98 Q214 125 197 158 Q177 182 150 155 M214 165 Q229 150 244 103 C224 100 222 160 244 170 C266 172 268 108 244 103 Q256 98 269 102 Q283 145 289 102 L289 170 L289 128 Q301 98 313 105 Q321 112 321 130 L321 158 Q323 170 335 166 L337 165 Q349 145 355 102 L355 170 L355 128 Q367 98 379 105 Q387 112 387 130 L387 158 Q389 170 401 166 L403 165 Q423 158 443 135 C455 118 445 98 433 102 C417 108 413 150 428 165 Q443 175 458 160",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Igel“ nach. Starte beim grünen Punkt.",
+    "pfad": "M216.5 40 Q231.5 25 236.5 40 L236.5 170 M248.5 165 Q268.5 150 292.5 104 C282.5 96 262.5 104 261.5 135 C260.5 168 288.5 170 294.5 132 L296.5 104 L296.5 220 Q294.5 240 280.5 236 Q270.5 228 288.5 195 Q298.5 180 310.5 166 L312.5 165 Q332.5 158 352.5 135 C364.5 118 354.5 98 342.5 102 C326.5 108 322.5 150 337.5 165 Q352.5 175 367.5 160 L369.5 165 Q399.5 120 401.5 60 Q401.5 28 391.5 35 Q383.5 45 387.5 100 L387.5 158 Q389.5 170 403.5 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Auto“ nach. Starte beim grünen Punkt.",
+    "pfad": "M187.5 170 L217.5 30 L247.5 170 M200.5 115 L234.5 115 M256.5 165 Q268.5 145 274.5 102 L274.5 150 Q276.5 172 291.5 168 Q301.5 160 304.5 102 L304.5 158 Q306.5 170 318.5 166 L320.5 165 Q335.5 140 344.5 58 L344.5 158 Q346.5 170 360.5 166 L362.5 165 Q377.5 150 392.5 103 C372.5 100 370.5 160 392.5 170 C414.5 172 416.5 108 392.5 103 Q404.5 98 417.5 102 M330.5 100 L358.5 100",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Eule“ nach. Starte beim grünen Punkt.",
+    "pfad": "M246.5 40 Q226.5 22 211.5 45 Q206.5 75 231.5 98 Q196.5 105 201.5 145 Q211.5 178 251.5 155 M258.5 165 Q270.5 145 276.5 102 L276.5 150 Q278.5 172 293.5 168 Q303.5 160 306.5 102 L306.5 158 Q308.5 170 320.5 166 L322.5 165 Q352.5 120 354.5 60 Q354.5 28 344.5 35 Q336.5 45 340.5 100 L340.5 158 Q342.5 170 356.5 166 L358.5 165 Q378.5 158 398.5 135 C410.5 118 400.5 98 388.5 102 C372.5 108 368.5 150 383.5 165 Q398.5 175 413.5 160",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Mond“ nach. Starte beim grünen Punkt.",
+    "pfad": "M176.5 170 L181.5 30 L206.5 120 L231.5 30 L236.5 170 M248.5 165 Q263.5 150 278.5 103 C258.5 100 256.5 160 278.5 170 C300.5 172 302.5 108 278.5 103 Q290.5 98 303.5 102 Q317.5 145 323.5 102 L323.5 170 L323.5 128 Q335.5 98 347.5 105 Q355.5 112 355.5 130 L355.5 158 Q357.5 170 369.5 166 L371.5 165 Q391.5 150 415.5 104 C405.5 96 385.5 104 384.5 135 C383.5 168 411.5 170 417.5 132 L419.5 30 L419.5 158 Q421.5 170 433.5 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Blume“ nach. Starte beim grünen Punkt.",
+    "pfad": "M157.5 30 L157.5 170 M157.5 30 Q202.5 30 197.5 65 Q192.5 98 157.5 98 Q207.5 98 202.5 135 Q197.5 170 157.5 170 M212.5 165 Q242.5 120 244.5 60 Q244.5 28 234.5 35 Q226.5 45 230.5 100 L230.5 158 Q232.5 170 246.5 166 L248.5 165 Q260.5 145 266.5 102 L266.5 150 Q268.5 172 283.5 168 Q293.5 160 296.5 102 L296.5 158 Q298.5 170 310.5 166 L312.5 165 Q324.5 145 330.5 102 L330.5 170 L330.5 128 Q340.5 98 350.5 105 Q358.5 112 358.5 130 L358.5 170 L358.5 128 Q368.5 98 378.5 105 Q386.5 112 386.5 130 L386.5 158 Q388.5 170 400.5 166 L402.5 165 Q422.5 158 442.5 135 C454.5 118 444.5 98 432.5 102 C416.5 108 412.5 150 427.5 165 Q442.5 175 457.5 160",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Fisch“ nach. Starte beim grünen Punkt.",
+    "pfad": "M174 30 L224 30 M189 30 L189 170 M179 100 L214 100 M229 165 Q244 145 251 102 L251 158 Q253 170 265 166 L267 165 Q285 140 295 100 Q311 140 309 156 Q303 174 283 166 Q299 172 317 166 L319 165 Q351 150 365 108 Q363 96 349 101 C331 108 329 160 347 168 Q363 174 375 160 L377 165 Q407 120 409 60 Q409 28 399 35 Q391 45 395 100 L395 170 L395 128 Q407 98 419 105 Q427 112 427 130 L427 158 Q429 170 441 166 M251 78 L251 82",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „lesen“ nach. Starte beim grünen Punkt.",
+    "pfad": "M167 165 Q197 120 199 60 Q199 28 189 35 Q181 45 185 100 L185 158 Q187 170 201 166 L203 165 Q223 158 243 135 C255 118 245 98 233 102 C217 108 213 150 228 165 Q243 175 258 160 L260 165 Q278 140 288 100 Q304 140 302 156 Q296 174 276 166 Q292 172 310 166 L312 165 Q332 158 352 135 C364 118 354 98 342 102 C326 108 322 150 337 165 Q352 175 367 160 L369 165 Q381 145 387 102 L387 170 L387 128 Q399 98 411 105 Q419 112 419 130 L419 158 Q421 170 433 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „malen“ nach. Starte beim grünen Punkt.",
+    "pfad": "M144.5 165 Q156.5 145 162.5 102 L162.5 170 L162.5 128 Q172.5 98 182.5 105 Q190.5 112 190.5 130 L190.5 170 L190.5 128 Q200.5 98 210.5 105 Q218.5 112 218.5 130 L218.5 158 Q220.5 170 232.5 166 L234.5 165 Q254.5 150 278.5 104 C268.5 96 248.5 104 247.5 135 C246.5 168 274.5 170 280.5 132 L282.5 104 L282.5 158 Q284.5 170 296.5 166 L298.5 165 Q328.5 120 330.5 60 Q330.5 28 320.5 35 Q312.5 45 316.5 100 L316.5 158 Q318.5 170 332.5 166 L334.5 165 Q354.5 158 374.5 135 C386.5 118 376.5 98 364.5 102 C348.5 108 344.5 150 359.5 165 Q374.5 175 389.5 160 L391.5 165 Q403.5 145 409.5 102 L409.5 170 L409.5 128 Q421.5 98 433.5 105 Q441.5 112 441.5 130 L441.5 158 Q443.5 170 455.5 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Kuh“ nach. Starte beim grünen Punkt.",
+    "pfad": "M215 30 L215 170 M260 30 L215 105 L262 170 M272 165 Q284 145 290 102 L290 150 Q292 172 307 168 Q317 160 320 102 L320 158 Q322 170 334 166 L336 165 Q366 120 368 60 Q368 28 358 35 Q350 45 354 100 L354 170 L354 128 Q366 98 378 105 Q386 112 386 130 L386 158 Q388 170 400 166",
+    "lineatur": true
+   }
+  ]
+ },
+ "gruppe": "Schreibschrift",
+ "reihe": 25
+}

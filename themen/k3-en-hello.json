@@ -1,0 +1,409 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-hello",
+ "titel": "Hello! Begrüßen und Gefühle",
+ "icon": "👋",
+ "merksatz": "So begrüßt du jemanden: Hello! – What's your name? – My name is … – How are you? – I'm fine, thank you.",
+ "beispiele": [
+  "👋 Hello – Hallo",
+  "🚪 Goodbye – Auf Wiedersehen",
+  "🌅 Good morning – Guten Morgen",
+  "🌙 Good night – Gute Nacht"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "Hello",
+    "lang": "en-GB",
+    "optionen": [
+     "😀",
+     "👍",
+     "👋"
+    ],
+    "loesung": "👋",
+    "tipp": "Hör noch einmal hin (🔊). Hello heißt auf Deutsch: Hallo."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "Goodbye",
+    "lang": "en-GB",
+    "optionen": [
+     "😢",
+     "🚪",
+     "🌙"
+    ],
+    "loesung": "🚪",
+    "tipp": "Hör noch einmal hin (🔊). Goodbye heißt auf Deutsch: Auf Wiedersehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "Good morning",
+    "lang": "en-GB",
+    "optionen": [
+     "🚪",
+     "🌅",
+     "🌙"
+    ],
+    "loesung": "🌅",
+    "tipp": "Hör noch einmal hin (🔊). Good morning heißt auf Deutsch: Guten Morgen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "Good night",
+    "lang": "en-GB",
+    "optionen": [
+     "😠",
+     "🌙",
+     "👋"
+    ],
+    "loesung": "🌙",
+    "tipp": "Hör noch einmal hin (🔊). Good night heißt auf Deutsch: Gute Nacht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "happy",
+    "lang": "en-GB",
+    "optionen": [
+     "😀",
+     "😴",
+     "🙏"
+    ],
+    "loesung": "😀",
+    "tipp": "Hör noch einmal hin (🔊). happy heißt auf Deutsch: fröhlich."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "sad",
+    "lang": "en-GB",
+    "optionen": [
+     "😴",
+     "😢",
+     "🙏"
+    ],
+    "loesung": "😢",
+    "tipp": "Hör noch einmal hin (🔊). sad heißt auf Deutsch: traurig."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "angry",
+    "lang": "en-GB",
+    "optionen": [
+     "😠",
+     "😀",
+     "🌙"
+    ],
+    "loesung": "😠",
+    "tipp": "Hör noch einmal hin (🔊). angry heißt auf Deutsch: wütend."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "tired",
+    "lang": "en-GB",
+    "optionen": [
+     "😴",
+     "👍",
+     "🌅"
+    ],
+    "loesung": "😴",
+    "tipp": "Hör noch einmal hin (🔊). tired heißt auf Deutsch: müde."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "fine",
+    "lang": "en-GB",
+    "optionen": [
+     "🌙",
+     "🌅",
+     "👍"
+    ],
+    "loesung": "👍",
+    "tipp": "Hör noch einmal hin (🔊). fine heißt auf Deutsch: gut."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "thank you",
+    "lang": "en-GB",
+    "optionen": [
+     "😴",
+     "🙏",
+     "🌅"
+    ],
+    "loesung": "🙏",
+    "tipp": "Hör noch einmal hin (🔊). thank you heißt auf Deutsch: danke."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Hallo)",
+    "bild": "👋",
+    "optionen": [
+     "Good night",
+     "thank you",
+     "Hello"
+    ],
+    "loesung": "Hello",
+    "tipp": "Hallo heißt auf Englisch „Hello“.",
+    "sprichRichtig": "Hello"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Auf Wiedersehen)",
+    "bild": "🚪",
+    "optionen": [
+     "Good morning",
+     "Goodbye",
+     "angry"
+    ],
+    "loesung": "Goodbye",
+    "tipp": "Auf Wiedersehen heißt auf Englisch „Goodbye“.",
+    "sprichRichtig": "Goodbye"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Guten Morgen)",
+    "bild": "🌅",
+    "optionen": [
+     "tired",
+     "Good morning",
+     "Hello"
+    ],
+    "loesung": "Good morning",
+    "tipp": "Guten Morgen heißt auf Englisch „Good morning“.",
+    "sprichRichtig": "Good morning"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Gute Nacht)",
+    "bild": "🌙",
+    "optionen": [
+     "Good night",
+     "happy",
+     "sad"
+    ],
+    "loesung": "Good night",
+    "tipp": "Gute Nacht heißt auf Englisch „Good night“.",
+    "sprichRichtig": "Good night"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (fröhlich)",
+    "bild": "😀",
+    "optionen": [
+     "thank you",
+     "happy",
+     "Hello"
+    ],
+    "loesung": "happy",
+    "tipp": "fröhlich heißt auf Englisch „happy“.",
+    "sprichRichtig": "happy"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (traurig)",
+    "bild": "😢",
+    "optionen": [
+     "Good night",
+     "sad",
+     "happy"
+    ],
+    "loesung": "sad",
+    "tipp": "traurig heißt auf Englisch „sad“.",
+    "sprichRichtig": "sad"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (wütend)",
+    "bild": "😠",
+    "optionen": [
+     "Good night",
+     "angry",
+     "sad"
+    ],
+    "loesung": "angry",
+    "tipp": "wütend heißt auf Englisch „angry“.",
+    "sprichRichtig": "angry"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (müde)",
+    "bild": "😴",
+    "optionen": [
+     "happy",
+     "Good morning",
+     "tired"
+    ],
+    "loesung": "tired",
+    "tipp": "müde heißt auf Englisch „tired“.",
+    "sprichRichtig": "tired"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (gut)",
+    "bild": "👍",
+    "optionen": [
+     "Goodbye",
+     "thank you",
+     "fine"
+    ],
+    "loesung": "fine",
+    "tipp": "gut heißt auf Englisch „fine“.",
+    "sprichRichtig": "fine"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (danke)",
+    "bild": "🙏",
+    "optionen": [
+     "sad",
+     "thank you",
+     "Good morning"
+    ],
+    "loesung": "thank you",
+    "tipp": "danke heißt auf Englisch „thank you“.",
+    "sprichRichtig": "thank you"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "What's your ___? – My name is Lena.",
+    "optionen": [
+     "dog",
+     "colour",
+     "name"
+    ],
+    "loesung": "name",
+    "tipp": "Nach dem Namen fragst du mit „What's your name?“",
+    "sprichRichtig": "What's your name? – My name is Lena."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "How ___ you? – I'm fine, thank you.",
+    "optionen": [
+     "am",
+     "are",
+     "is"
+    ],
+    "loesung": "are",
+    "tipp": "Es heißt: How are you?",
+    "sprichRichtig": "How are you? – I'm fine, thank you."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "My ___ is Tom.",
+    "optionen": [
+     "cat",
+     "name",
+     "house"
+    ],
+    "loesung": "name",
+    "tipp": "My name is … = Ich heiße …",
+    "sprichRichtig": "My name is Tom."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I ___ happy.",
+    "optionen": [
+     "am",
+     "is",
+     "are"
+    ],
+    "loesung": "am",
+    "tipp": "Bei „I“ steht immer „am“: I am = I'm.",
+    "sprichRichtig": "I am happy."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Good ___! (am Morgen)",
+    "optionen": [
+     "morning",
+     "bye",
+     "night"
+    ],
+    "loesung": "morning",
+    "tipp": "Am Morgen sagst du: Good morning!",
+    "sprichRichtig": "Good morning! (am Morgen)"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Good ___! (vor dem Schlafen)",
+    "optionen": [
+     "morning",
+     "night",
+     "day"
+    ],
+    "loesung": "night",
+    "tipp": "Vor dem Schlafen sagst du: Good night!",
+    "sprichRichtig": "Good night! (vor dem Schlafen)"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "How old are you? – I'm ___.",
+    "optionen": [
+     "blue",
+     "eight",
+     "cat"
+    ],
+    "loesung": "eight",
+    "tipp": "Hier passt eine Zahl: I'm eight.",
+    "sprichRichtig": "How old are you? – I'm eight."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Thank ___!",
+    "optionen": [
+     "me",
+     "is",
+     "you"
+    ],
+    "loesung": "you",
+    "tipp": "Danke heißt: Thank you!",
+    "sprichRichtig": "Thank you!"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring das Gespräch in die richtige Reihenfolge.",
+    "teile": [
+     "Hello!",
+     "What's your name?",
+     "My name is Ben.",
+     "Goodbye!"
+    ],
+    "tipp": "Zuerst begrüßt man sich, am Ende verabschiedet man sich."
+   }
+  ]
+ },
+ "gruppe": "Englisch: Ich und du",
+ "reihe": 68
+}

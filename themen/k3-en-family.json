@@ -1,0 +1,385 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-family",
+ "titel": "Family and home – Familie und Zuhause",
+ "icon": "🏠",
+ "merksatz": "This is my mum. = Das ist meine Mama. I've got a brother. = Ich habe einen Bruder. I live in a house.",
+ "beispiele": [
+  "👩 mum – Mama",
+  "👨 dad – Papa",
+  "👧 sister – Schwester",
+  "👦 brother – Bruder"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "mum",
+    "lang": "en-GB",
+    "optionen": [
+     "👵",
+     "👩",
+     "👧"
+    ],
+    "loesung": "👩",
+    "tipp": "Hör noch einmal hin (🔊). mum heißt auf Deutsch: Mama."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "dad",
+    "lang": "en-GB",
+    "optionen": [
+     "👨",
+     "👵",
+     "👦"
+    ],
+    "loesung": "👨",
+    "tipp": "Hör noch einmal hin (🔊). dad heißt auf Deutsch: Papa."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "sister",
+    "lang": "en-GB",
+    "optionen": [
+     "👵",
+     "🏠",
+     "👧"
+    ],
+    "loesung": "👧",
+    "tipp": "Hör noch einmal hin (🔊). sister heißt auf Deutsch: Schwester."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "brother",
+    "lang": "en-GB",
+    "optionen": [
+     "👦",
+     "👧",
+     "👨"
+    ],
+    "loesung": "👦",
+    "tipp": "Hör noch einmal hin (🔊). brother heißt auf Deutsch: Bruder."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "grandma",
+    "lang": "en-GB",
+    "optionen": [
+     "👴",
+     "👵",
+     "🛏️"
+    ],
+    "loesung": "👵",
+    "tipp": "Hör noch einmal hin (🔊). grandma heißt auf Deutsch: Oma."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "grandpa",
+    "lang": "en-GB",
+    "optionen": [
+     "👦",
+     "👴",
+     "👧"
+    ],
+    "loesung": "👴",
+    "tipp": "Hör noch einmal hin (🔊). grandpa heißt auf Deutsch: Opa."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "baby",
+    "lang": "en-GB",
+    "optionen": [
+     "👨",
+     "👶",
+     "👩"
+    ],
+    "loesung": "👶",
+    "tipp": "Hör noch einmal hin (🔊). baby heißt auf Deutsch: Baby."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "house",
+    "lang": "en-GB",
+    "optionen": [
+     "🏠",
+     "👵",
+     "👶"
+    ],
+    "loesung": "🏠",
+    "tipp": "Hör noch einmal hin (🔊). house heißt auf Deutsch: Haus."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "bed",
+    "lang": "en-GB",
+    "optionen": [
+     "👩",
+     "🛏️",
+     "👴"
+    ],
+    "loesung": "🛏️",
+    "tipp": "Hör noch einmal hin (🔊). bed heißt auf Deutsch: Bett."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "kitchen",
+    "lang": "en-GB",
+    "optionen": [
+     "👵",
+     "🍳",
+     "🛏️"
+    ],
+    "loesung": "🍳",
+    "tipp": "Hör noch einmal hin (🔊). kitchen heißt auf Deutsch: Küche."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Mama)",
+    "bild": "👩",
+    "optionen": [
+     "grandma",
+     "grandpa",
+     "mum"
+    ],
+    "loesung": "mum",
+    "tipp": "Mama heißt auf Englisch „mum“.",
+    "sprichRichtig": "mum"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Papa)",
+    "bild": "👨",
+    "optionen": [
+     "dad",
+     "bed",
+     "kitchen"
+    ],
+    "loesung": "dad",
+    "tipp": "Papa heißt auf Englisch „dad“.",
+    "sprichRichtig": "dad"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Schwester)",
+    "bild": "👧",
+    "optionen": [
+     "brother",
+     "sister",
+     "dad"
+    ],
+    "loesung": "sister",
+    "tipp": "Schwester heißt auf Englisch „sister“.",
+    "sprichRichtig": "sister"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Bruder)",
+    "bild": "👦",
+    "optionen": [
+     "grandma",
+     "bed",
+     "brother"
+    ],
+    "loesung": "brother",
+    "tipp": "Bruder heißt auf Englisch „brother“.",
+    "sprichRichtig": "brother"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Oma)",
+    "bild": "👵",
+    "optionen": [
+     "brother",
+     "dad",
+     "grandma"
+    ],
+    "loesung": "grandma",
+    "tipp": "Oma heißt auf Englisch „grandma“.",
+    "sprichRichtig": "grandma"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Opa)",
+    "bild": "👴",
+    "optionen": [
+     "grandma",
+     "kitchen",
+     "grandpa"
+    ],
+    "loesung": "grandpa",
+    "tipp": "Opa heißt auf Englisch „grandpa“.",
+    "sprichRichtig": "grandpa"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Baby)",
+    "bild": "👶",
+    "optionen": [
+     "baby",
+     "house",
+     "grandma"
+    ],
+    "loesung": "baby",
+    "tipp": "Baby heißt auf Englisch „baby“.",
+    "sprichRichtig": "baby"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Haus)",
+    "bild": "🏠",
+    "optionen": [
+     "mum",
+     "house",
+     "grandpa"
+    ],
+    "loesung": "house",
+    "tipp": "Haus heißt auf Englisch „house“.",
+    "sprichRichtig": "house"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Bett)",
+    "bild": "🛏️",
+    "optionen": [
+     "mum",
+     "bed",
+     "grandma"
+    ],
+    "loesung": "bed",
+    "tipp": "Bett heißt auf Englisch „bed“.",
+    "sprichRichtig": "bed"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Küche)",
+    "bild": "🍳",
+    "optionen": [
+     "mum",
+     "house",
+     "kitchen"
+    ],
+    "loesung": "kitchen",
+    "tipp": "Küche heißt auf Englisch „kitchen“.",
+    "sprichRichtig": "kitchen"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "This is my ___. 👵",
+    "optionen": [
+     "grandma",
+     "dad",
+     "brother"
+    ],
+    "loesung": "grandma",
+    "tipp": "Wer ist auf dem Bild?",
+    "sprichRichtig": "This is my grandma. 👵"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "This is my ___. 👨",
+    "optionen": [
+     "dad",
+     "mum",
+     "sister"
+    ],
+    "loesung": "dad",
+    "tipp": "Wer ist auf dem Bild?",
+    "sprichRichtig": "This is my dad. 👨"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I've got a ___. 👦",
+    "optionen": [
+     "brother",
+     "grandma",
+     "sister"
+    ],
+    "loesung": "brother",
+    "tipp": "Ein Junge – Bruder.",
+    "sprichRichtig": "I've got a brother. 👦"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I've got a ___. 👧",
+    "optionen": [
+     "dad",
+     "brother",
+     "sister"
+    ],
+    "loesung": "sister",
+    "tipp": "Ein Mädchen – Schwester.",
+    "sprichRichtig": "I've got a sister. 👧"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I sleep in my ___. 🛏️",
+    "optionen": [
+     "bed",
+     "kitchen",
+     "bath"
+    ],
+    "loesung": "bed",
+    "tipp": "Wo schläfst du?",
+    "sprichRichtig": "I sleep in my bed. 🛏️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Mum cooks in the ___. 🍳",
+    "optionen": [
+     "garden",
+     "kitchen",
+     "bed"
+    ],
+    "loesung": "kitchen",
+    "tipp": "Wo wird gekocht?",
+    "sprichRichtig": "Mum cooks in the kitchen. 🍳"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I ___ in a house.",
+    "optionen": [
+     "live",
+     "am",
+     "like"
+    ],
+    "loesung": "live",
+    "tipp": "Ich wohne heißt: I live.",
+    "sprichRichtig": "I live in a house."
+   }
+  ]
+ },
+ "gruppe": "Englisch: Ich und du",
+ "reihe": 71
+}

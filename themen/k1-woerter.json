@@ -1,0 +1,1146 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "deutsch",
+ "id": "k1-woerter",
+ "titel": "Wörter lesen und bauen",
+ "icon": "📖",
+ "passtZu": "Erste Wörter lesen und schreiben",
+ "lehrplan": "D 1/2 Lernbereich 2: Lesen; Lernbereich 3: Schreiben",
+ "merksatz": "Lies das Wort Laut für Laut und zieh die Laute zusammen: M – a – u – s → Maus.",
+ "beispiele": [
+  "Oma 👵",
+  "Maus 🐭",
+  "Eis 🍦"
+ ],
+ "erzieherHinweis": "Lautierendes Lesen: Laute dehnen und verschleifen (Mmmaaauuus). Beim Wörterbauen erst sprechen, dann Buchstaben der Reihe nach legen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👖",
+     "👵",
+     "👩"
+    ],
+    "loesung": "👵",
+    "tipp": "Lies Laut für Laut: O – m – a.",
+    "satz": "Oma",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🌽",
+     "👩",
+     "🐫"
+    ],
+    "loesung": "👩",
+    "tipp": "Lies Laut für Laut: M – a – m – a.",
+    "satz": "Mama",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👖",
+     "👨",
+     "🐳"
+    ],
+    "loesung": "👨",
+    "tipp": "Lies Laut für Laut: P – a – p – a.",
+    "satz": "Papa",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👃",
+     "🥚",
+     "🛋️"
+    ],
+    "loesung": "🛋️",
+    "tipp": "Lies Laut für Laut: S – o – f – a.",
+    "satz": "Sofa",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🍦",
+     "🌽",
+     "🚗"
+    ],
+    "loesung": "🌽",
+    "tipp": "Lies Laut für Laut: M – a – i – s.",
+    "satz": "Mais",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🍅",
+     "🍦",
+     "🌙"
+    ],
+    "loesung": "🌙",
+    "tipp": "Lies Laut für Laut: M – o – n – d.",
+    "satz": "Mond",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🐳",
+     "🧶",
+     "🥫"
+    ],
+    "loesung": "🥫",
+    "tipp": "Lies Laut für Laut: D – o – s – e.",
+    "satz": "Dose",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🐭",
+     "🛋️",
+     "🐳"
+    ],
+    "loesung": "🐳",
+    "tipp": "Lies Laut für Laut: W – a – l.",
+    "satz": "Wal",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "☀️",
+     "🌹",
+     "🧶"
+    ],
+    "loesung": "🧶",
+    "tipp": "Lies Laut für Laut: W – o – l – l – e.",
+    "satz": "Wolle",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👵",
+     "🍴",
+     "🦔"
+    ],
+    "loesung": "🦔",
+    "tipp": "Lies Laut für Laut: I – g – e – l.",
+    "satz": "Igel",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🚗",
+     "🍦",
+     "👒"
+    ],
+    "loesung": "🍦",
+    "tipp": "Lies Laut für Laut: E – i – s.",
+    "satz": "Eis",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "☀️",
+     "🥚",
+     "🐰"
+    ],
+    "loesung": "🥚",
+    "tipp": "Lies Laut für Laut: E – i.",
+    "satz": "Ei",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🍴",
+     "🌳",
+     "🐰"
+    ],
+    "loesung": "🍴",
+    "tipp": "Lies Laut für Laut: G – a – b – e – l.",
+    "satz": "Gabel",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👨",
+     "👵",
+     "🌳"
+    ],
+    "loesung": "🌳",
+    "tipp": "Lies Laut für Laut: B – a – u – m.",
+    "satz": "Baum",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🌙",
+     "👃",
+     "👒"
+    ],
+    "loesung": "👒",
+    "tipp": "Lies Laut für Laut: H – u – t.",
+    "satz": "Hut",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🐳",
+     "👃",
+     "👖"
+    ],
+    "loesung": "👖",
+    "tipp": "Lies Laut für Laut: H – o – s – e.",
+    "satz": "Hose",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🐟",
+     "🐰",
+     "👩"
+    ],
+    "loesung": "🐰",
+    "tipp": "Lies Laut für Laut: H – a – s – e.",
+    "satz": "Hase",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🛋️",
+     "🐰",
+     "👃"
+    ],
+    "loesung": "👃",
+    "tipp": "Lies Laut für Laut: N – a – s – e.",
+    "satz": "Nase",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🦓",
+     "🐭",
+     "🍅"
+    ],
+    "loesung": "🦓",
+    "tipp": "Lies Laut für Laut: Z – e – b – r – a.",
+    "satz": "Zebra",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👒",
+     "🦔",
+     "🍅"
+    ],
+    "loesung": "🍅",
+    "tipp": "Lies Laut für Laut: T – o – m – a – t – e.",
+    "satz": "Tomate",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🐰",
+     "🐟",
+     "🦓"
+    ],
+    "loesung": "🐟",
+    "tipp": "Lies Laut für Laut: F – i – s – c – h.",
+    "satz": "Fisch",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👒",
+     "🐰",
+     "🐫"
+    ],
+    "loesung": "🐫",
+    "tipp": "Lies Laut für Laut: K – a – m – e – l.",
+    "satz": "Kamel",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👨",
+     "🦔",
+     "🍄"
+    ],
+    "loesung": "🍄",
+    "tipp": "Lies Laut für Laut: P – i – l – z.",
+    "satz": "Pilz",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🦉",
+     "🌹",
+     "🐳"
+    ],
+    "loesung": "🌹",
+    "tipp": "Lies Laut für Laut: R – o – s – e.",
+    "satz": "Rose",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👖",
+     "👵",
+     "🦙"
+    ],
+    "loesung": "🦙",
+    "tipp": "Lies Laut für Laut: L – a – m – a.",
+    "satz": "Lama",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🦉",
+     "🚗",
+     "🥫"
+    ],
+    "loesung": "🚗",
+    "tipp": "Lies Laut für Laut: A – u – t – o.",
+    "satz": "Auto",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🦉",
+     "👃",
+     "🦔"
+    ],
+    "loesung": "🦉",
+    "tipp": "Lies Laut für Laut: U – h – u.",
+    "satz": "Uhu",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "👩",
+     "👖",
+     "🐭"
+    ],
+    "loesung": "🐭",
+    "tipp": "Lies Laut für Laut: M – a – u – s.",
+    "satz": "Maus",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🐭",
+     "☀️",
+     "🍅"
+    ],
+    "loesung": "☀️",
+    "tipp": "Lies Laut für Laut: S – o – n – n – e.",
+    "satz": "Sonne",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies das Wort. Welches Bild passt?",
+    "optionen": [
+     "🐰",
+     "🍌",
+     "🐳"
+    ],
+    "loesung": "🍌",
+    "tipp": "Lies Laut für Laut: B – a – n – a – n – e.",
+    "satz": "Banane",
+    "sprich": "Lies das Wort. Welches Bild passt?"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Mama",
+     "Hut",
+     "Oma"
+    ],
+    "loesung": "Oma",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "👵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Hose",
+     "Oma",
+     "Mama"
+    ],
+    "loesung": "Mama",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "👩"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Maus",
+     "Mond",
+     "Papa"
+    ],
+    "loesung": "Papa",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "👨"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Gabel",
+     "Pilz",
+     "Sofa"
+    ],
+    "loesung": "Sofa",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🛋️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Mais",
+     "Mond",
+     "Maus"
+    ],
+    "loesung": "Mais",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🌽"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Mond",
+     "Nase",
+     "Zebra"
+    ],
+    "loesung": "Mond",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🌙"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Mama",
+     "Dose",
+     "Sonne"
+    ],
+    "loesung": "Dose",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🥫"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Mais",
+     "Maus",
+     "Wal"
+    ],
+    "loesung": "Wal",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🐳"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Rose",
+     "Tomate",
+     "Wolle"
+    ],
+    "loesung": "Wolle",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🧶"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Oma",
+     "Gabel",
+     "Igel"
+    ],
+    "loesung": "Igel",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🦔"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Igel",
+     "Zebra",
+     "Eis"
+    ],
+    "loesung": "Eis",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🍦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Banane",
+     "Ei",
+     "Mond"
+    ],
+    "loesung": "Ei",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🥚"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Gabel",
+     "Fisch",
+     "Hase"
+    ],
+    "loesung": "Gabel",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🍴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Eis",
+     "Lama",
+     "Baum"
+    ],
+    "loesung": "Baum",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🌳"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Hut",
+     "Wal",
+     "Hase"
+    ],
+    "loesung": "Hut",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "👒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Oma",
+     "Hose",
+     "Wolle"
+    ],
+    "loesung": "Hose",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "👖"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Wal",
+     "Hase",
+     "Mais"
+    ],
+    "loesung": "Hase",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🐰"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Nase",
+     "Igel",
+     "Mama"
+    ],
+    "loesung": "Nase",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "👃"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Zebra",
+     "Wal",
+     "Hase"
+    ],
+    "loesung": "Zebra",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🦓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Hose",
+     "Tomate",
+     "Banane"
+    ],
+    "loesung": "Tomate",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🍅"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Wolle",
+     "Dose",
+     "Fisch"
+    ],
+    "loesung": "Fisch",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🐟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Nase",
+     "Kamel",
+     "Sonne"
+    ],
+    "loesung": "Kamel",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🐫"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Uhu",
+     "Pilz",
+     "Sonne"
+    ],
+    "loesung": "Pilz",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🍄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Rose",
+     "Igel",
+     "Pilz"
+    ],
+    "loesung": "Rose",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🌹"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Mond",
+     "Lama",
+     "Kamel"
+    ],
+    "loesung": "Lama",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🦙"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Oma",
+     "Auto",
+     "Zebra"
+    ],
+    "loesung": "Auto",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🚗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Rose",
+     "Uhu",
+     "Oma"
+    ],
+    "loesung": "Uhu",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🦉"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Eis",
+     "Maus",
+     "Auto"
+    ],
+    "loesung": "Maus",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🐭"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Hut",
+     "Sonne",
+     "Hose"
+    ],
+    "loesung": "Sonne",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "☀️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort passt zum Bild?",
+    "optionen": [
+     "Kamel",
+     "Mais",
+     "Banane"
+    ],
+    "loesung": "Banane",
+    "tipp": "Sprich das Wort zum Bild und hör auf den ersten Laut.",
+    "bild": "🍌"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 👵",
+    "teile": [
+     "O",
+     "m",
+     "a"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Oma."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 👩",
+    "teile": [
+     "M",
+     "a",
+     "m",
+     "a"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Mama."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 👨",
+    "teile": [
+     "P",
+     "a",
+     "p",
+     "a"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Papa."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🛋️",
+    "teile": [
+     "S",
+     "o",
+     "f",
+     "a"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Sofa."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🌽",
+    "teile": [
+     "M",
+     "a",
+     "i",
+     "s"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Mais."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🌙",
+    "teile": [
+     "M",
+     "o",
+     "n",
+     "d"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Mond."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🥫",
+    "teile": [
+     "D",
+     "o",
+     "s",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Dose."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🐳",
+    "teile": [
+     "W",
+     "a",
+     "l"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Wal."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🧶",
+    "teile": [
+     "W",
+     "o",
+     "l",
+     "l",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Wolle."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🦔",
+    "teile": [
+     "I",
+     "g",
+     "e",
+     "l"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Igel."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🍦",
+    "teile": [
+     "E",
+     "i",
+     "s"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Eis."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🥚",
+    "teile": [
+     "E",
+     "i"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Ei."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🍴",
+    "teile": [
+     "G",
+     "a",
+     "b",
+     "e",
+     "l"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Gabel."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🌳",
+    "teile": [
+     "B",
+     "a",
+     "u",
+     "m"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Baum."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 👒",
+    "teile": [
+     "H",
+     "u",
+     "t"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Hut."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 👖",
+    "teile": [
+     "H",
+     "o",
+     "s",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Hose."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🐰",
+    "teile": [
+     "H",
+     "a",
+     "s",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Hase."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 👃",
+    "teile": [
+     "N",
+     "a",
+     "s",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Nase."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🦓",
+    "teile": [
+     "Z",
+     "e",
+     "b",
+     "r",
+     "a"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Zebra."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🍅",
+    "teile": [
+     "T",
+     "o",
+     "m",
+     "a",
+     "t",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Tomate."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🐟",
+    "teile": [
+     "F",
+     "i",
+     "s",
+     "c",
+     "h"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Fisch."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🐫",
+    "teile": [
+     "K",
+     "a",
+     "m",
+     "e",
+     "l"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Kamel."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🍄",
+    "teile": [
+     "P",
+     "i",
+     "l",
+     "z"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Pilz."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🌹",
+    "teile": [
+     "R",
+     "o",
+     "s",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Rose."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🦙",
+    "teile": [
+     "L",
+     "a",
+     "m",
+     "a"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Lama."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🚗",
+    "teile": [
+     "A",
+     "u",
+     "t",
+     "o"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Auto."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🦉",
+    "teile": [
+     "U",
+     "h",
+     "u"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Uhu."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🐭",
+    "teile": [
+     "M",
+     "a",
+     "u",
+     "s"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Maus."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort ☀️",
+    "teile": [
+     "S",
+     "o",
+     "n",
+     "n",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Sonne."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau das Wort 🍌",
+    "teile": [
+     "B",
+     "a",
+     "n",
+     "a",
+     "n",
+     "e"
+    ],
+    "tipp": "Sprich das Wort langsam. Welchen Laut hörst du zuerst?",
+    "sprich": "Bau das Wort Banane."
+   }
+  ]
+ },
+ "gruppe": "Lesen und Schreiben",
+ "reihe": 14
+}

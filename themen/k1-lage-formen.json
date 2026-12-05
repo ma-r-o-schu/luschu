@@ -1,0 +1,301 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "mathe",
+ "lehrplan": "M 1/2 Lernbereich 2: Raum und Form",
+ "id": "k1-lage-formen",
+ "titel": "Lage und Formen",
+ "icon": "🔺",
+ "passtZu": "rechts, links, oben, unten; Formen",
+ "merksatz": "Rechts ist die Hand, mit der die meisten schreiben. Oben, unten, zwischen, neben. Formen: Kreis, Dreieck, Viereck.",
+ "beispiele": [
+  "⬅️ links",
+  "➡️ rechts",
+  "🔺 Dreieck"
+ ],
+ "erzieherHinweis": "Lagebegriffe immer auch mit dem Körper üben (Hand heben, auf etwas zeigen). Rechts/links ist für viele Kinder in Klasse 1 noch unsicher.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Der Ball liegt ___ vom Hund.",
+    "optionen": [
+     "rechts",
+     "links"
+    ],
+    "loesung": "rechts",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "🐶⚽"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Der Ball liegt ___ vom Hund.",
+    "optionen": [
+     "links",
+     "rechts"
+    ],
+    "loesung": "links",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "⚽🐶"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Die Katze ist ___ der Kiste.",
+    "optionen": [
+     "über",
+     "unter"
+    ],
+    "loesung": "über",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "🐱\n📦"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Die Katze ist ___ der Kiste.",
+    "optionen": [
+     "unter",
+     "über"
+    ],
+    "loesung": "unter",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "📦\n🐱"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Der Hase sitzt ___ den Bäumen.",
+    "optionen": [
+     "zwischen",
+     "über",
+     "neben"
+    ],
+    "loesung": "zwischen",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "🌳🐰🌳"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Der bunte Fisch ist der ___ von links.",
+    "optionen": [
+     "dritte",
+     "zweite",
+     "erste"
+    ],
+    "loesung": "dritte",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "🐟🐟🐠🐟"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Das Fahrrad ist ganz ___.",
+    "optionen": [
+     "rechts",
+     "links",
+     "in der Mitte"
+    ],
+    "loesung": "rechts",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "🚗🚌🚲"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Schau aufs Bild. Was passt?",
+    "text": "Die Banane liegt ___.",
+    "optionen": [
+     "in der Mitte",
+     "links",
+     "rechts"
+    ],
+    "loesung": "in der Mitte",
+    "tipp": "Schau genau, wo das Ding im Bild ist.",
+    "bild": "🍎🍌🍐"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Viereck",
+     "Kreis"
+    ],
+    "loesung": "Dreieck",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "🔺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Viereck",
+     "Kreis",
+     "Dreieck"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "⚪"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Kreis",
+     "Viereck"
+    ],
+    "loesung": "Viereck",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "🟦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Kreis",
+     "Viereck"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "🔴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Kreis",
+     "Viereck",
+     "Dreieck"
+    ],
+    "loesung": "Viereck",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "🟨"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Viereck",
+     "Dreieck",
+     "Kreis"
+    ],
+    "loesung": "Dreieck",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "🔻"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Kreis",
+     "Dreieck",
+     "Viereck"
+    ],
+    "loesung": "Viereck",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "🟩"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Kreis",
+     "Viereck",
+     "Dreieck"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Viereck: 4 Ecken.",
+    "bild": "⚫"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Ecken hat die Form?",
+    "optionen": [
+     "4",
+     "0",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Zeig auf jede Ecke und zähle.",
+    "bild": "🔺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Ecken hat die Form?",
+    "optionen": [
+     "3",
+     "4",
+     "0"
+    ],
+    "loesung": "4",
+    "tipp": "Zeig auf jede Ecke und zähle.",
+    "bild": "🟦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Ecken hat die Form?",
+    "optionen": [
+     "4",
+     "3",
+     "0"
+    ],
+    "loesung": "0",
+    "tipp": "Zeig auf jede Ecke und zähle.",
+    "bild": "⚪"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Ecken hat die Form?",
+    "optionen": [
+     "0",
+     "4",
+     "3"
+    ],
+    "loesung": "4",
+    "tipp": "Zeig auf jede Ecke und zähle.",
+    "bild": "🔶"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Ecken hat die Form?",
+    "optionen": [
+     "4",
+     "0",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Zeig auf jede Ecke und zähle.",
+    "bild": "🔻"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Ecken hat die Form?",
+    "optionen": [
+     "3",
+     "0",
+     "4"
+    ],
+    "loesung": "4",
+    "tipp": "Zeig auf jede Ecke und zähle.",
+    "bild": "⬛"
+   }
+  ]
+ },
+ "gruppe": "Raum und Form",
+ "reihe": 19
+}

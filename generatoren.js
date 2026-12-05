@@ -76,6 +76,20 @@ const G = {
   /* Vokale */
   "vokale-zaehlen": () => { const w = pick(VW), n = [...w.toLowerCase()].filter(c => VOK.includes(c)).length; return zahl(`„${w}“ hat ? Selbstlaute.`, n, "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie."); },
   "vokal-markiert": () => { const w = pick(VW), i = ri(0, w.length - 1), ch = w[i], v = VOK.includes(ch.toLowerCase()); return wahl("Ist der markierte Buchstabe ein Selbstlaut oder ein Mitlaut?", v ? "🅰️ Selbstlaut" : "🅱️ Mitlaut", [v ? "🅱️ Mitlaut" : "🅰️ Selbstlaut"], "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen sind Mitlaute.", { satz: w.slice(0, i) + "*" + ch + "*" + w.slice(i + 1) }); },
+  /* Klasse 1: Zahlenraum 20 */
+  "zr20-zaehlen": () => { const n = ri(11, 20); return wahl("Wie viele Punkte sind es?", String(n), near(n, 10, 20).map(String), "Ein voller Zehner sind 10. Zähl dann die einzelnen dazu.", { bild: "🔴".repeat(5) + " " + "🔴".repeat(5) + "\n" + "🔵".repeat(Math.min(5, n - 10)) + (n > 15 ? " " + "🔵".repeat(n - 15) : "") }); },
+  "zr20-vgl": () => { const a = ri(1, 20); return vgl(a, Math.random() < .2 ? a : ri(1, 20), "Welche Zahl kommt beim Zählen später? Die ist größer."); },
+  "zr20-nachbar": () => { const n = ri(2, 19), vor = Math.random() < .5; return zahl(vor ? `Der Vorgänger von ${n} ist ?` : `Der Nachfolger von ${n} ist ?`, vor ? n - 1 : n + 1, vor ? "Vorgänger: eins weniger." : "Nachfolger: eins mehr.", null, "🔢"); },
+  "zerlegen-10": () => { const n = ri(4, 10), a = ri(1, n - 1); return zahl(`${n} = ${a} + ?`, n - a, `Leg ${n} Plättchen hin. ${a} sind rot – wie viele sind blau?`, null, "🔴".repeat(a) + "🔵".repeat(n - a)); },
+  "ergaenzen-10": () => { const a = ri(1, 9); return zahl(`${a} + ? = 10`, 10 - a, "Wie viele fehlen bis 10? Denk an die Finger beider Hände.", null, "🖐️🖐️"); },
+  "plus-10": () => { const a = ri(1, 8), b = ri(1, 10 - a); return zahl(`${a} + ${b} = ?`, a + b, "Zähl von der größeren Zahl aus weiter.", null, "🍎".repeat(a) + " " + "🍏".repeat(b)); },
+  "minus-10": () => { const a = ri(3, 10), b = ri(1, a - 1); return zahl(`${a} − ${b} = ?`, a - b, `Leg ${a} hin und nimm ${b} weg.`, null, "🍪".repeat(a)); },
+  "plus-20-ohne": () => { const e = ri(1, 7), b = ri(1, 9 - e); return zahl(`${10 + e} + ${b} = ?`, 10 + e + b, `Rechne erst ${e} + ${b}, der Zehner bleibt.`); },
+  "minus-20-ohne": () => { const e = ri(3, 9), b = ri(1, e - 1); return zahl(`${10 + e} − ${b} = ?`, 10 + e - b, `Rechne erst ${e} − ${b}, der Zehner bleibt.`); },
+  "plus-20-mit": () => { const a = ri(5, 9), b = ri(11 - a, 9); return zahl(`${a} + ${b} = ?`, a + b, `Erst bis 10: ${a} + ${10 - a} = 10, dann noch ${b - (10 - a)} dazu.`); },
+  "minus-20-mit": () => { const a = ri(11, 18), b = ri(a - 9, 9); return zahl(`${a} − ${b} = ?`, a - b, `Erst bis 10: ${a} − ${a - 10} = 10, dann noch ${b - (a - 10)} weg.`); },
+  "verdoppeln": () => { const a = ri(1, 10); return zahl(`${a} + ${a} = ?`, 2 * a, "Verdoppeln: zweimal die gleiche Zahl. Denk an deine Hände.", null, "🦋"); },
+  "halbieren": () => { const a = ri(1, 10); return zahl(`Die Hälfte von ${2 * a} ist ?`, a, "Teile gerecht auf zwei Kinder auf.", null, "🍫".repeat(Math.min(2 * a, 12))); },
   /* Vorschule */
   "zaehlen-5": () => { const [e, n] = pick(ZD), k = ri(1, 5); return wahl(`Wie viele ${n} siehst du?`, String(k), near(k, 1, 6).map(String), "Tipp jedes Bild einmal an und zähl laut mit.", { bild: e.repeat(k) }); },
   "zaehlen-10": () => { const [e, n] = pick(ZD), k = ri(6, 10); return wahl(`Wie viele ${n} siehst du?`, String(k), near(k, 1, 10).map(String), "Tipp jedes Bild einmal an und zähl laut mit.", { bild: e.repeat(k) }); },

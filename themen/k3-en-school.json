@@ -1,0 +1,430 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-school",
+ "titel": "In the classroom – Schulsachen",
+ "icon": "🎒",
+ "merksatz": "In meinem Ranzen: I've got a pencil, a ruler and a book. Wichtige Sätze in der Klasse: Stand up! Sit down! Open your book! Listen!",
+ "beispiele": [
+  "✏️ pencil – Bleistift",
+  "📕 book – Buch",
+  "📏 ruler – Lineal",
+  "✂️ scissors – Schere"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "pencil",
+    "lang": "en-GB",
+    "optionen": [
+     "✂️",
+     "✏️",
+     "🖍️"
+    ],
+    "loesung": "✏️",
+    "tipp": "Hör noch einmal hin (🔊). pencil heißt auf Deutsch: Bleistift."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "book",
+    "lang": "en-GB",
+    "optionen": [
+     "💻",
+     "📕",
+     "👩‍🏫"
+    ],
+    "loesung": "📕",
+    "tipp": "Hör noch einmal hin (🔊). book heißt auf Deutsch: Buch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "ruler",
+    "lang": "en-GB",
+    "optionen": [
+     "🖍️",
+     "📕",
+     "📏"
+    ],
+    "loesung": "📏",
+    "tipp": "Hör noch einmal hin (🔊). ruler heißt auf Deutsch: Lineal."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "scissors",
+    "lang": "en-GB",
+    "optionen": [
+     "✂️",
+     "✏️",
+     "👩‍🏫"
+    ],
+    "loesung": "✂️",
+    "tipp": "Hör noch einmal hin (🔊). scissors heißt auf Deutsch: Schere."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "schoolbag",
+    "lang": "en-GB",
+    "optionen": [
+     "👩‍🏫",
+     "✂️",
+     "🎒"
+    ],
+    "loesung": "🎒",
+    "tipp": "Hör noch einmal hin (🔊). schoolbag heißt auf Deutsch: Schulranzen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "crayon",
+    "lang": "en-GB",
+    "optionen": [
+     "🖍️",
+     "🖊️",
+     "📕"
+    ],
+    "loesung": "🖍️",
+    "tipp": "Hör noch einmal hin (🔊). crayon heißt auf Deutsch: Wachsmalstift."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "pen",
+    "lang": "en-GB",
+    "optionen": [
+     "🖍️",
+     "🖊️",
+     "✏️"
+    ],
+    "loesung": "🖊️",
+    "tipp": "Hör noch einmal hin (🔊). pen heißt auf Deutsch: Füller."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "glue",
+    "lang": "en-GB",
+    "optionen": [
+     "🎒",
+     "🧴",
+     "📕"
+    ],
+    "loesung": "🧴",
+    "tipp": "Hör noch einmal hin (🔊). glue heißt auf Deutsch: Kleber."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "teacher",
+    "lang": "en-GB",
+    "optionen": [
+     "🖍️",
+     "💻",
+     "👩‍🏫"
+    ],
+    "loesung": "👩‍🏫",
+    "tipp": "Hör noch einmal hin (🔊). teacher heißt auf Deutsch: Lehrerin."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "computer",
+    "lang": "en-GB",
+    "optionen": [
+     "👩‍🏫",
+     "💻",
+     "🎒"
+    ],
+    "loesung": "💻",
+    "tipp": "Hör noch einmal hin (🔊). computer heißt auf Deutsch: Computer."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Bleistift)",
+    "bild": "✏️",
+    "optionen": [
+     "schoolbag",
+     "ruler",
+     "pencil"
+    ],
+    "loesung": "pencil",
+    "tipp": "Bleistift heißt auf Englisch „pencil“.",
+    "sprichRichtig": "pencil"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Buch)",
+    "bild": "📕",
+    "optionen": [
+     "teacher",
+     "glue",
+     "book"
+    ],
+    "loesung": "book",
+    "tipp": "Buch heißt auf Englisch „book“.",
+    "sprichRichtig": "book"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Lineal)",
+    "bild": "📏",
+    "optionen": [
+     "pencil",
+     "glue",
+     "ruler"
+    ],
+    "loesung": "ruler",
+    "tipp": "Lineal heißt auf Englisch „ruler“.",
+    "sprichRichtig": "ruler"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Schere)",
+    "bild": "✂️",
+    "optionen": [
+     "computer",
+     "teacher",
+     "scissors"
+    ],
+    "loesung": "scissors",
+    "tipp": "Schere heißt auf Englisch „scissors“.",
+    "sprichRichtig": "scissors"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Schulranzen)",
+    "bild": "🎒",
+    "optionen": [
+     "pencil",
+     "schoolbag",
+     "ruler"
+    ],
+    "loesung": "schoolbag",
+    "tipp": "Schulranzen heißt auf Englisch „schoolbag“.",
+    "sprichRichtig": "schoolbag"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Wachsmalstift)",
+    "bild": "🖍️",
+    "optionen": [
+     "crayon",
+     "scissors",
+     "teacher"
+    ],
+    "loesung": "crayon",
+    "tipp": "Wachsmalstift heißt auf Englisch „crayon“.",
+    "sprichRichtig": "crayon"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Füller)",
+    "bild": "🖊️",
+    "optionen": [
+     "pencil",
+     "crayon",
+     "pen"
+    ],
+    "loesung": "pen",
+    "tipp": "Füller heißt auf Englisch „pen“.",
+    "sprichRichtig": "pen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Kleber)",
+    "bild": "🧴",
+    "optionen": [
+     "glue",
+     "crayon",
+     "computer"
+    ],
+    "loesung": "glue",
+    "tipp": "Kleber heißt auf Englisch „glue“.",
+    "sprichRichtig": "glue"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Lehrerin)",
+    "bild": "👩‍🏫",
+    "optionen": [
+     "pencil",
+     "teacher",
+     "crayon"
+    ],
+    "loesung": "teacher",
+    "tipp": "Lehrerin heißt auf Englisch „teacher“.",
+    "sprichRichtig": "teacher"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Computer)",
+    "bild": "💻",
+    "optionen": [
+     "schoolbag",
+     "pencil",
+     "computer"
+    ],
+    "loesung": "computer",
+    "tipp": "Computer heißt auf Englisch „computer“.",
+    "sprichRichtig": "computer"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I've got a ___ in my schoolbag. ✏️",
+    "optionen": [
+     "pencil",
+     "banana",
+     "dog"
+    ],
+    "loesung": "pencil",
+    "tipp": "Was ist auf dem Bild?",
+    "sprichRichtig": "I've got a pencil in my schoolbag. ✏️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Open your ___! 📕",
+    "optionen": [
+     "pen",
+     "book",
+     "door"
+    ],
+    "loesung": "book",
+    "tipp": "Ein Buch öffnet man.",
+    "sprichRichtig": "Open your book! 📕"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Stand ___!",
+    "optionen": [
+     "up",
+     "down",
+     "in"
+    ],
+    "loesung": "up",
+    "tipp": "Aufstehen heißt: Stand up!",
+    "sprichRichtig": "Stand up!"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Sit ___!",
+    "optionen": [
+     "up",
+     "on",
+     "down"
+    ],
+    "loesung": "down",
+    "tipp": "Hinsetzen heißt: Sit down!",
+    "sprichRichtig": "Sit down!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Stand up!",
+    "lang": "en-GB",
+    "satz": "Stand up!",
+    "optionen": [
+     "aufstehen",
+     "Buch aufmachen",
+     "hinsetzen"
+    ],
+    "loesung": "aufstehen",
+    "tipp": "Stand up! heißt: aufstehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Sit down!",
+    "lang": "en-GB",
+    "satz": "Sit down!",
+    "optionen": [
+     "leise sein",
+     "hinsetzen",
+     "aufstehen"
+    ],
+    "loesung": "hinsetzen",
+    "tipp": "Sit down! heißt: hinsetzen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Listen!",
+    "lang": "en-GB",
+    "satz": "Listen!",
+    "optionen": [
+     "leise sein",
+     "zuhören",
+     "Buch aufmachen"
+    ],
+    "loesung": "zuhören",
+    "tipp": "Listen! heißt: zuhören."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Be quiet!",
+    "lang": "en-GB",
+    "satz": "Be quiet!",
+    "optionen": [
+     "Tür zumachen",
+     "leise sein",
+     "hinsetzen"
+    ],
+    "loesung": "leise sein",
+    "tipp": "Be quiet! heißt: leise sein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Open your book!",
+    "lang": "en-GB",
+    "satz": "Open your book!",
+    "optionen": [
+     "Tür zumachen",
+     "Buch aufmachen",
+     "hinsetzen"
+    ],
+    "loesung": "Buch aufmachen",
+    "tipp": "Open your book! heißt: Buch aufmachen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Close the door!",
+    "lang": "en-GB",
+    "satz": "Close the door!",
+    "optionen": [
+     "aufstehen",
+     "Tür zumachen",
+     "Buch aufmachen"
+    ],
+    "loesung": "Tür zumachen",
+    "tipp": "Close the door! heißt: Tür zumachen."
+   }
+  ]
+ },
+ "gruppe": "Englisch: Alltag",
+ "reihe": 72
+}

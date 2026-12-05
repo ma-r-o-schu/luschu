@@ -1,0 +1,502 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-animals",
+ "titel": "Animals – Tiere",
+ "icon": "🐶",
+ "merksatz": "Haustiere (pets): dog, cat, rabbit. Bauernhof (farm): cow, pig, horse. Zoo: lion, elephant, monkey. I've got a dog. = Ich habe einen Hund.",
+ "beispiele": [
+  "🐶 dog – Hund",
+  "🐱 cat – Katze",
+  "🐭 mouse – Maus",
+  "🐰 rabbit – Kaninchen"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "dog",
+    "lang": "en-GB",
+    "optionen": [
+     "🐟",
+     "🐷",
+     "🐶"
+    ],
+    "loesung": "🐶",
+    "tipp": "Hör noch einmal hin (🔊). dog heißt auf Deutsch: Hund."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "cat",
+    "lang": "en-GB",
+    "optionen": [
+     "🐭",
+     "🐷",
+     "🐱"
+    ],
+    "loesung": "🐱",
+    "tipp": "Hör noch einmal hin (🔊). cat heißt auf Deutsch: Katze."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "mouse",
+    "lang": "en-GB",
+    "optionen": [
+     "🐰",
+     "🐭",
+     "🐄"
+    ],
+    "loesung": "🐭",
+    "tipp": "Hör noch einmal hin (🔊). mouse heißt auf Deutsch: Maus."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "rabbit",
+    "lang": "en-GB",
+    "optionen": [
+     "🐰",
+     "🐄",
+     "🐒"
+    ],
+    "loesung": "🐰",
+    "tipp": "Hör noch einmal hin (🔊). rabbit heißt auf Deutsch: Kaninchen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "bird",
+    "lang": "en-GB",
+    "optionen": [
+     "🐑",
+     "🐦",
+     "🐴"
+    ],
+    "loesung": "🐦",
+    "tipp": "Hör noch einmal hin (🔊). bird heißt auf Deutsch: Vogel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "fish",
+    "lang": "en-GB",
+    "optionen": [
+     "🐦",
+     "🐄",
+     "🐟"
+    ],
+    "loesung": "🐟",
+    "tipp": "Hör noch einmal hin (🔊). fish heißt auf Deutsch: Fisch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "horse",
+    "lang": "en-GB",
+    "optionen": [
+     "🐒",
+     "🐴",
+     "🐷"
+    ],
+    "loesung": "🐴",
+    "tipp": "Hör noch einmal hin (🔊). horse heißt auf Deutsch: Pferd."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "cow",
+    "lang": "en-GB",
+    "optionen": [
+     "🐟",
+     "🐄",
+     "🐴"
+    ],
+    "loesung": "🐄",
+    "tipp": "Hör noch einmal hin (🔊). cow heißt auf Deutsch: Kuh."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "pig",
+    "lang": "en-GB",
+    "optionen": [
+     "🐷",
+     "🐘",
+     "🐱"
+    ],
+    "loesung": "🐷",
+    "tipp": "Hör noch einmal hin (🔊). pig heißt auf Deutsch: Schwein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "duck",
+    "lang": "en-GB",
+    "optionen": [
+     "🦁",
+     "🐟",
+     "🦆"
+    ],
+    "loesung": "🦆",
+    "tipp": "Hör noch einmal hin (🔊). duck heißt auf Deutsch: Ente."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "sheep",
+    "lang": "en-GB",
+    "optionen": [
+     "🐑",
+     "🐟",
+     "🐒"
+    ],
+    "loesung": "🐑",
+    "tipp": "Hör noch einmal hin (🔊). sheep heißt auf Deutsch: Schaf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "elephant",
+    "lang": "en-GB",
+    "optionen": [
+     "🐄",
+     "🦆",
+     "🐘"
+    ],
+    "loesung": "🐘",
+    "tipp": "Hör noch einmal hin (🔊). elephant heißt auf Deutsch: Elefant."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "lion",
+    "lang": "en-GB",
+    "optionen": [
+     "🐰",
+     "🦁",
+     "🐱"
+    ],
+    "loesung": "🦁",
+    "tipp": "Hör noch einmal hin (🔊). lion heißt auf Deutsch: Löwe."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "monkey",
+    "lang": "en-GB",
+    "optionen": [
+     "🐒",
+     "🐦",
+     "🐶"
+    ],
+    "loesung": "🐒",
+    "tipp": "Hör noch einmal hin (🔊). monkey heißt auf Deutsch: Affe."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Hund)",
+    "bild": "🐶",
+    "optionen": [
+     "mouse",
+     "cat",
+     "dog"
+    ],
+    "loesung": "dog",
+    "tipp": "Hund heißt auf Englisch „dog“.",
+    "sprichRichtig": "dog"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Katze)",
+    "bild": "🐱",
+    "optionen": [
+     "cat",
+     "cow",
+     "sheep"
+    ],
+    "loesung": "cat",
+    "tipp": "Katze heißt auf Englisch „cat“.",
+    "sprichRichtig": "cat"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Maus)",
+    "bild": "🐭",
+    "optionen": [
+     "cat",
+     "duck",
+     "mouse"
+    ],
+    "loesung": "mouse",
+    "tipp": "Maus heißt auf Englisch „mouse“.",
+    "sprichRichtig": "mouse"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Kaninchen)",
+    "bild": "🐰",
+    "optionen": [
+     "dog",
+     "rabbit",
+     "fish"
+    ],
+    "loesung": "rabbit",
+    "tipp": "Kaninchen heißt auf Englisch „rabbit“.",
+    "sprichRichtig": "rabbit"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Vogel)",
+    "bild": "🐦",
+    "optionen": [
+     "rabbit",
+     "cat",
+     "bird"
+    ],
+    "loesung": "bird",
+    "tipp": "Vogel heißt auf Englisch „bird“.",
+    "sprichRichtig": "bird"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Fisch)",
+    "bild": "🐟",
+    "optionen": [
+     "lion",
+     "fish",
+     "monkey"
+    ],
+    "loesung": "fish",
+    "tipp": "Fisch heißt auf Englisch „fish“.",
+    "sprichRichtig": "fish"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Pferd)",
+    "bild": "🐴",
+    "optionen": [
+     "mouse",
+     "horse",
+     "cat"
+    ],
+    "loesung": "horse",
+    "tipp": "Pferd heißt auf Englisch „horse“.",
+    "sprichRichtig": "horse"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Kuh)",
+    "bild": "🐄",
+    "optionen": [
+     "cow",
+     "monkey",
+     "cat"
+    ],
+    "loesung": "cow",
+    "tipp": "Kuh heißt auf Englisch „cow“.",
+    "sprichRichtig": "cow"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Schwein)",
+    "bild": "🐷",
+    "optionen": [
+     "elephant",
+     "pig",
+     "monkey"
+    ],
+    "loesung": "pig",
+    "tipp": "Schwein heißt auf Englisch „pig“.",
+    "sprichRichtig": "pig"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Ente)",
+    "bild": "🦆",
+    "optionen": [
+     "fish",
+     "duck",
+     "monkey"
+    ],
+    "loesung": "duck",
+    "tipp": "Ente heißt auf Englisch „duck“.",
+    "sprichRichtig": "duck"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Schaf)",
+    "bild": "🐑",
+    "optionen": [
+     "sheep",
+     "mouse",
+     "cow"
+    ],
+    "loesung": "sheep",
+    "tipp": "Schaf heißt auf Englisch „sheep“.",
+    "sprichRichtig": "sheep"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Elefant)",
+    "bild": "🐘",
+    "optionen": [
+     "monkey",
+     "elephant",
+     "cat"
+    ],
+    "loesung": "elephant",
+    "tipp": "Elefant heißt auf Englisch „elephant“.",
+    "sprichRichtig": "elephant"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Löwe)",
+    "bild": "🦁",
+    "optionen": [
+     "lion",
+     "rabbit",
+     "duck"
+    ],
+    "loesung": "lion",
+    "tipp": "Löwe heißt auf Englisch „lion“.",
+    "sprichRichtig": "lion"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Affe)",
+    "bild": "🐒",
+    "optionen": [
+     "monkey",
+     "horse",
+     "duck"
+    ],
+    "loesung": "monkey",
+    "tipp": "Affe heißt auf Englisch „monkey“.",
+    "sprichRichtig": "monkey"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ says „moo“.",
+    "optionen": [
+     "duck",
+     "cow",
+     "cat"
+    ],
+    "loesung": "cow",
+    "tipp": "Welches Tier macht muh?",
+    "sprichRichtig": "A cow says „moo“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ says „woof“.",
+    "optionen": [
+     "fish",
+     "pig",
+     "dog"
+    ],
+    "loesung": "dog",
+    "tipp": "Welches Tier bellt?",
+    "sprichRichtig": "A dog says „woof“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ says „miaow“.",
+    "optionen": [
+     "cat",
+     "horse",
+     "cow"
+    ],
+    "loesung": "cat",
+    "tipp": "Welches Tier miaut?",
+    "sprichRichtig": "A cat says „miaow“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ says „quack“.",
+    "optionen": [
+     "dog",
+     "lion",
+     "duck"
+    ],
+    "loesung": "duck",
+    "tipp": "Welches Tier quakt?",
+    "sprichRichtig": "A duck says „quack“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ can swim.",
+    "optionen": [
+     "horse",
+     "fish",
+     "cow"
+    ],
+    "loesung": "fish",
+    "tipp": "Wer lebt im Wasser?",
+    "sprichRichtig": "A fish can swim."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A ___ can fly.",
+    "optionen": [
+     "bird",
+     "rabbit",
+     "pig"
+    ],
+    "loesung": "bird",
+    "tipp": "Wer hat Flügel?",
+    "sprichRichtig": "A bird can fly."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I've got a pet. It's a ___. 🐰",
+    "optionen": [
+     "elephant",
+     "lion",
+     "rabbit"
+    ],
+    "loesung": "rabbit",
+    "tipp": "Was ist auf dem Bild?",
+    "sprichRichtig": "I've got a pet. It's a rabbit. 🐰"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "The ___ is big and grey. 🐘",
+    "optionen": [
+     "mouse",
+     "cat",
+     "elephant"
+    ],
+    "loesung": "elephant",
+    "tipp": "Welches Tier ist groß und grau?",
+    "sprichRichtig": "The elephant is big and grey. 🐘"
+   }
+  ]
+ },
+ "gruppe": "Englisch: Alltag",
+ "reihe": 75
+}

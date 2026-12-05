@@ -1,0 +1,293 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "hsu",
+ "id": "k1-gefuehle",
+ "titel": "Gefühle erkennen",
+ "icon": "😊",
+ "vorlesen": true,
+ "lehrplan": "HSU 1/2 Lernbereich 1: Demokratie und Gesellschaft",
+ "passtZu": "Gefühle, Freundschaft, Streit",
+ "merksatz": "Gefühle zeigen, wie es uns geht: fröhlich, traurig, wütend, ängstlich. Alle Gefühle sind in Ordnung – wichtig ist, wie wir damit umgehen.",
+ "beispiele": [
+  "😀 fröhlich",
+  "😢 traurig",
+  "😠 wütend",
+  "😨 ängstlich"
+ ],
+ "erzieherHinweis": "Gefühle benennen hilft Kindern, Streit mit Worten statt Fäusten zu lösen. Gut für Gesprächskreise in der KoGa.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "fröhlich",
+     "müde",
+     "wütend"
+    ],
+    "loesung": "fröhlich",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "😀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "überrascht",
+     "fröhlich",
+     "traurig"
+    ],
+    "loesung": "traurig",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "😢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "traurig",
+     "wütend",
+     "müde"
+    ],
+    "loesung": "wütend",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "😠"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "überrascht",
+     "fröhlich",
+     "ängstlich"
+    ],
+    "loesung": "ängstlich",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "😨"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "überrascht",
+     "müde",
+     "wütend"
+    ],
+    "loesung": "müde",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "😴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "überrascht",
+     "wütend",
+     "traurig"
+    ],
+    "loesung": "überrascht",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "😲"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "überrascht",
+     "übel",
+     "wütend"
+    ],
+    "loesung": "übel",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "🤢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "wütend",
+     "fröhlich",
+     "zufrieden"
+    ],
+    "loesung": "zufrieden",
+    "tipp": "Schau auf Augen und Mund.",
+    "bild": "😊"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😢 traurig",
+     "😠 wütend",
+     "😀 fröhlich"
+    ],
+    "loesung": "😀 fröhlich",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Lea hat Geburtstag und bekommt ein Geschenk."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😀 fröhlich",
+     "😠 wütend",
+     "😢 traurig"
+    ],
+    "loesung": "😢 traurig",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Tims Eis ist auf den Boden gefallen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😠 wütend",
+     "😢 traurig",
+     "😀 fröhlich"
+    ],
+    "loesung": "😠 wütend",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Jemand hat Mia ihr Spielzeug weggenommen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😢 traurig",
+     "😀 fröhlich",
+     "😨 ängstlich"
+    ],
+    "loesung": "😨 ängstlich",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Es donnert laut in der Nacht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😠 wütend",
+     "😀 fröhlich",
+     "😢 traurig"
+    ],
+    "loesung": "😀 fröhlich",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Ben hat beim Rennen gewonnen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😀 fröhlich",
+     "😢 traurig",
+     "😠 wütend"
+    ],
+    "loesung": "😢 traurig",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Der Hund von Ali ist krank."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😲 überrascht",
+     "😀 fröhlich",
+     "😢 traurig"
+    ],
+    "loesung": "😲 überrascht",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Plötzlich springt jemand hinter der Tür hervor."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie fühlt sich das Kind?",
+    "optionen": [
+     "😴 müde",
+     "😢 traurig",
+     "😀 fröhlich"
+    ],
+    "loesung": "😴 müde",
+    "tipp": "Stell dir vor, dir passiert das. Wie fühlst du dich?",
+    "satz": "Max war den ganzen Tag im Schwimmbad."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Ein Kind ist traurig. Was kannst du tun?",
+    "optionen": [
+     "auslachen",
+     "fragen, was los ist, und trösten",
+     "weglaufen"
+    ],
+    "loesung": "fragen, was los ist, und trösten",
+    "tipp": "Was würde dir helfen, wenn du traurig bist?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du bist sehr wütend. Was hilft?",
+    "optionen": [
+     "hauen",
+     "tief durchatmen und sagen, was dich ärgert",
+     "Sachen werfen"
+    ],
+    "loesung": "tief durchatmen und sagen, was dich ärgert",
+    "tipp": "Mit Worten statt mit Fäusten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du hast Angst. Was kannst du tun?",
+    "optionen": [
+     "dich verstecken und nichts sagen",
+     "es immer geheim halten",
+     "einem Erwachsenen davon erzählen"
+    ],
+    "loesung": "einem Erwachsenen davon erzählen",
+    "tipp": "Darüber reden hilft."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zwei Kinder streiten um ein Spiel. Was ist fair?",
+    "optionen": [
+     "das Spiel kaputt machen",
+     "der Stärkere bekommt es",
+     "abwechseln oder zusammen spielen"
+    ],
+    "loesung": "abwechseln oder zusammen spielen",
+    "tipp": "Fair heißt: beide kommen dran."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was sagst du, wenn du jemandem wehgetan hast?",
+    "optionen": [
+     "Selbst schuld!",
+     "Gar nichts.",
+     "Entschuldigung, das wollte ich nicht."
+    ],
+    "loesung": "Entschuldigung, das wollte ich nicht.",
+    "tipp": "Eine Entschuldigung zeigt, dass es dir leid tut."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein neues Kind steht allein auf dem Hof. Was tust du?",
+    "optionen": [
+     "auslachen",
+     "es zum Mitspielen einladen",
+     "nicht beachten"
+    ],
+    "loesung": "es zum Mitspielen einladen",
+    "tipp": "Wie fühlst du dich, wenn du allein bist?"
+   }
+  ]
+ },
+ "gruppe": "Ich und meine Welt",
+ "reihe": 21
+}

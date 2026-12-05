@@ -1,0 +1,266 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "hsu",
+ "id": "k1-schulweg",
+ "titel": "Sicher auf dem Schulweg",
+ "icon": "🚦",
+ "vorlesen": true,
+ "lehrplan": "HSU 1/2 Lernbereich 5: Raum und Mobilität",
+ "passtZu": "Schulweg und Verkehr",
+ "merksatz": "Bei Rot stehen, bei Grün gehen. Über die Straße nur am Zebrastreifen oder an der Ampel – vorher links, rechts, links schauen.",
+ "beispiele": [
+  "🚦 Ampel",
+  "🦓 Zebrastreifen",
+  "🦺 Warnweste"
+ ],
+ "erzieherHinweis": "Schulweg gemeinsam ablaufen. Kinder sollen hell gekleidet sein, im Winter mit Reflektoren. Zwischen parkenden Autos nicht über die Straße gehen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Die Fußgängerampel ist rot. Was tust du?",
+    "optionen": [
+     "🛑 stehen bleiben",
+     "🏃 schnell rennen",
+     "🚶 langsam gehen"
+    ],
+    "loesung": "🛑 stehen bleiben",
+    "tipp": "Bei Rot bleibst du immer stehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Die Fußgängerampel ist grün. Was tust du?",
+    "optionen": [
+     "🚶 gehen, aber trotzdem schauen",
+     "🛑 stehen bleiben",
+     "🙈 Augen zu und los"
+    ],
+    "loesung": "🚶 gehen, aber trotzdem schauen",
+    "tipp": "Bei Grün darfst du gehen – schau trotzdem nach Autos."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo gehst du am sichersten über die Straße?",
+    "optionen": [
+     "🦓 am Zebrastreifen",
+     "🚗 zwischen parkenden Autos",
+     "🌳 hinter einem Busch"
+    ],
+    "loesung": "🦓 am Zebrastreifen",
+    "tipp": "Dort halten die Autos an."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schaust du, bevor du über die Straße gehst?",
+    "optionen": [
+     "gar nicht",
+     "links, rechts, links",
+     "nur nach oben"
+    ],
+    "loesung": "links, rechts, links",
+    "tipp": "Erst links, dann rechts, dann noch einmal links."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was macht dich im Dunkeln gut sichtbar?",
+    "optionen": [
+     "🕶️ Sonnenbrille",
+     "⚫ schwarze Jacke",
+     "🦺 Warnweste und Reflektoren"
+    ],
+    "loesung": "🦺 Warnweste und Reflektoren",
+    "tipp": "Helle und leuchtende Sachen sieht der Autofahrer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo gehst du auf dem Gehweg?",
+    "optionen": [
+     "möglichst weit weg von der Straße",
+     "ganz am Bordstein",
+     "auf der Straße"
+    ],
+    "loesung": "möglichst weit weg von der Straße",
+    "tipp": "So bist du weit weg von den Autos."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was trägst du beim Radfahren?",
+    "optionen": [
+     "⛑️ einen Helm",
+     "👒 einen Sonnenhut",
+     "🎧 Kopfhörer"
+    ],
+    "loesung": "⛑️ einen Helm",
+    "tipp": "Der Helm schützt deinen Kopf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Ball rollt auf die Straße. Was tust du?",
+    "optionen": [
+     "stehen bleiben und schauen",
+     "die Augen zumachen",
+     "sofort hinterherrennen"
+    ],
+    "loesung": "stehen bleiben und schauen",
+    "tipp": "Erst schauen, ob ein Auto kommt."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Ampel oben?",
+    "optionen": [
+     "🟡 gelb",
+     "🔴 rot",
+     "🟢 grün"
+    ],
+    "loesung": "🔴 rot",
+    "tipp": "Rot ist immer oben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet Gelb an der Autoampel?",
+    "optionen": [
+     "Achtung, gleich wird es rot oder grün",
+     "Schnell fahren",
+     "Parken"
+    ],
+    "loesung": "Achtung, gleich wird es rot oder grün",
+    "tipp": "Gelb heißt: Aufpassen!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Zebrastreifen?",
+    "optionen": [
+     "ein Fahrradweg",
+     "ein Tier im Zoo",
+     "ein Überweg mit weißen Streifen"
+    ],
+    "loesung": "ein Überweg mit weißen Streifen",
+    "tipp": "Er sieht aus wie ein Zebra."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer muss am Zebrastreifen anhalten?",
+    "optionen": [
+     "die Fußgänger",
+     "niemand",
+     "die Autos"
+    ],
+    "loesung": "die Autos",
+    "tipp": "Fußgänger haben dort Vorrang – trotzdem erst schauen!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wartest du auf den Bus?",
+    "optionen": [
+     "direkt am Bordstein",
+     "auf der Straße",
+     "an der Haltestelle, mit Abstand zur Straße"
+    ],
+    "loesung": "an der Haltestelle, mit Abstand zur Straße",
+    "tipp": "Der Bus braucht Platz zum Halten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Darfst du hinter einem Bus über die Straße laufen?",
+    "optionen": [
+     "Ja, ohne zu schauen.",
+     "Nein, warte bis er weg ist.",
+     "Ja, schnell!"
+    ],
+    "loesung": "Nein, warte bis er weg ist.",
+    "tipp": "Hinter dem Bus sehen dich die Autos nicht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was zeigt das Schild 🚸?",
+    "optionen": [
+     "Hier ist ein Spielplatz im Haus",
+     "Achtung, Kinder!",
+     "Autos dürfen schnell fahren"
+    ],
+    "loesung": "Achtung, Kinder!",
+    "tipp": "Autofahrer sollen vorsichtig fahren."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was heißt 🚳?",
+    "optionen": [
+     "Fahrradladen",
+     "Fahrräder verboten",
+     "Fahrräder erlaubt"
+    ],
+    "loesung": "Fahrräder verboten",
+    "tipp": "Durchgestrichen heißt verboten."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring es in die richtige Reihenfolge.",
+    "teile": [
+     "Am Bordstein stehen bleiben",
+     "Links schauen",
+     "Rechts schauen",
+     "Noch einmal links schauen",
+     "Zügig über die Straße gehen"
+    ],
+    "tipp": "Erst anhalten, dann schauen, dann gehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Kleidung ist im Winter am sichersten?",
+    "optionen": [
+     "🦺 helle Jacke mit Reflektoren",
+     "⚫ dunkle Jacke",
+     "🟤 braune Jacke"
+    ],
+    "loesung": "🦺 helle Jacke mit Reflektoren",
+    "tipp": "Im Dunkeln sieht man Helles besser."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist auf dem Schulweg am sichersten?",
+    "optionen": [
+     "Abkürzung über Parkplätze",
+     "jeden Tag einen neuen Weg",
+     "immer denselben, geübten Weg gehen"
+    ],
+    "loesung": "immer denselben, geübten Weg gehen",
+    "tipp": "Den geübten Weg kennst du gut."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was tust du, wenn ein Fremder dich mitnehmen will?",
+    "optionen": [
+     "Süßigkeiten nehmen",
+     "Nein sagen, weggehen und Erwachsenen Bescheid sagen",
+     "mitgehen"
+    ],
+    "loesung": "Nein sagen, weggehen und Erwachsenen Bescheid sagen",
+    "tipp": "Geh nie mit Fremden mit."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann ist der Schulweg besonders gefährlich?",
+    "optionen": [
+     "an einem sonnigen Morgen",
+     "wenn es dunkel und nass ist",
+     "in den Ferien"
+    ],
+    "loesung": "wenn es dunkel und nass ist",
+    "tipp": "Dann sehen Autofahrer schlechter und bremsen schlechter."
+   }
+  ]
+ },
+ "gruppe": "Ich und meine Welt",
+ "reihe": 20
+}

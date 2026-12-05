@@ -1,0 +1,398 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-colours",
+ "titel": "Colours – Farben",
+ "icon": "🎨",
+ "merksatz": "Die Farbe steht vor dem Ding: a red ball, a blue car. Fragen: What colour is it? – It's green.",
+ "beispiele": [
+  "🔴 red – rot",
+  "🔵 blue – blau",
+  "🟢 green – grün",
+  "🟡 yellow – gelb"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "red",
+    "lang": "en-GB",
+    "optionen": [
+     "🔴",
+     "🟢",
+     "🟡"
+    ],
+    "loesung": "🔴",
+    "tipp": "Hör noch einmal hin (🔊). red heißt auf Deutsch: rot."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "blue",
+    "lang": "en-GB",
+    "optionen": [
+     "🔴",
+     "🔵",
+     "🟣"
+    ],
+    "loesung": "🔵",
+    "tipp": "Hör noch einmal hin (🔊). blue heißt auf Deutsch: blau."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "green",
+    "lang": "en-GB",
+    "optionen": [
+     "🔴",
+     "🔵",
+     "🟢"
+    ],
+    "loesung": "🟢",
+    "tipp": "Hör noch einmal hin (🔊). green heißt auf Deutsch: grün."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "yellow",
+    "lang": "en-GB",
+    "optionen": [
+     "🔵",
+     "⚪",
+     "🟡"
+    ],
+    "loesung": "🟡",
+    "tipp": "Hör noch einmal hin (🔊). yellow heißt auf Deutsch: gelb."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "orange",
+    "lang": "en-GB",
+    "optionen": [
+     "🟠",
+     "🟢",
+     "🟣"
+    ],
+    "loesung": "🟠",
+    "tipp": "Hör noch einmal hin (🔊). orange heißt auf Deutsch: orange."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "purple",
+    "lang": "en-GB",
+    "optionen": [
+     "🟡",
+     "🟣",
+     "⚫"
+    ],
+    "loesung": "🟣",
+    "tipp": "Hör noch einmal hin (🔊). purple heißt auf Deutsch: lila."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "brown",
+    "lang": "en-GB",
+    "optionen": [
+     "🟤",
+     "🟣",
+     "🔵"
+    ],
+    "loesung": "🟤",
+    "tipp": "Hör noch einmal hin (🔊). brown heißt auf Deutsch: braun."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "black",
+    "lang": "en-GB",
+    "optionen": [
+     "⚫",
+     "🟠",
+     "🔵"
+    ],
+    "loesung": "⚫",
+    "tipp": "Hör noch einmal hin (🔊). black heißt auf Deutsch: schwarz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "white",
+    "lang": "en-GB",
+    "optionen": [
+     "🟡",
+     "⚪",
+     "🟢"
+    ],
+    "loesung": "⚪",
+    "tipp": "Hör noch einmal hin (🔊). white heißt auf Deutsch: weiß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "pink",
+    "lang": "en-GB",
+    "optionen": [
+     "🔵",
+     "🩷",
+     "⚪"
+    ],
+    "loesung": "🩷",
+    "tipp": "Hör noch einmal hin (🔊). pink heißt auf Deutsch: rosa."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (rot)",
+    "bild": "🔴",
+    "optionen": [
+     "red",
+     "orange",
+     "blue"
+    ],
+    "loesung": "red",
+    "tipp": "rot heißt auf Englisch „red“.",
+    "sprichRichtig": "red"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (blau)",
+    "bild": "🔵",
+    "optionen": [
+     "purple",
+     "blue",
+     "pink"
+    ],
+    "loesung": "blue",
+    "tipp": "blau heißt auf Englisch „blue“.",
+    "sprichRichtig": "blue"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (grün)",
+    "bild": "🟢",
+    "optionen": [
+     "red",
+     "green",
+     "purple"
+    ],
+    "loesung": "green",
+    "tipp": "grün heißt auf Englisch „green“.",
+    "sprichRichtig": "green"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (gelb)",
+    "bild": "🟡",
+    "optionen": [
+     "yellow",
+     "white",
+     "pink"
+    ],
+    "loesung": "yellow",
+    "tipp": "gelb heißt auf Englisch „yellow“.",
+    "sprichRichtig": "yellow"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (orange)",
+    "bild": "🟠",
+    "optionen": [
+     "orange",
+     "white",
+     "pink"
+    ],
+    "loesung": "orange",
+    "tipp": "orange heißt auf Englisch „orange“.",
+    "sprichRichtig": "orange"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (lila)",
+    "bild": "🟣",
+    "optionen": [
+     "red",
+     "black",
+     "purple"
+    ],
+    "loesung": "purple",
+    "tipp": "lila heißt auf Englisch „purple“.",
+    "sprichRichtig": "purple"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (braun)",
+    "bild": "🟤",
+    "optionen": [
+     "purple",
+     "blue",
+     "brown"
+    ],
+    "loesung": "brown",
+    "tipp": "braun heißt auf Englisch „brown“.",
+    "sprichRichtig": "brown"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (schwarz)",
+    "bild": "⚫",
+    "optionen": [
+     "black",
+     "purple",
+     "green"
+    ],
+    "loesung": "black",
+    "tipp": "schwarz heißt auf Englisch „black“.",
+    "sprichRichtig": "black"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (weiß)",
+    "bild": "⚪",
+    "optionen": [
+     "pink",
+     "white",
+     "black"
+    ],
+    "loesung": "white",
+    "tipp": "weiß heißt auf Englisch „white“.",
+    "sprichRichtig": "white"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (rosa)",
+    "bild": "🩷",
+    "optionen": [
+     "brown",
+     "black",
+     "pink"
+    ],
+    "loesung": "pink",
+    "tipp": "rosa heißt auf Englisch „pink“.",
+    "sprichRichtig": "pink"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "The sun is ___.",
+    "optionen": [
+     "black",
+     "blue",
+     "yellow"
+    ],
+    "loesung": "yellow",
+    "tipp": "Welche Farbe hat die Sonne?",
+    "sprichRichtig": "The sun is yellow."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "The grass is ___.",
+    "optionen": [
+     "red",
+     "pink",
+     "green"
+    ],
+    "loesung": "green",
+    "tipp": "Welche Farbe hat das Gras?",
+    "sprichRichtig": "The grass is green."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "The sky is ___.",
+    "optionen": [
+     "orange",
+     "blue",
+     "brown"
+    ],
+    "loesung": "blue",
+    "tipp": "Welche Farbe hat der Himmel?",
+    "sprichRichtig": "The sky is blue."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Snow is ___.",
+    "optionen": [
+     "black",
+     "green",
+     "white"
+    ],
+    "loesung": "white",
+    "tipp": "Welche Farbe hat Schnee?",
+    "sprichRichtig": "Snow is white."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A tomato is ___.",
+    "optionen": [
+     "red",
+     "blue",
+     "purple"
+    ],
+    "loesung": "red",
+    "tipp": "Welche Farbe hat eine Tomate?",
+    "sprichRichtig": "A tomato is red."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "A banana is ___.",
+    "optionen": [
+     "purple",
+     "black",
+     "yellow"
+    ],
+    "loesung": "yellow",
+    "tipp": "Welche Farbe hat eine Banane?",
+    "sprichRichtig": "A banana is yellow."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "What ___ is it? – It's red.",
+    "optionen": [
+     "old",
+     "name",
+     "colour"
+    ],
+    "loesung": "colour",
+    "tipp": "Nach der Farbe fragst du: What colour is it?",
+    "sprichRichtig": "What colour is it? – It's red."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Chocolate is ___.",
+    "optionen": [
+     "brown",
+     "green",
+     "white"
+    ],
+    "loesung": "brown",
+    "tipp": "Welche Farbe hat Schokolade?",
+    "sprichRichtig": "Chocolate is brown."
+   }
+  ]
+ },
+ "gruppe": "Englisch: Ich und du",
+ "reihe": 69
+}

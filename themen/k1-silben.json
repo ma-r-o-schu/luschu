@@ -1,0 +1,718 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "deutsch",
+ "id": "k1-silben",
+ "titel": "Silben lesen",
+ "icon": "👏",
+ "vorlesen": true,
+ "passtZu": "Silben schwingen und lesen",
+ "lehrplan": "D 1/2 Lernbereich 2: Lesen",
+ "merksatz": "Lange Wörter liest du in Silben: Ba – na – ne. Jede Silbe hat einen Selbstlaut.",
+ "beispiele": [
+  "Ma-ma",
+  "To-ma-te",
+  "Ba-na-ne"
+ ],
+ "erzieherHinweis": "Silben schwingen (mit dem Arm einen Bogen pro Silbe) hilft beim Lesen und Schreiben. Zuerst die Silbe hören, dann lesen, dann das Wort zusammensetzen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Mama an?",
+    "optionen": [
+     "Ma",
+     "Na",
+     "Me"
+    ],
+    "loesung": "Ma",
+    "tipp": "Schwing das Wort: Ma – ma.",
+    "bild": "👩"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Oma an?",
+    "optionen": [
+     "Ze",
+     "Li",
+     "O"
+    ],
+    "loesung": "O",
+    "tipp": "Schwing das Wort: O – ma.",
+    "bild": "👵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Sofa an?",
+    "optionen": [
+     "Ro",
+     "So",
+     "O"
+    ],
+    "loesung": "So",
+    "tipp": "Schwing das Wort: So – fa.",
+    "bild": "🛋️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Dose an?",
+    "optionen": [
+     "La",
+     "So",
+     "Do"
+    ],
+    "loesung": "Do",
+    "tipp": "Schwing das Wort: Do – se.",
+    "bild": "🥫"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Hose an?",
+    "optionen": [
+     "Pi",
+     "Ho",
+     "Ro"
+    ],
+    "loesung": "Ho",
+    "tipp": "Schwing das Wort: Ho – se.",
+    "bild": "👖"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Nase an?",
+    "optionen": [
+     "Ha",
+     "O",
+     "Na"
+    ],
+    "loesung": "Na",
+    "tipp": "Schwing das Wort: Na – se.",
+    "bild": "👃"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Hase an?",
+    "optionen": [
+     "Ti",
+     "Ha",
+     "Li"
+    ],
+    "loesung": "Ha",
+    "tipp": "Schwing das Wort: Ha – se.",
+    "bild": "🐰"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Tomate an?",
+    "optionen": [
+     "Ra",
+     "To",
+     "Ka"
+    ],
+    "loesung": "To",
+    "tipp": "Schwing das Wort: To – ma – te.",
+    "bild": "🍅"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Banane an?",
+    "optionen": [
+     "Ga",
+     "Ba",
+     "Ho"
+    ],
+    "loesung": "Ba",
+    "tipp": "Schwing das Wort: Ba – na – ne.",
+    "bild": "🍌"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Rakete an?",
+    "optionen": [
+     "Pi",
+     "Ma",
+     "Ra"
+    ],
+    "loesung": "Ra",
+    "tipp": "Schwing das Wort: Ra – ke – te.",
+    "bild": "🚀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Igel an?",
+    "optionen": [
+     "I",
+     "Pi",
+     "Do"
+    ],
+    "loesung": "I",
+    "tipp": "Schwing das Wort: I – gel.",
+    "bild": "🦔"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Gabel an?",
+    "optionen": [
+     "Ma",
+     "Ho",
+     "Ga"
+    ],
+    "loesung": "Ga",
+    "tipp": "Schwing das Wort: Ga – bel.",
+    "bild": "🍴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Limo an?",
+    "optionen": [
+     "Li",
+     "Pi",
+     "Do"
+    ],
+    "loesung": "Li",
+    "tipp": "Schwing das Wort: Li – mo.",
+    "bild": "🥤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Zebra an?",
+    "optionen": [
+     "Li",
+     "Ze",
+     "I"
+    ],
+    "loesung": "Ze",
+    "tipp": "Schwing das Wort: Ze – bra.",
+    "bild": "🦓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Kamel an?",
+    "optionen": [
+     "Ba",
+     "Ka",
+     "Ha"
+    ],
+    "loesung": "Ka",
+    "tipp": "Schwing das Wort: Ka – mel.",
+    "bild": "🐫"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Lama an?",
+    "optionen": [
+     "Ha",
+     "La",
+     "Pi"
+    ],
+    "loesung": "La",
+    "tipp": "Schwing das Wort: La – ma.",
+    "bild": "🦙"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Pirat an?",
+    "optionen": [
+     "Me",
+     "Ha",
+     "Pi"
+    ],
+    "loesung": "Pi",
+    "tipp": "Schwing das Wort: Pi – rat.",
+    "bild": "🏴‍☠️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Melone an?",
+    "optionen": [
+     "Pi",
+     "Me",
+     "O"
+    ],
+    "loesung": "Me",
+    "tipp": "Schwing das Wort: Me – lo – ne.",
+    "bild": "🍉"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Tiger an?",
+    "optionen": [
+     "O",
+     "Ha",
+     "Ti"
+    ],
+    "loesung": "Ti",
+    "tipp": "Schwing das Wort: Ti – ger.",
+    "bild": "🐯"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Silbe fängt Rose an?",
+    "optionen": [
+     "Ro",
+     "Do",
+     "La"
+    ],
+    "loesung": "Ro",
+    "tipp": "Schwing das Wort: Ro – se.",
+    "bild": "🌹"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 👩",
+    "teile": [
+     "Ma",
+     "ma"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ma – ma.",
+    "sprich": "Leg das Wort Mama."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 👵",
+    "teile": [
+     "O",
+     "ma"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: O – ma.",
+    "sprich": "Leg das Wort Oma."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🛋️",
+    "teile": [
+     "So",
+     "fa"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: So – fa.",
+    "sprich": "Leg das Wort Sofa."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🥫",
+    "teile": [
+     "Do",
+     "se"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Do – se.",
+    "sprich": "Leg das Wort Dose."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 👖",
+    "teile": [
+     "Ho",
+     "se"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ho – se.",
+    "sprich": "Leg das Wort Hose."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 👃",
+    "teile": [
+     "Na",
+     "se"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Na – se.",
+    "sprich": "Leg das Wort Nase."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🐰",
+    "teile": [
+     "Ha",
+     "se"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ha – se.",
+    "sprich": "Leg das Wort Hase."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🍅",
+    "teile": [
+     "To",
+     "ma",
+     "te"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: To – ma – te.",
+    "sprich": "Leg das Wort Tomate."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🍌",
+    "teile": [
+     "Ba",
+     "na",
+     "ne"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ba – na – ne.",
+    "sprich": "Leg das Wort Banane."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🚀",
+    "teile": [
+     "Ra",
+     "ke",
+     "te"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ra – ke – te.",
+    "sprich": "Leg das Wort Rakete."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🦔",
+    "teile": [
+     "I",
+     "gel"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: I – gel.",
+    "sprich": "Leg das Wort Igel."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🍴",
+    "teile": [
+     "Ga",
+     "bel"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ga – bel.",
+    "sprich": "Leg das Wort Gabel."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🥤",
+    "teile": [
+     "Li",
+     "mo"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Li – mo.",
+    "sprich": "Leg das Wort Limo."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🦓",
+    "teile": [
+     "Ze",
+     "bra"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ze – bra.",
+    "sprich": "Leg das Wort Zebra."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🐫",
+    "teile": [
+     "Ka",
+     "mel"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ka – mel.",
+    "sprich": "Leg das Wort Kamel."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🦙",
+    "teile": [
+     "La",
+     "ma"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: La – ma.",
+    "sprich": "Leg das Wort Lama."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🏴‍☠️",
+    "teile": [
+     "Pi",
+     "rat"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Pi – rat.",
+    "sprich": "Leg das Wort Pirat."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🍉",
+    "teile": [
+     "Me",
+     "lo",
+     "ne"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Me – lo – ne.",
+    "sprich": "Leg das Wort Melone."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🐯",
+    "teile": [
+     "Ti",
+     "ger"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ti – ger.",
+    "sprich": "Leg das Wort Tiger."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Leg das Wort aus Silben: 🌹",
+    "teile": [
+     "Ro",
+     "se"
+    ],
+    "tipp": "Sprich das Wort und schwing mit: Ro – se.",
+    "sprich": "Leg das Wort Rose."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Mama?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ma – ma.",
+    "bild": "👩"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Oma?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: O – ma.",
+    "bild": "👵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Sofa?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: So – fa.",
+    "bild": "🛋️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Dose?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Do – se.",
+    "bild": "🥫"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Hose?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ho – se.",
+    "bild": "👖"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Nase?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Na – se.",
+    "bild": "👃"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Hase?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ha – se.",
+    "bild": "🐰"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Tomate?",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Schwing mit: To – ma – te.",
+    "bild": "🍅"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Banane?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "3",
+    "tipp": "Schwing mit: Ba – na – ne.",
+    "bild": "🍌"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Rakete?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Schwing mit: Ra – ke – te.",
+    "bild": "🚀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Igel?",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: I – gel.",
+    "bild": "🦔"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Gabel?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ga – bel.",
+    "bild": "🍴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Limo?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Li – mo.",
+    "bild": "🥤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Zebra?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ze – bra.",
+    "bild": "🦓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Kamel?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ka – mel.",
+    "bild": "🐫"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Lama?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: La – ma.",
+    "bild": "🦙"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Pirat?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Pi – rat.",
+    "bild": "🏴‍☠️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Melone?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Schwing mit: Me – lo – ne.",
+    "bild": "🍉"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Tiger?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ti – ger.",
+    "bild": "🐯"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Silben hat Rose?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schwing mit: Ro – se.",
+    "bild": "🌹"
+   }
+  ]
+ },
+ "gruppe": "Lesen und Schreiben",
+ "reihe": 13
+}

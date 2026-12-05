@@ -1,0 +1,225 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "mathe",
+ "lehrplan": "M 1/2 Lernbereich 1: Zahlen und Operationen",
+ "id": "k1-plus-minus-20",
+ "titel": "Plus und Minus bis 20",
+ "icon": "🧮",
+ "passtZu": "Rechnen bis 20, Zehnerübergang",
+ "merksatz": "Ohne Übergang: Rechne nur die Einer (13 + 4: 3 + 4 = 7, also 17). Mit Übergang: erst bis 10, dann weiter (8 + 5 = 8 + 2 + 3 = 13).",
+ "beispiele": [
+  "13 + 4 = 17",
+  "8 + 5 = 13",
+  "14 − 6 = 8"
+ ],
+ "erzieherHinweis": "Der Zehnerübergang ist der wichtigste Schritt in Klasse 1. Strategie „Erst bis 10“ mit dem Zwanzigerfeld zeigen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-ohne"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-20-mit"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "verdoppeln"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   },
+   {
+    "typ": "gen",
+    "gen": "halbieren"
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Rechnen",
+ "reihe": 18
+}

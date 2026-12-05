@@ -1,0 +1,541 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-body-clothes",
+ "titel": "Body and clothes – Körper und Kleidung",
+ "icon": "👕",
+ "merksatz": "Touch your nose! = Fass deine Nase an! I'm wearing a red T-shirt. = Ich trage ein rotes T-Shirt.",
+ "beispiele": [
+  "🙂 head – Kopf",
+  "👁️ eye – Auge",
+  "👂 ear – Ohr",
+  "👃 nose – Nase"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "head",
+    "lang": "en-GB",
+    "optionen": [
+     "👟",
+     "🙂",
+     "👂"
+    ],
+    "loesung": "🙂",
+    "tipp": "Hör noch einmal hin (🔊). head heißt auf Deutsch: Kopf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "eye",
+    "lang": "en-GB",
+    "optionen": [
+     "👁️",
+     "👄",
+     "🙂"
+    ],
+    "loesung": "👁️",
+    "tipp": "Hör noch einmal hin (🔊). eye heißt auf Deutsch: Auge."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "ear",
+    "lang": "en-GB",
+    "optionen": [
+     "👄",
+     "👂",
+     "👟"
+    ],
+    "loesung": "👂",
+    "tipp": "Hör noch einmal hin (🔊). ear heißt auf Deutsch: Ohr."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "nose",
+    "lang": "en-GB",
+    "optionen": [
+     "👕",
+     "👃",
+     "👟"
+    ],
+    "loesung": "👃",
+    "tipp": "Hör noch einmal hin (🔊). nose heißt auf Deutsch: Nase."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "mouth",
+    "lang": "en-GB",
+    "optionen": [
+     "👄",
+     "👁️",
+     "👕"
+    ],
+    "loesung": "👄",
+    "tipp": "Hör noch einmal hin (🔊). mouth heißt auf Deutsch: Mund."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "hand",
+    "lang": "en-GB",
+    "optionen": [
+     "🧦",
+     "👂",
+     "✋"
+    ],
+    "loesung": "✋",
+    "tipp": "Hör noch einmal hin (🔊). hand heißt auf Deutsch: Hand."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "foot",
+    "lang": "en-GB",
+    "optionen": [
+     "🦶",
+     "✋",
+     "👃"
+    ],
+    "loesung": "🦶",
+    "tipp": "Hör noch einmal hin (🔊). foot heißt auf Deutsch: Fuß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "leg",
+    "lang": "en-GB",
+    "optionen": [
+     "🦵",
+     "👃",
+     "🧢"
+    ],
+    "loesung": "🦵",
+    "tipp": "Hör noch einmal hin (🔊). leg heißt auf Deutsch: Bein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "T-shirt",
+    "lang": "en-GB",
+    "optionen": [
+     "🙂",
+     "👕",
+     "👗"
+    ],
+    "loesung": "👕",
+    "tipp": "Hör noch einmal hin (🔊). T-shirt heißt auf Deutsch: T-Shirt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "trousers",
+    "lang": "en-GB",
+    "optionen": [
+     "👁️",
+     "✋",
+     "👖"
+    ],
+    "loesung": "👖",
+    "tipp": "Hör noch einmal hin (🔊). trousers heißt auf Deutsch: Hose."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "shoes",
+    "lang": "en-GB",
+    "optionen": [
+     "🙂",
+     "👄",
+     "👟"
+    ],
+    "loesung": "👟",
+    "tipp": "Hör noch einmal hin (🔊). shoes heißt auf Deutsch: Schuhe."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "hat",
+    "lang": "en-GB",
+    "optionen": [
+     "🦶",
+     "🧢",
+     "🧦"
+    ],
+    "loesung": "🧢",
+    "tipp": "Hör noch einmal hin (🔊). hat heißt auf Deutsch: Mütze."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "dress",
+    "lang": "en-GB",
+    "optionen": [
+     "🦶",
+     "👗",
+     "👂"
+    ],
+    "loesung": "👗",
+    "tipp": "Hör noch einmal hin (🔊). dress heißt auf Deutsch: Kleid."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "socks",
+    "lang": "en-GB",
+    "optionen": [
+     "🧦",
+     "👂",
+     "👖"
+    ],
+    "loesung": "🧦",
+    "tipp": "Hör noch einmal hin (🔊). socks heißt auf Deutsch: Socken."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Kopf)",
+    "bild": "🙂",
+    "optionen": [
+     "head",
+     "hand",
+     "hat"
+    ],
+    "loesung": "head",
+    "tipp": "Kopf heißt auf Englisch „head“.",
+    "sprichRichtig": "head"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Auge)",
+    "bild": "👁️",
+    "optionen": [
+     "foot",
+     "eye",
+     "shoes"
+    ],
+    "loesung": "eye",
+    "tipp": "Auge heißt auf Englisch „eye“.",
+    "sprichRichtig": "eye"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Ohr)",
+    "bild": "👂",
+    "optionen": [
+     "ear",
+     "eye",
+     "shoes"
+    ],
+    "loesung": "ear",
+    "tipp": "Ohr heißt auf Englisch „ear“.",
+    "sprichRichtig": "ear"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Nase)",
+    "bild": "👃",
+    "optionen": [
+     "trousers",
+     "nose",
+     "socks"
+    ],
+    "loesung": "nose",
+    "tipp": "Nase heißt auf Englisch „nose“.",
+    "sprichRichtig": "nose"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Mund)",
+    "bild": "👄",
+    "optionen": [
+     "mouth",
+     "socks",
+     "shoes"
+    ],
+    "loesung": "mouth",
+    "tipp": "Mund heißt auf Englisch „mouth“.",
+    "sprichRichtig": "mouth"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Hand)",
+    "bild": "✋",
+    "optionen": [
+     "hand",
+     "shoes",
+     "hat"
+    ],
+    "loesung": "hand",
+    "tipp": "Hand heißt auf Englisch „hand“.",
+    "sprichRichtig": "hand"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Fuß)",
+    "bild": "🦶",
+    "optionen": [
+     "foot",
+     "eye",
+     "T-shirt"
+    ],
+    "loesung": "foot",
+    "tipp": "Fuß heißt auf Englisch „foot“.",
+    "sprichRichtig": "foot"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Bein)",
+    "bild": "🦵",
+    "optionen": [
+     "ear",
+     "hand",
+     "leg"
+    ],
+    "loesung": "leg",
+    "tipp": "Bein heißt auf Englisch „leg“.",
+    "sprichRichtig": "leg"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (T-Shirt)",
+    "bild": "👕",
+    "optionen": [
+     "nose",
+     "ear",
+     "T-shirt"
+    ],
+    "loesung": "T-shirt",
+    "tipp": "T-Shirt heißt auf Englisch „T-shirt“.",
+    "sprichRichtig": "T-shirt"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Hose)",
+    "bild": "👖",
+    "optionen": [
+     "trousers",
+     "socks",
+     "eye"
+    ],
+    "loesung": "trousers",
+    "tipp": "Hose heißt auf Englisch „trousers“.",
+    "sprichRichtig": "trousers"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Schuhe)",
+    "bild": "👟",
+    "optionen": [
+     "hand",
+     "socks",
+     "shoes"
+    ],
+    "loesung": "shoes",
+    "tipp": "Schuhe heißt auf Englisch „shoes“.",
+    "sprichRichtig": "shoes"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Mütze)",
+    "bild": "🧢",
+    "optionen": [
+     "eye",
+     "nose",
+     "hat"
+    ],
+    "loesung": "hat",
+    "tipp": "Mütze heißt auf Englisch „hat“.",
+    "sprichRichtig": "hat"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Kleid)",
+    "bild": "👗",
+    "optionen": [
+     "trousers",
+     "socks",
+     "dress"
+    ],
+    "loesung": "dress",
+    "tipp": "Kleid heißt auf Englisch „dress“.",
+    "sprichRichtig": "dress"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (Socken)",
+    "bild": "🧦",
+    "optionen": [
+     "ear",
+     "foot",
+     "socks"
+    ],
+    "loesung": "socks",
+    "tipp": "Socken heißt auf Englisch „socks“.",
+    "sprichRichtig": "socks"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I see with my ___.",
+    "optionen": [
+     "feet",
+     "ears",
+     "eyes"
+    ],
+    "loesung": "eyes",
+    "tipp": "Womit siehst du?",
+    "sprichRichtig": "I see with my eyes."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I hear with my ___.",
+    "optionen": [
+     "eyes",
+     "hands",
+     "ears"
+    ],
+    "loesung": "ears",
+    "tipp": "Womit hörst du?",
+    "sprichRichtig": "I hear with my ears."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I smell with my ___.",
+    "optionen": [
+     "leg",
+     "mouth",
+     "nose"
+    ],
+    "loesung": "nose",
+    "tipp": "Womit riechst du?",
+    "sprichRichtig": "I smell with my nose."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Touch your ___! 👃",
+    "optionen": [
+     "foot",
+     "hand",
+     "nose"
+    ],
+    "loesung": "nose",
+    "tipp": "Was ist auf dem Bild?",
+    "sprichRichtig": "Touch your nose! 👃"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I wear ___ on my feet. 👟",
+    "optionen": [
+     "dress",
+     "shoes",
+     "hat"
+    ],
+    "loesung": "shoes",
+    "tipp": "Was zieht man an die Füße?",
+    "sprichRichtig": "I wear shoes on my feet. 👟"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "I wear a ___ on my head. 🧢",
+    "optionen": [
+     "hat",
+     "trousers",
+     "socks"
+    ],
+    "loesung": "hat",
+    "tipp": "Was trägt man auf dem Kopf?",
+    "sprichRichtig": "I wear a hat on my head. 🧢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Touch your head!",
+    "lang": "en-GB",
+    "optionen": [
+     "👃",
+     "🦶",
+     "🙂"
+    ],
+    "loesung": "🙂",
+    "tipp": "Hör noch einmal hin: Touch your head!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Touch your ear!",
+    "lang": "en-GB",
+    "optionen": [
+     "👏",
+     "👂",
+     "🙂"
+    ],
+    "loesung": "👂",
+    "tipp": "Hör noch einmal hin: Touch your ear!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Touch your nose!",
+    "lang": "en-GB",
+    "optionen": [
+     "👃",
+     "🦶",
+     "🙂"
+    ],
+    "loesung": "👃",
+    "tipp": "Hör noch einmal hin: Touch your nose!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Clap your hands!",
+    "lang": "en-GB",
+    "optionen": [
+     "👏",
+     "🦶",
+     "👂"
+    ],
+    "loesung": "👏",
+    "tipp": "Hör noch einmal hin: Clap your hands!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör zu. Was sollst du tun?",
+    "sprich": "Stamp your feet!",
+    "lang": "en-GB",
+    "optionen": [
+     "🦶",
+     "👃",
+     "👂"
+    ],
+    "loesung": "🦶",
+    "tipp": "Hör noch einmal hin: Stamp your feet!"
+   }
+  ]
+ },
+ "gruppe": "Englisch: Alltag",
+ "reihe": 73
+}

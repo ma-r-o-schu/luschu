@@ -1,0 +1,309 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-days-weather",
+ "titel": "Days and weather – Tage und Wetter",
+ "icon": "🌦️",
+ "merksatz": "Wochentage schreibt man im Englischen immer groß: Monday, Tuesday … What's the weather like? – It's sunny.",
+ "beispiele": [
+  "Monday – Montag",
+  "Friday – Freitag",
+  "☀️ It's sunny.",
+  "🌧️ It's rainy."
+ ],
+ "erzieherHinweis": "Wochentage und Wetter eignen sich für ein tägliches Ritual: Today is Monday. It's sunny.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "sunny",
+    "lang": "en-GB",
+    "optionen": [
+     "☀️",
+     "🌧️",
+     "🥵"
+    ],
+    "loesung": "☀️",
+    "tipp": "Hör noch einmal hin (🔊). sunny heißt auf Deutsch: sonnig."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "rainy",
+    "lang": "en-GB",
+    "optionen": [
+     "🌬️",
+     "🌧️",
+     "❄️"
+    ],
+    "loesung": "🌧️",
+    "tipp": "Hör noch einmal hin (🔊). rainy heißt auf Deutsch: regnerisch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "cloudy",
+    "lang": "en-GB",
+    "optionen": [
+     "🌧️",
+     "☁️",
+     "🥶"
+    ],
+    "loesung": "☁️",
+    "tipp": "Hör noch einmal hin (🔊). cloudy heißt auf Deutsch: bewölkt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "windy",
+    "lang": "en-GB",
+    "optionen": [
+     "☀️",
+     "🌬️",
+     "🌧️"
+    ],
+    "loesung": "🌬️",
+    "tipp": "Hör noch einmal hin (🔊). windy heißt auf Deutsch: windig."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "snowy",
+    "lang": "en-GB",
+    "optionen": [
+     "☀️",
+     "☁️",
+     "❄️"
+    ],
+    "loesung": "❄️",
+    "tipp": "Hör noch einmal hin (🔊). snowy heißt auf Deutsch: verschneit."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "hot",
+    "lang": "en-GB",
+    "optionen": [
+     "☁️",
+     "🥵",
+     "🥶"
+    ],
+    "loesung": "🥵",
+    "tipp": "Hör noch einmal hin (🔊). hot heißt auf Deutsch: heiß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "cold",
+    "lang": "en-GB",
+    "optionen": [
+     "☀️",
+     "🥶",
+     "🌬️"
+    ],
+    "loesung": "🥶",
+    "tipp": "Hör noch einmal hin (🔊). cold heißt auf Deutsch: kalt."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Montag auf Englisch?",
+    "optionen": [
+     "Sunday",
+     "Tuesday",
+     "Monday"
+    ],
+    "loesung": "Monday",
+    "tipp": "Montag heißt „Monday“.",
+    "sprichRichtig": "Monday"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Dienstag auf Englisch?",
+    "optionen": [
+     "Friday",
+     "Tuesday",
+     "Wednesday"
+    ],
+    "loesung": "Tuesday",
+    "tipp": "Dienstag heißt „Tuesday“.",
+    "sprichRichtig": "Tuesday"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Mittwoch auf Englisch?",
+    "optionen": [
+     "Saturday",
+     "Friday",
+     "Wednesday"
+    ],
+    "loesung": "Wednesday",
+    "tipp": "Mittwoch heißt „Wednesday“.",
+    "sprichRichtig": "Wednesday"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Donnerstag auf Englisch?",
+    "optionen": [
+     "Sunday",
+     "Thursday",
+     "Saturday"
+    ],
+    "loesung": "Thursday",
+    "tipp": "Donnerstag heißt „Thursday“.",
+    "sprichRichtig": "Thursday"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Freitag auf Englisch?",
+    "optionen": [
+     "Wednesday",
+     "Friday",
+     "Saturday"
+    ],
+    "loesung": "Friday",
+    "tipp": "Freitag heißt „Friday“.",
+    "sprichRichtig": "Friday"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Samstag auf Englisch?",
+    "optionen": [
+     "Monday",
+     "Thursday",
+     "Saturday"
+    ],
+    "loesung": "Saturday",
+    "tipp": "Samstag heißt „Saturday“.",
+    "sprichRichtig": "Saturday"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Sonntag auf Englisch?",
+    "optionen": [
+     "Wednesday",
+     "Sunday",
+     "Friday"
+    ],
+    "loesung": "Sunday",
+    "tipp": "Sonntag heißt „Sunday“.",
+    "sprichRichtig": "Sunday"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Wochentage in die richtige Reihenfolge.",
+    "teile": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "tipp": "Die Woche beginnt mit Monday."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Wochentage in die richtige Reihenfolge.",
+    "teile": [
+     "Thursday",
+     "Friday",
+     "Saturday",
+     "Sunday"
+    ],
+    "tipp": "Am Ende der Woche kommt das Wochenende."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "It's ___. ☀️",
+    "optionen": [
+     "rainy",
+     "sunny",
+     "snowy"
+    ],
+    "loesung": "sunny",
+    "tipp": "Die Sonne scheint.",
+    "sprichRichtig": "It's sunny. ☀️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "It's ___. 🌧️",
+    "optionen": [
+     "rainy",
+     "sunny",
+     "hot"
+    ],
+    "loesung": "rainy",
+    "tipp": "Es regnet.",
+    "sprichRichtig": "It's rainy. 🌧️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "It's ___. ❄️",
+    "optionen": [
+     "snowy",
+     "windy",
+     "sunny"
+    ],
+    "loesung": "snowy",
+    "tipp": "Es schneit.",
+    "sprichRichtig": "It's snowy. ❄️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "What's the ___ like? – It's cloudy.",
+    "optionen": [
+     "weather",
+     "name",
+     "colour"
+    ],
+    "loesung": "weather",
+    "tipp": "Nach dem Wetter fragst du: What's the weather like?",
+    "sprichRichtig": "What's the weather like? – It's cloudy."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Today is ___. (Freitag)",
+    "optionen": [
+     "Sunday",
+     "Monday",
+     "Friday"
+    ],
+    "loesung": "Friday",
+    "tipp": "Freitag heißt Friday.",
+    "sprichRichtig": "Today is Friday. (Freitag)"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "The weekend is Saturday and ___.",
+    "optionen": [
+     "Tuesday",
+     "Sunday",
+     "Monday"
+    ],
+    "loesung": "Sunday",
+    "tipp": "Das Wochenende: Samstag und Sonntag.",
+    "sprichRichtig": "The weekend is Saturday and Sunday."
+   }
+  ]
+ },
+ "gruppe": "Englisch: Alltag",
+ "reihe": 76
+}

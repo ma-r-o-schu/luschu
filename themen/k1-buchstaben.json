@@ -1,0 +1,1023 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "deutsch",
+ "id": "k1-buchstaben",
+ "titel": "Buchstaben und Anlaute",
+ "icon": "🔠",
+ "vorlesen": true,
+ "passtZu": "Anlauttabelle (Frohes Lernen 1)",
+ "lehrplan": "D 1/2 Lernbereich 3: Schreiben – Schriftspracherwerb",
+ "merksatz": "Jeder Buchstabe hat ein Anlautbild: A wie Affe, M wie Maus, S wie Sonne. Sprich den Laut, nicht den Namen: „mmm“ statt „Em“.",
+ "beispiele": [
+  "A 🐒 Affe",
+  "E 🦆 Ente",
+  "I 🦔 Igel",
+  "O 📁 Ordner",
+  "U 🛸 Ufo",
+  "M 🐭 Maus",
+  "S ☀️ Sonne",
+  "D 🦕 Dino"
+ ],
+ "erzieherHinweis": "Dieselben Anlautwörter wie in der Anlauttabelle der Fibel „Frohes Lernen 1“, aber mit eigenen Symbolen. Reihenfolge: Selbstlaute, dann M, S, D, W, G, B, J, H, N, Z, T, F, K, P, R, L, danach Umlaute, Doppellaute und seltene Buchstaben.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Affe an?",
+    "optionen": [
+     "G g",
+     "L l",
+     "A a"
+    ],
+    "loesung": "A a",
+    "tipp": "Sprich langsam und dehne den Anfang: Affe.",
+    "bild": "🐒",
+    "satz": "Affe"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Ente an?",
+    "optionen": [
+     "I i",
+     "Ei ei",
+     "E e"
+    ],
+    "loesung": "E e",
+    "tipp": "Sprich langsam und dehne den Anfang: Ente.",
+    "bild": "🦆",
+    "satz": "Ente"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Igel an?",
+    "optionen": [
+     "C c",
+     "Qu qu",
+     "I i"
+    ],
+    "loesung": "I i",
+    "tipp": "Sprich langsam und dehne den Anfang: Igel.",
+    "bild": "🦔",
+    "satz": "Igel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Ordner an?",
+    "optionen": [
+     "Ei ei",
+     "O o",
+     "Z z"
+    ],
+    "loesung": "O o",
+    "tipp": "Sprich langsam und dehne den Anfang: Ordner.",
+    "bild": "📁",
+    "satz": "Ordner"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Ufo an?",
+    "optionen": [
+     "I i",
+     "C c",
+     "U u"
+    ],
+    "loesung": "U u",
+    "tipp": "Sprich langsam und dehne den Anfang: Ufo.",
+    "bild": "🛸",
+    "satz": "Ufo"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Maus an?",
+    "optionen": [
+     "Au au",
+     "M m",
+     "O o"
+    ],
+    "loesung": "M m",
+    "tipp": "Sprich langsam und dehne den Anfang: Maus.",
+    "bild": "🐭",
+    "satz": "Maus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Sonne an?",
+    "optionen": [
+     "S s",
+     "Y y",
+     "R r"
+    ],
+    "loesung": "S s",
+    "tipp": "Sprich langsam und dehne den Anfang: Sonne.",
+    "bild": "☀️",
+    "satz": "Sonne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Dino an?",
+    "optionen": [
+     "Eu eu",
+     "D d",
+     "P p"
+    ],
+    "loesung": "D d",
+    "tipp": "Sprich langsam und dehne den Anfang: Dino.",
+    "bild": "🦕",
+    "satz": "Dino"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Wolf an?",
+    "optionen": [
+     "W w",
+     "Ü ü",
+     "I i"
+    ],
+    "loesung": "W w",
+    "tipp": "Sprich langsam und dehne den Anfang: Wolf.",
+    "bild": "🐺",
+    "satz": "Wolf"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Gabel an?",
+    "optionen": [
+     "O o",
+     "L l",
+     "G g"
+    ],
+    "loesung": "G g",
+    "tipp": "Sprich langsam und dehne den Anfang: Gabel.",
+    "bild": "🍴",
+    "satz": "Gabel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Baum an?",
+    "optionen": [
+     "Ä ä",
+     "B b",
+     "L l"
+    ],
+    "loesung": "B b",
+    "tipp": "Sprich langsam und dehne den Anfang: Baum.",
+    "bild": "🌳",
+    "satz": "Baum"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Jacke an?",
+    "optionen": [
+     "O o",
+     "I i",
+     "J j"
+    ],
+    "loesung": "J j",
+    "tipp": "Sprich langsam und dehne den Anfang: Jacke.",
+    "bild": "🧥",
+    "satz": "Jacke"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Hut an?",
+    "optionen": [
+     "J j",
+     "B b",
+     "H h"
+    ],
+    "loesung": "H h",
+    "tipp": "Sprich langsam und dehne den Anfang: Hut.",
+    "bild": "👒",
+    "satz": "Hut"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Nashorn an?",
+    "optionen": [
+     "I i",
+     "A a",
+     "N n"
+    ],
+    "loesung": "N n",
+    "tipp": "Sprich langsam und dehne den Anfang: Nashorn.",
+    "bild": "🦏",
+    "satz": "Nashorn"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Zirkus an?",
+    "optionen": [
+     "Z z",
+     "N n",
+     "Ö ö"
+    ],
+    "loesung": "Z z",
+    "tipp": "Sprich langsam und dehne den Anfang: Zirkus.",
+    "bild": "🎪",
+    "satz": "Zirkus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Tiger an?",
+    "optionen": [
+     "O o",
+     "G g",
+     "T t"
+    ],
+    "loesung": "T t",
+    "tipp": "Sprich langsam und dehne den Anfang: Tiger.",
+    "bild": "🐯",
+    "satz": "Tiger"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Fisch an?",
+    "optionen": [
+     "W w",
+     "F f",
+     "D d"
+    ],
+    "loesung": "F f",
+    "tipp": "Sprich langsam und dehne den Anfang: Fisch.",
+    "bild": "🐠",
+    "satz": "Fisch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Känguru an?",
+    "optionen": [
+     "K k",
+     "O o",
+     "L l"
+    ],
+    "loesung": "K k",
+    "tipp": "Sprich langsam und dehne den Anfang: Känguru.",
+    "bild": "🦘",
+    "satz": "Känguru"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Pinguin an?",
+    "optionen": [
+     "P p",
+     "K k",
+     "Y y"
+    ],
+    "loesung": "P p",
+    "tipp": "Sprich langsam und dehne den Anfang: Pinguin.",
+    "bild": "🐧",
+    "satz": "Pinguin"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Rabe an?",
+    "optionen": [
+     "R r",
+     "Pf pf",
+     "C c"
+    ],
+    "loesung": "R r",
+    "tipp": "Sprich langsam und dehne den Anfang: Rabe.",
+    "bild": "🐦",
+    "satz": "Rabe"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Löwe an?",
+    "optionen": [
+     "Ä ä",
+     "L l",
+     "K k"
+    ],
+    "loesung": "L l",
+    "tipp": "Sprich langsam und dehne den Anfang: Löwe.",
+    "bild": "🦁",
+    "satz": "Löwe"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Äpfel an?",
+    "optionen": [
+     "Eu eu",
+     "W w",
+     "Ä ä"
+    ],
+    "loesung": "Ä ä",
+    "tipp": "Sprich langsam und dehne den Anfang: Äpfel.",
+    "bild": "🍎",
+    "satz": "Äpfel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Auto an?",
+    "optionen": [
+     "V v",
+     "Au au",
+     "Ö ö"
+    ],
+    "loesung": "Au au",
+    "tipp": "Sprich langsam und dehne den Anfang: Auto.",
+    "bild": "🚗",
+    "satz": "Auto"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Eichhörnchen an?",
+    "optionen": [
+     "L l",
+     "Y y",
+     "Ei ei"
+    ],
+    "loesung": "Ei ei",
+    "tipp": "Sprich langsam und dehne den Anfang: Eichhörnchen.",
+    "bild": "🐿️",
+    "satz": "Eichhörnchen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Eule an?",
+    "optionen": [
+     "Eu eu",
+     "B b",
+     "O o"
+    ],
+    "loesung": "Eu eu",
+    "tipp": "Sprich langsam und dehne den Anfang: Eule.",
+    "bild": "🦉",
+    "satz": "Eule"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Öl an?",
+    "optionen": [
+     "Ö ö",
+     "R r",
+     "Ä ä"
+    ],
+    "loesung": "Ö ö",
+    "tipp": "Sprich langsam und dehne den Anfang: Öl.",
+    "bild": "🫒",
+    "satz": "Öl"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Überraschung an?",
+    "optionen": [
+     "C c",
+     "Ü ü",
+     "B b"
+    ],
+    "loesung": "Ü ü",
+    "tipp": "Sprich langsam und dehne den Anfang: Überraschung.",
+    "bild": "🎁",
+    "satz": "Überraschung"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Qualle an?",
+    "optionen": [
+     "T t",
+     "I i",
+     "Qu qu"
+    ],
+    "loesung": "Qu qu",
+    "tipp": "Sprich langsam und dehne den Anfang: Qualle.",
+    "bild": "🪼",
+    "satz": "Qualle"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Vase an?",
+    "optionen": [
+     "J j",
+     "E e",
+     "V v"
+    ],
+    "loesung": "V v",
+    "tipp": "Sprich langsam und dehne den Anfang: Vase.",
+    "bild": "🏺",
+    "satz": "Vase"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Yak an?",
+    "optionen": [
+     "Y y",
+     "Ö ö",
+     "D d"
+    ],
+    "loesung": "Y y",
+    "tipp": "Sprich langsam und dehne den Anfang: Yak.",
+    "bild": "🐃",
+    "satz": "Yak"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Computer an?",
+    "optionen": [
+     "M m",
+     "O o",
+     "C c"
+    ],
+    "loesung": "C c",
+    "tipp": "Sprich langsam und dehne den Anfang: Computer.",
+    "bild": "💻",
+    "satz": "Computer"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit fängt Pferd an?",
+    "optionen": [
+     "N n",
+     "Pf pf",
+     "Y y"
+    ],
+    "loesung": "Pf pf",
+    "tipp": "Sprich langsam und dehne den Anfang: Pferd.",
+    "bild": "🐴",
+    "satz": "Pferd"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "A",
+      "a"
+     ],
+     [
+      "E",
+      "e"
+     ],
+     [
+      "I",
+      "i"
+     ],
+     [
+      "O",
+      "o"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "M",
+      "m"
+     ],
+     [
+      "S",
+      "s"
+     ],
+     [
+      "D",
+      "d"
+     ],
+     [
+      "W",
+      "w"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "G",
+      "g"
+     ],
+     [
+      "B",
+      "b"
+     ],
+     [
+      "J",
+      "j"
+     ],
+     [
+      "H",
+      "h"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "N",
+      "n"
+     ],
+     [
+      "Z",
+      "z"
+     ],
+     [
+      "T",
+      "t"
+     ],
+     [
+      "F",
+      "f"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "K",
+      "k"
+     ],
+     [
+      "P",
+      "p"
+     ],
+     [
+      "R",
+      "r"
+     ],
+     [
+      "L",
+      "l"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "Ä",
+      "ä"
+     ],
+     [
+      "Ö",
+      "ö"
+     ],
+     [
+      "Ü",
+      "ü"
+     ],
+     [
+      "Au",
+      "au"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "Ei",
+      "ei"
+     ],
+     [
+      "Eu",
+      "eu"
+     ],
+     [
+      "Qu",
+      "qu"
+     ],
+     [
+      "Pf",
+      "pf"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links den großen, dann rechts den kleinen Buchstaben.",
+    "paare": [
+     [
+      "U",
+      "u"
+     ],
+     [
+      "V",
+      "v"
+     ],
+     [
+      "Y",
+      "y"
+     ],
+     [
+      "C",
+      "c"
+     ]
+    ],
+    "tipp": "Der kleine Buchstabe sieht oft ähnlich aus, nur kleiner."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu A?",
+    "optionen": [
+     "🐒 Affe",
+     "🧥 Jacke",
+     "🐿️ Eichhörnchen"
+    ],
+    "loesung": "🐒 Affe",
+    "tipp": "A wie Affe.",
+    "bild": "A a"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu E?",
+    "optionen": [
+     "🦆 Ente",
+     "🦁 Löwe",
+     "🫒 Öl"
+    ],
+    "loesung": "🦆 Ente",
+    "tipp": "E wie Ente.",
+    "bild": "E e"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu I?",
+    "optionen": [
+     "🐯 Tiger",
+     "🦔 Igel",
+     "🐿️ Eichhörnchen"
+    ],
+    "loesung": "🦔 Igel",
+    "tipp": "I wie Igel.",
+    "bild": "I i"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu O?",
+    "optionen": [
+     "🦏 Nashorn",
+     "📁 Ordner",
+     "🦁 Löwe"
+    ],
+    "loesung": "📁 Ordner",
+    "tipp": "O wie Ordner.",
+    "bild": "O o"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu U?",
+    "optionen": [
+     "🛸 Ufo",
+     "🧥 Jacke",
+     "🍴 Gabel"
+    ],
+    "loesung": "🛸 Ufo",
+    "tipp": "U wie Ufo.",
+    "bild": "U u"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu M?",
+    "optionen": [
+     "🐭 Maus",
+     "🦆 Ente",
+     "🐺 Wolf"
+    ],
+    "loesung": "🐭 Maus",
+    "tipp": "M wie Maus.",
+    "bild": "M m"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu S?",
+    "optionen": [
+     "☀️ Sonne",
+     "🦏 Nashorn",
+     "🦔 Igel"
+    ],
+    "loesung": "☀️ Sonne",
+    "tipp": "S wie Sonne.",
+    "bild": "S s"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu D?",
+    "optionen": [
+     "🦕 Dino",
+     "🌳 Baum",
+     "🦁 Löwe"
+    ],
+    "loesung": "🦕 Dino",
+    "tipp": "D wie Dino.",
+    "bild": "D d"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu W?",
+    "optionen": [
+     "🐺 Wolf",
+     "☀️ Sonne",
+     "🚗 Auto"
+    ],
+    "loesung": "🐺 Wolf",
+    "tipp": "W wie Wolf.",
+    "bild": "W w"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu G?",
+    "optionen": [
+     "🏺 Vase",
+     "🍴 Gabel",
+     "🪼 Qualle"
+    ],
+    "loesung": "🍴 Gabel",
+    "tipp": "G wie Gabel.",
+    "bild": "G g"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu B?",
+    "optionen": [
+     "🚗 Auto",
+     "🌳 Baum",
+     "🐯 Tiger"
+    ],
+    "loesung": "🌳 Baum",
+    "tipp": "B wie Baum.",
+    "bild": "B b"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu J?",
+    "optionen": [
+     "🧥 Jacke",
+     "🐺 Wolf",
+     "🐒 Affe"
+    ],
+    "loesung": "🧥 Jacke",
+    "tipp": "J wie Jacke.",
+    "bild": "J j"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu H?",
+    "optionen": [
+     "👒 Hut",
+     "🐦 Rabe",
+     "🚗 Auto"
+    ],
+    "loesung": "👒 Hut",
+    "tipp": "H wie Hut.",
+    "bild": "H h"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu N?",
+    "optionen": [
+     "🦏 Nashorn",
+     "🛸 Ufo",
+     "🌳 Baum"
+    ],
+    "loesung": "🦏 Nashorn",
+    "tipp": "N wie Nashorn.",
+    "bild": "N n"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Z?",
+    "optionen": [
+     "🎪 Zirkus",
+     "🐦 Rabe",
+     "🦆 Ente"
+    ],
+    "loesung": "🎪 Zirkus",
+    "tipp": "Z wie Zirkus.",
+    "bild": "Z z"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu T?",
+    "optionen": [
+     "🐯 Tiger",
+     "🍎 Äpfel",
+     "🐒 Affe"
+    ],
+    "loesung": "🐯 Tiger",
+    "tipp": "T wie Tiger.",
+    "bild": "T t"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu F?",
+    "optionen": [
+     "🦔 Igel",
+     "🦕 Dino",
+     "🐠 Fisch"
+    ],
+    "loesung": "🐠 Fisch",
+    "tipp": "F wie Fisch.",
+    "bild": "F f"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu K?",
+    "optionen": [
+     "🐯 Tiger",
+     "🍎 Äpfel",
+     "🦘 Känguru"
+    ],
+    "loesung": "🦘 Känguru",
+    "tipp": "K wie Känguru.",
+    "bild": "K k"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu P?",
+    "optionen": [
+     "🐃 Yak",
+     "🏺 Vase",
+     "🐧 Pinguin"
+    ],
+    "loesung": "🐧 Pinguin",
+    "tipp": "P wie Pinguin.",
+    "bild": "P p"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu R?",
+    "optionen": [
+     "🧥 Jacke",
+     "🐦 Rabe",
+     "☀️ Sonne"
+    ],
+    "loesung": "🐦 Rabe",
+    "tipp": "R wie Rabe.",
+    "bild": "R r"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu L?",
+    "optionen": [
+     "🎪 Zirkus",
+     "🐭 Maus",
+     "🦁 Löwe"
+    ],
+    "loesung": "🦁 Löwe",
+    "tipp": "L wie Löwe.",
+    "bild": "L l"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Ä?",
+    "optionen": [
+     "🍎 Äpfel",
+     "🏺 Vase",
+     "🚗 Auto"
+    ],
+    "loesung": "🍎 Äpfel",
+    "tipp": "Ä wie Äpfel.",
+    "bild": "Ä ä"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Au?",
+    "optionen": [
+     "🌳 Baum",
+     "🚗 Auto",
+     "🫒 Öl"
+    ],
+    "loesung": "🚗 Auto",
+    "tipp": "Au wie Auto.",
+    "bild": "Au au"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Ei?",
+    "optionen": [
+     "🎁 Überraschung",
+     "🛸 Ufo",
+     "🐿️ Eichhörnchen"
+    ],
+    "loesung": "🐿️ Eichhörnchen",
+    "tipp": "Ei wie Eichhörnchen.",
+    "bild": "Ei ei"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Eu?",
+    "optionen": [
+     "🦉 Eule",
+     "👒 Hut",
+     "📁 Ordner"
+    ],
+    "loesung": "🦉 Eule",
+    "tipp": "Eu wie Eule.",
+    "bild": "Eu eu"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Ö?",
+    "optionen": [
+     "🎪 Zirkus",
+     "🫒 Öl",
+     "🦁 Löwe"
+    ],
+    "loesung": "🫒 Öl",
+    "tipp": "Ö wie Öl.",
+    "bild": "Ö ö"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Ü?",
+    "optionen": [
+     "☀️ Sonne",
+     "🎁 Überraschung",
+     "🏺 Vase"
+    ],
+    "loesung": "🎁 Überraschung",
+    "tipp": "Ü wie Überraschung.",
+    "bild": "Ü ü"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Qu?",
+    "optionen": [
+     "🫒 Öl",
+     "🐒 Affe",
+     "🪼 Qualle"
+    ],
+    "loesung": "🪼 Qualle",
+    "tipp": "Qu wie Qualle.",
+    "bild": "Qu qu"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu V?",
+    "optionen": [
+     "🍎 Äpfel",
+     "🏺 Vase",
+     "🦔 Igel"
+    ],
+    "loesung": "🏺 Vase",
+    "tipp": "V wie Vase.",
+    "bild": "V v"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Y?",
+    "optionen": [
+     "🪼 Qualle",
+     "🐃 Yak",
+     "☀️ Sonne"
+    ],
+    "loesung": "🐃 Yak",
+    "tipp": "Y wie Yak.",
+    "bild": "Y y"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu C?",
+    "optionen": [
+     "💻 Computer",
+     "🪼 Qualle",
+     "🌳 Baum"
+    ],
+    "loesung": "💻 Computer",
+    "tipp": "C wie Computer.",
+    "bild": "C c"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bild passt zu Pf?",
+    "optionen": [
+     "☀️ Sonne",
+     "🐴 Pferd",
+     "🎁 Überraschung"
+    ],
+    "loesung": "🐴 Pferd",
+    "tipp": "Pf wie Pferd.",
+    "bild": "Pf pf"
+   }
+  ]
+ },
+ "gruppe": "Lesen und Schreiben",
+ "reihe": 12
+}

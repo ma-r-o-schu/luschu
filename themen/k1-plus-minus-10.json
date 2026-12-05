@@ -1,0 +1,225 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "mathe",
+ "lehrplan": "M 1/2 Lernbereich 1: Zahlen und Operationen",
+ "id": "k1-plus-minus-10",
+ "titel": "Plus und Minus bis 10",
+ "icon": "➕",
+ "passtZu": "Rechnen bis 10",
+ "merksatz": "Plus heißt dazu, Minus heißt weg. Die Zahlenhäuser und Zerlegungen der 10 helfen dir: 10 = 7 + 3.",
+ "beispiele": [
+  "4 + 3 = 7",
+  "9 − 5 = 4",
+  "10 = 6 + 4"
+ ],
+ "erzieherHinweis": "Zuerst mit Material (Plättchen, Finger), dann im Kopf. Die Zerlegungen der 10 (verliebte Zahlen) sollten auswendig sitzen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "ergaenzen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "zerlegen-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "plus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-10"
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Rechnen",
+ "reihe": 17
+}

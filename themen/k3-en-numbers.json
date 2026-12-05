@@ -1,0 +1,448 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "englisch",
+ "lehrplan": "Englisch 3/4: Hör- und Hörsehverstehen, Sprechen, Wortschatz",
+ "passtZu": "Sally – Englisch ab Klasse 3 (Bayern)",
+ "id": "k3-en-numbers",
+ "titel": "Numbers – Zahlen bis 10",
+ "icon": "🔢",
+ "merksatz": "one, two, three, four, five, six, seven, eight, nine, ten. Fragen: How many? – Wie viele?",
+ "beispiele": [
+  "1️⃣ one – eins",
+  "2️⃣ two – zwei",
+  "3️⃣ three – drei",
+  "4️⃣ four – vier"
+ ],
+ "erzieherHinweis": "Zuerst hören, dann verstehen, dann sprechen: Das Kind tippt auf 🔊, hört das englische Wort und wählt das Bild. Laut nachsprechen lassen! Schreiben ist in Klasse 3 noch Nebensache.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "one",
+    "lang": "en-GB",
+    "optionen": [
+     "2️⃣",
+     "🔟",
+     "1️⃣"
+    ],
+    "loesung": "1️⃣",
+    "tipp": "Hör noch einmal hin (🔊). one heißt auf Deutsch: eins."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "two",
+    "lang": "en-GB",
+    "optionen": [
+     "6️⃣",
+     "2️⃣",
+     "1️⃣"
+    ],
+    "loesung": "2️⃣",
+    "tipp": "Hör noch einmal hin (🔊). two heißt auf Deutsch: zwei."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "three",
+    "lang": "en-GB",
+    "optionen": [
+     "9️⃣",
+     "1️⃣",
+     "3️⃣"
+    ],
+    "loesung": "3️⃣",
+    "tipp": "Hör noch einmal hin (🔊). three heißt auf Deutsch: drei."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "four",
+    "lang": "en-GB",
+    "optionen": [
+     "1️⃣",
+     "4️⃣",
+     "5️⃣"
+    ],
+    "loesung": "4️⃣",
+    "tipp": "Hör noch einmal hin (🔊). four heißt auf Deutsch: vier."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "five",
+    "lang": "en-GB",
+    "optionen": [
+     "9️⃣",
+     "6️⃣",
+     "5️⃣"
+    ],
+    "loesung": "5️⃣",
+    "tipp": "Hör noch einmal hin (🔊). five heißt auf Deutsch: fünf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "six",
+    "lang": "en-GB",
+    "optionen": [
+     "7️⃣",
+     "6️⃣",
+     "9️⃣"
+    ],
+    "loesung": "6️⃣",
+    "tipp": "Hör noch einmal hin (🔊). six heißt auf Deutsch: sechs."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "seven",
+    "lang": "en-GB",
+    "optionen": [
+     "8️⃣",
+     "7️⃣",
+     "🔟"
+    ],
+    "loesung": "7️⃣",
+    "tipp": "Hör noch einmal hin (🔊). seven heißt auf Deutsch: sieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "eight",
+    "lang": "en-GB",
+    "optionen": [
+     "6️⃣",
+     "7️⃣",
+     "8️⃣"
+    ],
+    "loesung": "8️⃣",
+    "tipp": "Hör noch einmal hin (🔊). eight heißt auf Deutsch: acht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "nine",
+    "lang": "en-GB",
+    "optionen": [
+     "5️⃣",
+     "8️⃣",
+     "9️⃣"
+    ],
+    "loesung": "9️⃣",
+    "tipp": "Hör noch einmal hin (🔊). nine heißt auf Deutsch: neun."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu. Welches Bild passt?",
+    "sprich": "ten",
+    "lang": "en-GB",
+    "optionen": [
+     "4️⃣",
+     "6️⃣",
+     "🔟"
+    ],
+    "loesung": "🔟",
+    "tipp": "Hör noch einmal hin (🔊). ten heißt auf Deutsch: zehn."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (eins)",
+    "bild": "1️⃣",
+    "optionen": [
+     "two",
+     "eight",
+     "one"
+    ],
+    "loesung": "one",
+    "tipp": "eins heißt auf Englisch „one“.",
+    "sprichRichtig": "one"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (zwei)",
+    "bild": "2️⃣",
+    "optionen": [
+     "two",
+     "nine",
+     "eight"
+    ],
+    "loesung": "two",
+    "tipp": "zwei heißt auf Englisch „two“.",
+    "sprichRichtig": "two"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (drei)",
+    "bild": "3️⃣",
+    "optionen": [
+     "six",
+     "two",
+     "three"
+    ],
+    "loesung": "three",
+    "tipp": "drei heißt auf Englisch „three“.",
+    "sprichRichtig": "three"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (vier)",
+    "bild": "4️⃣",
+    "optionen": [
+     "four",
+     "six",
+     "ten"
+    ],
+    "loesung": "four",
+    "tipp": "vier heißt auf Englisch „four“.",
+    "sprichRichtig": "four"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (fünf)",
+    "bild": "5️⃣",
+    "optionen": [
+     "four",
+     "two",
+     "five"
+    ],
+    "loesung": "five",
+    "tipp": "fünf heißt auf Englisch „five“.",
+    "sprichRichtig": "five"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (sechs)",
+    "bild": "6️⃣",
+    "optionen": [
+     "three",
+     "six",
+     "four"
+    ],
+    "loesung": "six",
+    "tipp": "sechs heißt auf Englisch „six“.",
+    "sprichRichtig": "six"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (sieben)",
+    "bild": "7️⃣",
+    "optionen": [
+     "eight",
+     "ten",
+     "seven"
+    ],
+    "loesung": "seven",
+    "tipp": "sieben heißt auf Englisch „seven“.",
+    "sprichRichtig": "seven"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (acht)",
+    "bild": "8️⃣",
+    "optionen": [
+     "seven",
+     "eight",
+     "six"
+    ],
+    "loesung": "eight",
+    "tipp": "acht heißt auf Englisch „eight“.",
+    "sprichRichtig": "eight"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (neun)",
+    "bild": "9️⃣",
+    "optionen": [
+     "eight",
+     "nine",
+     "three"
+    ],
+    "loesung": "nine",
+    "tipp": "neun heißt auf Englisch „nine“.",
+    "sprichRichtig": "nine"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt das auf Englisch? (zehn)",
+    "bild": "🔟",
+    "optionen": [
+     "nine",
+     "one",
+     "ten"
+    ],
+    "loesung": "ten",
+    "tipp": "zehn heißt auf Englisch „ten“.",
+    "sprichRichtig": "ten"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "🍎🍎🍎",
+    "optionen": [
+     "three",
+     "nine",
+     "ten"
+    ],
+    "loesung": "three",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "three"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "🐶🐶",
+    "optionen": [
+     "nine",
+     "two",
+     "six"
+    ],
+    "loesung": "two",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "two"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "⭐⭐⭐⭐⭐",
+    "optionen": [
+     "eight",
+     "nine",
+     "five"
+    ],
+    "loesung": "five",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "five"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "🎈🎈🎈🎈",
+    "optionen": [
+     "four",
+     "five",
+     "three"
+    ],
+    "loesung": "four",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "four"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "🐱",
+    "optionen": [
+     "four",
+     "ten",
+     "one"
+    ],
+    "loesung": "one",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "one"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "🌸🌸🌸🌸🌸🌸",
+    "optionen": [
+     "one",
+     "two",
+     "six"
+    ],
+    "loesung": "six",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "six"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "🚗🚗🚗🚗🚗🚗🚗",
+    "optionen": [
+     "four",
+     "six",
+     "seven"
+    ],
+    "loesung": "seven",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "seven"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "How many? Wie viele sind es?",
+    "bild": "🍌🍌🍌🍌🍌🍌🍌🍌",
+    "optionen": [
+     "eight",
+     "five",
+     "ten"
+    ],
+    "loesung": "eight",
+    "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
+    "sprichRichtig": "eight"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "one, two, ___, four",
+    "optionen": [
+     "five",
+     "ten",
+     "three"
+    ],
+    "loesung": "three",
+    "tipp": "Zähl weiter: one, two, three …",
+    "sprichRichtig": "one, two, three, four"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "six, ___, eight",
+    "optionen": [
+     "seven",
+     "nine",
+     "two"
+    ],
+    "loesung": "seven",
+    "tipp": "Zwischen six und eight kommt seven.",
+    "sprichRichtig": "six, seven, eight"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Zahlen in die richtige Reihenfolge.",
+    "teile": [
+     "one",
+     "two",
+     "three",
+     "four",
+     "five"
+    ],
+    "tipp": "Fang mit one an."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Zahlen in die richtige Reihenfolge.",
+    "teile": [
+     "six",
+     "seven",
+     "eight",
+     "nine",
+     "ten"
+    ],
+    "tipp": "Fang mit six an."
+   }
+  ]
+ },
+ "gruppe": "Englisch: Ich und du",
+ "reihe": 70
+}

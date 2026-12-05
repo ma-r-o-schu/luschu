@@ -1,0 +1,280 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "motorik",
+ "vorlesen": true,
+ "lehrplan": "D 1/2 Lernbereich 3.1: Schreiben – eine verbundene Schrift entwickeln",
+ "passtZu": "Schreibschrift lernen mit dem Drachen Fumi (Schulausgangsschrift)",
+ "erzieherHinweis": "Die Formen sind an die Schulausgangsschrift (SAS) angelehnt, aber vereinfacht und nicht aus dem Fumi-Heft übernommen. Im Zweifel gilt die Form im Heft. Auf dem Tablet wird mit dem Finger nachgespurt, die Druckblätter üben dieselben Formen mit dem Stift. Tipp: groß in die Luft schreiben, dann auf dem Tisch, dann auf Papier.",
+ "id": "k2-schreibschrift-gross",
+ "titel": "Schreibschrift: große Buchstaben",
+ "icon": "🖋️",
+ "merksatz": "Große Buchstaben reichen von der Grundlinie bis zur Oberlinie. Namen und Nomen beginnen mit einem großen Buchstaben.",
+ "beispiele": [
+  "A wie Anna",
+  "O wie Oma",
+  "M wie Mama"
+ ],
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "spuren",
+    "frage": "Spure das große A nach. Starte beim grünen Punkt.",
+    "pfad": "M198 170 L228 30 L258 170 M211 115 L245 115 M340 170 L370 30 L400 170 M353 115 L387 115",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große B nach. Starte beim grünen Punkt.",
+    "pfad": "M212 30 L212 170 M212 30 Q257 30 252 65 Q247 98 212 98 Q262 98 257 135 Q252 170 212 170 M350 30 L350 170 M350 30 Q395 30 390 65 Q385 98 350 98 Q400 98 395 135 Q390 170 350 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große C nach. Starte beim grünen Punkt.",
+    "pfad": "M260 50 Q240 25 215 50 Q195 100 215 150 Q235 180 260 150 M400 50 Q380 25 355 50 Q335 100 355 150 Q375 180 400 150",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große D nach. Starte beim grünen Punkt.",
+    "pfad": "M206 30 L206 170 Q261 170 259 100 Q257 30 206 30 M350 30 L350 170 Q405 170 403 100 Q401 30 350 30",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große E nach. Starte beim grünen Punkt.",
+    "pfad": "M255 40 Q235 22 220 45 Q215 75 240 98 Q205 105 210 145 Q220 178 260 155 M395 40 Q375 22 360 45 Q355 75 380 98 Q345 105 350 145 Q360 178 400 155",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große F nach. Starte beim grünen Punkt.",
+    "pfad": "M212 30 L262 30 M227 30 L227 170 M217 100 L252 100 M350 30 L400 30 M365 30 L365 170 M355 100 L390 100",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große G nach. Starte beim grünen Punkt.",
+    "pfad": "M260 50 Q240 25 215 50 Q195 100 215 150 Q235 180 257 150 L257 110 L240 110 M400 50 Q380 25 355 50 Q335 100 355 150 Q375 180 397 150 L397 110 L380 110",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große H nach. Starte beim grünen Punkt.",
+    "pfad": "M206 30 L206 170 M251 30 L251 170 M206 100 L251 100 M350 30 L350 170 M395 30 L395 170 M350 100 L395 100",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große I nach. Starte beim grünen Punkt.",
+    "pfad": "M235 40 Q250 25 255 40 L255 170 M355 40 Q370 25 375 40 L375 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große J nach. Starte beim grünen Punkt.",
+    "pfad": "M235 40 Q250 25 255 40 L255 200 Q253 235 230 225 M355 40 Q370 25 375 40 L375 200 Q373 235 350 225",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große K nach. Starte beim grünen Punkt.",
+    "pfad": "M210 30 L210 170 M255 30 L210 105 L257 170 M350 30 L350 170 M395 30 L350 105 L397 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große L nach. Starte beim grünen Punkt.",
+    "pfad": "M225 30 Q215 30 220 50 L220 160 Q215 175 205 165 Q225 155 260 168 M365 30 Q355 30 360 50 L360 160 Q355 175 345 165 Q365 155 400 168",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große M nach. Starte beim grünen Punkt.",
+    "pfad": "M195 170 L200 30 L225 120 L250 30 L255 170 M345 170 L350 30 L375 120 L400 30 L405 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große N nach. Starte beim grünen Punkt.",
+    "pfad": "M206 170 L206 30 L251 170 L251 30 M350 170 L350 30 L395 170 L395 30",
+    "lineatur": true
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "spuren",
+    "frage": "Spure das große O nach. Starte beim grünen Punkt.",
+    "pfad": "M227 30 Q187 30 192 100 Q197 170 227 170 Q257 170 259 100 Q257 30 227 30 M375 30 Q335 30 340 100 Q345 170 375 170 Q405 170 407 100 Q405 30 375 30",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große P nach. Starte beim grünen Punkt.",
+    "pfad": "M214 170 L214 30 Q264 30 259 70 Q254 105 214 100 M350 170 L350 30 Q400 30 395 70 Q390 105 350 100",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große Q nach. Starte beim grünen Punkt.",
+    "pfad": "M225 30 Q185 30 190 100 Q195 170 225 170 Q255 170 257 100 Q255 30 225 30 M230 140 L257 176 M375 30 Q335 30 340 100 Q345 170 375 170 Q405 170 407 100 Q405 30 375 30 M380 140 L407 176",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große R nach. Starte beim grünen Punkt.",
+    "pfad": "M210 170 L210 30 Q260 30 255 70 Q250 105 210 100 L257 170 M350 170 L350 30 Q400 30 395 70 Q390 105 350 100 L397 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große S nach. Starte beim grünen Punkt.",
+    "pfad": "M257 45 Q235 22 215 40 Q200 70 235 98 Q267 125 250 158 Q230 182 203 155 M397 45 Q375 22 355 40 Q340 70 375 98 Q407 125 390 158 Q370 182 343 155",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große T nach. Starte beim grünen Punkt.",
+    "pfad": "M194 30 L259 30 M227 30 L227 170 M340 30 L405 30 M373 30 L373 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große U nach. Starte beim grünen Punkt.",
+    "pfad": "M203 30 L203 135 Q206 170 231 170 Q256 170 256 135 L256 30 L256 170 M347 30 L347 135 Q350 170 375 170 Q400 170 400 135 L400 30 L400 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große V nach. Starte beim grünen Punkt.",
+    "pfad": "M199 30 L229 170 L259 30 M343 30 L373 170 L403 30",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große W nach. Starte beim grünen Punkt.",
+    "pfad": "M188 30 L205 170 L223 70 L241 170 L258 30 M340 30 L357 170 L375 70 L393 170 L410 30",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große X nach. Starte beim grünen Punkt.",
+    "pfad": "M201 30 L256 170 M256 30 L201 170 M345 30 L400 170 M400 30 L345 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große Y nach. Starte beim grünen Punkt.",
+    "pfad": "M201 30 L229 100 L257 30 M229 100 L229 170 M345 30 L373 100 L401 30 M373 100 L373 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große Z nach. Starte beim grünen Punkt.",
+    "pfad": "M201 30 L256 30 L201 170 L257 170 M345 30 L400 30 L345 170 L401 170",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große Ä nach. Starte beim grünen Punkt.",
+    "pfad": "M198 170 L228 30 L258 170 M211 115 L245 115 M340 170 L370 30 L400 170 M353 115 L387 115 M218 12 L218 16 M238 12 L238 16 M360 12 L360 16 M380 12 L380 16",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große Ö nach. Starte beim grünen Punkt.",
+    "pfad": "M227 30 Q187 30 192 100 Q197 170 227 170 Q257 170 259 100 Q257 30 227 30 M375 30 Q335 30 340 100 Q345 170 375 170 Q405 170 407 100 Q405 30 375 30 M215 12 L215 16 M237 12 L237 16 M363 12 L363 16 M385 12 L385 16",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das große Ü nach. Starte beim grünen Punkt.",
+    "pfad": "M203 30 L203 135 Q206 170 231 170 Q256 170 256 135 L256 30 L256 170 M347 30 L347 135 Q350 170 375 170 Q400 170 400 135 L400 30 L400 170 M219 12 L219 16 M241 12 L241 16 M363 12 L363 16 M385 12 L385 16",
+    "lineatur": true
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Oma“ nach. Starte beim grünen Punkt.",
+    "pfad": "M224 30 Q184 30 189 100 Q194 170 224 170 Q254 170 256 100 Q254 30 224 30 M264 165 Q276 145 282 102 L282 170 L282 128 Q292 98 302 105 Q310 112 310 130 L310 170 L310 128 Q320 98 330 105 Q338 112 338 130 L338 158 Q340 170 352 166 L354 165 Q374 150 398 104 C388 96 368 104 367 135 C366 168 394 170 400 132 L402 104 L402 158 Q404 170 416 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Mama“ nach. Starte beim grünen Punkt.",
+    "pfad": "M161 170 L166 30 L191 120 L216 30 L221 170 M233 165 Q253 150 277 104 C267 96 247 104 246 135 C245 168 273 170 279 132 L281 104 L281 158 Q283 170 295 166 L297 165 Q309 145 315 102 L315 170 L315 128 Q325 98 335 105 Q343 112 343 130 L343 170 L343 128 Q353 98 363 105 Q371 112 371 130 L371 158 Q373 170 385 166 L387 165 Q407 150 431 104 C421 96 401 104 400 135 C399 168 427 170 433 132 L435 104 L435 158 Q437 170 449 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Papa“ nach. Starte beim grünen Punkt.",
+    "pfad": "M188 170 L188 30 Q238 30 233 70 Q228 105 188 100 M241 165 Q261 150 285 104 C275 96 255 104 254 135 C253 168 281 170 287 132 L289 104 L289 158 Q291 170 303 166 L305 165 Q317 140 323 102 L323 235 L323 140 Q327 102 345 104 Q360 110 357 140 Q353 172 327 165 Q345 170 363 166 L365 165 Q385 150 409 104 C399 96 379 104 378 135 C377 168 405 170 411 132 L413 104 L413 158 Q415 170 427 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Igel“ nach. Starte beim grünen Punkt.",
+    "pfad": "M216.5 40 Q231.5 25 236.5 40 L236.5 170 M248.5 165 Q268.5 150 292.5 104 C282.5 96 262.5 104 261.5 135 C260.5 168 288.5 170 294.5 132 L296.5 104 L296.5 220 Q294.5 240 280.5 236 Q270.5 228 288.5 195 Q298.5 180 310.5 166 L312.5 165 Q332.5 158 352.5 135 C364.5 118 354.5 98 342.5 102 C326.5 108 322.5 150 337.5 165 Q352.5 175 367.5 160 L369.5 165 Q399.5 120 401.5 60 Q401.5 28 391.5 35 Q383.5 45 387.5 100 L387.5 158 Q389.5 170 403.5 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Uhu“ nach. Starte beim grünen Punkt.",
+    "pfad": "M210 30 L210 135 Q213 170 238 170 Q263 170 263 135 L263 30 L263 170 M274 165 Q304 120 306 60 Q306 28 296 35 Q288 45 292 100 L292 170 L292 128 Q304 98 316 105 Q324 112 324 130 L324 158 Q326 170 338 166 L340 165 Q352 145 358 102 L358 150 Q360 172 375 168 Q385 160 388 102 L388 158 Q390 170 402 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Hase“ nach. Starte beim grünen Punkt.",
+    "pfad": "M191.5 30 L191.5 170 M236.5 30 L236.5 170 M191.5 100 L236.5 100 M252.5 165 Q272.5 150 296.5 104 C286.5 96 266.5 104 265.5 135 C264.5 168 292.5 170 298.5 132 L300.5 104 L300.5 158 Q302.5 170 314.5 166 L316.5 165 Q334.5 140 344.5 100 Q360.5 140 358.5 156 Q352.5 174 332.5 166 Q348.5 172 366.5 166 L368.5 165 Q388.5 158 408.5 135 C420.5 118 410.5 98 398.5 102 C382.5 108 378.5 150 393.5 165 Q408.5 175 423.5 160",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Nase“ nach. Starte beim grünen Punkt.",
+    "pfad": "M191.5 170 L191.5 30 L236.5 170 L236.5 30 M252.5 165 Q272.5 150 296.5 104 C286.5 96 266.5 104 265.5 135 C264.5 168 292.5 170 298.5 132 L300.5 104 L300.5 158 Q302.5 170 314.5 166 L316.5 165 Q334.5 140 344.5 100 Q360.5 140 358.5 156 Q352.5 174 332.5 166 Q348.5 172 366.5 166 L368.5 165 Q388.5 158 408.5 135 C420.5 118 410.5 98 398.5 102 C382.5 108 378.5 150 393.5 165 Q408.5 175 423.5 160",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Dose“ nach. Starte beim grünen Punkt.",
+    "pfad": "M195 30 L195 170 Q250 170 248 100 Q246 30 195 30 M256 165 Q271 150 286 103 C266 100 264 160 286 170 C308 172 310 108 286 103 Q298 98 311 102 Q331 140 341 100 Q357 140 355 156 Q349 174 329 166 Q345 172 363 166 L365 165 Q385 158 405 135 C417 118 407 98 395 102 C379 108 375 150 390 165 Q405 175 420 160",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Tom“ nach. Starte beim grünen Punkt.",
+    "pfad": "M193.5 30 L258.5 30 M226.5 30 L226.5 170 M266.5 165 Q281.5 150 296.5 103 C276.5 100 274.5 160 296.5 170 C318.5 172 320.5 108 296.5 103 Q308.5 98 321.5 102 Q335.5 145 341.5 102 L341.5 170 L341.5 128 Q351.5 98 361.5 105 Q369.5 112 369.5 130 L369.5 170 L369.5 128 Q379.5 98 389.5 105 Q397.5 112 397.5 130 L397.5 158 Q399.5 170 411.5 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Lena“ nach. Starte beim grünen Punkt.",
+    "pfad": "M201.5 30 Q191.5 30 196.5 50 L196.5 160 Q191.5 175 181.5 165 Q201.5 155 236.5 168 M243.5 165 Q263.5 158 283.5 135 C295.5 118 285.5 98 273.5 102 C257.5 108 253.5 150 268.5 165 Q283.5 175 298.5 160 L300.5 165 Q312.5 145 318.5 102 L318.5 170 L318.5 128 Q330.5 98 342.5 105 Q350.5 112 350.5 130 L350.5 158 Q352.5 170 364.5 166 L366.5 165 Q386.5 150 410.5 104 C400.5 96 380.5 104 379.5 135 C378.5 168 406.5 170 412.5 132 L414.5 104 L414.5 158 Q416.5 170 428.5 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Zebra“ nach. Starte beim grünen Punkt.",
+    "pfad": "M159 30 L214 30 L159 170 L215 170 M225 165 Q245 158 265 135 C277 118 267 98 255 102 C239 108 235 150 250 165 Q265 175 280 160 L282 165 Q312 120 314 60 Q314 28 304 35 Q296 45 300 100 L300 160 Q307 172 320 168 Q334 160 330 120 Q324 100 312 108 Q322 103 340 102 Q354 140 360 102 L360 170 L360 132 Q367 102 387 104 Q409 150 433 104 C423 96 403 104 402 135 C401 168 429 170 435 132 L437 104 L437 158 Q439 170 451 166",
+    "lineatur": true
+   },
+   {
+    "typ": "spuren",
+    "frage": "Spure das Wort „Eis“ nach. Starte beim grünen Punkt.",
+    "pfad": "M280 40 Q260 22 245 45 Q240 75 265 98 Q230 105 235 145 Q245 178 285 155 M292 165 Q307 145 314 102 L314 158 Q316 170 328 166 L330 165 Q348 140 358 100 Q374 140 372 156 Q366 174 346 166 Q362 172 380 166 M314 78 L314 82",
+    "lineatur": true
+   }
+  ]
+ },
+ "gruppe": "Schreibschrift",
+ "reihe": 24
+}

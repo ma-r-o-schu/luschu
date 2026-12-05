@@ -1,0 +1,472 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "1",
+ "fach": "deutsch",
+ "id": "k1-saetze",
+ "titel": "Kurze Sätze lesen",
+ "icon": "💬",
+ "passtZu": "Sätze lesen und verstehen",
+ "lehrplan": "D 1/2 Lernbereich 2: Lesen",
+ "merksatz": "Ein Satz beginnt groß und endet mit einem Punkt. Lies Wort für Wort und überleg dann: Was passiert?",
+ "beispiele": [
+  "Mama malt.",
+  "Der Hund hat einen Ball."
+ ],
+ "erzieherHinweis": "Sinnentnehmendes Lesen: Erst den ganzen Satz lesen, dann das Bild wählen. Bei Schwierigkeiten Satz gemeinsam Wort für Wort lesen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "👩🎨",
+     "🐱🥛",
+     "🐶⚽"
+    ],
+    "loesung": "👩🎨",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Mama malt.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "👴🍞",
+     "👵🍦",
+     "👶🍼"
+    ],
+    "loesung": "👵🍦",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Oma isst Eis.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🐟🌊",
+     "🐱🧶",
+     "🐶⚽"
+    ],
+    "loesung": "🐶⚽",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Der Hund hat einen Ball.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🐶🦴",
+     "🐱🥛",
+     "🐭🧀"
+    ],
+    "loesung": "🐱🥛",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Die Katze trinkt Milch.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🐭🧀",
+     "🐱🥛",
+     "🐰🥕"
+    ],
+    "loesung": "🐭🧀",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Die Maus frisst Käse.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🐭🧀",
+     "🐵🍌",
+     "🐰🥕"
+    ],
+    "loesung": "🐰🥕",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Der Hase mag Möhren.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🐶🦴",
+     "🐰🥕",
+     "🐵🍌"
+    ],
+    "loesung": "🐵🍌",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Der Affe isst eine Banane.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "👩🚲",
+     "👦🛴",
+     "👨🚗"
+    ],
+    "loesung": "👨🚗",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Papa fährt Auto.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "👨🚗",
+     "👦🚲",
+     "👧🛹"
+    ],
+    "loesung": "👦🚲",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Tim fährt Rad.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "☀️",
+     "❄️",
+     "🌧️"
+    ],
+    "loesung": "☀️",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Die Sonne scheint.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🌙",
+     "☀️",
+     "🌧️"
+    ],
+    "loesung": "🌧️",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Es regnet.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🐟🌊",
+     "🐌🍃",
+     "🐦🌳"
+    ],
+    "loesung": "🐟🌊",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Der Fisch schwimmt.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "🐦🌳",
+     "🐱🛋️",
+     "🐟🌊"
+    ],
+    "loesung": "🐦🌳",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Der Vogel sitzt im Baum.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lies den Satz. Welches Bild passt?",
+    "optionen": [
+     "👧📖",
+     "👦⚽",
+     "👩🎨"
+    ],
+    "loesung": "👧📖",
+    "tipp": "Lies jedes Wort. Wer macht was?",
+    "satz": "Lena liest ein Buch.",
+    "sprich": "Lies den Satz. Welches Bild passt?"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 👩🎨",
+    "teile": [
+     "Mama",
+     "malt."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 👵🍦",
+    "teile": [
+     "Oma",
+     "isst",
+     "Eis."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🐶⚽",
+    "teile": [
+     "Der",
+     "Hund",
+     "hat",
+     "einen",
+     "Ball."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🐱🥛",
+    "teile": [
+     "Die",
+     "Katze",
+     "trinkt",
+     "Milch."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🐭🧀",
+    "teile": [
+     "Die",
+     "Maus",
+     "frisst",
+     "Käse."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🐰🥕",
+    "teile": [
+     "Der",
+     "Hase",
+     "mag",
+     "Möhren."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🐵🍌",
+    "teile": [
+     "Der",
+     "Affe",
+     "isst",
+     "eine",
+     "Banane."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 👨🚗",
+    "teile": [
+     "Papa",
+     "fährt",
+     "Auto."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 👦🚲",
+    "teile": [
+     "Tim",
+     "fährt",
+     "Rad."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: ☀️",
+    "teile": [
+     "Die",
+     "Sonne",
+     "scheint."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🌧️",
+    "teile": [
+     "Es",
+     "regnet."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🐟🌊",
+    "teile": [
+     "Der",
+     "Fisch",
+     "schwimmt."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 🐦🌳",
+    "teile": [
+     "Der",
+     "Vogel",
+     "sitzt",
+     "im",
+     "Baum."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Satz: 👧📖",
+    "teile": [
+     "Lena",
+     "liest",
+     "ein",
+     "Buch."
+    ],
+    "tipp": "Ein Satz beginnt mit dem großen Wort und endet mit dem Punkt.",
+    "sprich": "Bau den Satz zum Bild."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Die Katze ___ Milch.",
+    "optionen": [
+     "trinkt",
+     "fliegt",
+     "liest"
+    ],
+    "loesung": "trinkt",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Der Vogel ___ im Baum.",
+    "optionen": [
+     "fährt",
+     "sitzt",
+     "schwimmt"
+    ],
+    "loesung": "sitzt",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Mama ___ ein Bild.",
+    "optionen": [
+     "fliegt",
+     "bellt",
+     "malt"
+    ],
+    "loesung": "malt",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Der Fisch ___ im Wasser.",
+    "optionen": [
+     "schwimmt",
+     "malt",
+     "läuft"
+    ],
+    "loesung": "schwimmt",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Der Hund ___ laut.",
+    "optionen": [
+     "bellt",
+     "liest",
+     "schwimmt"
+    ],
+    "loesung": "bellt",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Oma ___ ein Eis.",
+    "optionen": [
+     "isst",
+     "fliegt",
+     "bellt"
+    ],
+    "loesung": "isst",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Das Auto ___ schnell.",
+    "optionen": [
+     "isst",
+     "liest",
+     "fährt"
+    ],
+    "loesung": "fährt",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Lena ___ ein Buch.",
+    "optionen": [
+     "liest",
+     "fliegt",
+     "bellt"
+    ],
+    "loesung": "liest",
+    "tipp": "Lies den ganzen Satz. Was kann das wirklich tun?"
+   }
+  ]
+ },
+ "gruppe": "Lesen und Schreiben",
+ "reihe": 15
+}
