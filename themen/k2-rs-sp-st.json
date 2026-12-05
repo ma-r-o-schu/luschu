@@ -1,0 +1,429 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-sp-st",
+ "titel": "sp und st (Spinne und Stern)",
+ "passtZu": "Rechtschreibbild „Spinne und Stern“",
+ "merksatz": "Am Wortanfang sprichst du „schp“ und „scht“, aber du schreibst sp und st: Spinne, Stern.",
+ "beispiele": [
+  "sp: Spinne, spielen",
+  "st: Stern, Stein"
+ ],
+ "erzieherHinweis": "Gesprochen schp/scht, geschrieben sp/st. Häufiger Fehler: Schpinne. Merkhilfe: Die Spinne und der Stern brauchen kein sch.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Spinne",
+     "Schpinne",
+     "Spine"
+    ],
+    "loesung": "Spinne",
+    "tipps": {
+     "Schpinne": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spine": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Stern",
+     "Schtern",
+     "Sdern"
+    ],
+    "loesung": "Stern",
+    "tipps": {
+     "Schtern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Sdern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "spielen",
+     "schpielen",
+     "spilen"
+    ],
+    "loesung": "spielen",
+    "tipps": {
+     "schpielen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "spilen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Stuhl",
+     "Schtuhl",
+     "Stul"
+    ],
+    "loesung": "Stuhl",
+    "tipps": {
+     "Schtuhl": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stul": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Spiegel",
+     "Schpiegel",
+     "Spigel"
+    ],
+    "loesung": "Spiegel",
+    "tipps": {
+     "Schpiegel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spigel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "stark",
+     "schtark",
+     "stak"
+    ],
+    "loesung": "stark",
+    "tipps": {
+     "schtark": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "stak": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Stein",
+     "Schtein",
+     "Stain"
+    ],
+    "loesung": "Stein",
+    "tipps": {
+     "Schtein": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stain": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "spitz",
+     "schpitz",
+     "spiz"
+    ],
+    "loesung": "spitz",
+    "tipps": {
+     "schpitz": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "spiz": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Stift",
+     "Schtift",
+     "Stieft"
+    ],
+    "loesung": "Stift",
+    "tipps": {
+     "Schtift": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stieft": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "springen",
+     "schpringen",
+     "sprinen"
+    ],
+    "loesung": "springen",
+    "tipps": {
+     "schpringen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "sprinen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ baut ein Netz.",
+    "optionen": [
+     "Spinne",
+     "Schpinne",
+     "Spine"
+    ],
+    "loesung": "Spinne",
+    "tipps": {
+     "Schpinne": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spine": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Am Himmel leuchtet ein ___.",
+    "optionen": [
+     "Stern",
+     "Schtern",
+     "Sdern"
+    ],
+    "loesung": "Stern",
+    "tipps": {
+     "Schtern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Sdern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir ___ im Garten.",
+    "optionen": [
+     "spielen",
+     "schpielen",
+     "spilen"
+    ],
+    "loesung": "spielen",
+    "tipps": {
+     "schpielen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "spilen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist bequem.",
+    "optionen": [
+     "Stuhl",
+     "Schtuhl",
+     "Stul"
+    ],
+    "loesung": "Stuhl",
+    "tipps": {
+     "Schtuhl": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stul": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im ___ sehe ich mich.",
+    "optionen": [
+     "Spiegel",
+     "Schpiegel",
+     "Spigel"
+    ],
+    "loesung": "Spiegel",
+    "tipps": {
+     "Schpiegel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spigel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Löwe ist ___.",
+    "optionen": [
+     "stark",
+     "schtark",
+     "stak"
+    ],
+    "loesung": "stark",
+    "tipps": {
+     "schtark": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "stak": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich finde einen ___.",
+    "optionen": [
+     "Stein",
+     "Schtein",
+     "Stain"
+    ],
+    "loesung": "Stein",
+    "tipps": {
+     "Schtein": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stain": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Bleistift ist ___.",
+    "optionen": [
+     "spitz",
+     "schpitz",
+     "spiz"
+    ],
+    "loesung": "spitz",
+    "tipps": {
+     "schpitz": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "spiz": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich male mit einem ___.",
+    "optionen": [
+     "Stift",
+     "Schtift",
+     "Stieft"
+    ],
+    "loesung": "Stift",
+    "tipps": {
+     "Schtift": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stieft": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die Kinder ___ hoch.",
+    "optionen": [
+     "springen",
+     "schpringen",
+     "sprinen"
+    ],
+    "loesung": "springen",
+    "tipps": {
+     "schpringen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "sprinen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Schpinne baut ein Netz.",
+    "fehlerwort": "Schpinne",
+    "richtig": "Spinne",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Am Himmel leuchtet ein Schtern.",
+    "fehlerwort": "Schtern",
+    "richtig": "Stern",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir schpielen im Garten.",
+    "fehlerwort": "schpielen",
+    "richtig": "spielen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Schtuhl ist bequem.",
+    "fehlerwort": "Schtuhl",
+    "richtig": "Stuhl",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Schpiegel sehe ich mich.",
+    "fehlerwort": "Schpiegel",
+    "richtig": "Spiegel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Löwe ist schtark.",
+    "fehlerwort": "schtark",
+    "richtig": "stark",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich finde einen Schtein.",
+    "fehlerwort": "Schtein",
+    "richtig": "Stein",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Bleistift ist schpitz.",
+    "fehlerwort": "schpitz",
+    "richtig": "spitz",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich male mit einem Schtift.",
+    "fehlerwort": "Schtift",
+    "richtig": "Stift",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Kinder schpringen hoch.",
+    "fehlerwort": "schpringen",
+    "richtig": "springen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+   }
+  ]
+ }
+}

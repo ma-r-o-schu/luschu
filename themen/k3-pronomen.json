@@ -1,0 +1,494 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "deutsch",
+ "lehrplan": "D 3/4 Lernbereich 4: Sprachgebrauch und Sprache untersuchen",
+ "id": "k3-pronomen",
+ "titel": "Pronomen (Fürwörter)",
+ "passtZu": "Wortarten: Pronomen",
+ "merksatz": "Pronomen stehen für ein Nomen: der Hund → er, die Katze → sie, das Pferd → es, die Kinder → sie. Persönliche Fürwörter: ich, du, er, sie, es, wir, ihr, sie.",
+ "beispiele": [
+  "der Hund → er",
+  "die Katze → sie",
+  "das Pferd → es"
+ ],
+ "erzieherHinweis": "Pronomen machen Texte abwechslungsreicher (nicht immer „der Hund“). Hilfe: Artikel ansehen – der → er, die → sie, das → es, Mehrzahl → sie.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Der Hund bellt. ___ hat Hunger.",
+    "optionen": [
+     "Er",
+     "Sie",
+     "Es"
+    ],
+    "loesung": "Er",
+    "tipps": {
+     "Sie": "Schau auf den Begleiter: der Hund → er.",
+     "Es": "Schau auf den Begleiter: der Hund → er."
+    },
+    "tipp": "Schau auf den Begleiter: der Hund → er."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Die Katze schläft. ___ liegt auf dem Sofa.",
+    "optionen": [
+     "Sie",
+     "Er",
+     "Es"
+    ],
+    "loesung": "Sie",
+    "tipps": {
+     "Er": "Schau auf den Begleiter: die Katze → sie.",
+     "Es": "Schau auf den Begleiter: die Katze → sie."
+    },
+    "tipp": "Schau auf den Begleiter: die Katze → sie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Das Pferd rennt. ___ ist schnell.",
+    "optionen": [
+     "Es",
+     "Er",
+     "Sie"
+    ],
+    "loesung": "Es",
+    "tipps": {
+     "Er": "Schau auf den Begleiter: das Pferd → es.",
+     "Sie": "Schau auf den Begleiter: das Pferd → es."
+    },
+    "tipp": "Schau auf den Begleiter: das Pferd → es."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Die Kinder spielen. ___ lachen laut.",
+    "optionen": [
+     "Sie",
+     "Er",
+     "Es"
+    ],
+    "loesung": "Sie",
+    "tipps": {
+     "Er": "Schau auf den Begleiter: die Kinder (mehrere) → sie.",
+     "Es": "Schau auf den Begleiter: die Kinder (mehrere) → sie."
+    },
+    "tipp": "Schau auf den Begleiter: die Kinder (mehrere) → sie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Tom und ich gehen heim. ___ sind müde.",
+    "optionen": [
+     "Wir",
+     "Ihr",
+     "Sie"
+    ],
+    "loesung": "Wir",
+    "tipps": {
+     "Ihr": "Schau auf den Begleiter: Tom und ich → wir.",
+     "Sie": "Schau auf den Begleiter: Tom und ich → wir."
+    },
+    "tipp": "Schau auf den Begleiter: Tom und ich → wir."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Lena und du malt. ___ malt ein Bild.",
+    "optionen": [
+     "Ihr",
+     "Wir",
+     "Du"
+    ],
+    "loesung": "Ihr",
+    "tipps": {
+     "Wir": "Schau auf den Begleiter: Lena und du → ihr.",
+     "Du": "Schau auf den Begleiter: Lena und du → ihr."
+    },
+    "tipp": "Schau auf den Begleiter: Lena und du → ihr."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Mein Opa kocht. ___ macht Nudeln.",
+    "optionen": [
+     "Er",
+     "Sie",
+     "Es"
+    ],
+    "loesung": "Er",
+    "tipps": {
+     "Sie": "Schau auf den Begleiter: der Opa → er.",
+     "Es": "Schau auf den Begleiter: der Opa → er."
+    },
+    "tipp": "Schau auf den Begleiter: der Opa → er."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Meine Oma strickt. ___ strickt einen Schal.",
+    "optionen": [
+     "Sie",
+     "Er",
+     "Es"
+    ],
+    "loesung": "Sie",
+    "tipps": {
+     "Er": "Schau auf den Begleiter: die Oma → sie.",
+     "Es": "Schau auf den Begleiter: die Oma → sie."
+    },
+    "tipp": "Schau auf den Begleiter: die Oma → sie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Das Baby weint. ___ hat Hunger.",
+    "optionen": [
+     "Es",
+     "Er",
+     "Sie"
+    ],
+    "loesung": "Es",
+    "tipps": {
+     "Er": "Schau auf den Begleiter: das Baby → es.",
+     "Sie": "Schau auf den Begleiter: das Baby → es."
+    },
+    "tipp": "Schau auf den Begleiter: das Baby → es."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Der Ball rollt. ___ rollt unter das Auto.",
+    "optionen": [
+     "Er",
+     "Sie",
+     "Es"
+    ],
+    "loesung": "Er",
+    "tipps": {
+     "Sie": "Schau auf den Begleiter: der Ball → er.",
+     "Es": "Schau auf den Begleiter: der Ball → er."
+    },
+    "tipp": "Schau auf den Begleiter: der Ball → er."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „laufen“ mit „ich“?",
+    "text": "ich ___",
+    "optionen": [
+     "laufe",
+     "läufst",
+     "läuft"
+    ],
+    "loesung": "laufe",
+    "tipps": {
+     "läufst": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen.",
+     "läuft": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+    },
+    "tipp": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „laufen“ mit „du“?",
+    "text": "du ___",
+    "optionen": [
+     "läufst",
+     "laufe",
+     "läuft"
+    ],
+    "loesung": "läufst",
+    "tipps": {
+     "laufe": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen.",
+     "läuft": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+    },
+    "tipp": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „laufen“ mit „er“?",
+    "text": "er ___",
+    "optionen": [
+     "läuft",
+     "laufe",
+     "läufst"
+    ],
+    "loesung": "läuft",
+    "tipps": {
+     "laufe": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen.",
+     "läufst": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+    },
+    "tipp": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „laufen“ mit „ihr“?",
+    "text": "ihr ___",
+    "optionen": [
+     "lauft",
+     "laufe",
+     "läufst"
+    ],
+    "loesung": "lauft",
+    "tipps": {
+     "laufe": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen.",
+     "läufst": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+    },
+    "tipp": "Sprich laut: ich laufe, du läufst, er läuft, wir laufen, ihr lauft, sie laufen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „singen“ mit „ich“?",
+    "text": "ich ___",
+    "optionen": [
+     "singe",
+     "singst",
+     "singt"
+    ],
+    "loesung": "singe",
+    "tipps": {
+     "singst": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen.",
+     "singt": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+    },
+    "tipp": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „singen“ mit „du“?",
+    "text": "du ___",
+    "optionen": [
+     "singst",
+     "singe",
+     "singt"
+    ],
+    "loesung": "singst",
+    "tipps": {
+     "singe": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen.",
+     "singt": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+    },
+    "tipp": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „singen“ mit „er“?",
+    "text": "er ___",
+    "optionen": [
+     "singt",
+     "singe",
+     "singst"
+    ],
+    "loesung": "singt",
+    "tipps": {
+     "singe": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen.",
+     "singst": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+    },
+    "tipp": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „singen“ mit „ihr“?",
+    "text": "ihr ___",
+    "optionen": [
+     "singt",
+     "singe",
+     "singst"
+    ],
+    "loesung": "singt",
+    "tipps": {
+     "singe": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen.",
+     "singst": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+    },
+    "tipp": "Sprich laut: ich singe, du singst, er singt, wir singen, ihr singt, sie singen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „lesen“ mit „ich“?",
+    "text": "ich ___",
+    "optionen": [
+     "lese",
+     "liest",
+     "lesen"
+    ],
+    "loesung": "lese",
+    "tipps": {
+     "liest": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen.",
+     "lesen": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+    },
+    "tipp": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „lesen“ mit „du“?",
+    "text": "du ___",
+    "optionen": [
+     "liest",
+     "lese",
+     "lesen"
+    ],
+    "loesung": "liest",
+    "tipps": {
+     "lese": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen.",
+     "lesen": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+    },
+    "tipp": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „lesen“ mit „er“?",
+    "text": "er ___",
+    "optionen": [
+     "liest",
+     "lese",
+     "lesen"
+    ],
+    "loesung": "liest",
+    "tipps": {
+     "lese": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen.",
+     "lesen": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+    },
+    "tipp": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „lesen“ mit „ihr“?",
+    "text": "ihr ___",
+    "optionen": [
+     "lest",
+     "lese",
+     "liest"
+    ],
+    "loesung": "lest",
+    "tipps": {
+     "lese": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen.",
+     "liest": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+    },
+    "tipp": "Sprich laut: ich lese, du liest, er liest, wir lesen, ihr lest, sie lesen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „essen“ mit „ich“?",
+    "text": "ich ___",
+    "optionen": [
+     "esse",
+     "isst",
+     "essen"
+    ],
+    "loesung": "esse",
+    "tipps": {
+     "isst": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen.",
+     "essen": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+    },
+    "tipp": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „essen“ mit „du“?",
+    "text": "du ___",
+    "optionen": [
+     "isst",
+     "esse",
+     "essen"
+    ],
+    "loesung": "isst",
+    "tipps": {
+     "esse": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen.",
+     "essen": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+    },
+    "tipp": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „essen“ mit „er“?",
+    "text": "er ___",
+    "optionen": [
+     "isst",
+     "esse",
+     "essen"
+    ],
+    "loesung": "isst",
+    "tipps": {
+     "esse": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen.",
+     "essen": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+    },
+    "tipp": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie heißt „essen“ mit „ihr“?",
+    "text": "ihr ___",
+    "optionen": [
+     "esst",
+     "esse",
+     "isst"
+    ],
+    "loesung": "esst",
+    "tipps": {
+     "esse": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen.",
+     "isst": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+    },
+    "tipp": "Sprich laut: ich esse, du isst, er isst, wir essen, ihr esst, sie essen."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Die Blume ist schön. Er blüht rot.",
+    "fehlerwort": "Er",
+    "richtig": "Sie",
+    "tipp": "Die Blume → sie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Das Auto ist neu. Sie fährt schnell.",
+    "fehlerwort": "Sie",
+    "richtig": "Es",
+    "tipp": "Das Auto → es."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Der Mond ist rund. Es leuchtet hell.",
+    "fehlerwort": "Es",
+    "richtig": "Er",
+    "tipp": "Der Mond → er."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Die Vögel singen. Er sitzen im Baum.",
+    "fehlerwort": "Er",
+    "richtig": "Sie",
+    "tipp": "Die Vögel (mehrere) → sie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Mama und ich backen. Ihr backen Kekse.",
+    "fehlerwort": "Ihr",
+    "richtig": "Wir",
+    "tipp": "Mama und ich → wir."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Das Kind lacht. Er freut sich.",
+    "fehlerwort": "Er",
+    "richtig": "Es",
+    "tipp": "Das Kind → es."
+   }
+  ]
+ }
+}

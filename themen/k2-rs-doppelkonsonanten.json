@@ -1,0 +1,431 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-doppelkonsonanten",
+ "titel": "Doppelte Mitlaute (Zwillingsmaus)",
+ "passtZu": "Rechtschreibbild „Zwillingsmaus“",
+ "merksatz": "Nach einem kurzen Selbstlaut kommen oft zwei gleiche Mitlaute: Son-ne, Mut-ter, Was-ser.",
+ "beispiele": [
+  "mm: Himmel",
+  "ss: Wasser",
+  "tt: Mutter",
+  "ll: Ball"
+ ],
+ "erzieherHinweis": "Doppelkonsonanten nach kurzem Vokal. Hilfe: Wort klatschen – bei Son-ne hört man das n am Ende der ersten und am Anfang der zweiten Silbe. Häufiger Fehler: nur ein Mitlaut (Sone).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Mutter",
+     "Muter",
+     "Mutta"
+    ],
+    "loesung": "Mutter",
+    "tipps": {
+     "Muter": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Mutta": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Sonne",
+     "Sone",
+     "Sonnne"
+    ],
+    "loesung": "Sonne",
+    "tipps": {
+     "Sone": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Sonnne": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Teller",
+     "Teler",
+     "Tella"
+    ],
+    "loesung": "Teller",
+    "tipps": {
+     "Teler": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Tella": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Himmel",
+     "Himel",
+     "Himmmel"
+    ],
+    "loesung": "Himmel",
+    "tipps": {
+     "Himel": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Himmmel": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Wasser",
+     "Waser",
+     "Wassa"
+    ],
+    "loesung": "Wasser",
+    "tipps": {
+     "Waser": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Wassa": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Puppe",
+     "Pupe",
+     "Pupppe"
+    ],
+    "loesung": "Puppe",
+    "tipps": {
+     "Pupe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Pupppe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kamm",
+     "Kahm",
+     "Kammm"
+    ],
+    "loesung": "Kamm",
+    "tipps": {
+     "Kahm": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Kammm": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Ball",
+     "Bal",
+     "Bahl"
+    ],
+    "loesung": "Ball",
+    "tipps": {
+     "Bal": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Bahl": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Tasse",
+     "Tase",
+     "Tahse"
+    ],
+    "loesung": "Tasse",
+    "tipps": {
+     "Tase": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Tahse": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "schwimmen",
+     "schwimen",
+     "schwiemen"
+    ],
+    "loesung": "schwimmen",
+    "tipps": {
+     "schwimen": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "schwiemen": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Meine ___ lacht.",
+    "optionen": [
+     "Mutter",
+     "Muter",
+     "Mutta"
+    ],
+    "loesung": "Mutter",
+    "tipps": {
+     "Muter": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Mutta": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ scheint.",
+    "optionen": [
+     "Sonne",
+     "Sone",
+     "Sonnne"
+    ],
+    "loesung": "Sonne",
+    "tipps": {
+     "Sone": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Sonnne": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist leer.",
+    "optionen": [
+     "Teller",
+     "Teler",
+     "Tella"
+    ],
+    "loesung": "Teller",
+    "tipps": {
+     "Teler": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Tella": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist blau.",
+    "optionen": [
+     "Himmel",
+     "Himel",
+     "Himmmel"
+    ],
+    "loesung": "Himmel",
+    "tipps": {
+     "Himel": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Himmmel": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ ist kalt.",
+    "optionen": [
+     "Wasser",
+     "Waser",
+     "Wassa"
+    ],
+    "loesung": "Wasser",
+    "tipps": {
+     "Waser": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Wassa": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ hat rote Haare.",
+    "optionen": [
+     "Puppe",
+     "Pupe",
+     "Pupppe"
+    ],
+    "loesung": "Puppe",
+    "tipps": {
+     "Pupe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Pupppe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich brauche einen ___.",
+    "optionen": [
+     "Kamm",
+     "Kahm",
+     "Kammm"
+    ],
+    "loesung": "Kamm",
+    "tipps": {
+     "Kahm": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Kammm": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ rollt weg.",
+    "optionen": [
+     "Ball",
+     "Bal",
+     "Bahl"
+    ],
+    "loesung": "Ball",
+    "tipps": {
+     "Bal": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Bahl": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "In der ___ ist Tee.",
+    "optionen": [
+     "Tasse",
+     "Tase",
+     "Tahse"
+    ],
+    "loesung": "Tasse",
+    "tipps": {
+     "Tase": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "Tahse": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Fische ___ im Teich.",
+    "optionen": [
+     "schwimmen",
+     "schwimen",
+     "schwiemen"
+    ],
+    "loesung": "schwimmen",
+    "tipps": {
+     "schwimen": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+     "schwiemen": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    },
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Meine Muter lacht.",
+    "fehlerwort": "Muter",
+    "richtig": "Mutter",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Sone scheint.",
+    "fehlerwort": "Sone",
+    "richtig": "Sonne",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Teler ist leer.",
+    "fehlerwort": "Teler",
+    "richtig": "Teller",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Himel ist blau.",
+    "fehlerwort": "Himel",
+    "richtig": "Himmel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Waser ist kalt.",
+    "fehlerwort": "Waser",
+    "richtig": "Wasser",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Pupe hat rote Haare.",
+    "fehlerwort": "Pupe",
+    "richtig": "Puppe",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich brauche einen Kahm.",
+    "fehlerwort": "Kahm",
+    "richtig": "Kamm",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Bal rollt weg.",
+    "fehlerwort": "Bal",
+    "richtig": "Ball",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "In der Tase ist Tee.",
+    "fehlerwort": "Tase",
+    "richtig": "Tasse",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Fische schwimen im Teich.",
+    "fehlerwort": "schwimen",
+    "richtig": "schwimmen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+   }
+  ]
+ }
+}

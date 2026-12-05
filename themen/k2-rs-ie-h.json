@@ -1,0 +1,429 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-ie-h",
+ "titel": "ie und stummes h (Ziehkampf)",
+ "passtZu": "Rechtschreibbild „Ziehkampf“",
+ "merksatz": "Ein langes i schreibt man meistens ie (Biene). Manchmal zeigt ein stummes h, dass ein Selbstlaut lang ist (Zahn, Uhr).",
+ "beispiele": [
+  "ie: Biene, Spiel",
+  "h: Kuh, Zahn"
+ ],
+ "erzieherHinweis": "Langes i meist als ie. Das Dehnungs-h hört man nicht – diese Wörter muss man sich merken (Merkwörter). Häufige Fehler: Bine, Zan.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Biene",
+     "Bine",
+     "Bihne"
+    ],
+    "loesung": "Biene",
+    "tipps": {
+     "Bine": "Das i ist lang – man schreibt ie.",
+     "Bihne": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Spiel",
+     "Spil",
+     "Spihl"
+    ],
+    "loesung": "Spiel",
+    "tipps": {
+     "Spil": "Das i ist lang – man schreibt ie.",
+     "Spihl": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Brief",
+     "Brif",
+     "Brihf"
+    ],
+    "loesung": "Brief",
+    "tipps": {
+     "Brif": "Das i ist lang – man schreibt ie.",
+     "Brihf": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Wiese",
+     "Wise",
+     "Wihse"
+    ],
+    "loesung": "Wiese",
+    "tipps": {
+     "Wise": "Das i ist lang – man schreibt ie.",
+     "Wihse": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "tief",
+     "tif",
+     "tihf"
+    ],
+    "loesung": "tief",
+    "tipps": {
+     "tif": "Das i ist lang – man schreibt ie.",
+     "tihf": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kuh",
+     "Ku",
+     "Kuuh"
+    ],
+    "loesung": "Kuh",
+    "tipps": {
+     "Ku": "Kuh hat ein stummes h am Ende – merk es dir.",
+     "Kuuh": "Kuh hat ein stummes h am Ende – merk es dir."
+    },
+    "tipp": "Kuh hat ein stummes h am Ende – merk es dir."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Zahn",
+     "Zan",
+     "Zaan"
+    ],
+    "loesung": "Zahn",
+    "tipps": {
+     "Zan": "Zahn hat ein stummes h – merk es dir.",
+     "Zaan": "Zahn hat ein stummes h – merk es dir."
+    },
+    "tipp": "Zahn hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Uhr",
+     "Ur",
+     "Uur"
+    ],
+    "loesung": "Uhr",
+    "tipps": {
+     "Ur": "Uhr hat ein stummes h – merk es dir.",
+     "Uur": "Uhr hat ein stummes h – merk es dir."
+    },
+    "tipp": "Uhr hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "fahren",
+     "faren",
+     "faaren"
+    ],
+    "loesung": "fahren",
+    "tipps": {
+     "faren": "fahren hat ein stummes h – merk es dir.",
+     "faaren": "fahren hat ein stummes h – merk es dir."
+    },
+    "tipp": "fahren hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Schuh",
+     "Schu",
+     "Schuuh"
+    ],
+    "loesung": "Schuh",
+    "tipps": {
+     "Schu": "Schuh hat ein stummes h am Ende – merk es dir.",
+     "Schuuh": "Schuh hat ein stummes h am Ende – merk es dir."
+    },
+    "tipp": "Schuh hat ein stummes h am Ende – merk es dir."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ summt.",
+    "optionen": [
+     "Biene",
+     "Bine",
+     "Bihne"
+    ],
+    "loesung": "Biene",
+    "tipps": {
+     "Bine": "Das i ist lang – man schreibt ie.",
+     "Bihne": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ macht Spaß.",
+    "optionen": [
+     "Spiel",
+     "Spil",
+     "Spihl"
+    ],
+    "loesung": "Spiel",
+    "tipps": {
+     "Spil": "Das i ist lang – man schreibt ie.",
+     "Spihl": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich schreibe einen ___.",
+    "optionen": [
+     "Brief",
+     "Brif",
+     "Brihf"
+    ],
+    "loesung": "Brief",
+    "tipps": {
+     "Brif": "Das i ist lang – man schreibt ie.",
+     "Brihf": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Auf der ___ blühen Blumen.",
+    "optionen": [
+     "Wiese",
+     "Wise",
+     "Wihse"
+    ],
+    "loesung": "Wiese",
+    "tipps": {
+     "Wise": "Das i ist lang – man schreibt ie.",
+     "Wihse": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der See ist ___.",
+    "optionen": [
+     "tief",
+     "tif",
+     "tihf"
+    ],
+    "loesung": "tief",
+    "tipps": {
+     "tif": "Das i ist lang – man schreibt ie.",
+     "tihf": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ gibt Milch.",
+    "optionen": [
+     "Kuh",
+     "Ku",
+     "Kuuh"
+    ],
+    "loesung": "Kuh",
+    "tipps": {
+     "Ku": "Kuh hat ein stummes h am Ende – merk es dir.",
+     "Kuuh": "Kuh hat ein stummes h am Ende – merk es dir."
+    },
+    "tipp": "Kuh hat ein stummes h am Ende – merk es dir."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mein ___ wackelt.",
+    "optionen": [
+     "Zahn",
+     "Zan",
+     "Zaan"
+    ],
+    "loesung": "Zahn",
+    "tipps": {
+     "Zan": "Zahn hat ein stummes h – merk es dir.",
+     "Zaan": "Zahn hat ein stummes h – merk es dir."
+    },
+    "tipp": "Zahn hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ tickt.",
+    "optionen": [
+     "Uhr",
+     "Ur",
+     "Uur"
+    ],
+    "loesung": "Uhr",
+    "tipps": {
+     "Ur": "Uhr hat ein stummes h – merk es dir.",
+     "Uur": "Uhr hat ein stummes h – merk es dir."
+    },
+    "tipp": "Uhr hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir ___ nach Hause.",
+    "optionen": [
+     "fahren",
+     "faren",
+     "faaren"
+    ],
+    "loesung": "fahren",
+    "tipps": {
+     "faren": "fahren hat ein stummes h – merk es dir.",
+     "faaren": "fahren hat ein stummes h – merk es dir."
+    },
+    "tipp": "fahren hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mein ___ ist nass.",
+    "optionen": [
+     "Schuh",
+     "Schu",
+     "Schuuh"
+    ],
+    "loesung": "Schuh",
+    "tipps": {
+     "Schu": "Schuh hat ein stummes h am Ende – merk es dir.",
+     "Schuuh": "Schuh hat ein stummes h am Ende – merk es dir."
+    },
+    "tipp": "Schuh hat ein stummes h am Ende – merk es dir."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Bine summt.",
+    "fehlerwort": "Bine",
+    "richtig": "Biene",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Spil macht Spaß.",
+    "fehlerwort": "Spil",
+    "richtig": "Spiel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich schreibe einen Brif.",
+    "fehlerwort": "Brif",
+    "richtig": "Brief",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Auf der Wise blühen Blumen.",
+    "fehlerwort": "Wise",
+    "richtig": "Wiese",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der See ist tif.",
+    "fehlerwort": "tif",
+    "richtig": "tief",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Ku gibt Milch.",
+    "fehlerwort": "Ku",
+    "richtig": "Kuh",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Kuh hat ein stummes h am Ende – merk es dir."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mein Zan wackelt.",
+    "fehlerwort": "Zan",
+    "richtig": "Zahn",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Zahn hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Ur tickt.",
+    "fehlerwort": "Ur",
+    "richtig": "Uhr",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Uhr hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir faren nach Hause.",
+    "fehlerwort": "faren",
+    "richtig": "fahren",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "fahren hat ein stummes h – merk es dir."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mein Schu ist nass.",
+    "fehlerwort": "Schu",
+    "richtig": "Schuh",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Schuh hat ein stummes h am Ende – merk es dir."
+   }
+  ]
+ }
+}

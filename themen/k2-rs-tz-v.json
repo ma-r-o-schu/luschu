@@ -1,0 +1,429 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-tz-v",
+ "titel": "tz und V/v (Vogel und Raubkatze)",
+ "passtZu": "Rechtschreibbild „Vogel und Raubkatze“",
+ "merksatz": "Nach einem kurzen Selbstlaut schreibt man tz (Katze, Platz). Manche Wörter schreibt man mit V, obwohl man f hört: Vogel, Vater, vier.",
+ "beispiele": [
+  "tz: Katze, Mütze",
+  "V/v: Vogel, Vater, vier"
+ ],
+ "erzieherHinweis": "tz nach kurzem Vokal. Wörter mit V/v sind Merkwörter (Vogel, Vater, viel, vier, vor, Vase). Häufige Fehler: Kaze, Fogel.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Katze",
+     "Kaze",
+     "Kazze"
+    ],
+    "loesung": "Katze",
+    "tipps": {
+     "Kaze": "Das a ist kurz – danach kommt tz.",
+     "Kazze": "Das a ist kurz – danach kommt tz."
+    },
+    "tipp": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Platz",
+     "Plaz",
+     "Plats"
+    ],
+    "loesung": "Platz",
+    "tipps": {
+     "Plaz": "Das a ist kurz – danach kommt tz.",
+     "Plats": "Das a ist kurz – danach kommt tz."
+    },
+    "tipp": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Mütze",
+     "Müze",
+     "Müzze"
+    ],
+    "loesung": "Mütze",
+    "tipps": {
+     "Müze": "Das ü ist kurz – danach kommt tz.",
+     "Müzze": "Das ü ist kurz – danach kommt tz."
+    },
+    "tipp": "Das ü ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "sitzen",
+     "sizen",
+     "sitsen"
+    ],
+    "loesung": "sitzen",
+    "tipps": {
+     "sizen": "Das i ist kurz – danach kommt tz.",
+     "sitsen": "Das i ist kurz – danach kommt tz."
+    },
+    "tipp": "Das i ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Spatz",
+     "Spaz",
+     "Spats"
+    ],
+    "loesung": "Spatz",
+    "tipps": {
+     "Spaz": "Das a ist kurz – danach kommt tz.",
+     "Spats": "Das a ist kurz – danach kommt tz."
+    },
+    "tipp": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Vogel",
+     "Fogel",
+     "Vohgel"
+    ],
+    "loesung": "Vogel",
+    "tipps": {
+     "Fogel": "Vogel ist ein Merkwort mit V.",
+     "Vohgel": "Vogel ist ein Merkwort mit V."
+    },
+    "tipp": "Vogel ist ein Merkwort mit V."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Vater",
+     "Fater",
+     "Vahter"
+    ],
+    "loesung": "Vater",
+    "tipps": {
+     "Fater": "Vater ist ein Merkwort mit V.",
+     "Vahter": "Vater ist ein Merkwort mit V."
+    },
+    "tipp": "Vater ist ein Merkwort mit V."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "vier",
+     "fier",
+     "vir"
+    ],
+    "loesung": "vier",
+    "tipps": {
+     "fier": "vier ist ein Merkwort mit v.",
+     "vir": "vier ist ein Merkwort mit v."
+    },
+    "tipp": "vier ist ein Merkwort mit v."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Vase",
+     "Fase",
+     "Wase"
+    ],
+    "loesung": "Vase",
+    "tipps": {
+     "Fase": "Vase ist ein Merkwort mit V.",
+     "Wase": "Vase ist ein Merkwort mit V."
+    },
+    "tipp": "Vase ist ein Merkwort mit V."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "vorne",
+     "forne",
+     "worne"
+    ],
+    "loesung": "vorne",
+    "tipps": {
+     "forne": "vorne ist ein Merkwort mit v.",
+     "worne": "vorne ist ein Merkwort mit v."
+    },
+    "tipp": "vorne ist ein Merkwort mit v."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ schläft.",
+    "optionen": [
+     "Katze",
+     "Kaze",
+     "Kazze"
+    ],
+    "loesung": "Katze",
+    "tipps": {
+     "Kaze": "Das a ist kurz – danach kommt tz.",
+     "Kazze": "Das a ist kurz – danach kommt tz."
+    },
+    "tipp": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Hier ist noch ___.",
+    "optionen": [
+     "Platz",
+     "Plaz",
+     "Plats"
+    ],
+    "loesung": "Platz",
+    "tipps": {
+     "Plaz": "Das a ist kurz – danach kommt tz.",
+     "Plats": "Das a ist kurz – danach kommt tz."
+    },
+    "tipp": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich trage eine ___.",
+    "optionen": [
+     "Mütze",
+     "Müze",
+     "Müzze"
+    ],
+    "loesung": "Mütze",
+    "tipps": {
+     "Müze": "Das ü ist kurz – danach kommt tz.",
+     "Müzze": "Das ü ist kurz – danach kommt tz."
+    },
+    "tipp": "Das ü ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir ___ am Tisch.",
+    "optionen": [
+     "sitzen",
+     "sizen",
+     "sitsen"
+    ],
+    "loesung": "sitzen",
+    "tipps": {
+     "sizen": "Das i ist kurz – danach kommt tz.",
+     "sitsen": "Das i ist kurz – danach kommt tz."
+    },
+    "tipp": "Das i ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ pickt Krümel.",
+    "optionen": [
+     "Spatz",
+     "Spaz",
+     "Spats"
+    ],
+    "loesung": "Spatz",
+    "tipps": {
+     "Spaz": "Das a ist kurz – danach kommt tz.",
+     "Spats": "Das a ist kurz – danach kommt tz."
+    },
+    "tipp": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ fliegt weg.",
+    "optionen": [
+     "Vogel",
+     "Fogel",
+     "Vohgel"
+    ],
+    "loesung": "Vogel",
+    "tipps": {
+     "Fogel": "Vogel ist ein Merkwort mit V.",
+     "Vohgel": "Vogel ist ein Merkwort mit V."
+    },
+    "tipp": "Vogel ist ein Merkwort mit V."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mein ___ kocht.",
+    "optionen": [
+     "Vater",
+     "Fater",
+     "Vahter"
+    ],
+    "loesung": "Vater",
+    "tipps": {
+     "Fater": "Vater ist ein Merkwort mit V.",
+     "Vahter": "Vater ist ein Merkwort mit V."
+    },
+    "tipp": "Vater ist ein Merkwort mit V."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ein Tisch hat ___ Beine.",
+    "optionen": [
+     "vier",
+     "fier",
+     "vir"
+    ],
+    "loesung": "vier",
+    "tipps": {
+     "fier": "vier ist ein Merkwort mit v.",
+     "vir": "vier ist ein Merkwort mit v."
+    },
+    "tipp": "vier ist ein Merkwort mit v."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "In der ___ stehen Blumen.",
+    "optionen": [
+     "Vase",
+     "Fase",
+     "Wase"
+    ],
+    "loesung": "Vase",
+    "tipps": {
+     "Fase": "Vase ist ein Merkwort mit V.",
+     "Wase": "Vase ist ein Merkwort mit V."
+    },
+    "tipp": "Vase ist ein Merkwort mit V."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich sitze ___.",
+    "optionen": [
+     "vorne",
+     "forne",
+     "worne"
+    ],
+    "loesung": "vorne",
+    "tipps": {
+     "forne": "vorne ist ein Merkwort mit v.",
+     "worne": "vorne ist ein Merkwort mit v."
+    },
+    "tipp": "vorne ist ein Merkwort mit v."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Kaze schläft.",
+    "fehlerwort": "Kaze",
+    "richtig": "Katze",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Hier ist noch Plaz.",
+    "fehlerwort": "Plaz",
+    "richtig": "Platz",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich trage eine Müze.",
+    "fehlerwort": "Müze",
+    "richtig": "Mütze",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das ü ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir sizen am Tisch.",
+    "fehlerwort": "sizen",
+    "richtig": "sitzen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Spaz pickt Krümel.",
+    "fehlerwort": "Spaz",
+    "richtig": "Spatz",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das a ist kurz – danach kommt tz."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Fogel fliegt weg.",
+    "fehlerwort": "Fogel",
+    "richtig": "Vogel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Vogel ist ein Merkwort mit V."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mein Fater kocht.",
+    "fehlerwort": "Fater",
+    "richtig": "Vater",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Vater ist ein Merkwort mit V."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ein Tisch hat fier Beine.",
+    "fehlerwort": "fier",
+    "richtig": "vier",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "vier ist ein Merkwort mit v."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "In der Fase stehen Blumen.",
+    "fehlerwort": "Fase",
+    "richtig": "Vase",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Vase ist ein Merkwort mit V."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich sitze forne.",
+    "fehlerwort": "forne",
+    "richtig": "vorne",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "vorne ist ein Merkwort mit v."
+   }
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "mathe",
+ "id": "k3-schriftliche-subtraktion",
+ "titel": "Schriftliche Subtraktion",
+ "lehrplan": "M 3/4 Lernbereich 1: Zahlen und Operationen",
+ "passtZu": "schriftliches Subtrahieren",
+ "merksatz": "Zahlen stellengerecht untereinander schreiben. Von rechts nach links rechnen: Einer, Zehner, Hunderter. Übertrag nicht vergessen. Probe mit Plus!",
+ "beispiele": [
+  "  632",
+  "− 285",
+  "  347"
+ ],
+ "erzieherHinweis": "Das Verfahren (Ergänzen oder Abziehen) so üben, wie es in der Klasse eingeführt wurde. Probe: Ergebnis + abgezogene Zahl = Ausgangszahl.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "zahl",
+    "frage": "681 − 431 = ?",
+    "loesung": 250,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "393 − 130 = ?",
+    "loesung": 263,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "779 − 110 = ?",
+    "loesung": 669,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "378 − 268 = ?",
+    "loesung": 110,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "698 − 164 = ?",
+    "loesung": 534,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "589 − 532 = ?",
+    "loesung": 57,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "759 − 552 = ?",
+    "loesung": 207,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "788 − 286 = ?",
+    "loesung": 502,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "365 − 201 = ?",
+    "loesung": 164,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "738 − 531 = ?",
+    "loesung": 207,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zahl",
+    "frage": "701 − 529 = ?",
+    "loesung": 172,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "537 − 279 = ?",
+    "loesung": 258,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "390 − 214 = ?",
+    "loesung": 176,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "592 − 307 = ?",
+    "loesung": 285,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "526 − 445 = ?",
+    "loesung": 81,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "464 − 183 = ?",
+    "loesung": 281,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "350 − 273 = ?",
+    "loesung": 77,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "347 − 257 = ?",
+    "loesung": 90,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "572 − 285 = ?",
+    "loesung": 287,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   },
+   {
+    "typ": "zahl",
+    "frage": "757 − 108 = ?",
+    "loesung": 649,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "frage": "500 − 275 = ?",
+    "loesung": 225,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht.",
+    "text": "Lea hat 500 Euro gespart. Ein Fahrrad kostet 275 Euro. Wie viel Geld bleibt übrig?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "832 − 457 = ?",
+    "loesung": 375,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht.",
+    "text": "Ein Buch hat 832 Seiten. Tim hat 457 Seiten gelesen. Wie viele Seiten fehlen noch?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "1000 − 365 = ?",
+    "loesung": 635,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht.",
+    "text": "Im Stadion sind 1000 Plätze. 365 sind besetzt. Wie viele sind noch frei?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "614 − 238 = ?",
+    "loesung": 376,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht.",
+    "text": "Ein Flugzeug fliegt 614 km. Nach 238 km gibt es Essen. Wie weit ist es dann noch?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "750 − 199 = ?",
+    "loesung": 551,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht.",
+    "text": "Im Lager sind 750 Hefte. 199 werden verkauft. Wie viele Hefte sind noch da?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "405 − 127 = ?",
+    "loesung": 278,
+    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht.",
+    "text": "Ein Baum ist 405 cm hoch, ein Busch 127 cm. Wie viel ist der Baum höher?"
+   }
+  ]
+ }
+}

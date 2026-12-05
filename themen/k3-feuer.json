@@ -1,0 +1,273 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "hsu",
+ "id": "k3-feuer",
+ "titel": "Feuer und Brandschutz",
+ "lehrplan": "HSU 3/4 Lernbereich 3: Natur und Umwelt",
+ "passtZu": "Feuer",
+ "merksatz": "Feuer braucht drei Dinge: Brennstoff, Sauerstoff (Luft) und Wärme (Zündtemperatur). Fehlt eines, geht das Feuer aus. Notruf Feuerwehr: 112.",
+ "beispiele": [
+  "Brennstoff: Holz, Papier",
+  "Sauerstoff: Luft",
+  "Notruf: 112"
+ ],
+ "erzieherHinweis": "Verbrennungsdreieck und Löschen: Brennstoff wegnehmen, Luft abschneiden (Decke), Wärme entziehen (Wasser). Notruf üben mit den 5 W-Fragen. Achtung: Fett- und Stromfeuer nie mit Wasser löschen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Was braucht ein Feuer NICHT?",
+    "optionen": [
+     "Wasser",
+     "Brennstoff",
+     "Sauerstoff"
+    ],
+    "loesung": "Wasser",
+    "tipps": {
+     "Brennstoff": "Das Verbrennungsdreieck: Brennstoff, Sauerstoff, Wärme.",
+     "Sauerstoff": "Das Verbrennungsdreieck: Brennstoff, Sauerstoff, Wärme."
+    },
+    "tipp": "Das Verbrennungsdreieck: Brennstoff, Sauerstoff, Wärme."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Brennstoff?",
+    "optionen": [
+     "Holz",
+     "Sand",
+     "Wasser"
+    ],
+    "loesung": "Holz",
+    "tipps": {
+     "Sand": "Ein Brennstoff ist etwas, das brennen kann.",
+     "Wasser": "Ein Brennstoff ist etwas, das brennen kann."
+    },
+    "tipp": "Ein Brennstoff ist etwas, das brennen kann."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Woher bekommt das Feuer den Sauerstoff?",
+    "optionen": [
+     "aus der Luft",
+     "aus dem Wasser",
+     "aus dem Sand"
+    ],
+    "loesung": "aus der Luft",
+    "tipps": {
+     "aus dem Wasser": "Ohne Luft erstickt die Flamme.",
+     "aus dem Sand": "Ohne Luft erstickt die Flamme."
+    },
+    "tipp": "Ohne Luft erstickt die Flamme."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die Notrufnummer der Feuerwehr ist ?",
+    "loesung": 112,
+    "tipp": "Eins – eins – zwei, überall in Europa."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert, wenn man ein Glas über eine Kerze stülpt?",
+    "optionen": [
+     "Die Kerze geht aus.",
+     "Die Kerze brennt heller.",
+     "Das Glas schmilzt."
+    ],
+    "loesung": "Die Kerze geht aus.",
+    "tipps": {
+     "Die Kerze brennt heller.": "Unter dem Glas ist der Sauerstoff bald verbraucht.",
+     "Das Glas schmilzt.": "Unter dem Glas ist der Sauerstoff bald verbraucht."
+    },
+    "tipp": "Unter dem Glas ist der Sauerstoff bald verbraucht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist die Zündtemperatur?",
+    "optionen": [
+     "die Wärme, bei der ein Stoff zu brennen beginnt",
+     "die Farbe der Flamme",
+     "die Größe des Feuers"
+    ],
+    "loesung": "die Wärme, bei der ein Stoff zu brennen beginnt",
+    "tipps": {
+     "die Farbe der Flamme": "Ein Streichholz braucht Reibung, damit es heiß genug wird.",
+     "die Größe des Feuers": "Ein Streichholz braucht Reibung, damit es heiß genug wird."
+    },
+    "tipp": "Ein Streichholz braucht Reibung, damit es heiß genug wird."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie löscht Wasser ein Feuer?",
+    "optionen": [
+     "Es kühlt den Brennstoff ab.",
+     "Es macht mehr Luft.",
+     "Es gibt neuen Brennstoff."
+    ],
+    "loesung": "Es kühlt den Brennstoff ab.",
+    "tipps": {
+     "Es macht mehr Luft.": "Wasser nimmt dem Feuer die Wärme.",
+     "Es gibt neuen Brennstoff.": "Wasser nimmt dem Feuer die Wärme."
+    },
+    "tipp": "Wasser nimmt dem Feuer die Wärme."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie löscht eine Löschdecke ein Feuer?",
+    "optionen": [
+     "Sie nimmt dem Feuer die Luft.",
+     "Sie kühlt mit Wasser.",
+     "Sie macht das Feuer größer."
+    ],
+    "loesung": "Sie nimmt dem Feuer die Luft.",
+    "tipps": {
+     "Sie kühlt mit Wasser.": "Ohne Sauerstoff erstickt das Feuer.",
+     "Sie macht das Feuer größer.": "Ohne Sauerstoff erstickt das Feuer."
+    },
+    "tipp": "Ohne Sauerstoff erstickt das Feuer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Brennendes Fett in der Pfanne – was tust du?",
+    "optionen": [
+     "Deckel drauf und Erwachsene rufen",
+     "Wasser darüber kippen",
+     "Pfanne schütteln"
+    ],
+    "loesung": "Deckel drauf und Erwachsene rufen",
+    "tipps": {
+     "Wasser darüber kippen": "Wasser auf brennendem Fett macht eine gefährliche Stichflamme!",
+     "Pfanne schütteln": "Wasser auf brennendem Fett macht eine gefährliche Stichflamme!"
+    },
+    "tipp": "Wasser auf brennendem Fett macht eine gefährliche Stichflamme!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum macht man vor einem Lagerfeuer einen Steinkreis?",
+    "optionen": [
+     "damit das Feuer sich nicht ausbreitet",
+     "damit es schöner aussieht",
+     "damit es mehr Rauch gibt"
+    ],
+    "loesung": "damit das Feuer sich nicht ausbreitet",
+    "tipps": {
+     "damit es schöner aussieht": "Steine brennen nicht – sie sind eine Grenze.",
+     "damit es mehr Rauch gibt": "Steine brennen nicht – sie sind eine Grenze."
+    },
+    "tipp": "Steine brennen nicht – sie sind eine Grenze."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Was fragt die Leitstelle beim Notruf? Bring die W-Fragen in eine sinnvolle Reihenfolge.",
+    "teile": [
+     "Wo ist es passiert?",
+     "Was ist passiert?",
+     "Wie viele Verletzte?",
+     "Welche Verletzungen?",
+     "Warten auf Rückfragen!"
+    ],
+    "tipp": "Zuerst der Ort, damit die Feuerwehr losfahren kann."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was tust du, wenn es zu Hause brennt?",
+    "optionen": [
+     "Raus, Tür zu, Feuerwehr rufen",
+     "Verstecken unter dem Bett",
+     "Spielzeug retten"
+    ],
+    "loesung": "Raus, Tür zu, Feuerwehr rufen",
+    "tipps": {
+     "Verstecken unter dem Bett": "Dein Leben ist das Wichtigste. Die Tür hält Rauch zurück.",
+     "Spielzeug retten": "Dein Leben ist das Wichtigste. Die Tür hält Rauch zurück."
+    },
+    "tipp": "Dein Leben ist das Wichtigste. Die Tür hält Rauch zurück."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Was ist im Brandfall am gefährlichsten?",
+    "optionen": [
+     "der giftige Rauch",
+     "das Licht der Flamme",
+     "das Knistern"
+    ],
+    "loesung": "der giftige Rauch",
+    "tipps": {
+     "das Licht der Flamme": "Rauch macht schnell bewusstlos. Krieche am Boden, dort ist weniger Rauch.",
+     "das Knistern": "Rauch macht schnell bewusstlos. Krieche am Boden, dort ist weniger Rauch."
+    },
+    "tipp": "Rauch macht schnell bewusstlos. Krieche am Boden, dort ist weniger Rauch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum gibt es Rauchmelder?",
+    "optionen": [
+     "Sie warnen früh, wenn es brennt.",
+     "Sie löschen das Feuer.",
+     "Sie machen Licht."
+    ],
+    "loesung": "Sie warnen früh, wenn es brennt.",
+    "tipps": {
+     "Sie löschen das Feuer.": "Sie piepen laut, auch wenn man schläft.",
+     "Sie machen Licht.": "Sie piepen laut, auch wenn man schläft."
+    },
+    "tipp": "Sie piepen laut, auch wenn man schläft."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Darfst du im Treppenhaus den Aufzug benutzen, wenn es brennt?",
+    "optionen": [
+     "Nein, nur die Treppe.",
+     "Ja, das geht schneller.",
+     "Ja, aber nur nach oben."
+    ],
+    "loesung": "Nein, nur die Treppe.",
+    "tipps": {
+     "Ja, das geht schneller.": "Der Aufzug kann stecken bleiben.",
+     "Ja, aber nur nach oben.": "Der Aufzug kann stecken bleiben."
+    },
+    "tipp": "Der Aufzug kann stecken bleiben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Feuer darf man NIE mit Wasser löschen?",
+    "optionen": [
+     "Fettbrand in der Pfanne",
+     "brennendes Papier",
+     "Lagerfeuer"
+    ],
+    "loesung": "Fettbrand in der Pfanne",
+    "tipps": {
+     "brennendes Papier": "Wasser verdampft im heißen Fett explosionsartig.",
+     "Lagerfeuer": "Wasser verdampft im heißen Fett explosionsartig."
+    },
+    "tipp": "Wasser verdampft im heißen Fett explosionsartig."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer darf Kerzen anzünden?",
+    "optionen": [
+     "nur mit Erlaubnis und wenn ein Erwachsener dabei ist",
+     "jedes Kind allein",
+     "niemand, nie"
+    ],
+    "loesung": "nur mit Erlaubnis und wenn ein Erwachsener dabei ist",
+    "tipps": {
+     "jedes Kind allein": "Feuer ist schön, aber gefährlich.",
+     "niemand, nie": "Feuer ist schön, aber gefährlich."
+    },
+    "tipp": "Feuer ist schön, aber gefährlich."
+   }
+  ]
+ }
+}

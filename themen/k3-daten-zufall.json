@@ -1,0 +1,294 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "mathe",
+ "id": "k3-daten-zufall",
+ "titel": "Sicher, möglich, unmöglich",
+ "lehrplan": "M 3/4 Lernbereich 4: Daten und Zufall",
+ "passtZu": "Wahrscheinlichkeit und Kombinatorik",
+ "merksatz": "Sicher: passiert bestimmt. Möglich: kann passieren. Unmöglich: passiert nie. Wahrscheinlicher ist, was öfter vorkommt.",
+ "beispiele": [
+  "Würfel zeigt 7: unmöglich",
+  "Würfel zeigt 6: möglich"
+ ],
+ "erzieherHinweis": "Begriffe sicher/möglich/unmöglich und wahrscheinlicher/unwahrscheinlicher. Mit echten Würfeln und Kugeln ausprobieren lassen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "sicher",
+     "möglich",
+     "unmöglich"
+    ],
+    "loesung": "sicher",
+    "tipps": {
+     "möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+    },
+    "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
+    "satz": "Morgen geht die Sonne auf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "unmöglich",
+     "sicher",
+     "möglich"
+    ],
+    "loesung": "unmöglich",
+    "tipps": {
+     "sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "möglich": "Unmöglich heißt: Es kann nie passieren."
+    },
+    "tipp": "Unmöglich heißt: Es kann nie passieren.",
+    "satz": "Ein Würfel zeigt eine 7."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "möglich",
+     "sicher",
+     "unmöglich"
+    ],
+    "loesung": "möglich",
+    "tipps": {
+     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+    },
+    "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
+    "satz": "Beim Würfeln kommt eine 6."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "sicher",
+     "möglich",
+     "unmöglich"
+    ],
+    "loesung": "sicher",
+    "tipps": {
+     "möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+    },
+    "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
+    "satz": "Nach Montag kommt Dienstag."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "unmöglich",
+     "sicher",
+     "möglich"
+    ],
+    "loesung": "unmöglich",
+    "tipps": {
+     "sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "möglich": "Unmöglich heißt: Es kann nie passieren."
+    },
+    "tipp": "Unmöglich heißt: Es kann nie passieren.",
+    "satz": "Aus einem Beutel mit nur roten Kugeln ziehe ich eine blaue Kugel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "möglich",
+     "sicher",
+     "unmöglich"
+    ],
+    "loesung": "möglich",
+    "tipps": {
+     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+    },
+    "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
+    "satz": "Aus einem Beutel mit roten und blauen Kugeln ziehe ich eine rote."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "möglich",
+     "sicher",
+     "unmöglich"
+    ],
+    "loesung": "möglich",
+    "tipps": {
+     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+    },
+    "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
+    "satz": "Eine Münze zeigt Kopf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "unmöglich",
+     "sicher",
+     "möglich"
+    ],
+    "loesung": "unmöglich",
+    "tipps": {
+     "sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "möglich": "Unmöglich heißt: Es kann nie passieren."
+    },
+    "tipp": "Unmöglich heißt: Es kann nie passieren.",
+    "satz": "Ein Hund lernt fliegen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "sicher",
+     "möglich",
+     "unmöglich"
+    ],
+    "loesung": "sicher",
+    "tipps": {
+     "möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+    },
+    "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
+    "satz": "Aus einem Beutel mit nur grünen Kugeln ziehe ich eine grüne."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "möglich",
+     "sicher",
+     "unmöglich"
+    ],
+    "loesung": "möglich",
+    "tipps": {
+     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+    },
+    "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
+    "satz": "Morgen regnet es."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Was ist wahrscheinlicher?",
+    "optionen": [
+     "Ich ziehe eine rote Kugel.",
+     "Ich ziehe eine blaue Kugel.",
+     "Beides ist gleich wahrscheinlich."
+    ],
+    "loesung": "Ich ziehe eine rote Kugel.",
+    "tipps": {
+     "Ich ziehe eine blaue Kugel.": "Von welcher Farbe sind mehr Kugeln im Beutel?",
+     "Beides ist gleich wahrscheinlich.": "Von welcher Farbe sind mehr Kugeln im Beutel?"
+    },
+    "tipp": "Von welcher Farbe sind mehr Kugeln im Beutel?",
+    "satz": "Im Beutel sind 8 rote und 2 blaue Kugeln."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist wahrscheinlicher?",
+    "optionen": [
+     "Beides ist gleich wahrscheinlich.",
+     "Ich ziehe eine gelbe Kugel.",
+     "Ich ziehe eine grüne Kugel."
+    ],
+    "loesung": "Beides ist gleich wahrscheinlich.",
+    "tipps": {
+     "Ich ziehe eine gelbe Kugel.": "Zähle: Sind es gleich viele?",
+     "Ich ziehe eine grüne Kugel.": "Zähle: Sind es gleich viele?"
+    },
+    "tipp": "Zähle: Sind es gleich viele?",
+    "satz": "Im Beutel sind 3 gelbe und 3 grüne Kugeln."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist wahrscheinlicher beim Würfeln?",
+    "optionen": [
+     "eine Zahl kleiner als 6",
+     "genau die 6",
+     "eine 0"
+    ],
+    "loesung": "eine Zahl kleiner als 6",
+    "tipps": {
+     "genau die 6": "Wie viele Zahlen sind kleiner als 6? Und wie viele sind genau 6?",
+     "eine 0": "Wie viele Zahlen sind kleiner als 6? Und wie viele sind genau 6?"
+    },
+    "tipp": "Wie viele Zahlen sind kleiner als 6? Und wie viele sind genau 6?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist wahrscheinlicher?",
+    "optionen": [
+     "Das Rad bleibt auf Rot stehen.",
+     "Das Rad bleibt auf Weiß stehen.",
+     "Beides ist gleich wahrscheinlich."
+    ],
+    "loesung": "Das Rad bleibt auf Rot stehen.",
+    "tipps": {
+     "Das Rad bleibt auf Weiß stehen.": "Welche Farbe hat mehr Felder?",
+     "Beides ist gleich wahrscheinlich.": "Welche Farbe hat mehr Felder?"
+    },
+    "tipp": "Welche Farbe hat mehr Felder?",
+    "satz": "Das Glücksrad hat 6 rote und 2 weiße Felder."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 6,
+    "tipp": "1, 2, 3, 4, 5, 6.",
+    "text": "Wie viele verschiedene Zahlen kann ein normaler Würfel zeigen?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 2,
+    "tipp": "Kopf oder Zahl.",
+    "text": "Wie viele Seiten kann eine Münze nach dem Werfen zeigen?"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 12,
+    "tipp": "3 Hosen mal 4 Pullis.",
+    "text": "Paul hat 3 Hosen und 4 Pullis. Wie viele verschiedene Kombinationen kann er anziehen?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 6,
+    "tipp": "Schreibe geordnet: 123, 132, 213, 231, 312, 321.",
+    "text": "Wie viele dreistellige Zahlen kannst du aus den Karten 1, 2, 3 legen (jede Karte einmal)?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 10,
+    "tipp": "Zeichne 5 Punkte und verbinde jeden mit jedem.",
+    "text": "5 Mannschaften spielen jede gegen jede einmal. Wie viele Spiele sind das?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 9,
+    "tipp": "3 Möglichkeiten für die erste Kugel, 3 für die zweite.",
+    "text": "Eine Eiswaffel mit 2 Kugeln aus 3 Sorten (gleiche Sorte zweimal erlaubt, Reihenfolge zählt). Wie viele Möglichkeiten gibt es?"
+   }
+  ]
+ }
+}

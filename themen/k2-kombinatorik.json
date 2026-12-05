@@ -1,0 +1,141 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "mathe",
+ "id": "k2-kombinatorik",
+ "titel": "Wie viele Möglichkeiten?",
+ "lehrplan": "M 1/2 Lernbereich 5: Daten und Zufall",
+ "passtZu": "Kombinatorik",
+ "merksatz": "Probiere geordnet: Nimm das erste Teil und kombiniere es mit allen anderen, dann das zweite. So vergisst du nichts.",
+ "beispiele": [
+  "2 Hosen, 3 T-Shirts → 6",
+  "Tabelle oder Baum zeichnen"
+ ],
+ "erzieherHinweis": "Systematisch vorgehen lassen: alle Möglichkeiten aufschreiben oder zeichnen (Tabelle, Baumdiagramm). Häufiger Fehler: Möglichkeiten doppelt oder vergessen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "zahl",
+    "frage": "2 · 2 = ?",
+    "loesung": 4,
+    "tipp": "Nimm das erste Teil und kombiniere es mit allen 2 T-Shirts. Das machst du für alle 2 Hosen.",
+    "text": "Du hast 2 Hosen und 2 T-Shirts. Wie viele verschiedene Kombinationen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 · 3 = ?",
+    "loesung": 6,
+    "tipp": "Nimm das erste Teil und kombiniere es mit allen 3 T-Shirts. Das machst du für alle 2 Hosen.",
+    "text": "Du hast 2 Hosen und 3 T-Shirts. Wie viele verschiedene Kombinationen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "3 · 2 = ?",
+    "loesung": 6,
+    "tipp": "Nimm das erste Teil und kombiniere es mit allen 2 Waffeln. Das machst du für alle 3 Eissorten.",
+    "text": "Du hast 3 Eissorten und 2 Waffeln. Wie viele verschiedene Kombinationen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "3 · 3 = ?",
+    "loesung": 9,
+    "tipp": "Nimm das erste Teil und kombiniere es mit allen 3 Beläge. Das machst du für alle 3 Brote.",
+    "text": "Du hast 3 Brote und 3 Beläge. Wie viele verschiedene Kombinationen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 · 4 = ?",
+    "loesung": 8,
+    "tipp": "Nimm das erste Teil und kombiniere es mit allen 4 Schals. Das machst du für alle 2 Mützen.",
+    "text": "Du hast 2 Mützen und 4 Schals. Wie viele verschiedene Kombinationen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "4 · 2 = ?",
+    "loesung": 8,
+    "tipp": "Nimm das erste Teil und kombiniere es mit allen 2 Becher. Das machst du für alle 4 Säfte.",
+    "text": "Du hast 4 Säfte und 2 Becher. Wie viele verschiedene Kombinationen gibt es?"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 2,
+    "tipp": "Ole vorne, Mia hinten – oder umgekehrt.",
+    "text": "Ole und Mia stellen sich hintereinander. Wie viele Reihenfolgen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 6,
+    "tipp": "Schreibe alle auf: ABC, ACB, BAC, BCA, CAB, CBA.",
+    "text": "Anna, Ben und Can stellen sich in eine Reihe. Wie viele Reihenfolgen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Zahlen.",
+    "loesung": 2,
+    "tipp": "Mit 1 und 2: 12 und 21.",
+    "text": "Bilde zweistellige Zahlen aus den Ziffernkarten 1 und 2 (jede Karte einmal). Wie viele Zahlen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Zahlen.",
+    "loesung": 6,
+    "tipp": "Probiere geordnet: 34, 35, 43, 45, 53, 54.",
+    "text": "Bilde zweistellige Zahlen aus den Ziffernkarten 3, 4 und 5 (jede Karte nur einmal). Wie viele Zahlen gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Spiele.",
+    "loesung": 3,
+    "tipp": "A gegen B, A gegen C, B gegen C.",
+    "text": "3 Kinder spielen Tischtennis. Jedes spielt einmal gegen jedes. Wie viele Spiele gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Spiele.",
+    "loesung": 6,
+    "tipp": "Zeichne 4 Punkte und verbinde jeden mit jedem. Zähle die Linien.",
+    "text": "4 Kinder spielen Tischtennis. Jedes spielt einmal gegen jedes. Wie viele Spiele gibt es?"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 4,
+    "tipp": "Kugel 1: Schoko oder Vanille, Kugel 2: Schoko oder Vanille.",
+    "text": "Ein Eis mit 2 Kugeln: Oben und unten kann Schoko oder Vanille sein. Wie viele Möglichkeiten gibt es (die Reihenfolge zählt)?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 9,
+    "tipp": "3 Vorspeisen mal 3 Hauptspeisen.",
+    "text": "Im Restaurant gibt es 3 Suppen und 3 Hauptspeisen. Wie viele Menüs aus Suppe und Hauptspeise gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 8,
+    "tipp": "4 Farben mal 2 Formen.",
+    "text": "Es gibt Ballons in 4 Farben und 2 Formen. Wie viele verschiedene Ballons gibt es?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Es gibt ? Möglichkeiten.",
+    "loesung": 10,
+    "tipp": "Zeichne 5 Punkte und verbinde jeden mit jedem.",
+    "text": "5 Freunde geben sich alle einmal die Hand. Wie oft werden Hände geschüttelt?"
+   }
+  ]
+ }
+}

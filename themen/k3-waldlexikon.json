@@ -1,0 +1,2655 @@
+{
+ "id": "k3-waldlexikon",
+ "titel": "Waldlexikon: Sätze schreiben",
+ "klasse": "3",
+ "fach": "deutsch",
+ "lehrplan": "D 3/4 Lernbereich 2: Schreiben – Texte verfassen; Lernbereich 3: Richtig schreiben",
+ "passtZu": "Waldlexikon (Tiersteckbrief)",
+ "merksatz": "Im Lexikon wechseln die Satzanfänge: Zeitangaben (Im Herbst …), „Außerdem …“, „Sein Fell …“. Schau aufs Verb: ist = eins, sind = mehrere. Das Verb steht immer an zweiter Stelle.",
+ "beispiele": [
+  "Im Herbst vergräbt es Nüsse.",
+  "Seine Ohren sind spitz.",
+  "Außerdem frisst er Beeren."
+ ],
+ "erzieherHinweis": "Aus der Lexikon-Werkstatt. Üben: Satzanfänge im Lückentext – erst den ganzen Satz lesen, auf ist/sind achten. Vertiefen: Sätze umstellen, das Verb bleibt an Stelle 2. Anwenden: Stichpunkte in ganze Sätze verwandeln (mit „und“ verbinden, kein Geschichtenstil) und genau abschreiben (frisst, Frühling, Höhle).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "luecke",
+    "frage": "Das Eichhörnchen: Welcher Satzanfang passt?",
+    "text": "___ ist rotbraun oder schwarzbraun.",
+    "optionen": [
+     "Sein Fell",
+     "Seine Ohren",
+     "Tagsüber"
+    ],
+    "loesung": "Sein Fell",
+    "tipps": {
+     "Seine Ohren": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Ohren“ sind mehrere.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… ist rotbraun oder schwarzbraun.“ Was ist rotbraun? Ein Körperteil."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist rotbraun? Ein Körperteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Eichhörnchen: Welcher Satzanfang passt?",
+    "text": "___ sind im Winter mit langen Haarpinseln geschmückt.",
+    "optionen": [
+     "Seine Ohren",
+     "Sein Fell",
+     "Tagsüber"
+    ],
+    "loesung": "Seine Ohren",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… sind im Winter mit langen Haarpinseln geschmückt.“ Was hat Haarpinsel? Mehrere Körperteile."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was hat Haarpinsel? Mehrere Körperteile."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Eichhörnchen: Welcher Satzanfang passt?",
+    "text": "___ klettert es flink von Ast zu Ast.",
+    "optionen": [
+     "Tagsüber",
+     "Im Herbst",
+     "Außerdem"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Im Herbst": "Lies den Satz bis zum Ende: „… klettert es flink von Ast zu Ast.“ Wann ist das Eichhörnchen wach und klettert – am Tag oder in der Nacht?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… klettert es flink von Ast zu Ast.“ Wann ist das Eichhörnchen wach und klettert – am Tag oder in der Nacht?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann ist das Eichhörnchen wach und klettert – am Tag oder in der Nacht?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Eichhörnchen: Welcher Satzanfang passt?",
+    "text": "___ frisst es Pilze und manchmal Vogeleier.",
+    "optionen": [
+     "Außerdem",
+     "Tagsüber",
+     "Seine Ohren"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Tagsüber": "Lies den Satz bis zum Ende: „… frisst es Pilze und manchmal Vogeleier.“ Davor steht schon, was es frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Seine Ohren": "Lies den Satz bis zum Ende: „… frisst es Pilze und manchmal Vogeleier.“ Davor steht schon, was es frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was es frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Eichhörnchen: Welcher Satzanfang passt?",
+    "text": "___ vergräbt es Nüsse als Vorrat für den Winter.",
+    "optionen": [
+     "Im Herbst",
+     "Sein Fell",
+     "Tagsüber"
+    ],
+    "loesung": "Im Herbst",
+    "tipps": {
+     "Sein Fell": "Lies den Satz bis zum Ende: „… vergräbt es Nüsse als Vorrat für den Winter.“ Wann legen Tiere Vorräte für den Winter an?",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… vergräbt es Nüsse als Vorrat für den Winter.“ Wann legen Tiere Vorräte für den Winter an?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann legen Tiere Vorräte für den Winter an?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Eichhörnchen: Welcher Satzanfang passt?",
+    "text": "___ bekommt das Weibchen drei bis fünf Junge.",
+    "optionen": [
+     "Im Frühling",
+     "Außerdem",
+     "Tagsüber"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… bekommt das Weibchen drei bis fünf Junge.“ Wann bekommen viele Tiere ihre Jungen?",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… bekommt das Weibchen drei bis fünf Junge.“ Wann bekommen viele Tiere ihre Jungen?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann bekommen viele Tiere ihre Jungen?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Igel: Welcher Satzanfang passt?",
+    "text": "___ ist mit vielen Stacheln bedeckt.",
+    "optionen": [
+     "Sein Rücken",
+     "Seine Stacheln",
+     "Nachts"
+    ],
+    "loesung": "Sein Rücken",
+    "tipps": {
+     "Seine Stacheln": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Stacheln“ sind mehrere.",
+     "Nachts": "Lies den Satz bis zum Ende: „… ist mit vielen Stacheln bedeckt.“ Was ist mit Stacheln bedeckt? Ein Körperteil."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist mit Stacheln bedeckt? Ein Körperteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Igel: Welcher Satzanfang passt?",
+    "text": "___ sind spitz und schützen ihn vor Feinden.",
+    "optionen": [
+     "Seine Stacheln",
+     "Sein Rücken",
+     "Tagsüber"
+    ],
+    "loesung": "Seine Stacheln",
+    "tipps": {
+     "Sein Rücken": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Rücken“ ist nur eins.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… sind spitz und schützen ihn vor Feinden.“ Was ist spitz? Davon hat der Igel ganz viele."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist spitz? Davon hat der Igel ganz viele."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Igel: Welcher Satzanfang passt?",
+    "text": "___ schläft er in einem Versteck aus Laub.",
+    "optionen": [
+     "Tagsüber",
+     "Im Winter",
+     "Nachts"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Im Winter": "Lies den Satz bis zum Ende: „… schläft er in einem Versteck aus Laub.“ Der Igel ist ein Nachttier. Wann schläft er?",
+     "Nachts": "Lies den Satz bis zum Ende: „… schläft er in einem Versteck aus Laub.“ Der Igel ist ein Nachttier. Wann schläft er?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Igel ist ein Nachttier. Wann schläft er?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Igel: Welcher Satzanfang passt?",
+    "text": "___ geht er auf Futtersuche.",
+    "optionen": [
+     "Nachts",
+     "Sein Rücken",
+     "Tagsüber"
+    ],
+    "loesung": "Nachts",
+    "tipps": {
+     "Sein Rücken": "Lies den Satz bis zum Ende: „… geht er auf Futtersuche.“ Der Igel ist ein Nachttier. Wann sucht er Futter?",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… geht er auf Futtersuche.“ Der Igel ist ein Nachttier. Wann sucht er Futter?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Igel ist ein Nachttier. Wann sucht er Futter?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Igel: Welcher Satzanfang passt?",
+    "text": "___ frisst er Spinnen und Raupen.",
+    "optionen": [
+     "Außerdem",
+     "Seine Stacheln",
+     "Tagsüber"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Seine Stacheln": "Lies den Satz bis zum Ende: „… frisst er Spinnen und Raupen.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… frisst er Spinnen und Raupen.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Igel: Welcher Satzanfang passt?",
+    "text": "___ hält er einen langen Winterschlaf.",
+    "optionen": [
+     "Im Winter",
+     "Sein Rücken",
+     "Tagsüber"
+    ],
+    "loesung": "Im Winter",
+    "tipps": {
+     "Sein Rücken": "Lies den Satz bis zum Ende: „… hält er einen langen Winterschlaf.“ Wann hält man Winterschlaf?",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… hält er einen langen Winterschlaf.“ Wann hält man Winterschlaf?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann hält man Winterschlaf?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Fuchs: Welcher Satzanfang passt?",
+    "text": "___ ist lang und buschig.",
+    "optionen": [
+     "Sein Schwanz",
+     "Die Jungen",
+     "Abends"
+    ],
+    "loesung": "Sein Schwanz",
+    "tipps": {
+     "Die Jungen": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Die Jungen“ sind mehrere.",
+     "Abends": "Lies den Satz bis zum Ende: „… ist lang und buschig.“ Was ist buschig? Ein Körperteil."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist buschig? Ein Körperteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Fuchs: Welcher Satzanfang passt?",
+    "text": "___ sind spitz und hören sehr gut.",
+    "optionen": [
+     "Seine Ohren",
+     "Sein Schwanz",
+     "Im Frühling"
+    ],
+    "loesung": "Seine Ohren",
+    "tipps": {
+     "Sein Schwanz": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Schwanz“ ist nur eins.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… sind spitz und hören sehr gut.“ Womit hört der Fuchs? Er hat zwei davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Womit hört der Fuchs? Er hat zwei davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Fuchs: Welcher Satzanfang passt?",
+    "text": "___ verlässt er seinen Bau und geht auf die Jagd.",
+    "optionen": [
+     "Abends",
+     "Außerdem",
+     "Im Frühling"
+    ],
+    "loesung": "Abends",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… verlässt er seinen Bau und geht auf die Jagd.“ Wann wird es dunkel und der Fuchs geht los?",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… verlässt er seinen Bau und geht auf die Jagd.“ Wann wird es dunkel und der Fuchs geht los?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann wird es dunkel und der Fuchs geht los?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Fuchs: Welcher Satzanfang passt?",
+    "text": "___ frisst er Beeren und Früchte.",
+    "optionen": [
+     "Außerdem",
+     "Abends",
+     "Die Jungen"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Abends": "Lies den Satz bis zum Ende: „… frisst er Beeren und Früchte.“ Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu.",
+     "Die Jungen": "Lies den Satz bis zum Ende: „… frisst er Beeren und Früchte.“ Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Fuchs: Welcher Satzanfang passt?",
+    "text": "___ kommen im Bau vier bis sechs Junge zur Welt.",
+    "optionen": [
+     "Im Frühling",
+     "Seine Ohren",
+     "Sein Schwanz"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Seine Ohren": "Lies den Satz bis zum Ende: „… kommen im Bau vier bis sechs Junge zur Welt.“ Wann kommen viele Tierkinder zur Welt?",
+     "Sein Schwanz": "Lies den Satz bis zum Ende: „… kommen im Bau vier bis sechs Junge zur Welt.“ Wann kommen viele Tierkinder zur Welt?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann kommen viele Tierkinder zur Welt?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Fuchs: Welcher Satzanfang passt?",
+    "text": "___ heißen Welpen.",
+    "optionen": [
+     "Die Jungen",
+     "Sein Schwanz",
+     "Außerdem"
+    ],
+    "loesung": "Die Jungen",
+    "tipps": {
+     "Sein Schwanz": "Schau aufs Verb: „… heißen“ passt zu MEHREREN Dingen. „Sein Schwanz“ ist nur eins.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… heißen Welpen.“ Wer heißt Welpen? Die Fuchskinder."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wer heißt Welpen? Die Fuchskinder."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Buntspecht: Welcher Satzanfang passt?",
+    "text": "___ ist hart und spitz wie ein Meißel.",
+    "optionen": [
+     "Sein Schnabel",
+     "Seine Federn",
+     "Außerdem"
+    ],
+    "loesung": "Sein Schnabel",
+    "tipps": {
+     "Seine Federn": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Federn“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist hart und spitz wie ein Meißel.“ Was ist hart und spitz wie ein Meißel? Davon hat er nur einen."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist hart und spitz wie ein Meißel? Davon hat er nur einen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Buntspecht: Welcher Satzanfang passt?",
+    "text": "___ sind schwarz, weiß und rot.",
+    "optionen": [
+     "Seine Federn",
+     "Sein Schnabel",
+     "Im Frühling"
+    ],
+    "loesung": "Seine Federn",
+    "tipps": {
+     "Sein Schnabel": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Schnabel“ ist nur eins.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… sind schwarz, weiß und rot.“ Was ist bunt gefärbt? Davon hat er ganz viele."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist bunt gefärbt? Davon hat er ganz viele."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Buntspecht: Welcher Satzanfang passt?",
+    "text": "___ hämmert er Löcher in die Rinde.",
+    "optionen": [
+     "Mit dem Schnabel",
+     "Im Frühling",
+     "Außerdem"
+    ],
+    "loesung": "Mit dem Schnabel",
+    "tipps": {
+     "Im Frühling": "Lies den Satz bis zum Ende: „… hämmert er Löcher in die Rinde.“ Womit hämmert der Specht?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… hämmert er Löcher in die Rinde.“ Womit hämmert der Specht?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Womit hämmert der Specht?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Buntspecht: Welcher Satzanfang passt?",
+    "text": "___ frisst er Nüsse und Samen.",
+    "optionen": [
+     "Außerdem",
+     "Mit dem Schnabel",
+     "Sein Schnabel"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Mit dem Schnabel": "Lies den Satz bis zum Ende: „… frisst er Nüsse und Samen.“ Davor steht schon, was er sucht. Jetzt kommt noch mehr Futter dazu.",
+     "Sein Schnabel": "Lies den Satz bis zum Ende: „… frisst er Nüsse und Samen.“ Davor steht schon, was er sucht. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er sucht. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Buntspecht: Welcher Satzanfang passt?",
+    "text": "___ baut er eine Höhle in einen Baumstamm.",
+    "optionen": [
+     "Im Frühling",
+     "Seine Federn",
+     "Mit dem Schnabel"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Seine Federn": "Lies den Satz bis zum Ende: „… baut er eine Höhle in einen Baumstamm.“ Wann bauen Vögel ein Zuhause für ihre Eier?",
+     "Mit dem Schnabel": "Lies den Satz bis zum Ende: „… baut er eine Höhle in einen Baumstamm.“ Wann bauen Vögel ein Zuhause für ihre Eier?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann bauen Vögel ein Zuhause für ihre Eier?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Buntspecht: Welcher Satzanfang passt?",
+    "text": "___ dass er beim Hämmern keine Kopfschmerzen bekommt.",
+    "optionen": [
+     "Eine Besonderheit ist,",
+     "Seine Federn",
+     "Außerdem"
+    ],
+    "loesung": "Eine Besonderheit ist,",
+    "tipps": {
+     "Seine Federn": "Lies den Satz bis zum Ende: „… dass er beim Hämmern keine Kopfschmerzen bekommt.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… dass er beim Hämmern keine Kopfschmerzen bekommt.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Reh: Welcher Satzanfang passt?",
+    "text": "___ ist im Sommer rotbraun und im Winter graubraun.",
+    "optionen": [
+     "Sein Fell",
+     "Seine Beine",
+     "Außerdem"
+    ],
+    "loesung": "Sein Fell",
+    "tipps": {
+     "Seine Beine": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Beine“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist im Sommer rotbraun und im Winter graubraun.“ Was ist rotbraun? Ein Körperteil."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist rotbraun? Ein Körperteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Reh: Welcher Satzanfang passt?",
+    "text": "___ sind lang und dünn.",
+    "optionen": [
+     "Seine Beine",
+     "Sein Fell",
+     "Im Mai"
+    ],
+    "loesung": "Seine Beine",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Im Mai": "Lies den Satz bis zum Ende: „… sind lang und dünn.“ Was ist lang und dünn? Davon hat das Reh vier."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist lang und dünn? Davon hat das Reh vier."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Reh: Welcher Satzanfang passt?",
+    "text": "___ kommt es auf die Wiese, um zu fressen.",
+    "optionen": [
+     "Abends",
+     "Sein Fell",
+     "Außerdem"
+    ],
+    "loesung": "Abends",
+    "tipps": {
+     "Sein Fell": "Lies den Satz bis zum Ende: „… kommt es auf die Wiese, um zu fressen.“ Wann kommt das scheue Reh aus dem Wald?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… kommt es auf die Wiese, um zu fressen.“ Wann kommt das scheue Reh aus dem Wald?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann kommt das scheue Reh aus dem Wald?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Reh: Welcher Satzanfang passt?",
+    "text": "___ knabbert es gern an jungen Bäumen.",
+    "optionen": [
+     "Außerdem",
+     "Sein Fell",
+     "Im Mai"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Sein Fell": "Lies den Satz bis zum Ende: „… knabbert es gern an jungen Bäumen.“ Davor steht schon, was es frisst. Jetzt kommt noch mehr dazu.",
+     "Im Mai": "Lies den Satz bis zum Ende: „… knabbert es gern an jungen Bäumen.“ Davor steht schon, was es frisst. Jetzt kommt noch mehr dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was es frisst. Jetzt kommt noch mehr dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Reh: Welcher Satzanfang passt?",
+    "text": "___ bekommt die Ricke ein oder zwei Kitze.",
+    "optionen": [
+     "Im Mai",
+     "Außerdem",
+     "Abends"
+    ],
+    "loesung": "Im Mai",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… bekommt die Ricke ein oder zwei Kitze.“ Hier passt ein Monat. Wann bekommen Rehe ihre Kitze?",
+     "Abends": "Lies den Satz bis zum Ende: „… bekommt die Ricke ein oder zwei Kitze.“ Hier passt ein Monat. Wann bekommen Rehe ihre Kitze?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Hier passt ein Monat. Wann bekommen Rehe ihre Kitze?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Reh: Welcher Satzanfang passt?",
+    "text": "___ haben weiße Punkte im Fell.",
+    "optionen": [
+     "Die Kitze",
+     "Sein Fell",
+     "Abends"
+    ],
+    "loesung": "Die Kitze",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… haben“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Abends": "Lies den Satz bis zum Ende: „… haben weiße Punkte im Fell.“ Wer hat weiße Punkte? Die Rehkinder."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wer hat weiße Punkte? Die Rehkinder."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldameise: Welcher Satzanfang passt?",
+    "text": "___ ist in drei Teile geteilt.",
+    "optionen": [
+     "Ihr Körper",
+     "Ihre Beine",
+     "Außerdem"
+    ],
+    "loesung": "Ihr Körper",
+    "tipps": {
+     "Ihre Beine": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Ihre Beine“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist in drei Teile geteilt.“ Was ist in drei Teile geteilt? Das gibt es nur einmal."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist in drei Teile geteilt? Das gibt es nur einmal."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldameise: Welcher Satzanfang passt?",
+    "text": "___ sind kurz, aber sehr kräftig.",
+    "optionen": [
+     "Ihre Beine",
+     "Ihr Körper",
+     "Außerdem"
+    ],
+    "loesung": "Ihre Beine",
+    "tipps": {
+     "Ihr Körper": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Ihr Körper“ ist nur eins.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… sind kurz, aber sehr kräftig.“ Was ist kurz und kräftig? Davon hat sie sechs."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist kurz und kräftig? Davon hat sie sechs."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldameise: Welcher Satzanfang passt?",
+    "text": "___ sammeln die Arbeiterinnen Futter.",
+    "optionen": [
+     "Tagsüber",
+     "Ihre Beine",
+     "Ihr Körper"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Ihre Beine": "Lies den Satz bis zum Ende: „… sammeln die Arbeiterinnen Futter.“ Wann sind Ameisen unterwegs – am Tag oder in der Nacht?",
+     "Ihr Körper": "Lies den Satz bis zum Ende: „… sammeln die Arbeiterinnen Futter.“ Wann sind Ameisen unterwegs – am Tag oder in der Nacht?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann sind Ameisen unterwegs – am Tag oder in der Nacht?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldameise: Welcher Satzanfang passt?",
+    "text": "___ lecken sie gern süßen Honigtau.",
+    "optionen": [
+     "Außerdem",
+     "Ihre Beine",
+     "Eine Besonderheit ist,"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Ihre Beine": "Lies den Satz bis zum Ende: „… lecken sie gern süßen Honigtau.“ Davor steht schon, was sie fressen. Jetzt kommt noch mehr dazu.",
+     "Eine Besonderheit ist,": "Lies den Satz bis zum Ende: „… lecken sie gern süßen Honigtau.“ Davor steht schon, was sie fressen. Jetzt kommt noch mehr dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was sie fressen. Jetzt kommt noch mehr dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldameise: Welcher Satzanfang passt?",
+    "text": "___ legt die Königin viele Eier.",
+    "optionen": [
+     "Im Frühling",
+     "Außerdem",
+     "Tagsüber"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… legt die Königin viele Eier.“ Wann beginnt im Ameisenhügel das neue Leben?",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… legt die Königin viele Eier.“ Wann beginnt im Ameisenhügel das neue Leben?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann beginnt im Ameisenhügel das neue Leben?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldameise: Welcher Satzanfang passt?",
+    "text": "___ dass Ameisen in einem großen Staat leben.",
+    "optionen": [
+     "Eine Besonderheit ist,",
+     "Im Frühling",
+     "Ihre Beine"
+    ],
+    "loesung": "Eine Besonderheit ist,",
+    "tipps": {
+     "Im Frühling": "Lies den Satz bis zum Ende: „… dass Ameisen in einem großen Staat leben.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?",
+     "Ihre Beine": "Lies den Satz bis zum Ende: „… dass Ameisen in einem großen Staat leben.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Dachs: Welcher Satzanfang passt?",
+    "text": "___ ist schwarz-weiß gestreift.",
+    "optionen": [
+     "Sein Kopf",
+     "Seine Krallen",
+     "Im Winter"
+    ],
+    "loesung": "Sein Kopf",
+    "tipps": {
+     "Seine Krallen": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Krallen“ sind mehrere.",
+     "Im Winter": "Lies den Satz bis zum Ende: „… ist schwarz-weiß gestreift.“ Was ist gestreift? Ein Körperteil."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist gestreift? Ein Körperteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Dachs: Welcher Satzanfang passt?",
+    "text": "___ sind lang und kräftig.",
+    "optionen": [
+     "Seine Krallen",
+     "Sein Kopf",
+     "Tagsüber"
+    ],
+    "loesung": "Seine Krallen",
+    "tipps": {
+     "Sein Kopf": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Kopf“ ist nur eins.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… sind lang und kräftig.“ Was ist lang und kräftig? Davon hat der Dachs viele."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist lang und kräftig? Davon hat der Dachs viele."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Dachs: Welcher Satzanfang passt?",
+    "text": "___ schläft er in seinem Bau unter der Erde.",
+    "optionen": [
+     "Tagsüber",
+     "Nachts",
+     "Im Winter"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… schläft er in seinem Bau unter der Erde.“ Der Dachs ist ein Nachttier. Wann schläft er?",
+     "Im Winter": "Lies den Satz bis zum Ende: „… schläft er in seinem Bau unter der Erde.“ Der Dachs ist ein Nachttier. Wann schläft er?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Dachs ist ein Nachttier. Wann schläft er?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Dachs: Welcher Satzanfang passt?",
+    "text": "___ sucht er nach Futter.",
+    "optionen": [
+     "Nachts",
+     "Sein Kopf",
+     "Außerdem"
+    ],
+    "loesung": "Nachts",
+    "tipps": {
+     "Sein Kopf": "Lies den Satz bis zum Ende: „… sucht er nach Futter.“ Der Dachs ist ein Nachttier. Wann sucht er Futter?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… sucht er nach Futter.“ Der Dachs ist ein Nachttier. Wann sucht er Futter?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Dachs ist ein Nachttier. Wann sucht er Futter?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Dachs: Welcher Satzanfang passt?",
+    "text": "___ frisst er gern Beeren und Pilze.",
+    "optionen": [
+     "Außerdem",
+     "Nachts",
+     "Im Winter"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… frisst er gern Beeren und Pilze.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Im Winter": "Lies den Satz bis zum Ende: „… frisst er gern Beeren und Pilze.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Dachs: Welcher Satzanfang passt?",
+    "text": "___ ruht er viel und lebt von seinem Fettvorrat.",
+    "optionen": [
+     "Im Winter",
+     "Seine Krallen",
+     "Sein Kopf"
+    ],
+    "loesung": "Im Winter",
+    "tipps": {
+     "Seine Krallen": "Lies den Satz bis zum Ende: „… ruht er viel und lebt von seinem Fettvorrat.“ Wann braucht ein Tier seinen Fettvorrat, weil es wenig Futter gibt?",
+     "Sein Kopf": "Lies den Satz bis zum Ende: „… ruht er viel und lebt von seinem Fettvorrat.“ Wann braucht ein Tier seinen Fettvorrat, weil es wenig Futter gibt?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann braucht ein Tier seinen Fettvorrat, weil es wenig Futter gibt?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Wildschwein: Welcher Satzanfang passt?",
+    "text": "___ ist dunkelbraun und borstig.",
+    "optionen": [
+     "Sein Fell",
+     "Die Jungen",
+     "Tagsüber"
+    ],
+    "loesung": "Sein Fell",
+    "tipps": {
+     "Die Jungen": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Die Jungen“ sind mehrere.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… ist dunkelbraun und borstig.“ Was ist borstig? Das gibt es nur einmal."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist borstig? Das gibt es nur einmal."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Wildschwein: Welcher Satzanfang passt?",
+    "text": "___ sind lang und spitz.",
+    "optionen": [
+     "Seine Eckzähne",
+     "Sein Fell",
+     "Die Jungen"
+    ],
+    "loesung": "Seine Eckzähne",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Die Jungen": "Lies den Satz bis zum Ende: „… sind lang und spitz.“ Was ist spitz? Davon hat es mehrere."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist spitz? Davon hat es mehrere."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Wildschwein: Welcher Satzanfang passt?",
+    "text": "___ ruht es im dichten Gebüsch.",
+    "optionen": [
+     "Tagsüber",
+     "Sein Fell",
+     "Seine Eckzähne"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Sein Fell": "Lies den Satz bis zum Ende: „… ruht es im dichten Gebüsch.“ Wann ruht das Wildschwein – am Tag oder in der Nacht?",
+     "Seine Eckzähne": "Lies den Satz bis zum Ende: „… ruht es im dichten Gebüsch.“ Wann ruht das Wildschwein – am Tag oder in der Nacht?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann ruht das Wildschwein – am Tag oder in der Nacht?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Wildschwein: Welcher Satzanfang passt?",
+    "text": "___ wühlt es nach Würmern und Mäusen.",
+    "optionen": [
+     "Außerdem",
+     "Die Jungen",
+     "Sein Fell"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Die Jungen": "Lies den Satz bis zum Ende: „… wühlt es nach Würmern und Mäusen.“ Davor steht schon, was es frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Sein Fell": "Lies den Satz bis zum Ende: „… wühlt es nach Würmern und Mäusen.“ Davor steht schon, was es frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was es frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Wildschwein: Welcher Satzanfang passt?",
+    "text": "___ bekommt die Bache gestreifte Junge.",
+    "optionen": [
+     "Im Frühling",
+     "Seine Eckzähne",
+     "Tagsüber"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Seine Eckzähne": "Lies den Satz bis zum Ende: „… bekommt die Bache gestreifte Junge.“ Wann bekommen viele Tiere ihre Jungen?",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… bekommt die Bache gestreifte Junge.“ Wann bekommen viele Tiere ihre Jungen?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann bekommen viele Tiere ihre Jungen?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Das Wildschwein: Welcher Satzanfang passt?",
+    "text": "___ heißen Frischlinge.",
+    "optionen": [
+     "Die Jungen",
+     "Sein Fell",
+     "Seine Eckzähne"
+    ],
+    "loesung": "Die Jungen",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… heißen“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Seine Eckzähne": "Lies den Satz bis zum Ende: „… heißen Frischlinge.“ Wer heißt Frischlinge? Die Wildschweinkinder."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wer heißt Frischlinge? Die Wildschweinkinder."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Waldkauz: Welcher Satzanfang passt?",
+    "text": "___ ist braun gesprenkelt.",
+    "optionen": [
+     "Sein Gefieder",
+     "Seine Augen",
+     "Außerdem"
+    ],
+    "loesung": "Sein Gefieder",
+    "tipps": {
+     "Seine Augen": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Augen“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist braun gesprenkelt.“ Was ist gesprenkelt? Das ganze Federkleid – ein Wort für alle Federn."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist gesprenkelt? Das ganze Federkleid – ein Wort für alle Federn."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Waldkauz: Welcher Satzanfang passt?",
+    "text": "___ sind groß und dunkel.",
+    "optionen": [
+     "Seine Augen",
+     "Sein Gefieder",
+     "Tagsüber"
+    ],
+    "loesung": "Seine Augen",
+    "tipps": {
+     "Sein Gefieder": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Gefieder“ ist nur eins.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… sind groß und dunkel.“ Was ist groß und dunkel? Er hat zwei davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist groß und dunkel? Er hat zwei davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Waldkauz: Welcher Satzanfang passt?",
+    "text": "___ schläft er in einer Baumhöhle.",
+    "optionen": [
+     "Tagsüber",
+     "Sein Gefieder",
+     "Seine Augen"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Sein Gefieder": "Lies den Satz bis zum Ende: „… schläft er in einer Baumhöhle.“ Eulen sind Nachtvögel. Wann schlafen sie?",
+     "Seine Augen": "Lies den Satz bis zum Ende: „… schläft er in einer Baumhöhle.“ Eulen sind Nachtvögel. Wann schlafen sie?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Eulen sind Nachtvögel. Wann schlafen sie?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Waldkauz: Welcher Satzanfang passt?",
+    "text": "___ jagt er Mäuse und kleine Vögel.",
+    "optionen": [
+     "Nachts",
+     "Im Frühling",
+     "Sein Gefieder"
+    ],
+    "loesung": "Nachts",
+    "tipps": {
+     "Im Frühling": "Lies den Satz bis zum Ende: „… jagt er Mäuse und kleine Vögel.“ Eulen sind Nachtvögel. Wann jagen sie?",
+     "Sein Gefieder": "Lies den Satz bis zum Ende: „… jagt er Mäuse und kleine Vögel.“ Eulen sind Nachtvögel. Wann jagen sie?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Eulen sind Nachtvögel. Wann jagen sie?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Waldkauz: Welcher Satzanfang passt?",
+    "text": "___ kann er seinen Kopf weit nach hinten drehen.",
+    "optionen": [
+     "Außerdem",
+     "Im Frühling",
+     "Seine Augen"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Im Frühling": "Lies den Satz bis zum Ende: „… kann er seinen Kopf weit nach hinten drehen.“ Davor steht schon, was er gut kann. Jetzt kommt noch etwas dazu.",
+     "Seine Augen": "Lies den Satz bis zum Ende: „… kann er seinen Kopf weit nach hinten drehen.“ Davor steht schon, was er gut kann. Jetzt kommt noch etwas dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er gut kann. Jetzt kommt noch etwas dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Waldkauz: Welcher Satzanfang passt?",
+    "text": "___ legt das Weibchen zwei bis vier Eier.",
+    "optionen": [
+     "Im Frühling",
+     "Nachts",
+     "Seine Augen"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… legt das Weibchen zwei bis vier Eier.“ Wann legen Vögel ihre Eier?",
+     "Seine Augen": "Lies den Satz bis zum Ende: „… legt das Weibchen zwei bis vier Eier.“ Wann legen Vögel ihre Eier?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann legen Vögel ihre Eier?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Rothirsch: Welcher Satzanfang passt?",
+    "text": "___ ist groß und hat viele Enden.",
+    "optionen": [
+     "Sein Geweih",
+     "Die Hirschkühe",
+     "Außerdem"
+    ],
+    "loesung": "Sein Geweih",
+    "tipps": {
+     "Die Hirschkühe": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Die Hirschkühe“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist groß und hat viele Enden.“ Was hat viele Enden? Das trägt er auf dem Kopf."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was hat viele Enden? Das trägt er auf dem Kopf."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Rothirsch: Welcher Satzanfang passt?",
+    "text": "___ sind lang und schlank.",
+    "optionen": [
+     "Seine Beine",
+     "Sein Geweih",
+     "Außerdem"
+    ],
+    "loesung": "Seine Beine",
+    "tipps": {
+     "Sein Geweih": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Geweih“ ist nur eins.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… sind lang und schlank.“ Was ist lang und schlank? Davon hat er vier."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist lang und schlank? Davon hat er vier."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Rothirsch: Welcher Satzanfang passt?",
+    "text": "___ kommt er zum Fressen auf die Wiese.",
+    "optionen": [
+     "Abends",
+     "Außerdem",
+     "Sein Geweih"
+    ],
+    "loesung": "Abends",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… kommt er zum Fressen auf die Wiese.“ Wann kommen scheue Tiere aus dem Wald?",
+     "Sein Geweih": "Lies den Satz bis zum Ende: „… kommt er zum Fressen auf die Wiese.“ Wann kommen scheue Tiere aus dem Wald?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann kommen scheue Tiere aus dem Wald?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Rothirsch: Welcher Satzanfang passt?",
+    "text": "___ knabbert er an Baumrinde.",
+    "optionen": [
+     "Außerdem",
+     "Die Hirschkühe",
+     "Im Herbst"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Die Hirschkühe": "Lies den Satz bis zum Ende: „… knabbert er an Baumrinde.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr dazu.",
+     "Im Herbst": "Lies den Satz bis zum Ende: „… knabbert er an Baumrinde.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er frisst. Jetzt kommt noch mehr dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Rothirsch: Welcher Satzanfang passt?",
+    "text": "___ röhrt er laut im Wald.",
+    "optionen": [
+     "Im Herbst",
+     "Außerdem",
+     "Die Hirschkühe"
+    ],
+    "loesung": "Im Herbst",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… röhrt er laut im Wald.“ Wann färben sich die Blätter und der Hirsch ruft laut?",
+     "Die Hirschkühe": "Lies den Satz bis zum Ende: „… röhrt er laut im Wald.“ Wann färben sich die Blätter und der Hirsch ruft laut?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann färben sich die Blätter und der Hirsch ruft laut?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Rothirsch: Welcher Satzanfang passt?",
+    "text": "___ haben kein Geweih.",
+    "optionen": [
+     "Die Hirschkühe",
+     "Sein Geweih",
+     "Abends"
+    ],
+    "loesung": "Die Hirschkühe",
+    "tipps": {
+     "Sein Geweih": "Schau aufs Verb: „… haben“ passt zu MEHREREN Dingen. „Sein Geweih“ ist nur eins.",
+     "Abends": "Lies den Satz bis zum Ende: „… haben kein Geweih.“ Wer hat kein Geweih? Die Weibchen – davon gibt es mehrere."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wer hat kein Geweih? Die Weibchen – davon gibt es mehrere."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldmaus: Welcher Satzanfang passt?",
+    "text": "___ ist fast so lang wie ihr Körper.",
+    "optionen": [
+     "Ihr Schwanz",
+     "Ihre Ohren",
+     "Außerdem"
+    ],
+    "loesung": "Ihr Schwanz",
+    "tipps": {
+     "Ihre Ohren": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Ihre Ohren“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist fast so lang wie ihr Körper.“ Was ist so lang wie der Körper? Davon hat sie nur einen."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist so lang wie der Körper? Davon hat sie nur einen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldmaus: Welcher Satzanfang passt?",
+    "text": "___ sind groß und rund.",
+    "optionen": [
+     "Ihre Ohren",
+     "Ihr Schwanz",
+     "Nachts"
+    ],
+    "loesung": "Ihre Ohren",
+    "tipps": {
+     "Ihr Schwanz": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Ihr Schwanz“ ist nur eins.",
+     "Nachts": "Lies den Satz bis zum Ende: „… sind groß und rund.“ Was ist groß und rund? Sie hat zwei davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist groß und rund? Sie hat zwei davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldmaus: Welcher Satzanfang passt?",
+    "text": "___ geht sie auf Futtersuche.",
+    "optionen": [
+     "Nachts",
+     "Ihre Ohren",
+     "Außerdem"
+    ],
+    "loesung": "Nachts",
+    "tipps": {
+     "Ihre Ohren": "Lies den Satz bis zum Ende: „… geht sie auf Futtersuche.“ Die Waldmaus ist ein Nachttier. Wann sucht sie Futter?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… geht sie auf Futtersuche.“ Die Waldmaus ist ein Nachttier. Wann sucht sie Futter?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Die Waldmaus ist ein Nachttier. Wann sucht sie Futter?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldmaus: Welcher Satzanfang passt?",
+    "text": "___ frisst sie kleine Insekten.",
+    "optionen": [
+     "Außerdem",
+     "Nachts",
+     "Im Herbst"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… frisst sie kleine Insekten.“ Davor steht schon, was sie frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Im Herbst": "Lies den Satz bis zum Ende: „… frisst sie kleine Insekten.“ Davor steht schon, was sie frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was sie frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Waldmaus: Welcher Satzanfang passt?",
+    "text": "___ legt sie in ihrem Bau einen Vorrat an.",
+    "optionen": [
+     "Im Herbst",
+     "Nachts",
+     "Außerdem"
+    ],
+    "loesung": "Im Herbst",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… legt sie in ihrem Bau einen Vorrat an.“ Wann legen Tiere Vorräte für den Winter an?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… legt sie in ihrem Bau einen Vorrat an.“ Wann legen Tiere Vorräte für den Winter an?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann legen Tiere Vorräte für den Winter an?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Feldhase: Welcher Satzanfang passt?",
+    "text": "___ ist graubraun.",
+    "optionen": [
+     "Sein Fell",
+     "Seine Ohren",
+     "Tagsüber"
+    ],
+    "loesung": "Sein Fell",
+    "tipps": {
+     "Seine Ohren": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Ohren“ sind mehrere.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… ist graubraun.“ Was ist graubraun? Das gibt es nur einmal."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist graubraun? Das gibt es nur einmal."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Feldhase: Welcher Satzanfang passt?",
+    "text": "___ sind sehr lang und haben schwarze Spitzen.",
+    "optionen": [
+     "Seine Ohren",
+     "Sein Fell",
+     "Tagsüber"
+    ],
+    "loesung": "Seine Ohren",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… sind sehr lang und haben schwarze Spitzen.“ Was ist lang? Er hat zwei davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist lang? Er hat zwei davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Feldhase: Welcher Satzanfang passt?",
+    "text": "___ duckt er sich in eine flache Mulde.",
+    "optionen": [
+     "Tagsüber",
+     "Die Jungen",
+     "Im Frühling"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Die Jungen": "Lies den Satz bis zum Ende: „… duckt er sich in eine flache Mulde.“ Wann versteckt sich der Hase – am Tag oder in der Nacht?",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… duckt er sich in eine flache Mulde.“ Wann versteckt sich der Hase – am Tag oder in der Nacht?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann versteckt sich der Hase – am Tag oder in der Nacht?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Feldhase: Welcher Satzanfang passt?",
+    "text": "___ knabbert er im Winter an Rinde.",
+    "optionen": [
+     "Außerdem",
+     "Sein Fell",
+     "Im Frühling"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Sein Fell": "Lies den Satz bis zum Ende: „… knabbert er im Winter an Rinde.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr dazu.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… knabbert er im Winter an Rinde.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er frisst. Jetzt kommt noch mehr dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Feldhase: Welcher Satzanfang passt?",
+    "text": "___ bekommt die Häsin zwei bis vier Junge.",
+    "optionen": [
+     "Im Frühling",
+     "Tagsüber",
+     "Sein Fell"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Tagsüber": "Lies den Satz bis zum Ende: „… bekommt die Häsin zwei bis vier Junge.“ Wann bekommen viele Tiere ihre Jungen?",
+     "Sein Fell": "Lies den Satz bis zum Ende: „… bekommt die Häsin zwei bis vier Junge.“ Wann bekommen viele Tiere ihre Jungen?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann bekommen viele Tiere ihre Jungen?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Feldhase: Welcher Satzanfang passt?",
+    "text": "___ kommen mit Fell und offenen Augen zur Welt.",
+    "optionen": [
+     "Die Jungen",
+     "Sein Fell",
+     "Außerdem"
+    ],
+    "loesung": "Die Jungen",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… kommen“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… kommen mit Fell und offenen Augen zur Welt.“ Wer kommt zur Welt? Die Hasenkinder."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wer kommt zur Welt? Die Hasenkinder."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Biber: Welcher Satzanfang passt?",
+    "text": "___ ist breit und flach wie eine Kelle.",
+    "optionen": [
+     "Sein Schwanz",
+     "Seine Zähne",
+     "Außerdem"
+    ],
+    "loesung": "Sein Schwanz",
+    "tipps": {
+     "Seine Zähne": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Zähne“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist breit und flach wie eine Kelle.“ Was ist breit und flach? Davon hat er nur einen."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist breit und flach? Davon hat er nur einen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Biber: Welcher Satzanfang passt?",
+    "text": "___ sind orange und sehr scharf.",
+    "optionen": [
+     "Seine Zähne",
+     "Sein Schwanz",
+     "Im Herbst"
+    ],
+    "loesung": "Seine Zähne",
+    "tipps": {
+     "Sein Schwanz": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Schwanz“ ist nur eins.",
+     "Im Herbst": "Lies den Satz bis zum Ende: „… sind orange und sehr scharf.“ Was ist scharf? Davon hat er mehrere."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist scharf? Davon hat er mehrere."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Biber: Welcher Satzanfang passt?",
+    "text": "___ fällt er Bäume mit seinen Zähnen.",
+    "optionen": [
+     "Nachts",
+     "Sein Schwanz",
+     "Außerdem"
+    ],
+    "loesung": "Nachts",
+    "tipps": {
+     "Sein Schwanz": "Lies den Satz bis zum Ende: „… fällt er Bäume mit seinen Zähnen.“ Der Biber ist ein Nachttier. Wann arbeitet er?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… fällt er Bäume mit seinen Zähnen.“ Der Biber ist ein Nachttier. Wann arbeitet er?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Biber ist ein Nachttier. Wann arbeitet er?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Biber: Welcher Satzanfang passt?",
+    "text": "___ frisst er Wasserpflanzen.",
+    "optionen": [
+     "Außerdem",
+     "Nachts",
+     "Seine Zähne"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… frisst er Wasserpflanzen.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Seine Zähne": "Lies den Satz bis zum Ende: „… frisst er Wasserpflanzen.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Biber: Welcher Satzanfang passt?",
+    "text": "___ sammelt er Äste als Vorrat für den Winter.",
+    "optionen": [
+     "Im Herbst",
+     "Sein Schwanz",
+     "Nachts"
+    ],
+    "loesung": "Im Herbst",
+    "tipps": {
+     "Sein Schwanz": "Lies den Satz bis zum Ende: „… sammelt er Äste als Vorrat für den Winter.“ Wann legen Tiere Vorräte für den Winter an?",
+     "Nachts": "Lies den Satz bis zum Ende: „… sammelt er Äste als Vorrat für den Winter.“ Wann legen Tiere Vorräte für den Winter an?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann legen Tiere Vorräte für den Winter an?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Biber: Welcher Satzanfang passt?",
+    "text": "___ dass er Dämme aus Ästen baut.",
+    "optionen": [
+     "Eine Besonderheit ist,",
+     "Nachts",
+     "Sein Schwanz"
+    ],
+    "loesung": "Eine Besonderheit ist,",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… dass er Dämme aus Ästen baut.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?",
+     "Sein Schwanz": "Lies den Satz bis zum Ende: „… dass er Dämme aus Ästen baut.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Marienkäfer: Welcher Satzanfang passt?",
+    "text": "___ ist rund und glänzt rot.",
+    "optionen": [
+     "Sein Körper",
+     "Seine Punkte",
+     "Außerdem"
+    ],
+    "loesung": "Sein Körper",
+    "tipps": {
+     "Seine Punkte": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Punkte“ sind mehrere.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… ist rund und glänzt rot.“ Was ist rund und rot? Das gibt es nur einmal."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist rund und rot? Das gibt es nur einmal."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Marienkäfer: Welcher Satzanfang passt?",
+    "text": "___ sind schwarz.",
+    "optionen": [
+     "Seine Punkte",
+     "Sein Körper",
+     "Außerdem"
+    ],
+    "loesung": "Seine Punkte",
+    "tipps": {
+     "Sein Körper": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Körper“ ist nur eins.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… sind schwarz.“ Was ist schwarz? Davon hat er mehrere."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist schwarz? Davon hat er mehrere."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Marienkäfer: Welcher Satzanfang passt?",
+    "text": "___ krabbelt er über Blätter und Stängel.",
+    "optionen": [
+     "Tagsüber",
+     "Sein Körper",
+     "Im Winter"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Sein Körper": "Lies den Satz bis zum Ende: „… krabbelt er über Blätter und Stängel.“ Wann ist der Marienkäfer unterwegs – am Tag oder in der Nacht?",
+     "Im Winter": "Lies den Satz bis zum Ende: „… krabbelt er über Blätter und Stängel.“ Wann ist der Marienkäfer unterwegs – am Tag oder in der Nacht?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann ist der Marienkäfer unterwegs – am Tag oder in der Nacht?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Marienkäfer: Welcher Satzanfang passt?",
+    "text": "___ frisst er Blütenstaub.",
+    "optionen": [
+     "Außerdem",
+     "Im Winter",
+     "Tagsüber"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Im Winter": "Lies den Satz bis zum Ende: „… frisst er Blütenstaub.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… frisst er Blütenstaub.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Marienkäfer: Welcher Satzanfang passt?",
+    "text": "___ versteckt er sich unter Laub.",
+    "optionen": [
+     "Im Winter",
+     "Seine Punkte",
+     "Im Frühling"
+    ],
+    "loesung": "Im Winter",
+    "tipps": {
+     "Seine Punkte": "Lies den Satz bis zum Ende: „… versteckt er sich unter Laub.“ Wann ist es kalt und der Käfer braucht ein Versteck?",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… versteckt er sich unter Laub.“ Wann ist es kalt und der Käfer braucht ein Versteck?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann ist es kalt und der Käfer braucht ein Versteck?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Marienkäfer: Welcher Satzanfang passt?",
+    "text": "___ legt das Weibchen gelbe Eier.",
+    "optionen": [
+     "Im Frühling",
+     "Seine Punkte",
+     "Im Winter"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Seine Punkte": "Lies den Satz bis zum Ende: „… legt das Weibchen gelbe Eier.“ Wann beginnt das neue Leben bei den Käfern?",
+     "Im Winter": "Lies den Satz bis zum Ende: „… legt das Weibchen gelbe Eier.“ Wann beginnt das neue Leben bei den Käfern?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann beginnt das neue Leben bei den Käfern?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Fledermaus: Welcher Satzanfang passt?",
+    "text": "___ ist klein und pelzig.",
+    "optionen": [
+     "Ihr Körper",
+     "Ihre Flügel",
+     "Im Winter"
+    ],
+    "loesung": "Ihr Körper",
+    "tipps": {
+     "Ihre Flügel": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Ihre Flügel“ sind mehrere.",
+     "Im Winter": "Lies den Satz bis zum Ende: „… ist klein und pelzig.“ Was ist klein und pelzig? Das gibt es nur einmal."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist klein und pelzig? Das gibt es nur einmal."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Fledermaus: Welcher Satzanfang passt?",
+    "text": "___ sind aus dünner Haut.",
+    "optionen": [
+     "Ihre Flügel",
+     "Ihr Körper",
+     "Tagsüber"
+    ],
+    "loesung": "Ihre Flügel",
+    "tipps": {
+     "Ihr Körper": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Ihr Körper“ ist nur eins.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… sind aus dünner Haut.“ Womit fliegt sie? Sie hat zwei davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Womit fliegt sie? Sie hat zwei davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Fledermaus: Welcher Satzanfang passt?",
+    "text": "___ hängt sie kopfüber und schläft.",
+    "optionen": [
+     "Tagsüber",
+     "Nachts",
+     "Im Winter"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… hängt sie kopfüber und schläft.“ Die Fledermaus ist ein Nachttier. Wann schläft sie?",
+     "Im Winter": "Lies den Satz bis zum Ende: „… hängt sie kopfüber und schläft.“ Die Fledermaus ist ein Nachttier. Wann schläft sie?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Die Fledermaus ist ein Nachttier. Wann schläft sie?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Fledermaus: Welcher Satzanfang passt?",
+    "text": "___ fliegt sie auf die Jagd.",
+    "optionen": [
+     "Nachts",
+     "Im Winter",
+     "Tagsüber"
+    ],
+    "loesung": "Nachts",
+    "tipps": {
+     "Im Winter": "Lies den Satz bis zum Ende: „… fliegt sie auf die Jagd.“ Die Fledermaus ist ein Nachttier. Wann jagt sie?",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… fliegt sie auf die Jagd.“ Die Fledermaus ist ein Nachttier. Wann jagt sie?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Die Fledermaus ist ein Nachttier. Wann jagt sie?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Fledermaus: Welcher Satzanfang passt?",
+    "text": "___ trinkt sie im Flug Wasser aus Teichen.",
+    "optionen": [
+     "Außerdem",
+     "Im Winter",
+     "Tagsüber"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Im Winter": "Lies den Satz bis zum Ende: „… trinkt sie im Flug Wasser aus Teichen.“ Davor steht schon, was sie frisst. Jetzt kommt noch etwas dazu.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… trinkt sie im Flug Wasser aus Teichen.“ Davor steht schon, was sie frisst. Jetzt kommt noch etwas dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was sie frisst. Jetzt kommt noch etwas dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Fledermaus: Welcher Satzanfang passt?",
+    "text": "___ hält sie Winterschlaf.",
+    "optionen": [
+     "Im Winter",
+     "Nachts",
+     "Außerdem"
+    ],
+    "loesung": "Im Winter",
+    "tipps": {
+     "Nachts": "Lies den Satz bis zum Ende: „… hält sie Winterschlaf.“ Wann hält man Winterschlaf?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… hält sie Winterschlaf.“ Wann hält man Winterschlaf?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann hält man Winterschlaf?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Wolf: Welcher Satzanfang passt?",
+    "text": "___ ist grau und dicht.",
+    "optionen": [
+     "Sein Fell",
+     "Seine Zähne",
+     "Abends"
+    ],
+    "loesung": "Sein Fell",
+    "tipps": {
+     "Seine Zähne": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Zähne“ sind mehrere.",
+     "Abends": "Lies den Satz bis zum Ende: „… ist grau und dicht.“ Was ist grau und dicht? Das gibt es nur einmal."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist grau und dicht? Das gibt es nur einmal."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Wolf: Welcher Satzanfang passt?",
+    "text": "___ sind scharf und kräftig.",
+    "optionen": [
+     "Seine Zähne",
+     "Sein Fell",
+     "Im Frühling"
+    ],
+    "loesung": "Seine Zähne",
+    "tipps": {
+     "Sein Fell": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Fell“ ist nur eins.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… sind scharf und kräftig.“ Was ist scharf? Davon hat er viele."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist scharf? Davon hat er viele."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Wolf: Welcher Satzanfang passt?",
+    "text": "___ geht das Rudel auf die Jagd.",
+    "optionen": [
+     "Abends",
+     "Im Frühling",
+     "Seine Zähne"
+    ],
+    "loesung": "Abends",
+    "tipps": {
+     "Im Frühling": "Lies den Satz bis zum Ende: „… geht das Rudel auf die Jagd.“ Wann wird es dunkel und die Wölfe gehen los?",
+     "Seine Zähne": "Lies den Satz bis zum Ende: „… geht das Rudel auf die Jagd.“ Wann wird es dunkel und die Wölfe gehen los?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann wird es dunkel und die Wölfe gehen los?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Wolf: Welcher Satzanfang passt?",
+    "text": "___ frisst er Mäuse und Hasen.",
+    "optionen": [
+     "Außerdem",
+     "Eine Besonderheit ist,",
+     "Im Frühling"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Eine Besonderheit ist,": "Lies den Satz bis zum Ende: „… frisst er Mäuse und Hasen.“ Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… frisst er Mäuse und Hasen.“ Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Wolf: Welcher Satzanfang passt?",
+    "text": "___ bekommt die Wölfin vier bis sechs Welpen.",
+    "optionen": [
+     "Im Frühling",
+     "Eine Besonderheit ist,",
+     "Abends"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Eine Besonderheit ist,": "Lies den Satz bis zum Ende: „… bekommt die Wölfin vier bis sechs Welpen.“ Wann bekommen viele Tiere ihre Jungen?",
+     "Abends": "Lies den Satz bis zum Ende: „… bekommt die Wölfin vier bis sechs Welpen.“ Wann bekommen viele Tiere ihre Jungen?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann bekommen viele Tiere ihre Jungen?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Wolf: Welcher Satzanfang passt?",
+    "text": "___ dass Wölfe als Familie in einem Rudel leben.",
+    "optionen": [
+     "Eine Besonderheit ist,",
+     "Außerdem",
+     "Im Frühling"
+    ],
+    "loesung": "Eine Besonderheit ist,",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… dass Wölfe als Familie in einem Rudel leben.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… dass Wölfe als Familie in einem Rudel leben.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Luchs: Welcher Satzanfang passt?",
+    "text": "___ ist kurz und hat eine schwarze Spitze.",
+    "optionen": [
+     "Sein Schwanz",
+     "Seine Ohren",
+     "Mit seinen Augen"
+    ],
+    "loesung": "Sein Schwanz",
+    "tipps": {
+     "Seine Ohren": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Ohren“ sind mehrere.",
+     "Mit seinen Augen": "Lies den Satz bis zum Ende: „… ist kurz und hat eine schwarze Spitze.“ Was ist kurz? Davon hat er nur einen."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist kurz? Davon hat er nur einen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Luchs: Welcher Satzanfang passt?",
+    "text": "___ sind spitz und haben Haarpinsel.",
+    "optionen": [
+     "Seine Ohren",
+     "Sein Schwanz",
+     "Im Frühling"
+    ],
+    "loesung": "Seine Ohren",
+    "tipps": {
+     "Sein Schwanz": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Schwanz“ ist nur eins.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… sind spitz und haben Haarpinsel.“ Was hat Haarpinsel? Er hat zwei davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was hat Haarpinsel? Er hat zwei davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Luchs: Welcher Satzanfang passt?",
+    "text": "___ schleicht er leise durch den Wald.",
+    "optionen": [
+     "Nachts",
+     "Außerdem",
+     "Im Frühling"
+    ],
+    "loesung": "Nachts",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… schleicht er leise durch den Wald.“ Der Luchs jagt im Dunkeln. Wann schleicht er los?",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… schleicht er leise durch den Wald.“ Der Luchs jagt im Dunkeln. Wann schleicht er los?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Luchs jagt im Dunkeln. Wann schleicht er los?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Luchs: Welcher Satzanfang passt?",
+    "text": "___ fängt er Mäuse und Vögel.",
+    "optionen": [
+     "Außerdem",
+     "Seine Ohren",
+     "Im Frühling"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Seine Ohren": "Lies den Satz bis zum Ende: „… fängt er Mäuse und Vögel.“ Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… fängt er Mäuse und Vögel.“ Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er jagt. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Luchs: Welcher Satzanfang passt?",
+    "text": "___ bekommt das Weibchen zwei oder drei Junge.",
+    "optionen": [
+     "Im Frühling",
+     "Außerdem",
+     "Nachts"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… bekommt das Weibchen zwei oder drei Junge.“ Wann bekommen viele Tiere ihre Jungen?",
+     "Nachts": "Lies den Satz bis zum Ende: „… bekommt das Weibchen zwei oder drei Junge.“ Wann bekommen viele Tiere ihre Jungen?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann bekommen viele Tiere ihre Jungen?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Luchs: Welcher Satzanfang passt?",
+    "text": "___ kann er im Dunkeln sehr gut sehen.",
+    "optionen": [
+     "Mit seinen Augen",
+     "Seine Ohren",
+     "Im Frühling"
+    ],
+    "loesung": "Mit seinen Augen",
+    "tipps": {
+     "Seine Ohren": "Lies den Satz bis zum Ende: „… kann er im Dunkeln sehr gut sehen.“ Womit sieht man?",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… kann er im Dunkeln sehr gut sehen.“ Womit sieht man?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Womit sieht man?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Eichelhäher: Welcher Satzanfang passt?",
+    "text": "___ ist rötlich braun.",
+    "optionen": [
+     "Sein Gefieder",
+     "Seine Flügelfedern",
+     "Eine Besonderheit ist,"
+    ],
+    "loesung": "Sein Gefieder",
+    "tipps": {
+     "Seine Flügelfedern": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Seine Flügelfedern“ sind mehrere.",
+     "Eine Besonderheit ist,": "Lies den Satz bis zum Ende: „… ist rötlich braun.“ Was ist rötlich braun? Das ganze Federkleid – ein Wort für alle Federn."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist rötlich braun? Das ganze Federkleid – ein Wort für alle Federn."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Eichelhäher: Welcher Satzanfang passt?",
+    "text": "___ sind blau und schwarz gestreift.",
+    "optionen": [
+     "Seine Flügelfedern",
+     "Sein Gefieder",
+     "Im Herbst"
+    ],
+    "loesung": "Seine Flügelfedern",
+    "tipps": {
+     "Sein Gefieder": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Sein Gefieder“ ist nur eins.",
+     "Im Herbst": "Lies den Satz bis zum Ende: „… sind blau und schwarz gestreift.“ Was ist gestreift? Davon hat er mehrere."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist gestreift? Davon hat er mehrere."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Eichelhäher: Welcher Satzanfang passt?",
+    "text": "___ sammelt er Eicheln und versteckt sie.",
+    "optionen": [
+     "Im Herbst",
+     "Außerdem",
+     "Seine Flügelfedern"
+    ],
+    "loesung": "Im Herbst",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… sammelt er Eicheln und versteckt sie.“ Wann fallen die Eicheln von den Bäumen?",
+     "Seine Flügelfedern": "Lies den Satz bis zum Ende: „… sammelt er Eicheln und versteckt sie.“ Wann fallen die Eicheln von den Bäumen?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann fallen die Eicheln von den Bäumen?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Eichelhäher: Welcher Satzanfang passt?",
+    "text": "___ frisst er manchmal Vogeleier.",
+    "optionen": [
+     "Außerdem",
+     "Eine Besonderheit ist,",
+     "Im Herbst"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Eine Besonderheit ist,": "Lies den Satz bis zum Ende: „… frisst er manchmal Vogeleier.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Im Herbst": "Lies den Satz bis zum Ende: „… frisst er manchmal Vogeleier.“ Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was er frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Eichelhäher: Welcher Satzanfang passt?",
+    "text": "___ findet er viele seiner Verstecke wieder.",
+    "optionen": [
+     "Im Winter",
+     "Seine Flügelfedern",
+     "Sein Gefieder"
+    ],
+    "loesung": "Im Winter",
+    "tipps": {
+     "Seine Flügelfedern": "Lies den Satz bis zum Ende: „… findet er viele seiner Verstecke wieder.“ Wann braucht er seinen Vorrat, weil es wenig Futter gibt?",
+     "Sein Gefieder": "Lies den Satz bis zum Ende: „… findet er viele seiner Verstecke wieder.“ Wann braucht er seinen Vorrat, weil es wenig Futter gibt?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann braucht er seinen Vorrat, weil es wenig Futter gibt?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Der Eichelhäher: Welcher Satzanfang passt?",
+    "text": "___ dass er die Rufe anderer Tiere nachmachen kann.",
+    "optionen": [
+     "Eine Besonderheit ist,",
+     "Im Herbst",
+     "Seine Flügelfedern"
+    ],
+    "loesung": "Eine Besonderheit ist,",
+    "tipps": {
+     "Im Herbst": "Lies den Satz bis zum Ende: „… dass er die Rufe anderer Tiere nachmachen kann.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?",
+     "Seine Flügelfedern": "Lies den Satz bis zum Ende: „… dass er die Rufe anderer Tiere nachmachen kann.“ Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Der Rest fängt mit „dass“ an. Welcher Satzanfang endet mit einem Komma?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Erdkröte: Welcher Satzanfang passt?",
+    "text": "___ ist warzig und braun.",
+    "optionen": [
+     "Ihre Haut",
+     "Ihre Augen",
+     "Tagsüber"
+    ],
+    "loesung": "Ihre Haut",
+    "tipps": {
+     "Ihre Augen": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Ihre Augen“ sind mehrere.",
+     "Tagsüber": "Lies den Satz bis zum Ende: „… ist warzig und braun.“ Was ist warzig? Das gibt es nur einmal."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist warzig? Das gibt es nur einmal."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Erdkröte: Welcher Satzanfang passt?",
+    "text": "___ sind goldfarben.",
+    "optionen": [
+     "Ihre Augen",
+     "Ihre Haut",
+     "Außerdem"
+    ],
+    "loesung": "Ihre Augen",
+    "tipps": {
+     "Ihre Haut": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Ihre Haut“ ist nur eins.",
+     "Außerdem": "Lies den Satz bis zum Ende: „… sind goldfarben.“ Was ist goldfarben? Sie hat zwei davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist goldfarben? Sie hat zwei davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Erdkröte: Welcher Satzanfang passt?",
+    "text": "___ versteckt sie sich unter Steinen.",
+    "optionen": [
+     "Tagsüber",
+     "Außerdem",
+     "Im Frühling"
+    ],
+    "loesung": "Tagsüber",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… versteckt sie sich unter Steinen.“ Wann versteckt sich die Kröte – am Tag oder in der Nacht?",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… versteckt sie sich unter Steinen.“ Wann versteckt sich die Kröte – am Tag oder in der Nacht?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann versteckt sich die Kröte – am Tag oder in der Nacht?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Erdkröte: Welcher Satzanfang passt?",
+    "text": "___ fängt sie Spinnen.",
+    "optionen": [
+     "Außerdem",
+     "Ihre Augen",
+     "Im Frühling"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Ihre Augen": "Lies den Satz bis zum Ende: „… fängt sie Spinnen.“ Davor steht schon, was sie frisst. Jetzt kommt noch mehr Futter dazu.",
+     "Im Frühling": "Lies den Satz bis zum Ende: „… fängt sie Spinnen.“ Davor steht schon, was sie frisst. Jetzt kommt noch mehr Futter dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was sie frisst. Jetzt kommt noch mehr Futter dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Erdkröte: Welcher Satzanfang passt?",
+    "text": "___ wandert sie zu ihrem Teich und legt Laich.",
+    "optionen": [
+     "Im Frühling",
+     "Außerdem",
+     "Ihre Augen"
+    ],
+    "loesung": "Im Frühling",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… wandert sie zu ihrem Teich und legt Laich.“ Wann wandern Kröten zum Teich?",
+     "Ihre Augen": "Lies den Satz bis zum Ende: „… wandert sie zu ihrem Teich und legt Laich.“ Wann wandern Kröten zum Teich?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann wandern Kröten zum Teich?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Weinbergschnecke: Welcher Satzanfang passt?",
+    "text": "___ ist rund und hart.",
+    "optionen": [
+     "Ihr Haus",
+     "Ihre Fühler",
+     "Nach einem Regen"
+    ],
+    "loesung": "Ihr Haus",
+    "tipps": {
+     "Ihre Fühler": "Schau aufs Verb: „… ist“ passt zu EINEM Ding. „Ihre Fühler“ sind mehrere.",
+     "Nach einem Regen": "Lies den Satz bis zum Ende: „… ist rund und hart.“ Was ist rund und hart? Davon hat sie nur eins."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was ist rund und hart? Davon hat sie nur eins."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Weinbergschnecke: Welcher Satzanfang passt?",
+    "text": "___ sind lang und können sich einziehen.",
+    "optionen": [
+     "Ihre Fühler",
+     "Ihr Haus",
+     "Im Winter"
+    ],
+    "loesung": "Ihre Fühler",
+    "tipps": {
+     "Ihr Haus": "Schau aufs Verb: „… sind“ passt zu MEHREREN Dingen. „Ihr Haus“ ist nur eins.",
+     "Im Winter": "Lies den Satz bis zum Ende: „… sind lang und können sich einziehen.“ Was kann sich einziehen? Sie hat vier davon."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Was kann sich einziehen? Sie hat vier davon."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Weinbergschnecke: Welcher Satzanfang passt?",
+    "text": "___ kommt sie aus ihrem Haus.",
+    "optionen": [
+     "Nach einem Regen",
+     "Ihr Haus",
+     "Außerdem"
+    ],
+    "loesung": "Nach einem Regen",
+    "tipps": {
+     "Ihr Haus": "Lies den Satz bis zum Ende: „… kommt sie aus ihrem Haus.“ Schnecken mögen es feucht. Wann kommen sie heraus?",
+     "Außerdem": "Lies den Satz bis zum Ende: „… kommt sie aus ihrem Haus.“ Schnecken mögen es feucht. Wann kommen sie heraus?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Schnecken mögen es feucht. Wann kommen sie heraus?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Weinbergschnecke: Welcher Satzanfang passt?",
+    "text": "___ raspelt sie Kalk von Steinen.",
+    "optionen": [
+     "Außerdem",
+     "Nach einem Regen",
+     "Ihr Haus"
+    ],
+    "loesung": "Außerdem",
+    "tipps": {
+     "Nach einem Regen": "Lies den Satz bis zum Ende: „… raspelt sie Kalk von Steinen.“ Davor steht schon, was sie frisst. Jetzt kommt noch etwas dazu.",
+     "Ihr Haus": "Lies den Satz bis zum Ende: „… raspelt sie Kalk von Steinen.“ Davor steht schon, was sie frisst. Jetzt kommt noch etwas dazu."
+    },
+    "tipp": "Lies den Satz bis zum Ende. Davor steht schon, was sie frisst. Jetzt kommt noch etwas dazu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Weinbergschnecke: Welcher Satzanfang passt?",
+    "text": "___ verschließt sie ihr Haus mit einem Deckel.",
+    "optionen": [
+     "Im Winter",
+     "Außerdem",
+     "Nach einem Regen"
+    ],
+    "loesung": "Im Winter",
+    "tipps": {
+     "Außerdem": "Lies den Satz bis zum Ende: „… verschließt sie ihr Haus mit einem Deckel.“ Wann ist es kalt und die Schnecke macht ihr Haus zu?",
+     "Nach einem Regen": "Lies den Satz bis zum Ende: „… verschließt sie ihr Haus mit einem Deckel.“ Wann ist es kalt und die Schnecke macht ihr Haus zu?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Wann ist es kalt und die Schnecke macht ihr Haus zu?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Die Weinbergschnecke: Welcher Satzanfang passt?",
+    "text": "___ gleitet sie auf einer Schleimspur.",
+    "optionen": [
+     "Mit ihrem Fuß",
+     "Nach einem Regen",
+     "Im Winter"
+    ],
+    "loesung": "Mit ihrem Fuß",
+    "tipps": {
+     "Nach einem Regen": "Lies den Satz bis zum Ende: „… gleitet sie auf einer Schleimspur.“ Womit kriecht die Schnecke?",
+     "Im Winter": "Lies den Satz bis zum Ende: „… gleitet sie auf einer Schleimspur.“ Womit kriecht die Schnecke?"
+    },
+    "tipp": "Lies den Satz bis zum Ende. Womit kriecht die Schnecke?"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „tagsüber“: Das Eichhörnchen klettert tagsüber auf Bäume.",
+    "teile": [
+     "Tagsüber",
+     "klettert",
+     "das Eichhörnchen",
+     "auf Bäume."
+    ],
+    "tipp": "Beginne mit „tagsüber“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „im Winter“: Der Igel schläft im Winter.",
+    "teile": [
+     "Im Winter",
+     "schläft",
+     "der Igel."
+    ],
+    "tipp": "Beginne mit „im Winter“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „nachts“: Der Fuchs jagt nachts Mäuse.",
+    "teile": [
+     "Nachts",
+     "jagt",
+     "der Fuchs",
+     "Mäuse."
+    ],
+    "tipp": "Beginne mit „nachts“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „in einem alten Baum“: Der Specht baut seine Höhle in einem alten Baum.",
+    "teile": [
+     "In einem alten Baum",
+     "baut",
+     "der Specht",
+     "seine Höhle."
+    ],
+    "tipp": "Beginne mit „in einem alten Baum“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „am liebsten“: Das Reh frisst am liebsten Kräuter.",
+    "teile": [
+     "Am liebsten",
+     "frisst",
+     "das Reh",
+     "Kräuter."
+    ],
+    "tipp": "Beginne mit „am liebsten“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „im Sommer“: Die Ameisen sammeln im Sommer Futter.",
+    "teile": [
+     "Im Sommer",
+     "sammeln",
+     "die Ameisen",
+     "Futter."
+    ],
+    "tipp": "Beginne mit „im Sommer“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „nach vier Wochen“: Die jungen Füchse verlassen nach vier Wochen den Bau.",
+    "teile": [
+     "Nach vier Wochen",
+     "verlassen",
+     "die jungen Füchse",
+     "den Bau."
+    ],
+    "tipp": "Beginne mit „nach vier Wochen“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „im Herbst“: Das Eichhörnchen vergräbt im Herbst Nüsse.",
+    "teile": [
+     "Im Herbst",
+     "vergräbt",
+     "das Eichhörnchen",
+     "Nüsse."
+    ],
+    "tipp": "Beginne mit „im Herbst“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „am Boden“: Die Amsel sucht am Boden nach Würmern.",
+    "teile": [
+     "Am Boden",
+     "sucht",
+     "die Amsel",
+     "nach Würmern."
+    ],
+    "tipp": "Beginne mit „am Boden“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „in einem großen Bau“: Der Dachs wohnt in einem großen Bau.",
+    "teile": [
+     "In einem großen Bau",
+     "wohnt",
+     "der Dachs."
+    ],
+    "tipp": "Beginne mit „in einem großen Bau“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „abends“: Die Amsel singt abends auf einem hohen Ast.",
+    "teile": [
+     "Abends",
+     "singt",
+     "die Amsel",
+     "auf einem hohen Ast."
+    ],
+    "tipp": "Beginne mit „abends“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „im Mai“: Das Reh bekommt im Mai ein Kitz.",
+    "teile": [
+     "Im Mai",
+     "bekommt",
+     "das Reh",
+     "ein Kitz."
+    ],
+    "tipp": "Beginne mit „im Mai“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „tagsüber“: Der Dachs schläft tagsüber in seinem Bau.",
+    "teile": [
+     "Tagsüber",
+     "schläft",
+     "der Dachs",
+     "in seinem Bau."
+    ],
+    "tipp": "Beginne mit „tagsüber“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „in der Nacht“: Die Eule jagt in der Nacht.",
+    "teile": [
+     "In der Nacht",
+     "jagt",
+     "die Eule."
+    ],
+    "tipp": "Beginne mit „in der Nacht“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „am Fluss“: Der Biber baut am Fluss einen Damm.",
+    "teile": [
+     "Am Fluss",
+     "baut",
+     "der Biber",
+     "einen Damm."
+    ],
+    "tipp": "Beginne mit „am Fluss“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „tagsüber“: Die Fledermaus hängt tagsüber kopfüber.",
+    "teile": [
+     "Tagsüber",
+     "hängt",
+     "die Fledermaus",
+     "kopfüber."
+    ],
+    "tipp": "Beginne mit „tagsüber“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „im Herbst“: Der Hirsch röhrt im Herbst laut.",
+    "teile": [
+     "Im Herbst",
+     "röhrt",
+     "der Hirsch",
+     "laut."
+    ],
+    "tipp": "Beginne mit „im Herbst“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „im Frühling“: Die Kröte wandert im Frühling zum Teich.",
+    "teile": [
+     "Im Frühling",
+     "wandert",
+     "die Kröte",
+     "zum Teich."
+    ],
+    "tipp": "Beginne mit „im Frühling“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „leise“: Der Luchs schleicht leise durch den Wald.",
+    "teile": [
+     "Leise",
+     "schleicht",
+     "der Luchs",
+     "durch den Wald."
+    ],
+    "tipp": "Beginne mit „leise“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle den Satz um und beginne mit „im Herbst“: Die Waldmaus versteckt im Herbst Samen.",
+    "teile": [
+     "Im Herbst",
+     "versteckt",
+     "die Waldmaus",
+     "Samen."
+    ],
+    "tipp": "Beginne mit „im Herbst“. Danach kommt das Verb – es steht immer an zweiter Stelle. Dann: Wer tut etwas?"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Im Winter hält der Igel Winterschlaf.",
+    "text": "Im Winter hält der Igel Winterschlaff.",
+    "fehlerwort": "Winterschlaff",
+    "richtig": "Winterschlaf",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "schlafen hat ein langes a – deshalb nur ein f."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Die Wölfe leben im Rudel.",
+    "text": "Die Wölfe Leben im Rudel.",
+    "fehlerwort": "Leben",
+    "richtig": "leben",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "„leben“ ist ein Verb – Verben schreibt man klein."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Abends singt das Männchen.",
+    "text": "Anders singt das Männchen.",
+    "fehlerwort": "Anders",
+    "richtig": "Abends",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "„Anders“ ist ein anderes Wort! Vergleiche Buchstabe für Buchstabe."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Die Eule schläft in einer Baumhöhle.",
+    "text": "Die Eule schläft in einer Baumhöle.",
+    "fehlerwort": "Baumhöle",
+    "richtig": "Baumhöhle",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Höhle schreibt man mit h nach dem ö."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Der Biber hat scharfe Zähne.",
+    "text": "Der Biber hat scharfe Zehne.",
+    "fehlerwort": "Zehne",
+    "richtig": "Zähne",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Zahn – Zähne, deshalb ä."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Wildschwein – Nachwuchs: Frischlinge, gestreiftes Fell",
+    "optionen": [
+     "Die Jungen heißen Frischlinge und haben ein gestreiftes Fell.",
+     "Die Jungen heißen Frischlinge, gestreiftes Fell.",
+     "Plötzlich rannten Frischlinge über den Weg."
+    ],
+    "loesung": "Die Jungen heißen Frischlinge und haben ein gestreiftes Fell.",
+    "tipps": {
+     "Die Jungen heißen Frischlinge, gestreiftes Fell.": "Hier wurden die Stichpunkte nur aneinandergehängt. Lies laut – klingt das wie ein richtiger Satz?",
+     "Plötzlich rannten Frischlinge über den Weg.": "„Plötzlich“ macht es spannend – das gehört in eine Geschichte."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Die Ameise frisst Insekten.",
+    "text": "Die Ameise frist Insekten.",
+    "fehlerwort": "frist",
+    "richtig": "frisst",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Nach kurzem i kommt hier ss: frisst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "In einem Busch baut sie ihr Nest.",
+    "text": "In einema Busch baut sie ihr Nest.",
+    "fehlerwort": "einema",
+    "richtig": "einem",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Am Ende ist ein Buchstabe zu viel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Ameise – Besonderheit: lebt in einem Staat mit einer Königin",
+    "optionen": [
+     "Eine Besonderheit ist, dass Ameisen in einem Staat mit einer Königin leben.",
+     "Das Tier lebt in einem Stamm mit einer Königin.",
+     "Besonderheit Staat Königin."
+    ],
+    "loesung": "Eine Besonderheit ist, dass Ameisen in einem Staat mit einer Königin leben.",
+    "tipps": {
+     "Das Tier lebt in einem Stamm mit einer Königin.": "Vergleiche genau mit dem Stichpunkt: Dort steht „Staat“, nicht „Stamm“.",
+     "Besonderheit Staat Königin.": "Das sind nur Stichpunkte, kein ganzer Satz."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Im Herbst fallen die Blätter.",
+    "text": "Im Herpst fallen die Blätter.",
+    "fehlerwort": "Herpst",
+    "richtig": "Herbst",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Herbst schreibt man mit b."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Eichhörnchen – Nahrung: Nüsse, Samen, Pilze",
+    "optionen": [
+     "Am liebsten frisst das Eichhörnchen Nüsse, Samen und Pilze.",
+     "Am liebsten frist das Eichhörnchen Nüsse, Samen und Pilze.",
+     "Ich habe dem Eichhörnchen Nüsse gegeben."
+    ],
+    "loesung": "Am liebsten frisst das Eichhörnchen Nüsse, Samen und Pilze.",
+    "tipps": {
+     "Am liebsten frist das Eichhörnchen Nüsse, Samen und Pilze.": "Schau genau: „frisst“ hat ein kurzes i – danach kommt ss.",
+     "Ich habe dem Eichhörnchen Nüsse gegeben.": "„Ich habe …“ erzählt ein Erlebnis – das gehört in eine Geschichte."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Specht – Aussehen: Federn schwarz, weiß, rot",
+    "optionen": [
+     "Seine Federn sind schwarz, weiß und rot.",
+     "Seine Federn ist schwarz, weiß und rot.",
+     "Federn schwarz weiß rot."
+    ],
+    "loesung": "Seine Federn sind schwarz, weiß und rot.",
+    "tipps": {
+     "Seine Federn ist schwarz, weiß und rot.": "Federn sind viele – also „sind“, nicht „ist“.",
+     "Federn schwarz weiß rot.": "Das sind nur Stichpunkte. Im Satz fehlt das Verb."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Fledermaus – Lebensraum: Höhlen, Dachböden, alte Bäume",
+    "optionen": [
+     "Die Fledermaus lebt in Höhlen, auf Dachböden und in alten Bäumen.",
+     "Die Fledermaus lebt in Höhlen, Dachböden, alte Bäume.",
+     "Die Fledermaus lebt in Hölen, auf Dachböden und in alten Bäumen."
+    ],
+    "loesung": "Die Fledermaus lebt in Höhlen, auf Dachböden und in alten Bäumen.",
+    "tipps": {
+     "Die Fledermaus lebt in Höhlen, Dachböden, alte Bäume.": "Hier wurden die Stichpunkte nur aneinandergehängt. Lies laut – klingt das wie ein richtiger Satz?",
+     "Die Fledermaus lebt in Hölen, auf Dachböden und in alten Bäumen.": "Vergleiche genau mit dem Stichpunkt: Höhlen schreibt man mit h nach dem ö."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Ameisen leben in einem Staat.",
+    "text": "Ameisen leben in einem Stamm.",
+    "fehlerwort": "Stamm",
+    "richtig": "Staat",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "„Stamm“ ist ein anderes Wort – im Original steht „Staat“."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Die Jungen verlassen den Bau.",
+    "text": "Die Jungen verlasen den Bau.",
+    "fehlerwort": "verlasen",
+    "richtig": "verlassen",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Nach kurzem a kommt hier ss: verlassen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Reh – Nachwuchs: im Mai, ein oder zwei Kitze",
+    "optionen": [
+     "Im Mai bekommt die Ricke ein oder zwei Kitze.",
+     "Im mai bekommt die Ricke ein oder zwei Kitze.",
+     "Mai, Kitze, zwei."
+    ],
+    "loesung": "Im Mai bekommt die Ricke ein oder zwei Kitze.",
+    "tipps": {
+     "Im mai bekommt die Ricke ein oder zwei Kitze.": "„Mai“ ist ein Monat, also ein Nomen – Nomen schreibt man groß.",
+     "Mai, Kitze, zwei.": "Das sind nur Stichpunkte, kein ganzer Satz."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Im Frühling baut die Amsel ein Nest.",
+    "text": "Im Fruling baut die Amsel ein Nest.",
+    "fehlerwort": "Fruling",
+    "richtig": "Frühling",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Frühling schreibt man mit üh."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Die Ameise lebt im Wald.",
+    "text": "Die Ameise Lebt im Wald.",
+    "fehlerwort": "Lebt",
+    "richtig": "lebt",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "„lebt“ ist ein Verb – Verben schreibt man klein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Biber – Besonderheit: baut Dämme aus Ästen",
+    "optionen": [
+     "Eine Besonderheit ist, dass der Biber Dämme aus Ästen baut.",
+     "Eine Besonderheit ist, dass der Biber Dämme aus Ästen Baut.",
+     "Ich habe einmal einen Biberdamm gesehen."
+    ],
+    "loesung": "Eine Besonderheit ist, dass der Biber Dämme aus Ästen baut.",
+    "tipps": {
+     "Eine Besonderheit ist, dass der Biber Dämme aus Ästen Baut.": "„baut“ ist ein Verb – Verben schreibt man klein.",
+     "Ich habe einmal einen Biberdamm gesehen.": "„Ich habe …“ erzählt ein Erlebnis – das gehört in eine Geschichte."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Nach zwei Wochen verlassen sie das Nest.",
+    "text": "Nach zwei Wochenverlassen sie das Nest.",
+    "fehlerwort": "Wochenverlassen",
+    "richtig": "Wochen verlassen",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Hier fehlt eine Lücke zwischen zwei Wörtern."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Erdkröte – Nachwuchs: im Frühling, Laich im Teich",
+    "optionen": [
+     "Im Frühling legt die Erdkröte ihren Laich in einen Teich.",
+     "Im Frühling legt die Erdkröte ihren Laich in einen Teig.",
+     "Frühling, Laich, Teich."
+    ],
+    "loesung": "Im Frühling legt die Erdkröte ihren Laich in einen Teich.",
+    "tipps": {
+     "Im Frühling legt die Erdkröte ihren Laich in einen Teig.": "Teig ist zum Backen! Vergleiche genau: Im Stichpunkt steht „Teich“.",
+     "Frühling, Laich, Teich.": "Das sind nur Stichpunkte, kein ganzer Satz."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Dachs – Aussehen: Kopf schwarz-weiß gestreift",
+    "optionen": [
+     "Der Kopf des Dachses ist schwarz-weiß gestreift.",
+     "Der Kopf des Dachses Ist schwarz-weiß gestreift.",
+     "Kopf schwarz weiß gestreift."
+    ],
+    "loesung": "Der Kopf des Dachses ist schwarz-weiß gestreift.",
+    "tipps": {
+     "Der Kopf des Dachses Ist schwarz-weiß gestreift.": "„ist“ ist ein Verb – Verben schreibt man klein.",
+     "Kopf schwarz weiß gestreift.": "Das sind nur Stichpunkte. Im Satz fehlt das Verb."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Igel – Besonderheit: hält Winterschlaf",
+    "optionen": [
+     "Im Winter hält der Igel einen langen Winterschlaf.",
+     "Der Igel Hält Winterschlaf.",
+     "Gestern habe ich einen schlafenden Igel gesehen."
+    ],
+    "loesung": "Im Winter hält der Igel einen langen Winterschlaf.",
+    "tipps": {
+     "Der Igel Hält Winterschlaf.": "„hält“ ist ein Verb – Verben schreibt man klein.",
+     "Gestern habe ich einen schlafenden Igel gesehen.": "„Gestern“ und „ich“ – das ist eine Geschichte, kein Lexikon."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Der Hirsch frisst Gras und Kräuter.",
+    "text": "Der Hirsch frisst Gras und Kreuter.",
+    "fehlerwort": "Kreuter",
+    "richtig": "Kräuter",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Kraut – Kräuter, deshalb äu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Das Eichhörnchen sammelt Nüsse.",
+    "text": "Das Eichhörnchen sammelt Nüse.",
+    "fehlerwort": "Nüse",
+    "richtig": "Nüsse",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Nüsse schreibt man mit ss."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Luchs – Lebensraum: dichte Wälder",
+    "optionen": [
+     "Der Luchs lebt in dichten Wäldern.",
+     "Der Luchs lebt in dichten Wälder.",
+     "Eines Nachts schlich ein Luchs an unserem Zelt vorbei."
+    ],
+    "loesung": "Der Luchs lebt in dichten Wäldern.",
+    "tipps": {
+     "Der Luchs lebt in dichten Wälder.": "Lies genau: „in dichten Wäldern“ – am Ende fehlt ein n.",
+     "Eines Nachts schlich ein Luchs an unserem Zelt vorbei.": "„Eines Nachts“ und „unserem Zelt“ – das ist eine Geschichte."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Waldkauz – Nahrung: Mäuse, kleine Vögel",
+    "optionen": [
+     "Der Waldkauz frisst Mäuse und kleine Vögel.",
+     "Der Waldkauz frist Mäuse und kleine Vögel.",
+     "Der Waldkauz frisst Mäuse, kleine Vögel."
+    ],
+    "loesung": "Der Waldkauz frisst Mäuse und kleine Vögel.",
+    "tipps": {
+     "Der Waldkauz frist Mäuse und kleine Vögel.": "Schau genau: „frisst“ hat ein kurzes i – danach kommt ss.",
+     "Der Waldkauz frisst Mäuse, kleine Vögel.": "Fast! Vor dem letzten Stichpunkt kommt „und“."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Seine Federn sind schwarz.",
+    "text": "Seine Feder sind schwarz.",
+    "fehlerwort": "Feder",
+    "richtig": "Federn",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Ein Buchstabe fehlt am Ende: Federn."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Wolf – Besonderheit: lebt mit seiner Familie im Rudel",
+    "optionen": [
+     "Der Wolf lebt mit seiner Familie in einem Rudel.",
+     "Der Wolf leben mit seiner Familie in einem Rudel.",
+     "Auf einmal heulte ein Wolf ganz laut."
+    ],
+    "loesung": "Der Wolf lebt mit seiner Familie in einem Rudel.",
+    "tipps": {
+     "Der Wolf leben mit seiner Familie in einem Rudel.": "Es ist nur EIN Wolf – also „lebt“, nicht „leben“.",
+     "Auf einmal heulte ein Wolf ganz laut.": "„Auf einmal“ macht es spannend – das gehört in eine Geschichte."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Amsel – Lebensraum: Wälder, Gärten, Parks",
+    "optionen": [
+     "Die Amsel lebt in Wäldern, Gärten und Parks.",
+     "Die Amsel lebt in Wäldern, Gärten, Parks.",
+     "Die Amsel lebt in Wäldern, Gärten und Parks und und und."
+    ],
+    "loesung": "Die Amsel lebt in Wäldern, Gärten und Parks.",
+    "tipps": {
+     "Die Amsel lebt in Wäldern, Gärten, Parks.": "Fast! Vor dem letzten Stichpunkt kommt „und“.",
+     "Die Amsel lebt in Wäldern, Gärten und Parks und und und.": "Ein „und“ reicht – nur vor dem letzten Teil."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Fuchs – Lebensraum: Wald, Felder, Bau",
+    "optionen": [
+     "Der Fuchs wohnt in einem Bau im Wald oder am Feld.",
+     "Der Fuchs Lebt im Wald und auf Feldern.",
+     "Auf einmal kam ein Fuchs aus seinem Bau."
+    ],
+    "loesung": "Der Fuchs wohnt in einem Bau im Wald oder am Feld.",
+    "tipps": {
+     "Der Fuchs Lebt im Wald und auf Feldern.": "„lebt“ ist ein Verb – Verben schreibt man klein.",
+     "Auf einmal kam ein Fuchs aus seinem Bau.": "„Auf einmal“ macht es spannend – das gehört in eine Geschichte."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Feldhase – Aussehen: lange Ohren mit schwarzen Spitzen",
+    "optionen": [
+     "Seine Ohren sind lang und haben schwarze Spitzen.",
+     "Seine Ohren ist lang und hat schwarze Spitzen.",
+     "Ohren lang, schwarze Spitzen."
+    ],
+    "loesung": "Seine Ohren sind lang und haben schwarze Spitzen.",
+    "tipps": {
+     "Seine Ohren ist lang und hat schwarze Spitzen.": "Ohren sind zwei – also „sind“ und „haben“, nicht „ist“ und „hat“.",
+     "Ohren lang, schwarze Spitzen.": "Das sind nur Stichpunkte. Im Satz fehlt das Verb."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Der Specht hämmert Löcher in die Rinde.",
+    "text": "Der Specht hemmert Löcher in die Rinde.",
+    "fehlerwort": "hemmert",
+    "richtig": "hämmert",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "hämmern kommt von Hammer – deshalb ä."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Der Igel schläft tagsüber.",
+    "text": "Der Igel schläft tagüber.",
+    "fehlerwort": "tagüber",
+    "richtig": "tagsüber",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Ein Buchstabe fehlt: tag-s-über."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Abends kommt das Reh auf die Wiese.",
+    "text": "Abends kommt das Reh auf die Wise.",
+    "fehlerwort": "Wise",
+    "richtig": "Wiese",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Wiese hat ein langes i – man schreibt ie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Abschreibfehler! Vergleiche Wort für Wort mit dem Original.",
+    "original": "Der Fuchs hat spitze Ohren.",
+    "text": "Der Fuchs hat spize Ohren.",
+    "fehlerwort": "spize",
+    "richtig": "spitze",
+    "tipp": "Vergleiche Buchstabe für Buchstabe mit dem Original.",
+    "erklaerung": "Nach kurzem i kommt tz: spitze."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Igel – Nahrung: Käfer, Würmer, Schnecken",
+    "optionen": [
+     "Der Igel frisst Käfer, Würmer und Schnecken.",
+     "Der Igel frist Käfer, Würmer und Schnecken.",
+     "Igel Käfer Würmer Schnecken."
+    ],
+    "loesung": "Der Igel frisst Käfer, Würmer und Schnecken.",
+    "tipps": {
+     "Der Igel frist Käfer, Würmer und Schnecken.": "Schau genau: „frisst“ hat ein kurzes i – danach kommt ss.",
+     "Igel Käfer Würmer Schnecken.": "Das sind nur Stichpunkte. Im Satz fehlt das Verb."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Ameise – Lebensraum: Wälder, großer Hügel aus Nadeln",
+    "optionen": [
+     "Die Ameise lebt im Wald in einem großen Hügel aus Nadeln.",
+     "Die Ameise lebt in Wäldern, großen Hügel aus Nadeln.",
+     "Eines Tages lief ich zu einem Ameisenhügel."
+    ],
+    "loesung": "Die Ameise lebt im Wald in einem großen Hügel aus Nadeln.",
+    "tipps": {
+     "Die Ameise lebt in Wäldern, großen Hügel aus Nadeln.": "Hier wurden die Stichpunkte nur aneinandergehängt. Lies laut – klingt das wie ein richtiger Satz?",
+     "Eines Tages lief ich zu einem Ameisenhügel.": "„Eines Tages“ und „ich“ – das gehört in eine Geschichte."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Ameise – Nahrung: Insekten, Honigtau",
+    "optionen": [
+     "Ameisen fressen Insekten und Honigtau.",
+     "Sie frist Insekten, Honigtau.",
+     "Plötzlich sah ich eine Ameise mit Honigtau."
+    ],
+    "loesung": "Ameisen fressen Insekten und Honigtau.",
+    "tipps": {
+     "Sie frist Insekten, Honigtau.": "Zwei Fehler: „frisst“ schreibt man mit ss, und Stichpunkte verbindet man mit „und“.",
+     "Plötzlich sah ich eine Ameise mit Honigtau.": "„Plötzlich“ und „ich“ – das klingt wie eine Geschichte, nicht wie ein Lexikon."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Satz passt ins Waldlexikon?",
+    "satz": "Stichpunkte zum Tier Marienkäfer – Nahrung: Blattläuse",
+    "optionen": [
+     "Der Marienkäfer frisst am liebsten Blattläuse.",
+     "Der marienkäfer frisst am liebsten Blattläuse.",
+     "Blattläuse lecker."
+    ],
+    "loesung": "Der Marienkäfer frisst am liebsten Blattläuse.",
+    "tipps": {
+     "Der marienkäfer frisst am liebsten Blattläuse.": "„Marienkäfer“ ist ein Nomen – Nomen schreibt man groß.",
+     "Blattläuse lecker.": "Das ist kein ganzer Satz. Es fehlt, wer etwas tut, und das Verb."
+    },
+    "erklaerung": "Richtig! Ein ganzer Satz, Stichpunkte mit „und“ verbunden und genau abgeschrieben."
+   }
+  ]
+ },
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05"
+}

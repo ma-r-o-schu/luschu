@@ -1,0 +1,46 @@
+{
+  "id": "k2-wortarten",
+  "titel": "Wortarten: Nomen, Verb, Adjektiv",
+  "klasse": "2",
+  "fach": "deutsch",
+  "lehrplan": "D 1/2 Lernbereich 4: Sprachgebrauch und Sprache untersuchen",
+  "passtZu": "Wortarten-Hausaufgaben",
+  "sichtbar": true,
+  "video": { "youtubeId": "", "titel": "", "kanal": "" },
+  "merksatz": "Nomen sind Namen für Dinge, Tiere und Menschen (groß!). Verben sagen, was jemand tut. Adjektive sagen, wie etwas ist.",
+  "beispiele": ["Nomen: der Hund, die Kuh", "Verb: rennen, frisst", "Adjektiv: laut, weich"],
+  "erzieherHinweis": "Ziel: Nomen, Verben und Adjektive sicher unterscheiden und Nomen großschreiben. Hilfsfragen: Passt der/die/das davor? (Nomen) – Was tut jemand? (Verb) – Wie ist es? (Adjektiv). Häufiger Fehler: Adjektive werden großgeschrieben.",
+  "bereiche": {
+    "ueben": [
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Die Kuh frisst Gras.", "markiert": "Kuh", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Nomen", "tipp": "Passt „die“ davor? Die Kuh – dann ist es ein Nomen." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Das Pferd rennt über die Wiese.", "markiert": "rennt", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Verb", "tipp": "Was tut das Pferd? Es rennt. Wörter, die sagen, was jemand tut, sind Verben." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Der Hahn ist laut.", "markiert": "laut", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Adjektiv", "tipp": "Wie ist der Hahn? Laut. Wörter, die sagen, wie etwas ist, sind Adjektive." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Die Katze schläft im Stall.", "markiert": "schläft", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Verb", "tipp": "Was tut die Katze? Sie schläft. Das ist ein Verb." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Das kleine Schwein quiekt.", "markiert": "kleine", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Adjektiv", "tipp": "Wie ist das Schwein? Klein. Das ist ein Adjektiv." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Der Bauer fährt Traktor.", "markiert": "Bauer", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Nomen", "tipp": "Passt „der“ davor? Der Bauer – dann ist es ein Nomen." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Die Ente schwimmt im Teich.", "markiert": "Teich", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Nomen", "tipp": "Der Teich – man kann „der“ davorsetzen. Also ein Nomen." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Das Lamm ist weich.", "markiert": "weich", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Adjektiv", "tipp": "Wie ist das Lamm? Weich. Das ist ein Adjektiv." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Die Hühner picken Körner.", "markiert": "picken", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Verb", "tipp": "Was tun die Hühner? Sie picken. Das ist ein Verb." },
+      { "typ": "auswahl", "frage": "Welche Wortart ist das unterstrichene Wort?", "satz": "Der Hund bellt am Tor.", "markiert": "Hund", "optionen": ["Nomen", "Verb", "Adjektiv"], "loesung": "Nomen", "tipp": "Der Hund – „der“ passt davor. Also ein Nomen." }
+    ],
+    "vertiefen": [
+      { "typ": "fehler_finden", "text": "Die katze trinkt Milch.", "fehlerwort": "katze", "richtig": "Katze", "tipp": "Suche das Nomen. Nomen schreibt man groß." },
+      { "typ": "fehler_finden", "text": "Der Hund Bellt am Tor.", "fehlerwort": "Bellt", "richtig": "bellt", "tipp": "Verben schreibt man klein – außer am Satzanfang." },
+      { "typ": "fehler_finden", "text": "Das Pferd hat eine lange mähne.", "fehlerwort": "mähne", "richtig": "Mähne", "tipp": "Die Mähne – „die“ passt davor. Nomen schreibt man groß." },
+      { "typ": "fehler_finden", "text": "Die Kuh ist Braun.", "fehlerwort": "Braun", "richtig": "braun", "tipp": "Wie ist die Kuh? Adjektive schreibt man klein." },
+      { "typ": "fehler_finden", "text": "Im stall schlafen die Schafe.", "fehlerwort": "stall", "richtig": "Stall", "tipp": "Der Stall ist ein Nomen. Nomen schreibt man groß." },
+      { "typ": "fehler_finden", "text": "Der Bauer Füttert die Ziegen.", "fehlerwort": "Füttert", "richtig": "füttert", "tipp": "Was tut der Bauer? Verben schreibt man klein." },
+      { "typ": "fehler_finden", "text": "Die Gans hat weiße federn.", "fehlerwort": "federn", "richtig": "Federn", "tipp": "Die Federn – das ist ein Nomen. Groß schreiben!" },
+      { "typ": "fehler_finden", "text": "Das Ferkel ist Klein.", "fehlerwort": "Klein", "richtig": "klein", "tipp": "Wie ist das Ferkel? Adjektive schreibt man klein." }
+    ],
+    "anwenden": [
+      { "typ": "luecke", "frage": "Setze ein Adjektiv ein.", "text": "Die Milch ist ___.", "optionen": ["kalt", "trinkt", "Becher"], "loesung": "kalt", "tipps": { "trinkt": "„trinkt“ ist ein Verb. Gesucht ist ein Wort: Wie ist die Milch?", "Becher": "„Becher“ ist ein Nomen. Gesucht: Wie ist die Milch?" } },
+      { "typ": "luecke", "frage": "Setze ein Verb ein.", "text": "Der Hahn ___ am Morgen.", "optionen": ["kräht", "Zaun", "bunt"], "loesung": "kräht", "tipps": { "Zaun": "„Zaun“ ist ein Nomen. Was tut der Hahn?", "bunt": "„bunt“ ist ein Adjektiv. Was tut der Hahn?" } },
+      { "typ": "luecke", "frage": "Setze ein Nomen ein.", "text": "Die ___ legt ein Ei.", "optionen": ["Henne", "laut", "läuft"], "loesung": "Henne", "tipps": { "laut": "„laut“ ist ein Adjektiv. Wer legt ein Ei?", "läuft": "„läuft“ ist ein Verb. Wer legt ein Ei?" } },
+      { "typ": "luecke", "frage": "Setze ein Adjektiv ein.", "text": "Der Traktor ist ___.", "optionen": ["rot", "fährt", "Reifen"], "loesung": "rot", "tipps": { "fährt": "„fährt“ ist ein Verb. Wie ist der Traktor?", "Reifen": "„Reifen“ ist ein Nomen. Wie ist der Traktor?" } },
+      { "typ": "luecke", "frage": "Setze ein Verb ein.", "text": "Die Schafe ___ auf der Wiese.", "optionen": ["grasen", "Wolle", "weich"], "loesung": "grasen", "tipps": { "Wolle": "„Wolle“ ist ein Nomen. Was tun die Schafe?", "weich": "„weich“ ist ein Adjektiv. Was tun die Schafe?" } },
+      { "typ": "luecke", "frage": "Setze ein Nomen ein.", "text": "Der ___ bellt.", "optionen": ["Hund", "schnell", "springt"], "loesung": "Hund", "tipps": { "schnell": "„schnell“ ist ein Adjektiv. Wer bellt?", "springt": "„springt“ ist ein Verb. Wer bellt?" } }
+    ]
+  },
+  "stand": "2026-12-05"
+}

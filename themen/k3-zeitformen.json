@@ -1,0 +1,493 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "deutsch",
+ "lehrplan": "D 3/4 Lernbereich 4: Sprachgebrauch und Sprache untersuchen",
+ "id": "k3-zeitformen",
+ "titel": "Zeitformen: Gegenwart und Vergangenheit",
+ "passtZu": "Zeitformen (Gegenwart, 1. und 2. Vergangenheit)",
+ "merksatz": "Gegenwart: ich spiele. 1. Vergangenheit: ich spielte (in Geschichten). 2. Vergangenheit: ich habe gespielt (beim Erzählen) – mit habe/bin.",
+ "beispiele": [
+  "ich gehe – ich ging – ich bin gegangen",
+  "ich spiele – ich spielte – ich habe gespielt"
+ ],
+ "erzieherHinweis": "Zeitform am Verb erkennen. Unregelmäßige Verben (gehen – ging) auswendig üben. Bei der 2. Vergangenheit: haben oder sein? Bewegung von A nach B und Veränderung meist mit sein.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "Gegenwart",
+     "1. Vergangenheit",
+     "2. Vergangenheit"
+    ],
+    "loesung": "Gegenwart",
+    "tipps": {
+     "1. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele).",
+     "2. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele)."
+    },
+    "tipp": "Gegenwart: Es passiert jetzt (ich spiele).",
+    "satz": "Ich spiele Fußball."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "1. Vergangenheit",
+     "Gegenwart",
+     "2. Vergangenheit"
+    ],
+    "loesung": "1. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+     "2. Vergangenheit": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten."
+    },
+    "tipp": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+    "satz": "Lena sang ein Lied."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "2. Vergangenheit",
+     "Gegenwart",
+     "1. Vergangenheit"
+    ],
+    "loesung": "2. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+     "1. Vergangenheit": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich."
+    },
+    "tipp": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+    "satz": "Wir sind in den Zoo gegangen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "Gegenwart",
+     "1. Vergangenheit",
+     "2. Vergangenheit"
+    ],
+    "loesung": "Gegenwart",
+    "tipps": {
+     "1. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele).",
+     "2. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele)."
+    },
+    "tipp": "Gegenwart: Es passiert jetzt (ich spiele).",
+    "satz": "Der Hund bellt laut."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "1. Vergangenheit",
+     "Gegenwart",
+     "2. Vergangenheit"
+    ],
+    "loesung": "1. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+     "2. Vergangenheit": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten."
+    },
+    "tipp": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+    "satz": "Tom las ein Buch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "2. Vergangenheit",
+     "Gegenwart",
+     "1. Vergangenheit"
+    ],
+    "loesung": "2. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+     "1. Vergangenheit": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich."
+    },
+    "tipp": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+    "satz": "Die Kinder haben gelacht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "Gegenwart",
+     "1. Vergangenheit",
+     "2. Vergangenheit"
+    ],
+    "loesung": "Gegenwart",
+    "tipps": {
+     "1. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele).",
+     "2. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele)."
+    },
+    "tipp": "Gegenwart: Es passiert jetzt (ich spiele).",
+    "satz": "Mama fährt nach Hause."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "1. Vergangenheit",
+     "Gegenwart",
+     "2. Vergangenheit"
+    ],
+    "loesung": "1. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+     "2. Vergangenheit": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten."
+    },
+    "tipp": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+    "satz": "Ich aß eine Brezel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "2. Vergangenheit",
+     "Gegenwart",
+     "1. Vergangenheit"
+    ],
+    "loesung": "2. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+     "1. Vergangenheit": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich."
+    },
+    "tipp": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+    "satz": "Der Vogel ist weggeflogen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "Gegenwart",
+     "1. Vergangenheit",
+     "2. Vergangenheit"
+    ],
+    "loesung": "Gegenwart",
+    "tipps": {
+     "1. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele).",
+     "2. Vergangenheit": "Gegenwart: Es passiert jetzt (ich spiele)."
+    },
+    "tipp": "Gegenwart: Es passiert jetzt (ich spiele).",
+    "satz": "Wir malen ein Bild."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "1. Vergangenheit",
+     "Gegenwart",
+     "2. Vergangenheit"
+    ],
+    "loesung": "1. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+     "2. Vergangenheit": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten."
+    },
+    "tipp": "1. Vergangenheit: Es ist vorbei, ein Wort als Verb (ich spielte). So schreibt man in Geschichten.",
+    "satz": "Es schneite."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Zeitform steht der Satz?",
+    "optionen": [
+     "2. Vergangenheit",
+     "Gegenwart",
+     "1. Vergangenheit"
+    ],
+    "loesung": "2. Vergangenheit",
+    "tipps": {
+     "Gegenwart": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+     "1. Vergangenheit": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich."
+    },
+    "tipp": "2. Vergangenheit: Es ist vorbei, zwei Teile: habe/bin + Verb (ich habe gespielt). So erzählt man mündlich.",
+    "satz": "Opa hat auf dem Sofa geschlafen."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Setze „gehen“ in der 1. Vergangenheit ein.",
+    "text": "Gestern ___ ich zur Oma.",
+    "optionen": [
+     "ging",
+     "gehte",
+     "gang"
+    ],
+    "loesung": "ging",
+    "tipps": {
+     "gehte": "„gehen“ ist ein unregelmäßiges Verb: gehen – ging. Lies den Satz mit jeder Form laut.",
+     "gang": "„gehen“ ist ein unregelmäßiges Verb: gehen – ging. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„gehen“ ist ein unregelmäßiges Verb: gehen – ging. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „essen“ in der 1. Vergangenheit ein.",
+    "text": "Am Sonntag ___ wir Pizza.",
+    "optionen": [
+     "aßen",
+     "essten",
+     "aßten"
+    ],
+    "loesung": "aßen",
+    "tipps": {
+     "essten": "„essen“ ist ein unregelmäßiges Verb: essen – aß. Lies den Satz mit jeder Form laut.",
+     "aßten": "„essen“ ist ein unregelmäßiges Verb: essen – aß. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„essen“ ist ein unregelmäßiges Verb: essen – aß. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „schreiben“ in der 1. Vergangenheit ein.",
+    "text": "Lena ___ einen Brief.",
+    "optionen": [
+     "schrieb",
+     "schreibte",
+     "schrub"
+    ],
+    "loesung": "schrieb",
+    "tipps": {
+     "schreibte": "„schreiben“ ist ein unregelmäßiges Verb: schreiben – schrieb. Lies den Satz mit jeder Form laut.",
+     "schrub": "„schreiben“ ist ein unregelmäßiges Verb: schreiben – schrieb. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„schreiben“ ist ein unregelmäßiges Verb: schreiben – schrieb. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „laufen“ in der 1. Vergangenheit ein.",
+    "text": "Der Hund ___ schnell weg.",
+    "optionen": [
+     "lief",
+     "laufte",
+     "lauf"
+    ],
+    "loesung": "lief",
+    "tipps": {
+     "laufte": "„laufen“ ist ein unregelmäßiges Verb: laufen – lief. Lies den Satz mit jeder Form laut.",
+     "lauf": "„laufen“ ist ein unregelmäßiges Verb: laufen – lief. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„laufen“ ist ein unregelmäßiges Verb: laufen – lief. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „springen“ in der 1. Vergangenheit ein.",
+    "text": "Das Pferd ___ über den Zaun.",
+    "optionen": [
+     "sprang",
+     "springte",
+     "sprung"
+    ],
+    "loesung": "sprang",
+    "tipps": {
+     "springte": "„springen“ ist ein unregelmäßiges Verb: springen – sprang. Lies den Satz mit jeder Form laut.",
+     "sprung": "„springen“ ist ein unregelmäßiges Verb: springen – sprang. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„springen“ ist ein unregelmäßiges Verb: springen – sprang. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „finden“ in der 1. Vergangenheit ein.",
+    "text": "Tim ___ einen Euro.",
+    "optionen": [
+     "fand",
+     "findete",
+     "fund"
+    ],
+    "loesung": "fand",
+    "tipps": {
+     "findete": "„finden“ ist ein unregelmäßiges Verb: finden – fand. Lies den Satz mit jeder Form laut.",
+     "fund": "„finden“ ist ein unregelmäßiges Verb: finden – fand. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„finden“ ist ein unregelmäßiges Verb: finden – fand. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „trinken“ in der 1. Vergangenheit ein.",
+    "text": "Mia ___ einen Kakao.",
+    "optionen": [
+     "trank",
+     "trinkte",
+     "trunk"
+    ],
+    "loesung": "trank",
+    "tipps": {
+     "trinkte": "„trinken“ ist ein unregelmäßiges Verb: trinken – trank. Lies den Satz mit jeder Form laut.",
+     "trunk": "„trinken“ ist ein unregelmäßiges Verb: trinken – trank. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„trinken“ ist ein unregelmäßiges Verb: trinken – trank. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „sehen“ in der 1. Vergangenheit ein.",
+    "text": "Wir ___ einen Regenbogen.",
+    "optionen": [
+     "sahen",
+     "seheten",
+     "sehten"
+    ],
+    "loesung": "sahen",
+    "tipps": {
+     "seheten": "„sehen“ ist ein unregelmäßiges Verb: sehen – sah. Lies den Satz mit jeder Form laut.",
+     "sehten": "„sehen“ ist ein unregelmäßiges Verb: sehen – sah. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„sehen“ ist ein unregelmäßiges Verb: sehen – sah. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „bringen“ in der 1. Vergangenheit ein.",
+    "text": "Papa ___ Brötchen mit.",
+    "optionen": [
+     "brachte",
+     "bringte",
+     "brang"
+    ],
+    "loesung": "brachte",
+    "tipps": {
+     "bringte": "„bringen“ ist ein unregelmäßiges Verb: bringen – brachte. Lies den Satz mit jeder Form laut.",
+     "brang": "„bringen“ ist ein unregelmäßiges Verb: bringen – brachte. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„bringen“ ist ein unregelmäßiges Verb: bringen – brachte. Lies den Satz mit jeder Form laut."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze „kommen“ in der 1. Vergangenheit ein.",
+    "text": "Der Bus ___ zu spät.",
+    "optionen": [
+     "kam",
+     "kommte",
+     "komm"
+    ],
+    "loesung": "kam",
+    "tipps": {
+     "kommte": "„kommen“ ist ein unregelmäßiges Verb: kommen – kam. Lies den Satz mit jeder Form laut.",
+     "komm": "„kommen“ ist ein unregelmäßiges Verb: kommen – kam. Lies den Satz mit jeder Form laut."
+    },
+    "tipp": "„kommen“ ist ein unregelmäßiges Verb: kommen – kam. Lies den Satz mit jeder Form laut."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Ich ___ ein Eis gegessen.",
+    "optionen": [
+     "habe",
+     "bin"
+    ],
+    "loesung": "habe",
+    "tipps": {
+     "bin": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Wir ___ nach Italien gefahren.",
+    "optionen": [
+     "sind",
+     "haben"
+    ],
+    "loesung": "sind",
+    "tipps": {
+     "haben": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Lena ___ ein Bild gemalt.",
+    "optionen": [
+     "hat",
+     "ist"
+    ],
+    "loesung": "hat",
+    "tipps": {
+     "ist": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Der Ball ___ ins Wasser gefallen.",
+    "optionen": [
+     "ist",
+     "hat"
+    ],
+    "loesung": "ist",
+    "tipps": {
+     "hat": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Ihr ___ viel gelacht.",
+    "optionen": [
+     "habt",
+     "seid"
+    ],
+    "loesung": "habt",
+    "tipps": {
+     "seid": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Die Kinder ___ nach Hause gelaufen.",
+    "optionen": [
+     "sind",
+     "haben"
+    ],
+    "loesung": "sind",
+    "tipps": {
+     "haben": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Du ___ das Spiel gewonnen.",
+    "optionen": [
+     "hast",
+     "bist"
+    ],
+    "loesung": "hast",
+    "tipps": {
+     "bist": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   },
+   {
+    "typ": "luecke",
+    "frage": "haben oder sein? Ergänze die 2. Vergangenheit.",
+    "text": "Opa ___ eingeschlafen.",
+    "optionen": [
+     "ist",
+     "hat"
+    ],
+    "loesung": "ist",
+    "tipps": {
+     "hat": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+    },
+    "tipp": "Bei Bewegung von einem Ort zum anderen und bei Veränderung (einschlafen, fallen) nimmt man meist „sein“, sonst „haben“."
+   }
+  ]
+ }
+}

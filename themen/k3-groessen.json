@@ -1,0 +1,264 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "mathe",
+ "id": "k3-groessen",
+ "titel": "Längen, Gewichte, Zeit",
+ "lehrplan": "M 3/4 Lernbereich 3: Größen und Messen",
+ "passtZu": "Größen und Messen",
+ "merksatz": "1 m = 100 cm · 1 km = 1000 m · 1 kg = 1000 g · 1 t = 1000 kg · 1 h = 60 min · 1 min = 60 s.",
+ "beispiele": [
+  "2 m = 200 cm",
+  "3 kg = 3000 g",
+  "1 h = 60 min"
+ ],
+ "erzieherHinweis": "Umrechnungszahlen sicher können und Größen schätzen (Stützpunktvorstellungen: Tür ca. 2 m, Tafel Schokolade 100 g, Liter Milch ca. 1 kg).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "zahl",
+    "frage": "1 m = ? cm",
+    "loesung": 100,
+    "tipp": "1 Meter hat 100 Zentimeter."
+   },
+   {
+    "typ": "zahl",
+    "frage": "3 m = ? cm",
+    "loesung": 300,
+    "tipp": "1 m = 100 cm, also 3 m = 3 · 100 cm."
+   },
+   {
+    "typ": "zahl",
+    "frage": "1 km = ? m",
+    "loesung": 1000,
+    "tipp": "1 Kilometer hat 1000 Meter."
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 km = ? m",
+    "loesung": 2000,
+    "tipp": "1 km = 1000 m, also 2 km = 2000 m."
+   },
+   {
+    "typ": "zahl",
+    "frage": "1 kg = ? g",
+    "loesung": 1000,
+    "tipp": "1 Kilogramm hat 1000 Gramm."
+   },
+   {
+    "typ": "zahl",
+    "frage": "5 kg = ? g",
+    "loesung": 5000,
+    "tipp": "1 kg = 1000 g."
+   },
+   {
+    "typ": "zahl",
+    "frage": "1 t = ? kg",
+    "loesung": 1000,
+    "tipp": "1 Tonne hat 1000 Kilogramm."
+   },
+   {
+    "typ": "zahl",
+    "frage": "1 h = ? min",
+    "loesung": 60,
+    "tipp": "1 Stunde hat 60 Minuten."
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 h = ? min",
+    "loesung": 120,
+    "tipp": "1 h = 60 min, also 2 h = 60 + 60."
+   },
+   {
+    "typ": "zahl",
+    "frage": "1 min = ? s",
+    "loesung": 60,
+    "tipp": "1 Minute hat 60 Sekunden."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Eine Tür ist etwa 2 …",
+    "optionen": [
+     "m",
+     "cm",
+     "km"
+    ],
+    "loesung": "m",
+    "tipps": {
+     "cm": "Stell dich neben eine Tür: Sie ist größer als du.",
+     "km": "Stell dich neben eine Tür: Sie ist größer als du."
+    },
+    "tipp": "Stell dich neben eine Tür: Sie ist größer als du."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Ein Bleistift ist etwa 17 …",
+    "optionen": [
+     "cm",
+     "m",
+     "km"
+    ],
+    "loesung": "cm",
+    "tipps": {
+     "m": "Ein Bleistift passt in die Hand.",
+     "km": "Ein Bleistift passt in die Hand."
+    },
+    "tipp": "Ein Bleistift passt in die Hand."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Von München nach Augsburg sind es etwa 60 …",
+    "optionen": [
+     "km",
+     "m",
+     "cm"
+    ],
+    "loesung": "km",
+    "tipps": {
+     "m": "Lange Strecken misst man in Kilometern.",
+     "cm": "Lange Strecken misst man in Kilometern."
+    },
+    "tipp": "Lange Strecken misst man in Kilometern."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Eine Tafel Schokolade wiegt 100 …",
+    "optionen": [
+     "g",
+     "kg",
+     "t"
+    ],
+    "loesung": "g",
+    "tipps": {
+     "kg": "Leichte Dinge wiegt man in Gramm.",
+     "t": "Leichte Dinge wiegt man in Gramm."
+    },
+    "tipp": "Leichte Dinge wiegt man in Gramm."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Ein Kind wiegt etwa 30 …",
+    "optionen": [
+     "kg",
+     "g",
+     "t"
+    ],
+    "loesung": "kg",
+    "tipps": {
+     "g": "Menschen wiegt man in Kilogramm.",
+     "t": "Menschen wiegt man in Kilogramm."
+    },
+    "tipp": "Menschen wiegt man in Kilogramm."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Ein Elefant wiegt etwa 5 …",
+    "optionen": [
+     "t",
+     "kg",
+     "g"
+    ],
+    "loesung": "t",
+    "tipps": {
+     "kg": "Sehr schwere Dinge wiegt man in Tonnen.",
+     "g": "Sehr schwere Dinge wiegt man in Tonnen."
+    },
+    "tipp": "Sehr schwere Dinge wiegt man in Tonnen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Eine Schulstunde dauert 45 …",
+    "optionen": [
+     "min",
+     "h",
+     "s"
+    ],
+    "loesung": "min",
+    "tipps": {
+     "h": "Eine Stunde hat 60 Minuten – die Schulstunde ist kürzer.",
+     "s": "Eine Stunde hat 60 Minuten – die Schulstunde ist kürzer."
+    },
+    "tipp": "Eine Stunde hat 60 Minuten – die Schulstunde ist kürzer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit passt? Zähneputzen dauert etwa 3 …",
+    "optionen": [
+     "min",
+     "h",
+     "s"
+    ],
+    "loesung": "min",
+    "tipps": {
+     "h": "Die Sanduhr beim Zähneputzen läuft ein paar Minuten.",
+     "s": "Die Sanduhr beim Zähneputzen läuft ein paar Minuten."
+    },
+    "tipp": "Die Sanduhr beim Zähneputzen läuft ein paar Minuten."
+   },
+   {
+    "typ": "zahl",
+    "frage": "1 m 25 cm = ? cm",
+    "loesung": 125,
+    "tipp": "1 m = 100 cm, dazu 25 cm."
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 kg 500 g = ? g",
+    "loesung": 2500,
+    "tipp": "2 kg = 2000 g, dazu 500 g."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "frage": "? min",
+    "loesung": 90,
+    "tipp": "Eine Stunde (60 min) und eine halbe Stunde (30 min).",
+    "text": "Der Film dauert eineinhalb Stunden. Wie viele Minuten sind das?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? cm",
+    "loesung": 35,
+    "tipp": "1 m = 100 cm. 100 cm − 65 cm.",
+    "text": "Ein Band ist 1 m lang. Mia schneidet 65 cm ab. Wie lang ist der Rest?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? g",
+    "loesung": 750,
+    "tipp": "1 kg = 1000 g. 1000 g − 250 g.",
+    "text": "In einer Packung ist 1 kg Mehl. Für den Kuchen braucht man 250 g. Wie viel Mehl bleibt übrig?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? m",
+    "loesung": 400,
+    "tipp": "Viermal 100 m.",
+    "text": "Ein Läufer läuft 4 Runden zu je 100 m. Wie viele Meter läuft er?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? min",
+    "loesung": 25,
+    "tipp": "Von 7:35 bis 8:00 sind es 25 Minuten.",
+    "text": "Ben geht um 7:35 Uhr los. Die Schule beginnt um 8:00 Uhr. Wie viele Minuten hat er Zeit?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? kg",
+    "loesung": 12,
+    "tipp": "Dreimal 4 kg.",
+    "text": "Ein Sack Kartoffeln wiegt 4 kg. Wie viel wiegen 3 Säcke?"
+   }
+  ]
+ }
+}

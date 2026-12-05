@@ -1,0 +1,284 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "mathe",
+ "id": "k3-zahlenraum-1000",
+ "titel": "Zahlen bis 1000",
+ "lehrplan": "M 3/4 Lernbereich 1: Zahlen und Operationen",
+ "passtZu": "Zahlenraum bis 1.000",
+ "merksatz": "Jede Ziffer hat ihren Platz: Hunderter (H), Zehner (Z), Einer (E). 347 = 3 H + 4 Z + 7 E.",
+ "beispiele": [
+  "347 = 300 + 40 + 7",
+  "Nachbarhunderter von 347: 300 und 400"
+ ],
+ "erzieherHinweis": "Stellenwerte H/Z/E sicher können, Zahlen vergleichen, Nachbarzehner und -hunderter, Rechnen mit glatten Hundertern und Zehnern. Hilfe: Stellenwerttafel.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "zahl",
+    "frage": "3 H + 8 Z + 3 E = ?",
+    "loesung": 383,
+    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "6 H + 9 Z + 4 E = ?",
+    "loesung": 694,
+    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "7 H + 1 Z + 6 E = ?",
+    "loesung": 716,
+    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "5 H + 2 Z + 2 E = ?",
+    "loesung": 522,
+    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "5 H + 6 Z + 4 E = ?",
+    "loesung": 564,
+    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "3 H + 4 Z + 5 E = ?",
+    "loesung": 345,
+    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "205: Die Zehnerziffer ist ?",
+    "loesung": 0,
+    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+   },
+   {
+    "typ": "zahl",
+    "frage": "660: Die Zehnerziffer ist ?",
+    "loesung": 6,
+    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+   },
+   {
+    "typ": "zahl",
+    "frage": "826: Die Zehnerziffer ist ?",
+    "loesung": 2,
+    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+   },
+   {
+    "typ": "zahl",
+    "frage": "542: Die Zehnerziffer ist ?",
+    "loesung": 4,
+    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+   },
+   {
+    "typ": "zahl",
+    "frage": "500 + 100 = ?",
+    "loesung": 600,
+    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+   },
+   {
+    "typ": "zahl",
+    "frage": "700 + 100 = ?",
+    "loesung": 800,
+    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+   },
+   {
+    "typ": "zahl",
+    "frage": "100 + 500 = ?",
+    "loesung": 600,
+    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+   },
+   {
+    "typ": "zahl",
+    "frage": "400 + 100 = ?",
+    "loesung": 500,
+    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zahl",
+    "frage": "Der nächste Hunderter nach 592 ist ?",
+    "loesung": 600,
+    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der nächste Hunderter nach 417 ist ?",
+    "loesung": 500,
+    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der nächste Hunderter nach 883 ist ?",
+    "loesung": 900,
+    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der nächste Hunderter nach 724 ist ?",
+    "loesung": 800,
+    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der nächste Hunderter nach 324 ist ?",
+    "loesung": 400,
+    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Zeichen passt? 380 ☐ 381",
+    "optionen": [
+     "<",
+     ">",
+     "="
+    ],
+    "loesung": "<",
+    "tipps": {
+     ">": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
+     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    },
+    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Zeichen passt? 722 ☐ 822",
+    "optionen": [
+     "<",
+     ">",
+     "="
+    ],
+    "loesung": "<",
+    "tipps": {
+     ">": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
+     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    },
+    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Zeichen passt? 480 ☐ 580",
+    "optionen": [
+     "<",
+     ">",
+     "="
+    ],
+    "loesung": "<",
+    "tipps": {
+     ">": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
+     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    },
+    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Zeichen passt? 498 ☐ 497",
+    "optionen": [
+     ">",
+     "<",
+     "="
+    ],
+    "loesung": ">",
+    "tipps": {
+     "<": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
+     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    },
+    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Zeichen passt? 112 ☐ 111",
+    "optionen": [
+     ">",
+     "<",
+     "="
+    ],
+    "loesung": ">",
+    "tipps": {
+     "<": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
+     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    },
+    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "810 − 40 = ?",
+    "loesung": 770,
+    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+   },
+   {
+    "typ": "zahl",
+    "frage": "560 − 10 = ?",
+    "loesung": 550,
+    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+   },
+   {
+    "typ": "zahl",
+    "frage": "890 − 40 = ?",
+    "loesung": 850,
+    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+   },
+   {
+    "typ": "zahl",
+    "frage": "320 − 20 = ?",
+    "loesung": 300,
+    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "frage": "Die Zahl ist ?",
+    "loesung": 506,
+    "tipp": "5 Hunderter, 0 Zehner, 6 Einer.",
+    "text": "Ich habe 5 Hunderter, keine Zehner und 6 Einer. Welche Zahl bin ich?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die Zahl ist ?",
+    "loesung": 990,
+    "tipp": "Zähle in Zehnerschritten weiter.",
+    "text": "Ich bin 10 weniger als 1000. Welche Zahl bin ich?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die Zahl ist ?",
+    "loesung": 450,
+    "tipp": "Die Hälfte von 900 ist 450.",
+    "text": "Ich bin genau die Mitte zwischen 0 und 900. Welche Zahl bin ich?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "350 + 250 = ?",
+    "loesung": 600,
+    "tipp": "300 + 200 = 500, dazu 50 + 50 = 100.",
+    "text": "Ein Schulfest hat 350 Besucher am Vormittag und 250 am Nachmittag. Wie viele sind es zusammen?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "1000 − 400 = ?",
+    "loesung": 600,
+    "tipp": "10 Hunderter minus 4 Hunderter.",
+    "text": "Ein Puzzle hat 1000 Teile. 400 Teile sind schon gelegt. Wie viele fehlen noch?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die größte Zahl ist ?",
+    "loesung": 742,
+    "tipp": "Die größte Ziffer kommt nach vorne zu den Hundertern.",
+    "text": "Bilde aus den Ziffern 2, 4 und 7 die größte dreistellige Zahl."
+   }
+  ]
+ }
+}

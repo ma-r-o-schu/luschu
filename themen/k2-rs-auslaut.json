@@ -1,0 +1,430 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-auslaut",
+ "titel": "b, d, g oder p, t, k am Ende (kuschelweich und steinhart)",
+ "passtZu": "Rechtschreibbild „kuschelweich und steinhart“",
+ "merksatz": "Am Wortende klingen b, d, g wie p, t, k. Verlängere das Wort, dann hörst du es: Hund – die Hunde.",
+ "beispiele": [
+  "Hund – Hunde",
+  "Berg – Berge",
+  "Brot – Brote"
+ ],
+ "erzieherHinweis": "Auslautverhärtung: Am Ende hört man immer p/t/k. Strategie: Wort verlängern (Mehrzahl, Verb mit -en, Adjektiv mit -e). Hund → die Hunde → d.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Hund",
+     "Hunt",
+     "Hundt"
+    ],
+    "loesung": "Hund",
+    "tipps": {
+     "Hunt": "Verlängere: die Hunde – jetzt hörst du d.",
+     "Hundt": "Verlängere: die Hunde – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Hunde – jetzt hörst du d."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kind",
+     "Kint",
+     "Kindt"
+    ],
+    "loesung": "Kind",
+    "tipps": {
+     "Kint": "Verlängere: die Kinder – jetzt hörst du d.",
+     "Kindt": "Verlängere: die Kinder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Kinder – jetzt hörst du d."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Korb",
+     "Korp",
+     "Korbb"
+    ],
+    "loesung": "Korb",
+    "tipps": {
+     "Korp": "Verlängere: die Körbe – jetzt hörst du b.",
+     "Korbb": "Verlängere: die Körbe – jetzt hörst du b."
+    },
+    "tipp": "Verlängere: die Körbe – jetzt hörst du b."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Berg",
+     "Berk",
+     "Berck"
+    ],
+    "loesung": "Berg",
+    "tipps": {
+     "Berk": "Verlängere: die Berge – jetzt hörst du g.",
+     "Berck": "Verlängere: die Berge – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Berge – jetzt hörst du g."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Wald",
+     "Walt",
+     "Waldt"
+    ],
+    "loesung": "Wald",
+    "tipps": {
+     "Walt": "Verlängere: die Wälder – jetzt hörst du d.",
+     "Waldt": "Verlängere: die Wälder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Wälder – jetzt hörst du d."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Zug",
+     "Zuk",
+     "Zugk"
+    ],
+    "loesung": "Zug",
+    "tipps": {
+     "Zuk": "Verlängere: die Züge – jetzt hörst du g.",
+     "Zugk": "Verlängere: die Züge – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Züge – jetzt hörst du g."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Lied",
+     "Liet",
+     "Liedt"
+    ],
+    "loesung": "Lied",
+    "tipps": {
+     "Liet": "Verlängere: die Lieder – jetzt hörst du d.",
+     "Liedt": "Verlängere: die Lieder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Lieder – jetzt hörst du d."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Bild",
+     "Bilt",
+     "Bildt"
+    ],
+    "loesung": "Bild",
+    "tipps": {
+     "Bilt": "Verlängere: die Bilder – jetzt hörst du d.",
+     "Bildt": "Verlängere: die Bilder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Bilder – jetzt hörst du d."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Brot",
+     "Brod",
+     "Brodt"
+    ],
+    "loesung": "Brot",
+    "tipps": {
+     "Brod": "Verlängere: die Brote – jetzt hörst du t.",
+     "Brodt": "Verlängere: die Brote – jetzt hörst du t."
+    },
+    "tipp": "Verlängere: die Brote – jetzt hörst du t."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Hut",
+     "Hud",
+     "Hutt"
+    ],
+    "loesung": "Hut",
+    "tipps": {
+     "Hud": "Verlängere: die Hüte – jetzt hörst du t.",
+     "Hutt": "Verlängere: die Hüte – jetzt hörst du t."
+    },
+    "tipp": "Verlängere: die Hüte – jetzt hörst du t."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ bellt.",
+    "optionen": [
+     "Hund",
+     "Hunt",
+     "Hundt"
+    ],
+    "loesung": "Hund",
+    "tipps": {
+     "Hunt": "Verlängere: die Hunde – jetzt hörst du d.",
+     "Hundt": "Verlängere: die Hunde – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Hunde – jetzt hörst du d."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ lacht.",
+    "optionen": [
+     "Kind",
+     "Kint",
+     "Kindt"
+    ],
+    "loesung": "Kind",
+    "tipps": {
+     "Kint": "Verlängere: die Kinder – jetzt hörst du d.",
+     "Kindt": "Verlängere: die Kinder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Kinder – jetzt hörst du d."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im ___ sind Eier.",
+    "optionen": [
+     "Korb",
+     "Korp",
+     "Korbb"
+    ],
+    "loesung": "Korb",
+    "tipps": {
+     "Korp": "Verlängere: die Körbe – jetzt hörst du b.",
+     "Korbb": "Verlängere: die Körbe – jetzt hörst du b."
+    },
+    "tipp": "Verlängere: die Körbe – jetzt hörst du b."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir steigen auf den ___.",
+    "optionen": [
+     "Berg",
+     "Berk",
+     "Berck"
+    ],
+    "loesung": "Berg",
+    "tipps": {
+     "Berk": "Verlängere: die Berge – jetzt hörst du g.",
+     "Berck": "Verlängere: die Berge – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Berge – jetzt hörst du g."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im ___ ist es still.",
+    "optionen": [
+     "Wald",
+     "Walt",
+     "Waldt"
+    ],
+    "loesung": "Wald",
+    "tipps": {
+     "Walt": "Verlängere: die Wälder – jetzt hörst du d.",
+     "Waldt": "Verlängere: die Wälder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Wälder – jetzt hörst du d."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ fährt ab.",
+    "optionen": [
+     "Zug",
+     "Zuk",
+     "Zugk"
+    ],
+    "loesung": "Zug",
+    "tipps": {
+     "Zuk": "Verlängere: die Züge – jetzt hörst du g.",
+     "Zugk": "Verlängere: die Züge – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Züge – jetzt hörst du g."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir singen ein ___.",
+    "optionen": [
+     "Lied",
+     "Liet",
+     "Liedt"
+    ],
+    "loesung": "Lied",
+    "tipps": {
+     "Liet": "Verlängere: die Lieder – jetzt hörst du d.",
+     "Liedt": "Verlängere: die Lieder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Lieder – jetzt hörst du d."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ hängt an der Wand.",
+    "optionen": [
+     "Bild",
+     "Bilt",
+     "Bildt"
+    ],
+    "loesung": "Bild",
+    "tipps": {
+     "Bilt": "Verlängere: die Bilder – jetzt hörst du d.",
+     "Bildt": "Verlängere: die Bilder – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Bilder – jetzt hörst du d."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ ist frisch.",
+    "optionen": [
+     "Brot",
+     "Brod",
+     "Brodt"
+    ],
+    "loesung": "Brot",
+    "tipps": {
+     "Brod": "Verlängere: die Brote – jetzt hörst du t.",
+     "Brodt": "Verlängere: die Brote – jetzt hörst du t."
+    },
+    "tipp": "Verlängere: die Brote – jetzt hörst du t."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Opa trägt einen ___.",
+    "optionen": [
+     "Hut",
+     "Hud",
+     "Hutt"
+    ],
+    "loesung": "Hut",
+    "tipps": {
+     "Hud": "Verlängere: die Hüte – jetzt hörst du t.",
+     "Hutt": "Verlängere: die Hüte – jetzt hörst du t."
+    },
+    "tipp": "Verlängere: die Hüte – jetzt hörst du t."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Hunt bellt.",
+    "fehlerwort": "Hunt",
+    "richtig": "Hund",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Hunde – jetzt hörst du d."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Kint lacht.",
+    "fehlerwort": "Kint",
+    "richtig": "Kind",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Kinder – jetzt hörst du d."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Korp sind Eier.",
+    "fehlerwort": "Korp",
+    "richtig": "Korb",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Körbe – jetzt hörst du b."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir steigen auf den Berk.",
+    "fehlerwort": "Berk",
+    "richtig": "Berg",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Berge – jetzt hörst du g."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Walt ist es still.",
+    "fehlerwort": "Walt",
+    "richtig": "Wald",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Wälder – jetzt hörst du d."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Zuk fährt ab.",
+    "fehlerwort": "Zuk",
+    "richtig": "Zug",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Züge – jetzt hörst du g."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir singen ein Liet.",
+    "fehlerwort": "Liet",
+    "richtig": "Lied",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Lieder – jetzt hörst du d."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Bilt hängt an der Wand.",
+    "fehlerwort": "Bilt",
+    "richtig": "Bild",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Bilder – jetzt hörst du d."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Brod ist frisch.",
+    "fehlerwort": "Brod",
+    "richtig": "Brot",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Brote – jetzt hörst du t."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Opa trägt einen Hud.",
+    "fehlerwort": "Hud",
+    "richtig": "Hut",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Hüte – jetzt hörst du t."
+   }
+  ]
+ }
+}

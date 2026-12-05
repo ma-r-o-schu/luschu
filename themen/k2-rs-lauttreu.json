@@ -1,0 +1,430 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-lauttreu",
+ "titel": "Lauttreue Wörter (Oma)",
+ "passtZu": "Rechtschreibbild „Oma“",
+ "merksatz": "Bei lauttreuen Wörtern schreibst du, was du hörst: Sprich langsam mit und schreib jeden Laut.",
+ "beispiele": [
+  "O-ma",
+  "Ba-na-ne",
+  "To-ma-te"
+ ],
+ "erzieherHinweis": "Lauttreue Wörter: Sprechen = Schreiben. Kind langsam in Silben mitsprechen lassen. Häufige Fehler: Laute auslassen (Banne) oder Buchstaben dazuerfinden (Bahnane).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Banane",
+     "Banne",
+     "Bahnane"
+    ],
+    "loesung": "Banane",
+    "tipps": {
+     "Banne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Bahnane": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Tomate",
+     "Tomte",
+     "Tohmate"
+    ],
+    "loesung": "Tomate",
+    "tipps": {
+     "Tomte": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Tohmate": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Sofa",
+     "Sova",
+     "Sohfa"
+    ],
+    "loesung": "Sofa",
+    "tipps": {
+     "Sova": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Sohfa": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Limo",
+     "Limmo",
+     "Lino"
+    ],
+    "loesung": "Limo",
+    "tipps": {
+     "Limmo": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Lino": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Rosine",
+     "Rosiene",
+     "Rosne"
+    ],
+    "loesung": "Rosine",
+    "tipps": {
+     "Rosiene": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Rosne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Salami",
+     "Salamie",
+     "Slami"
+    ],
+    "loesung": "Salami",
+    "tipps": {
+     "Salamie": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Slami": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "malen",
+     "maln",
+     "mallen"
+    ],
+    "loesung": "malen",
+    "tipps": {
+     "maln": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "mallen": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Hose",
+     "Hohse",
+     "Hoose"
+    ],
+    "loesung": "Hose",
+    "tipps": {
+     "Hohse": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Hoose": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kino",
+     "Kiehno",
+     "Kinno"
+    ],
+    "loesung": "Kino",
+    "tipps": {
+     "Kiehno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Kinno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "rudern",
+     "rutern",
+     "rudan"
+    ],
+    "loesung": "rudern",
+    "tipps": {
+     "rutern": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "rudan": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Affe isst eine ___.",
+    "optionen": [
+     "Banane",
+     "Banne",
+     "Bahnane"
+    ],
+    "loesung": "Banane",
+    "tipps": {
+     "Banne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Bahnane": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Salat ist eine ___.",
+    "optionen": [
+     "Tomate",
+     "Tomte",
+     "Tohmate"
+    ],
+    "loesung": "Tomate",
+    "tipps": {
+     "Tomte": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Tohmate": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Opa schläft auf dem ___.",
+    "optionen": [
+     "Sofa",
+     "Sova",
+     "Sohfa"
+    ],
+    "loesung": "Sofa",
+    "tipps": {
+     "Sova": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Sohfa": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich trinke eine ___.",
+    "optionen": [
+     "Limo",
+     "Limmo",
+     "Lino"
+    ],
+    "loesung": "Limo",
+    "tipps": {
+     "Limmo": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Lino": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Kuchen ist eine ___.",
+    "optionen": [
+     "Rosine",
+     "Rosiene",
+     "Rosne"
+    ],
+    "loesung": "Rosine",
+    "tipps": {
+     "Rosiene": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Rosne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Auf dem Brot liegt ___.",
+    "optionen": [
+     "Salami",
+     "Salamie",
+     "Slami"
+    ],
+    "loesung": "Salami",
+    "tipps": {
+     "Salamie": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Slami": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir ___ ein Bild.",
+    "optionen": [
+     "malen",
+     "maln",
+     "mallen"
+    ],
+    "loesung": "malen",
+    "tipps": {
+     "maln": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "mallen": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Meine ___ ist blau.",
+    "optionen": [
+     "Hose",
+     "Hohse",
+     "Hoose"
+    ],
+    "loesung": "Hose",
+    "tipps": {
+     "Hohse": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Hoose": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Am Sonntag gehen wir ins ___.",
+    "optionen": [
+     "Kino",
+     "Kiehno",
+     "Kinno"
+    ],
+    "loesung": "Kino",
+    "tipps": {
+     "Kiehno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "Kinno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir ___ über den See.",
+    "optionen": [
+     "rudern",
+     "rutern",
+     "rudan"
+    ],
+    "loesung": "rudern",
+    "tipps": {
+     "rutern": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+     "rudan": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    },
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Affe isst eine Banne.",
+    "fehlerwort": "Banne",
+    "richtig": "Banane",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Salat ist eine Tomte.",
+    "fehlerwort": "Tomte",
+    "richtig": "Tomate",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Opa schläft auf dem Sova.",
+    "fehlerwort": "Sova",
+    "richtig": "Sofa",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich trinke eine Limmo.",
+    "fehlerwort": "Limmo",
+    "richtig": "Limo",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Kuchen ist eine Rosiene.",
+    "fehlerwort": "Rosiene",
+    "richtig": "Rosine",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Auf dem Brot liegt Salamie.",
+    "fehlerwort": "Salamie",
+    "richtig": "Salami",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir maln ein Bild.",
+    "fehlerwort": "maln",
+    "richtig": "malen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Meine Hohse ist blau.",
+    "fehlerwort": "Hohse",
+    "richtig": "Hose",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Am Sonntag gehen wir ins Kiehno.",
+    "fehlerwort": "Kiehno",
+    "richtig": "Kino",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir rutern über den See.",
+    "fehlerwort": "rutern",
+    "richtig": "rudern",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+   }
+  ]
+ }
+}

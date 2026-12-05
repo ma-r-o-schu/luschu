@@ -1,0 +1,408 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "hsu",
+ "id": "k2-obst-gemuese",
+ "titel": "Obst und Gemüse",
+ "lehrplan": "HSU 1/2 Lernbereich 2: Körper und Gesundheit",
+ "passtZu": "Obst und Gemüse",
+ "merksatz": "Obst wächst meist an Bäumen und Sträuchern und schmeckt süß. Gemüse sind Wurzeln, Knollen, Blätter oder Früchte von Pflanzen. Gesund: 5 Portionen am Tag.",
+ "beispiele": [
+  "Obst: Apfel, Kirsche",
+  "Gemüse: Karotte, Salat",
+  "Wurzel: Karotte, Knolle: Kartoffel"
+ ],
+ "erzieherHinweis": "Ziel: Obst und Gemüse unterscheiden, Pflanzenteile benennen, gesunde Ernährung. „5 am Tag“: eine Portion ist eine Handvoll.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Obst",
+     "Gemüse"
+    ],
+    "loesung": "Obst",
+    "tipps": {
+     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Apfel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Gemüse",
+     "Obst"
+    ],
+    "loesung": "Gemüse",
+    "tipps": {
+     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Karotte"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Obst",
+     "Gemüse"
+    ],
+    "loesung": "Obst",
+    "tipps": {
+     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Birne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Gemüse",
+     "Obst"
+    ],
+    "loesung": "Gemüse",
+    "tipps": {
+     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Brokkoli"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Obst",
+     "Gemüse"
+    ],
+    "loesung": "Obst",
+    "tipps": {
+     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Kirsche"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Gemüse",
+     "Obst"
+    ],
+    "loesung": "Gemüse",
+    "tipps": {
+     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Gurke"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Obst",
+     "Gemüse"
+    ],
+    "loesung": "Obst",
+    "tipps": {
+     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Erdbeere"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Gemüse",
+     "Obst"
+    ],
+    "loesung": "Gemüse",
+    "tipps": {
+     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Kartoffel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Obst",
+     "Gemüse"
+    ],
+    "loesung": "Obst",
+    "tipps": {
+     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Pflaume"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Gemüse",
+     "Obst"
+    ],
+    "loesung": "Gemüse",
+    "tipps": {
+     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Salat"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Obst",
+     "Gemüse"
+    ],
+    "loesung": "Obst",
+    "tipps": {
+     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Banane"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "Gemüse",
+     "Obst"
+    ],
+    "loesung": "Gemüse",
+    "tipps": {
+     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Zwiebel"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Wurzel",
+     "Knolle",
+     "Blätter"
+    ],
+    "loesung": "Wurzel",
+    "tipps": {
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Karotte"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Knolle",
+     "Wurzel",
+     "Blätter"
+    ],
+    "loesung": "Knolle",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Kartoffel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Blätter",
+     "Wurzel",
+     "Knolle"
+    ],
+    "loesung": "Blätter",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Salat"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Stängel",
+     "Wurzel",
+     "Knolle"
+    ],
+    "loesung": "Stängel",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Spargel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Samen",
+     "Wurzel",
+     "Knolle"
+    ],
+    "loesung": "Samen",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Erbse"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Wurzel",
+     "Knolle",
+     "Blätter"
+    ],
+    "loesung": "Wurzel",
+    "tipps": {
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Radieschen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Blätter",
+     "Wurzel",
+     "Knolle"
+    ],
+    "loesung": "Blätter",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Spinat"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Stängel",
+     "Wurzel",
+     "Knolle"
+    ],
+    "loesung": "Stängel",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Sellerie"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "frage": "? Portionen",
+    "loesung": 5,
+    "tipp": "Merkregel: 5 am Tag.",
+    "text": "Wie viele Portionen Obst und Gemüse sollte man am Tag essen?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist eine Portion?",
+    "optionen": [
+     "eine Handvoll",
+     "ein Kilo",
+     "ein Löffel"
+    ],
+    "loesung": "eine Handvoll",
+    "tipps": {
+     "ein Kilo": "Deine eigene Hand zeigt, wie viel du brauchst.",
+     "ein Löffel": "Deine eigene Hand zeigt, wie viel du brauchst."
+    },
+    "tipp": "Deine eigene Hand zeigt, wie viel du brauchst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das gesündeste Pausenbrot?",
+    "optionen": [
+     "Vollkornbrot mit Gurke und Apfelschnitze",
+     "Schokoriegel und Limo",
+     "Weißbrot mit Nougatcreme"
+    ],
+    "loesung": "Vollkornbrot mit Gurke und Apfelschnitze",
+    "tipps": {
+     "Schokoriegel und Limo": "Gesund ist, was wenig Zucker hat und lange satt macht.",
+     "Weißbrot mit Nougatcreme": "Gesund ist, was wenig Zucker hat und lange satt macht."
+    },
+    "tipp": "Gesund ist, was wenig Zucker hat und lange satt macht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann haben Erdbeeren in Deutschland Saison?",
+    "optionen": [
+     "im Frühsommer",
+     "im Winter",
+     "im Herbst"
+    ],
+    "loesung": "im Frühsommer",
+    "tipps": {
+     "im Winter": "Erdbeeren reifen, wenn es warm wird – Mai und Juni.",
+     "im Herbst": "Erdbeeren reifen, wenn es warm wird – Mai und Juni."
+    },
+    "tipp": "Erdbeeren reifen, wenn es warm wird – Mai und Juni."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Obst wächst NICHT in Deutschland?",
+    "optionen": [
+     "Banane",
+     "Apfel",
+     "Kirsche"
+    ],
+    "loesung": "Banane",
+    "tipps": {
+     "Apfel": "Diese Frucht braucht es das ganze Jahr sehr warm.",
+     "Kirsche": "Diese Frucht braucht es das ganze Jahr sehr warm."
+    },
+    "tipp": "Diese Frucht braucht es das ganze Jahr sehr warm."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum soll man Obst vor dem Essen waschen?",
+    "optionen": [
+     "um Schmutz und Spritzmittel abzuwaschen",
+     "damit es süßer wird",
+     "damit es länger hält"
+    ],
+    "loesung": "um Schmutz und Spritzmittel abzuwaschen",
+    "tipps": {
+     "damit es süßer wird": "Auf der Schale kann Schmutz sein.",
+     "damit es länger hält": "Auf der Schale kann Schmutz sein."
+    },
+    "tipp": "Auf der Schale kann Schmutz sein."
+   }
+  ]
+ }
+}

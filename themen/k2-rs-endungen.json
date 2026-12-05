@@ -1,0 +1,430 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-endungen",
+ "titel": "Verschluckte Endungen (Schluckfisch)",
+ "passtZu": "Rechtschreibbild „Schluckfisch“",
+ "merksatz": "Manche Endungen spricht man undeutlich. Geschrieben wird -el, -er und -ng: Apfel, Fenster, Ring.",
+ "beispiele": [
+  "-el: Vogel",
+  "-er: Butter",
+  "-ng: lang"
+ ],
+ "erzieherHinweis": "Der „Schluckfisch“ verschluckt Buchstaben: -el, -er und -ng werden beim Sprechen undeutlich. Deutlich in Silben sprechen lassen (Ap-fel, Fens-ter).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Engel",
+     "Engl",
+     "Engle"
+    ],
+    "loesung": "Engel",
+    "tipps": {
+     "Engl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Engle": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Vogel",
+     "Vogl",
+     "Vogle"
+    ],
+    "loesung": "Vogel",
+    "tipps": {
+     "Vogl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Vogle": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Apfel",
+     "Apfl",
+     "Apfle"
+    ],
+    "loesung": "Apfel",
+    "tipps": {
+     "Apfl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Apfle": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Löffel",
+     "Löffl",
+     "Löfel"
+    ],
+    "loesung": "Löffel",
+    "tipps": {
+     "Löffl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Löfel": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kinder",
+     "Kinda",
+     "Kindr"
+    ],
+    "loesung": "Kinder",
+    "tipps": {
+     "Kinda": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Kindr": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Fenster",
+     "Fensta",
+     "Fenstr"
+    ],
+    "loesung": "Fenster",
+    "tipps": {
+     "Fensta": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Fenstr": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Butter",
+     "Butta",
+     "Buttr"
+    ],
+    "loesung": "Butter",
+    "tipps": {
+     "Butta": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Buttr": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Ring",
+     "Rink",
+     "Rin"
+    ],
+    "loesung": "Ring",
+    "tipps": {
+     "Rink": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Rin": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "lang",
+     "lank",
+     "lan"
+    ],
+    "loesung": "lang",
+    "tipps": {
+     "lank": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "lan": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "singen",
+     "singn",
+     "singan"
+    ],
+    "loesung": "singen",
+    "tipps": {
+     "singn": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "singan": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Am Baum hängt ein ___.",
+    "optionen": [
+     "Engel",
+     "Engl",
+     "Engle"
+    ],
+    "loesung": "Engel",
+    "tipps": {
+     "Engl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Engle": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ singt.",
+    "optionen": [
+     "Vogel",
+     "Vogl",
+     "Vogle"
+    ],
+    "loesung": "Vogel",
+    "tipps": {
+     "Vogl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Vogle": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist rot.",
+    "optionen": [
+     "Apfel",
+     "Apfl",
+     "Apfle"
+    ],
+    "loesung": "Apfel",
+    "tipps": {
+     "Apfl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Apfle": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich esse mit dem ___.",
+    "optionen": [
+     "Löffel",
+     "Löffl",
+     "Löfel"
+    ],
+    "loesung": "Löffel",
+    "tipps": {
+     "Löffl": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Löfel": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ spielen.",
+    "optionen": [
+     "Kinder",
+     "Kinda",
+     "Kindr"
+    ],
+    "loesung": "Kinder",
+    "tipps": {
+     "Kinda": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Kindr": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ ist offen.",
+    "optionen": [
+     "Fenster",
+     "Fensta",
+     "Fenstr"
+    ],
+    "loesung": "Fenster",
+    "tipps": {
+     "Fensta": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Fenstr": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Auf dem Brot ist ___.",
+    "optionen": [
+     "Butter",
+     "Butta",
+     "Buttr"
+    ],
+    "loesung": "Butter",
+    "tipps": {
+     "Butta": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Buttr": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mama trägt einen ___.",
+    "optionen": [
+     "Ring",
+     "Rink",
+     "Rin"
+    ],
+    "loesung": "Ring",
+    "tipps": {
+     "Rink": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "Rin": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Weg ist ___.",
+    "optionen": [
+     "lang",
+     "lank",
+     "lan"
+    ],
+    "loesung": "lang",
+    "tipps": {
+     "lank": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "lan": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir ___ ein Lied.",
+    "optionen": [
+     "singen",
+     "singn",
+     "singan"
+    ],
+    "loesung": "singen",
+    "tipps": {
+     "singn": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?",
+     "singan": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+    },
+    "tipp": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Am Baum hängt ein Engl.",
+    "fehlerwort": "Engl",
+    "richtig": "Engel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Vogl singt.",
+    "fehlerwort": "Vogl",
+    "richtig": "Vogel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Apfl ist rot.",
+    "fehlerwort": "Apfl",
+    "richtig": "Apfel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich esse mit dem Löffl.",
+    "fehlerwort": "Löffl",
+    "richtig": "Löffel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Kinda spielen.",
+    "fehlerwort": "Kinda",
+    "richtig": "Kinder",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Fensta ist offen.",
+    "fehlerwort": "Fensta",
+    "richtig": "Fenster",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Auf dem Brot ist Butta.",
+    "fehlerwort": "Butta",
+    "richtig": "Butter",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mama trägt einen Rink.",
+    "fehlerwort": "Rink",
+    "richtig": "Ring",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Weg ist lank.",
+    "fehlerwort": "lank",
+    "richtig": "lang",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir singn ein Lied.",
+    "fehlerwort": "singn",
+    "richtig": "singen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Sprich das Wort ganz deutlich in Silben: Ap-fel, Fens-ter. Hörst du -el, -er oder -ng?"
+   }
+  ]
+ }
+}

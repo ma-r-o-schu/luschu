@@ -1,0 +1,282 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "hsu",
+ "id": "k3-koerper",
+ "titel": "Körper und Sinne",
+ "lehrplan": "HSU 3/4 Lernbereich 2: Körper und Gesundheit",
+ "passtZu": "Körper und Entwicklung",
+ "merksatz": "Wir haben fünf Sinne: Sehen (Augen), Hören (Ohren), Riechen (Nase), Schmecken (Zunge), Tasten (Haut). Knochen und Muskeln lassen uns bewegen.",
+ "beispiele": [
+  "Augen: sehen",
+  "Haut: tasten",
+  "Herz: pumpt Blut"
+ ],
+ "erzieherHinweis": "Sinnesorgane, Skelett und Muskeln, gesunde Lebensweise (Bewegung, Schlaf, Ernährung). Der Bereich Entwicklung/Pubertät wird im Unterricht behutsam besprochen und hier nicht vertieft.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Mit welchem Sinnesorgan kann man sehen?",
+    "optionen": [
+     "Augen",
+     "Ohren",
+     "Nase"
+    ],
+    "loesung": "Augen",
+    "tipps": {
+     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?",
+     "Nase": "Welcher Körperteil gehört zu diesem Sinn?"
+    },
+    "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welchem Sinnesorgan kann man hören?",
+    "optionen": [
+     "Ohren",
+     "Augen",
+     "Nase"
+    ],
+    "loesung": "Ohren",
+    "tipps": {
+     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "Nase": "Welcher Körperteil gehört zu diesem Sinn?"
+    },
+    "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welchem Sinnesorgan kann man riechen?",
+    "optionen": [
+     "Nase",
+     "Augen",
+     "Ohren"
+    ],
+    "loesung": "Nase",
+    "tipps": {
+     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
+    },
+    "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welchem Sinnesorgan kann man schmecken?",
+    "optionen": [
+     "Zunge",
+     "Augen",
+     "Ohren"
+    ],
+    "loesung": "Zunge",
+    "tipps": {
+     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
+    },
+    "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welchem Sinnesorgan kann man tasten?",
+    "optionen": [
+     "Haut",
+     "Augen",
+     "Ohren"
+    ],
+    "loesung": "Haut",
+    "tipps": {
+     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
+    },
+    "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Wir haben ? Sinne.",
+    "loesung": 5,
+    "tipp": "Sehen, hören, riechen, schmecken, tasten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Sinn hilft dir, heiß und kalt zu fühlen?",
+    "optionen": [
+     "Tasten",
+     "Hören",
+     "Sehen"
+    ],
+    "loesung": "Tasten",
+    "tipps": {
+     "Hören": "Die Haut spürt Wärme und Kälte.",
+     "Sehen": "Die Haut spürt Wärme und Kälte."
+    },
+    "tipp": "Die Haut spürt Wärme und Kälte."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Was macht das Herz?",
+    "optionen": [
+     "Es pumpt Blut durch den Körper.",
+     "Es denkt nach.",
+     "Es verdaut das Essen."
+    ],
+    "loesung": "Es pumpt Blut durch den Körper.",
+    "tipps": {
+     "Es denkt nach.": "Fühl deinen Puls – das ist das Herz.",
+     "Es verdaut das Essen.": "Fühl deinen Puls – das ist das Herz."
+    },
+    "tipp": "Fühl deinen Puls – das ist das Herz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was schützt der Schädel?",
+    "optionen": [
+     "das Gehirn",
+     "den Magen",
+     "die Lunge"
+    ],
+    "loesung": "das Gehirn",
+    "tipps": {
+     "den Magen": "Der Schädel ist der Knochen um den Kopf.",
+     "die Lunge": "Der Schädel ist der Knochen um den Kopf."
+    },
+    "tipp": "Der Schädel ist der Knochen um den Kopf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit atmen wir?",
+    "optionen": [
+     "mit der Lunge",
+     "mit dem Magen",
+     "mit dem Herz"
+    ],
+    "loesung": "mit der Lunge",
+    "tipps": {
+     "mit dem Magen": "Beim Einatmen hebt sich der Brustkorb.",
+     "mit dem Herz": "Beim Einatmen hebt sich der Brustkorb."
+    },
+    "tipp": "Beim Einatmen hebt sich der Brustkorb."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was verbindet Knochen und lässt sie beweglich sein?",
+    "optionen": [
+     "Gelenke",
+     "Haare",
+     "Nägel"
+    ],
+    "loesung": "Gelenke",
+    "tipps": {
+     "Haare": "Knie und Ellenbogen sind Beispiele.",
+     "Nägel": "Knie und Ellenbogen sind Beispiele."
+    },
+    "tipp": "Knie und Ellenbogen sind Beispiele."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bewegt die Knochen?",
+    "optionen": [
+     "Muskeln",
+     "Haare",
+     "Zähne"
+    ],
+    "loesung": "Muskeln",
+    "tipps": {
+     "Haare": "Spann deinen Oberarm an – das ist ein Muskel.",
+     "Zähne": "Spann deinen Oberarm an – das ist ein Muskel."
+    },
+    "tipp": "Spann deinen Oberarm an – das ist ein Muskel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wird das Essen verdaut?",
+    "optionen": [
+     "im Magen und Darm",
+     "in der Lunge",
+     "im Kopf"
+    ],
+    "loesung": "im Magen und Darm",
+    "tipps": {
+     "in der Lunge": "Das Essen wandert durch die Speiseröhre in den Bauch.",
+     "im Kopf": "Das Essen wandert durch die Speiseröhre in den Bauch."
+    },
+    "tipp": "Das Essen wandert durch die Speiseröhre in den Bauch."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Was ist gut für den Körper?",
+    "optionen": [
+     "jeden Tag draußen bewegen",
+     "den ganzen Tag sitzen",
+     "spät ins Bett gehen"
+    ],
+    "loesung": "jeden Tag draußen bewegen",
+    "tipps": {
+     "den ganzen Tag sitzen": "Bewegung macht Muskeln und Knochen stark.",
+     "spät ins Bett gehen": "Bewegung macht Muskeln und Knochen stark."
+    },
+    "tipp": "Bewegung macht Muskeln und Knochen stark."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Kinder brauchen etwa ? Stunden Schlaf.",
+    "loesung": 10,
+    "tipp": "Grundschulkinder brauchen 9 bis 11 Stunden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was schützt die Augen beim Fernsehen und Lesen?",
+    "optionen": [
+     "Pausen machen und in die Ferne schauen",
+     "ganz nah an den Bildschirm gehen",
+     "im Dunkeln lesen"
+    ],
+    "loesung": "Pausen machen und in die Ferne schauen",
+    "tipps": {
+     "ganz nah an den Bildschirm gehen": "Die Augen brauchen Erholung.",
+     "im Dunkeln lesen": "Die Augen brauchen Erholung."
+    },
+    "tipp": "Die Augen brauchen Erholung."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schützt du deine Ohren?",
+    "optionen": [
+     "nicht zu laut Musik hören",
+     "Kopfhörer ganz laut stellen",
+     "neben Lautsprechern stehen"
+    ],
+    "loesung": "nicht zu laut Musik hören",
+    "tipps": {
+     "Kopfhörer ganz laut stellen": "Zu laute Geräusche können das Gehör schädigen.",
+     "neben Lautsprechern stehen": "Zu laute Geräusche können das Gehör schädigen."
+    },
+    "tipp": "Zu laute Geräusche können das Gehör schädigen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was solltest du nach dem Sport trinken?",
+    "optionen": [
+     "Wasser",
+     "Limo",
+     "Cola"
+    ],
+    "loesung": "Wasser",
+    "tipps": {
+     "Limo": "Wasser löscht den Durst ohne Zucker.",
+     "Cola": "Wasser löscht den Durst ohne Zucker."
+    },
+    "tipp": "Wasser löscht den Durst ohne Zucker."
+   }
+  ]
+ }
+}

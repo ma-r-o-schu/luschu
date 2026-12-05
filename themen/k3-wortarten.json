@@ -1,0 +1,4379 @@
+{
+ "id": "k3-wortarten",
+ "titel": "Wortarten-Detektiv",
+ "klasse": "3",
+ "fach": "deutsch",
+ "lehrplan": "D 3/4 Lernbereich 4: Sprachgebrauch und Sprache untersuchen",
+ "passtZu": "Wortarten und Grundform (Hausaufgaben)",
+ "merksatz": "Nomen: der/die/das passt davor, groß schreiben. Verb: Was tut jemand? Adjektiv: Wie ist etwas oder wie passiert es? Artikel: Begleiter vor dem Nomen.",
+ "beispiele": [
+  "Nomen: der Hund, das Schwimmen",
+  "Verb: spielt, ist",
+  "Adjektiv: rot, schnell",
+  "Artikel: der, eine"
+ ],
+ "erzieherHinweis": "Aus dem Wortarten-Detektiv. Üben: Wortarten in Alltagstexten. Vertiefen: knifflige Fälle – Verben werden mit Begleiter zu Nomen (das Schwimmen), Adjektive sagen auch, wie etwas passiert (rennt schnell). Anwenden: Grundform finden, Schwerpunkt unregelmäßige Verben (hat → haben, ist → sein, aß → essen). Hilfsprobe: „Ich will …“.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie malt *einen* großen Baum und eine gelbe Sonne.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„einen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„einen“ ist kein Verb. Verb-Probe: Kann man „einen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„einen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Schnur ist *dünn*, aber sie hält.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„dünn“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„dünn“ ist kein Verb. Verb-Probe: Kann man „dünn“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„dünn“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Pause *ist* leider kurz.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Eine *fleißige* Biene sammelt Nektar.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„fleißige“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„fleißige“ ist kein Verb. Verb-Probe: Kann man „fleißige“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„fleißige“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Tim sammelt die *schönsten* Blätter.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„schönsten“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„schönsten“ ist kein Verb. Verb-Probe: Kann man „schönsten“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„schönsten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Blume braucht *Wasser* und Licht.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Wasser“ ist kein Verb. Verb-Probe: Kann man „Wasser“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Wasser“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Wasser“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Oma* strickt einen warmen Schal.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Oma“ ist kein Verb. Verb-Probe: Kann man „Oma“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Oma“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Oma“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er hat große Ohren und einen langen *Rüssel*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Rüssel“ ist kein Verb. Verb-Probe: Kann man „Rüssel“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Rüssel“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Rüssel“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Fuchs ist *schlau*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„schlau“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„schlau“ ist kein Verb. Verb-Probe: Kann man „schlau“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„schlau“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Am *Morgen* ist die Bäckerei voll.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Morgen“ ist kein Verb. Verb-Probe: Kann man „Morgen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Morgen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Morgen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Oma strickt *einen* warmen Schal.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„einen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„einen“ ist kein Verb. Verb-Probe: Kann man „einen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„einen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Morgens *fährt* sie damit zur Schule.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„fährt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„fährt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„fährt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Schnur *ist* dünn, aber sie hält.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Später *trinkt* sie frische Milch.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„trinkt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„trinkt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„trinkt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Kinder bauen einen dicken *Schneemann*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Schneemann“ ist kein Verb. Verb-Probe: Kann man „Schneemann“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Schneemann“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Schneemann“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Drache *steigt* in den Himmel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„steigt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„steigt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„steigt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Sonne *ist* warm.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Mit dem Rüssel *trinkt* er Wasser.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„trinkt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„trinkt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„trinkt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Klasse macht einen *Ausflug*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Ausflug“ ist kein Verb. Verb-Probe: Kann man „Ausflug“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Ausflug“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Ausflug“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Bäcker arbeitet in *der* Nacht.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„der“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„der“ ist kein Verb. Verb-Probe: Kann man „der“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„der“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Luft *ist* frisch.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im Herbst fallen *bunte* Blätter von den Bäumen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„bunte“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„bunte“ ist kein Verb. Verb-Probe: Kann man „bunte“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„bunte“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die *Schnur* ist dünn, aber sie hält.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Schnur“ ist kein Verb. Verb-Probe: Kann man „Schnur“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Schnur“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Schnur“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Später trinkt sie *frische* Milch.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„frische“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„frische“ ist kein Verb. Verb-Probe: Kann man „frische“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„frische“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Lena *malt* ein buntes Bild.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„malt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„malt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„malt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er *formt* runde Brötchen und lange Brote.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„formt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„formt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„formt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Es regnet seit dem *Morgen*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Morgen“ ist kein Verb. Verb-Probe: Kann man „Morgen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Morgen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Morgen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Seine *Stacheln* sind spitz.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Stacheln“ ist kein Verb. Verb-Probe: Kann man „Stacheln“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Stacheln“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Stacheln“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der *Teig* ist süß und klebrig.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Teig“ ist kein Verb. Verb-Probe: Kann man „Teig“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Teig“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Teig“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Pause ist leider *kurz*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„kurz“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„kurz“ ist kein Verb. Verb-Probe: Kann man „kurz“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„kurz“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Luft ist *frisch*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„frisch“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„frisch“ ist kein Verb. Verb-Probe: Kann man „frisch“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„frisch“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Opa* backt einen leckeren Kuchen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Opa“ ist kein Verb. Verb-Probe: Kann man „Opa“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Opa“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Opa“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er formt *runde* Brötchen und lange Brote.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„runde“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„runde“ ist kein Verb. Verb-Probe: Kann man „runde“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„runde“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Wolle ist *grün*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„grün“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„grün“ ist kein Verb. Verb-Probe: Kann man „grün“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„grün“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im Zoo *wohnt* ein riesiger Elefant.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„wohnt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„wohnt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„wohnt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "In *der* Nacht schleicht er durch den Wald.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„der“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„der“ ist kein Verb. Verb-Probe: Kann man „der“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„der“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Katze schläft auf dem *Sofa*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Sofa“ ist kein Verb. Verb-Probe: Kann man „Sofa“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Sofa“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Sofa“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er springt in eine *tiefe* Pfütze.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„tiefe“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„tiefe“ ist kein Verb. Verb-Probe: Kann man „tiefe“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„tiefe“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Tim sammelt die schönsten *Blätter*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Blätter“ ist kein Verb. Verb-Probe: Kann man „Blätter“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Blätter“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Blätter“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Bus ist *voll* und laut.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„voll“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„voll“ ist kein Verb. Verb-Probe: Kann man „voll“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„voll“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die *Luft* ist frisch.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Luft“ ist kein Verb. Verb-Probe: Kann man „Luft“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Luft“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Luft“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Es ist blau und hat eine laute *Klingel*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Klingel“ ist kein Verb. Verb-Probe: Kann man „Klingel“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Klingel“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Klingel“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er hat *große* Ohren und einen langen Rüssel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„große“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„große“ ist kein Verb. Verb-Probe: Kann man „große“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„große“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Eine *freche* Möwe klaut ein Brot.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„freche“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„freche“ ist kein Verb. Verb-Probe: Kann man „freche“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„freche“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Lukas trägt *gelbe* Gummistiefel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„gelbe“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„gelbe“ ist kein Verb. Verb-Probe: Kann man „gelbe“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„gelbe“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Es ist blau und hat eine *laute* Klingel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„laute“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„laute“ ist kein Verb. Verb-Probe: Kann man „laute“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„laute“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der *Schal* wird sehr lang.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Schal“ ist kein Verb. Verb-Probe: Kann man „Schal“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Schal“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Schal“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie hören *einen* lauten Specht.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„einen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„einen“ ist kein Verb. Verb-Probe: Kann man „einen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„einen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Paul schießt den *Ball* ins Tor.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Ball“ ist kein Verb. Verb-Probe: Kann man „Ball“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Ball“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Ball“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Opa backt einen *leckeren* Kuchen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„leckeren“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„leckeren“ ist kein Verb. Verb-Probe: Kann man „leckeren“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„leckeren“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Schnee ist *weiß* und glitzert.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„weiß“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„weiß“ ist kein Verb. Verb-Probe: Kann man „weiß“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„weiß“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der *kleine* Hund spielt im Garten.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„kleine“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„kleine“ ist kein Verb. Verb-Probe: Kann man „kleine“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„kleine“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Morgens fährt sie damit zur *Schule*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Schule“ ist kein Verb. Verb-Probe: Kann man „Schule“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Schule“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Schule“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "In der Nacht schleicht er durch den *Wald*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Wald“ ist kein Verb. Verb-Probe: Kann man „Wald“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Wald“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Wald“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Mutter findet das Bild *schön*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„schön“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„schön“ ist kein Verb. Verb-Probe: Kann man „schön“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„schön“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Schnee *ist* weiß und glitzert.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Fuchs *ist* schlau.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er hat große Ohren und einen *langen* Rüssel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„langen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„langen“ ist kein Verb. Verb-Probe: Kann man „langen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„langen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Opa backt *einen* leckeren Kuchen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„einen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„einen“ ist kein Verb. Verb-Probe: Kann man „einen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„einen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er *findet* einen fetten Käfer.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„findet“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„findet“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„findet“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ihre Blüten sind *rot*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„rot“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„rot“ ist kein Verb. Verb-Probe: Kann man „rot“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„rot“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "In der Pause essen die Kinder ihr *Pausenbrot*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Pausenbrot“ ist kein Verb. Verb-Probe: Kann man „Pausenbrot“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Pausenbrot“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Pausenbrot“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Jonas hat einen *saftigen* Apfel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„saftigen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„saftigen“ ist kein Verb. Verb-Probe: Kann man „saftigen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„saftigen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sein buschiger Schwanz ist *rot*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„rot“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„rot“ ist kein Verb. Verb-Probe: Kann man „rot“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„rot“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im Museum sehen *die* Kinder alte Rüstungen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„die“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„die“ ist kein Verb. Verb-Probe: Kann man „die“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„die“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie hören einen *lauten* Specht.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„lauten“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„lauten“ ist kein Verb. Verb-Probe: Kann man „lauten“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„lauten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er *springt* in eine tiefe Pfütze.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„springt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„springt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„springt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ihre Blüten *sind* rot.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„sind“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„sind“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„sind“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Es *ist* blau und hat eine laute Klingel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Mia hat ein *neues* Fahrrad.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„neues“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„neues“ ist kein Verb. Verb-Probe: Kann man „neues“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„neues“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ein Igel *sucht* im Laub nach Futter.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„sucht“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„sucht“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„sucht“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Am Strand *bauen* Lisa und Tom eine Sandburg.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„bauen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„bauen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„bauen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er bekommt *eine* lange Nase aus einer Karotte.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„eine“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„eine“ ist kein Verb. Verb-Probe: Kann man „eine“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„eine“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Paul *schießt* den Ball ins Tor.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„schießt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„schießt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„schießt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der *Schnee* ist weiß und glitzert.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Schnee“ ist kein Verb. Verb-Probe: Kann man „Schnee“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Schnee“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Schnee“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ihre *Blüten* sind rot.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Blüten“ ist kein Verb. Verb-Probe: Kann man „Blüten“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Blüten“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Blüten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ben *darf* die Schüssel auslecken.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„darf“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„darf“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„darf“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Am Montag *gehen* die Kinder in den Wald.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„gehen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„gehen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„gehen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Bus *ist* voll und laut.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Wolle *ist* grün.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Seine Stacheln sind *spitz*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„spitz“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„spitz“ ist kein Verb. Verb-Probe: Kann man „spitz“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„spitz“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Eine fleißige Biene *sammelt* Nektar.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„sammelt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„sammelt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„sammelt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Emma *ist* die beste Torwartin.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im Zoo wohnt ein riesiger *Elefant*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Elefant“ ist kein Verb. Verb-Probe: Kann man „Elefant“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Elefant“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Elefant“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Lukas* trägt gelbe Gummistiefel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Lukas“ ist kein Verb. Verb-Probe: Kann man „Lukas“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Lukas“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Lukas“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Bäcker *arbeitet* in der Nacht.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„arbeitet“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„arbeitet“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„arbeitet“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er formt runde Brötchen und *lange* Brote.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„lange“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„lange“ ist kein Verb. Verb-Probe: Kann man „lange“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„lange“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Jonas *hat* einen saftigen Apfel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„hat“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„hat“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„hat“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Der* Wind ist kalt.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„Der“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„Der“ ist kein Verb. Verb-Probe: Kann man „Der“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Der“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Lena* malt ein buntes Bild.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Lena“ ist kein Verb. Verb-Probe: Kann man „Lena“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Lena“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Lena“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ben darf die Schüssel *auslecken*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„auslecken“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„auslecken“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„auslecken“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Lukas *trägt* gelbe Gummistiefel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„trägt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„trägt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„trägt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der kleine Hund spielt im *Garten*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Garten“ ist kein Verb. Verb-Probe: Kann man „Garten“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Garten“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Garten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "In *der* Pause essen die Kinder ihr Pausenbrot.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„der“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„der“ ist kein Verb. Verb-Probe: Kann man „der“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„der“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Teig ist süß und *klebrig*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„klebrig“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„klebrig“ ist kein Verb. Verb-Probe: Kann man „klebrig“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„klebrig“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Bus ist voll und *laut*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„laut“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„laut“ ist kein Verb. Verb-Probe: Kann man „laut“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„laut“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er springt in *eine* tiefe Pfütze.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„eine“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„eine“ ist kein Verb. Verb-Probe: Kann man „eine“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„eine“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Schal *wird* sehr lang.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„wird“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„wird“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„wird“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Ein* Igel sucht im Laub nach Futter.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„Ein“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„Ein“ ist kein Verb. Verb-Probe: Kann man „Ein“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Ein“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Bäcker arbeitet in der *Nacht*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Nacht“ ist kein Verb. Verb-Probe: Kann man „Nacht“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Nacht“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Nacht“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Die* Katze schläft auf dem Sofa.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„Die“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„Die“ ist kein Verb. Verb-Probe: Kann man „Die“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Die“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Lena malt ein buntes *Bild*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Bild“ ist kein Verb. Verb-Probe: Kann man „Bild“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Bild“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Bild“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Der* Wind ist stark.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„Der“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„Der“ ist kein Verb. Verb-Probe: Kann man „Der“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Der“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Es ist blau und hat *eine* laute Klingel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„eine“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„eine“ ist kein Verb. Verb-Probe: Kann man „eine“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„eine“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ihr *Fell* ist weich und grau.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Fell“ ist kein Verb. Verb-Probe: Kann man „Fell“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Fell“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Fell“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie malt einen *großen* Baum und eine gelbe Sonne.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„großen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„großen“ ist kein Verb. Verb-Probe: Kann man „großen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„großen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der *Drache* steigt in den Himmel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Drache“ ist kein Verb. Verb-Probe: Kann man „Drache“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Drache“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Drache“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Klasse *macht* einen Ausflug.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„macht“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„macht“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„macht“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Wellen sind *hoch*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„hoch“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„hoch“ ist kein Verb. Verb-Probe: Kann man „hoch“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„hoch“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "In der Nacht *schleicht* er durch den Wald.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„schleicht“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„schleicht“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„schleicht“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Oma strickt einen *warmen* Schal.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„warmen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„warmen“ ist kein Verb. Verb-Probe: Kann man „warmen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„warmen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ihr Fell ist *weich* und grau.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„weich“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„weich“ ist kein Verb. Verb-Probe: Kann man „weich“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„weich“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Der* kleine Hund spielt im Garten.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„Der“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„Der“ ist kein Verb. Verb-Probe: Kann man „Der“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Der“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er bekommt eine *lange* Nase aus einer Karotte.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„lange“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„lange“ ist kein Verb. Verb-Probe: Kann man „lange“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„lange“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er *bekommt* eine lange Nase aus einer Karotte.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„bekommt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„bekommt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„bekommt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Die* Blume braucht Wasser und Licht.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„Die“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„Die“ ist kein Verb. Verb-Probe: Kann man „Die“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Die“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Paul schießt den Ball ins *Tor*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Tor“ ist kein Verb. Verb-Probe: Kann man „Tor“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Tor“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Tor“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er findet einen fetten *Käfer*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Käfer“ ist kein Verb. Verb-Probe: Kann man „Käfer“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Käfer“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Käfer“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die *Wellen* sind hoch.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Wellen“ ist kein Verb. Verb-Probe: Kann man „Wellen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Wellen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Wellen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er findet einen *fetten* Käfer.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„fetten“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„fetten“ ist kein Verb. Verb-Probe: Kann man „fetten“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„fetten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Am Montag gehen die Kinder in den *Wald*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Wald“ ist kein Verb. Verb-Probe: Kann man „Wald“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Wald“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Wald“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Emma ist *die* beste Torwartin.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„die“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„die“ ist kein Verb. Verb-Probe: Kann man „die“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„die“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Eine* freche Möwe klaut ein Brot.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„Eine“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„Eine“ ist kein Verb. Verb-Probe: Kann man „Eine“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Eine“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im Herbst *fallen* bunte Blätter von den Bäumen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„fallen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„fallen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„fallen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ihr Fell *ist* weich und grau.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Am Strand bauen Lisa und *Tom* eine Sandburg.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Tom“ ist kein Verb. Verb-Probe: Kann man „Tom“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Tom“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Tom“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er hat große Ohren und *einen* langen Rüssel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Artikel",
+    "tipps": {
+     "Nomen": "„einen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„einen“ ist kein Verb. Verb-Probe: Kann man „einen“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„einen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?"
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die *Sonne* ist warm.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Sonne“ ist kein Verb. Verb-Probe: Kann man „Sonne“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Sonne“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Sonne“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Wind ist *stark*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„stark“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„stark“ ist kein Verb. Verb-Probe: Kann man „stark“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„stark“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im *Herbst* fallen bunte Blätter von den Bäumen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Herbst“ ist kein Verb. Verb-Probe: Kann man „Herbst“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Herbst“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Herbst“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Mutter *findet* das Bild schön.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„findet“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„findet“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„findet“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Wind *ist* kalt.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Sonne ist *warm*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„warm“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„warm“ ist kein Verb. Verb-Probe: Kann man „warm“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„warm“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Wellen *sind* hoch.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„sind“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„sind“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„sind“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im *Museum* sehen die Kinder alte Rüstungen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Museum“ ist kein Verb. Verb-Probe: Kann man „Museum“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Museum“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Museum“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Emma ist die *beste* Torwartin.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„beste“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„beste“ ist kein Verb. Verb-Probe: Kann man „beste“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„beste“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sein buschiger *Schwanz* ist rot.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Schwanz“ ist kein Verb. Verb-Probe: Kann man „Schwanz“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Schwanz“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Schwanz“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er *holt* einen roten Ball.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„holt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„holt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„holt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "*Jonas* hat einen saftigen Apfel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Jonas“ ist kein Verb. Verb-Probe: Kann man „Jonas“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Jonas“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Jonas“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ihr *Krabbeln* kitzelt an der Hand.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Krabbeln“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Krabbeln“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Krabbeln“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Krabbeln“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Das Lachen der Kinder klingt *fröhlich*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „fröhlich“ sagt, wie etwas passiert. Frag: Wie? – „fröhlich“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „fröhlich“ sagt, wie etwas passiert. Frag: Wie? – „fröhlich“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „fröhlich“ sagt, wie etwas passiert. Frag: Wie? – „fröhlich“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „fröhlich“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der *Hase* rannte blitzschnell über das Feld.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Hase“ ist kein Verb. Verb-Probe: Kann man „Hase“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Hase“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Hase“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Beim *Lesen* vergisst Tom die Zeit.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Lesen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Lesen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Lesen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Lesen“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Leo träumt vom *Fliegen*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Fliegen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Fliegen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Fliegen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Fliegen“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie spielten ein lustiges *Spiel*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "„Spiel“ ist kein Verb. Verb-Probe: Kann man „Spiel“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Adjektiv": "„Spiel“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„Spiel“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Er liest *leise* in seinem Zimmer.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „leise“ sagt, wie etwas passiert. Frag: Wie? – „leise“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „leise“ sagt, wie etwas passiert. Frag: Wie? – „leise“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „leise“ sagt, wie etwas passiert. Frag: Wie? – „leise“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „leise“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Lisa *übt* das Schreiben.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„übt“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„übt“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„übt“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Das *Schwimmen* macht Mia großen Spaß.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Schwimmen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Schwimmen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Schwimmen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Schwimmen“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Dort war es *ruhig*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "„ruhig“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Verb": "„ruhig“ ist kein Verb. Verb-Probe: Kann man „ruhig“ tun? Passt „ich …“ oder „wir …“ davor?",
+     "Artikel": "„ruhig“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Die Lehrerin lobt sie *freundlich*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „freundlich“ sagt, wie etwas passiert. Frag: Wie? – „freundlich“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „freundlich“ sagt, wie etwas passiert. Frag: Wie? – „freundlich“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „freundlich“ sagt, wie etwas passiert. Frag: Wie? – „freundlich“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „freundlich“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Das *Aufstehen* war schwer.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Aufstehen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Aufstehen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Aufstehen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Aufstehen“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Hase *rannte* blitzschnell über das Feld.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„rannte“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„rannte“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„rannte“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Wecker klingelte *früh*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „früh“ sagt, wie etwas passiert. Frag: Wie? – „früh“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „früh“ sagt, wie etwas passiert. Frag: Wie? – „früh“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „früh“ sagt, wie etwas passiert. Frag: Wie? – „früh“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „früh“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Ein Hund bellte *laut*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „laut“ sagt, wie etwas passiert. Frag: Wie? – „laut“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „laut“ sagt, wie etwas passiert. Frag: Wie? – „laut“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „laut“ sagt, wie etwas passiert. Frag: Wie? – „laut“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „laut“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Am Abend leuchten die Sterne *hell*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „hell“ sagt, wie etwas passiert. Frag: Wie? – „hell“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „hell“ sagt, wie etwas passiert. Frag: Wie? – „hell“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „hell“ sagt, wie etwas passiert. Frag: Wie? – „hell“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „hell“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie schwimmt *schneller* als ihr Bruder.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „schneller“ sagt, wie etwas passiert. Frag: Wie? – „schneller“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „schneller“ sagt, wie etwas passiert. Frag: Wie? – „schneller“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „schneller“ sagt, wie etwas passiert. Frag: Wie? – „schneller“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „schneller“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Gestern regnete es *stark*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „stark“ sagt, wie etwas passiert. Frag: Wie? – „stark“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „stark“ sagt, wie etwas passiert. Frag: Wie? – „stark“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „stark“ sagt, wie etwas passiert. Frag: Wie? – „stark“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „stark“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie *spielten* ein lustiges Spiel.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„spielten“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„spielten“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„spielten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Im Sommer *sind* die Tage länger als im Winter.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„sind“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„sind“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„sind“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Das *Lachen* der Kinder klingt fröhlich.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Lachen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Lachen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Lachen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Lachen“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Der Hase rannte *blitzschnell* über das Feld.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „blitzschnell“ sagt, wie etwas passiert. Frag: Wie? – „blitzschnell“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „blitzschnell“ sagt, wie etwas passiert. Frag: Wie? – „blitzschnell“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „blitzschnell“ sagt, wie etwas passiert. Frag: Wie? – „blitzschnell“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „blitzschnell“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie *arbeiten* fleißig zusammen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„arbeiten“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„arbeiten“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„arbeiten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Danach *ist* sie müde.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„ist“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„ist“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„ist“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Beim Lesen *vergisst* Tom die Zeit.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„vergisst“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„vergisst“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„vergisst“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Nach dem Essen *gingen* wir in den Park.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„gingen“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„gingen“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„gingen“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Lisa übt das *Schreiben*.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Schreiben“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Schreiben“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Schreiben“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Schreiben“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Nach dem *Essen* gingen wir in den Park.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Nomen",
+    "tipps": {
+     "Verb": "Knifflig! „Essen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Adjektiv": "Knifflig! „Essen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen.",
+     "Artikel": "Knifflig! „Essen“ klingt wie ein Verb. Aber davor steht ein Begleiter (das, beim, vom …) – dann wird das Verb zum Nomen."
+    },
+    "erklaerung": "Richtig – das war knifflig! „Essen“ ist hier ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Sie arbeiten *fleißig* zusammen.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Adjektiv",
+    "tipps": {
+     "Nomen": "Knifflig! „fleißig“ sagt, wie etwas passiert. Frag: Wie? – „fleißig“. Auch so ist es ein Adjektiv.",
+     "Verb": "Knifflig! „fleißig“ sagt, wie etwas passiert. Frag: Wie? – „fleißig“. Auch so ist es ein Adjektiv.",
+     "Artikel": "Knifflig! „fleißig“ sagt, wie etwas passiert. Frag: Wie? – „fleißig“. Auch so ist es ein Adjektiv."
+    },
+    "erklaerung": "Richtig – das war knifflig! „fleißig“ ist hier ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Das Aufstehen *war* schwer.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„war“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„war“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„war“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das markierte Wort?",
+    "satz": "Am Abend *leuchten* die Sterne hell.",
+    "optionen": [
+     "Nomen",
+     "Verb",
+     "Adjektiv",
+     "Artikel"
+    ],
+    "loesung": "Verb",
+    "tipps": {
+     "Nomen": "„leuchten“ ist kein Nomen. Nomen-Probe: Passt „der“, „die“ oder „das“ davor? Ist es ein Ding, Lebewesen, Name oder Gefühl?",
+     "Adjektiv": "„leuchten“ ist kein Adjektiv. Adjektiv-Probe: Sagt das Wort, wie etwas ist? Kannst du es steigern (groß – größer – am größten)?",
+     "Artikel": "„leuchten“ ist kein Artikel. Artikel sind Begleiter vor einem Nomen: der, die, das, den, dem, ein, eine, einen, einer."
+    }
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „hat“?",
+    "satz": "Der Hund *hat* Hunger.",
+    "optionen": [
+     "haben",
+     "haten",
+     "haen",
+     "arbeiten"
+    ],
+    "loesung": "haben",
+    "tipps": {
+     "haten": "Probe: Setz „Ich will …“ davor. „Ich will haten“ – klingt das richtig? „hat“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "haen": "Probe: Setz „Ich will …“ davor. „Ich will haen“ – klingt das richtig? „hat“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "arbeiten": "Probe: Setz „Ich will …“ davor. „Ich will arbeiten“ – klingt das richtig? „hat“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „hat“ → „haben“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „hatte“?",
+    "satz": "Lea *hatte* einen Schnupfen.",
+    "optionen": [
+     "haben",
+     "hatteen",
+     "hatte",
+     "schlafen"
+    ],
+    "loesung": "haben",
+    "tipps": {
+     "hatteen": "Probe: Setz „Ich will …“ davor. „Ich will hatteen“ – klingt das richtig? „hatte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "hatte": "Probe: Setz „Ich will …“ davor. „Ich will hatte“ – klingt das richtig? „hatte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schlafen": "Probe: Setz „Ich will …“ davor. „Ich will schlafen“ – klingt das richtig? „hatte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „hatte“ → „haben“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „hatte“?",
+    "satz": "Ich *hatte* Glück.",
+    "optionen": [
+     "haben",
+     "hatteen",
+     "hatte",
+     "scheinen"
+    ],
+    "loesung": "haben",
+    "tipps": {
+     "hatteen": "Probe: Setz „Ich will …“ davor. „Ich will hatteen“ – klingt das richtig? „hatte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "hatte": "Probe: Setz „Ich will …“ davor. „Ich will hatte“ – klingt das richtig? „hatte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "scheinen": "Probe: Setz „Ich will …“ davor. „Ich will scheinen“ – klingt das richtig? „hatte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „hatte“ → „haben“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „ist“?",
+    "satz": "Die Katze *ist* müde.",
+    "optionen": [
+     "sein",
+     "isten",
+     "malen",
+     "gehen"
+    ],
+    "loesung": "sein",
+    "tipps": {
+     "isten": "Probe: Setz „Ich will …“ davor. „Ich will isten“ – klingt das richtig? „ist“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "malen": "Probe: Setz „Ich will …“ davor. „Ich will malen“ – klingt das richtig? „ist“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "gehen": "Probe: Setz „Ich will …“ davor. „Ich will gehen“ – klingt das richtig? „ist“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „ist“ → „sein“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „bin“?",
+    "satz": "Ich *bin* acht Jahre alt.",
+    "optionen": [
+     "sein",
+     "binen",
+     "können",
+     "lesen"
+    ],
+    "loesung": "sein",
+    "tipps": {
+     "binen": "Probe: Setz „Ich will …“ davor. „Ich will binen“ – klingt das richtig? „bin“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "können": "Probe: Setz „Ich will …“ davor. „Ich will können“ – klingt das richtig? „bin“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "lesen": "Probe: Setz „Ich will …“ davor. „Ich will lesen“ – klingt das richtig? „bin“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „bin“ → „sein“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „bist“?",
+    "satz": "Du *bist* mein Freund.",
+    "optionen": [
+     "sein",
+     "bisten",
+     "bien",
+     "bist"
+    ],
+    "loesung": "sein",
+    "tipps": {
+     "bisten": "Probe: Setz „Ich will …“ davor. „Ich will bisten“ – klingt das richtig? „bist“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "bien": "Probe: Setz „Ich will …“ davor. „Ich will bien“ – klingt das richtig? „bist“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "bist": "Probe: Setz „Ich will …“ davor. „Ich will bist“ – klingt das richtig? „bist“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „bist“ → „sein“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „seid“?",
+    "satz": "Ihr *seid* schnell.",
+    "optionen": [
+     "sein",
+     "seiden",
+     "seid",
+     "bekommen"
+    ],
+    "loesung": "sein",
+    "tipps": {
+     "seiden": "Probe: Setz „Ich will …“ davor. „Ich will seiden“ – klingt das richtig? „seid“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "seid": "Probe: Setz „Ich will …“ davor. „Ich will seid“ – klingt das richtig? „seid“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "bekommen": "Probe: Setz „Ich will …“ davor. „Ich will bekommen“ – klingt das richtig? „seid“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „seid“ → „sein“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „waren“?",
+    "satz": "Wir *waren* im Kino.",
+    "optionen": [
+     "sein",
+     "warenen",
+     "waren",
+     "essen"
+    ],
+    "loesung": "sein",
+    "tipps": {
+     "warenen": "Probe: Setz „Ich will …“ davor. „Ich will warenen“ – klingt das richtig? „waren“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "waren": "Probe: Setz „Ich will …“ davor. „Ich will waren“ – klingt das richtig? „waren“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "essen": "Probe: Setz „Ich will …“ davor. „Ich will essen“ – klingt das richtig? „waren“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „waren“ → „sein“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „war“?",
+    "satz": "Es *war* kalt.",
+    "optionen": [
+     "sein",
+     "waren",
+     "fliegen",
+     "mögen"
+    ],
+    "loesung": "sein",
+    "tipps": {
+     "waren": "Probe: Setz „Ich will …“ davor. „Ich will waren“ – klingt das richtig? „war“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fliegen": "Probe: Setz „Ich will …“ davor. „Ich will fliegen“ – klingt das richtig? „war“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "mögen": "Probe: Setz „Ich will …“ davor. „Ich will mögen“ – klingt das richtig? „war“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „war“ → „sein“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „weiß“?",
+    "satz": "Tom *weiß* die Antwort.",
+    "optionen": [
+     "wissen",
+     "weißen",
+     "weiß",
+     "schwimmen"
+    ],
+    "loesung": "wissen",
+    "tipps": {
+     "weißen": "Probe: Setz „Ich will …“ davor. „Ich will weißen“ – klingt das richtig? „weiß“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "weiß": "Probe: Setz „Ich will …“ davor. „Ich will weiß“ – klingt das richtig? „weiß“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schwimmen": "Probe: Setz „Ich will …“ davor. „Ich will schwimmen“ – klingt das richtig? „weiß“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „weiß“ → „wissen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „wusste“?",
+    "satz": "Sie *wusste* alles.",
+    "optionen": [
+     "wissen",
+     "wussteen",
+     "wusste",
+     "nehmen"
+    ],
+    "loesung": "wissen",
+    "tipps": {
+     "wussteen": "Probe: Setz „Ich will …“ davor. „Ich will wussteen“ – klingt das richtig? „wusste“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "wusste": "Probe: Setz „Ich will …“ davor. „Ich will wusste“ – klingt das richtig? „wusste“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "nehmen": "Probe: Setz „Ich will …“ davor. „Ich will nehmen“ – klingt das richtig? „wusste“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „wusste“ → „wissen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „nimmt“?",
+    "satz": "Mama *nimmt* den Bus.",
+    "optionen": [
+     "nehmen",
+     "nimmten",
+     "nimmen",
+     "nimmt"
+    ],
+    "loesung": "nehmen",
+    "tipps": {
+     "nimmten": "Probe: Setz „Ich will …“ davor. „Ich will nimmten“ – klingt das richtig? „nimmt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "nimmen": "Probe: Setz „Ich will …“ davor. „Ich will nimmen“ – klingt das richtig? „nimmt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "nimmt": "Probe: Setz „Ich will …“ davor. „Ich will nimmt“ – klingt das richtig? „nimmt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „nimmt“ → „nehmen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „nahm“?",
+    "satz": "Er *nahm* den Schirm.",
+    "optionen": [
+     "nehmen",
+     "nahmen",
+     "nahm",
+     "rennen"
+    ],
+    "loesung": "nehmen",
+    "tipps": {
+     "nahmen": "Probe: Setz „Ich will …“ davor. „Ich will nahmen“ – klingt das richtig? „nahm“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "nahm": "Probe: Setz „Ich will …“ davor. „Ich will nahm“ – klingt das richtig? „nahm“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "rennen": "Probe: Setz „Ich will …“ davor. „Ich will rennen“ – klingt das richtig? „nahm“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „nahm“ → „nehmen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „gibt“?",
+    "satz": "Opa *gibt* mir ein Bonbon.",
+    "optionen": [
+     "geben",
+     "gibten",
+     "giben",
+     "gibt"
+    ],
+    "loesung": "geben",
+    "tipps": {
+     "gibten": "Probe: Setz „Ich will …“ davor. „Ich will gibten“ – klingt das richtig? „gibt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "giben": "Probe: Setz „Ich will …“ davor. „Ich will giben“ – klingt das richtig? „gibt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "gibt": "Probe: Setz „Ich will …“ davor. „Ich will gibt“ – klingt das richtig? „gibt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „gibt“ → „geben“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „gab“?",
+    "satz": "Sie *gab* mir die Hand.",
+    "optionen": [
+     "geben",
+     "gaben",
+     "fallen",
+     "malen"
+    ],
+    "loesung": "geben",
+    "tipps": {
+     "gaben": "Probe: Setz „Ich will …“ davor. „Ich will gaben“ – klingt das richtig? „gab“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fallen": "Probe: Setz „Ich will …“ davor. „Ich will fallen“ – klingt das richtig? „gab“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "malen": "Probe: Setz „Ich will …“ davor. „Ich will malen“ – klingt das richtig? „gab“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „gab“ → „geben“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „isst“?",
+    "satz": "Er *isst* eine Brezel.",
+    "optionen": [
+     "essen",
+     "issten",
+     "isen",
+     "isst"
+    ],
+    "loesung": "essen",
+    "tipps": {
+     "issten": "Probe: Setz „Ich will …“ davor. „Ich will issten“ – klingt das richtig? „isst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "isen": "Probe: Setz „Ich will …“ davor. „Ich will isen“ – klingt das richtig? „isst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "isst": "Probe: Setz „Ich will …“ davor. „Ich will isst“ – klingt das richtig? „isst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „isst“ → „essen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „aßen“?",
+    "satz": "Wir *aßen* Pizza.",
+    "optionen": [
+     "essen",
+     "aßenen",
+     "aßen",
+     "arbeiten"
+    ],
+    "loesung": "essen",
+    "tipps": {
+     "aßenen": "Probe: Setz „Ich will …“ davor. „Ich will aßenen“ – klingt das richtig? „aßen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "aßen": "Probe: Setz „Ich will …“ davor. „Ich will aßen“ – klingt das richtig? „aßen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "arbeiten": "Probe: Setz „Ich will …“ davor. „Ich will arbeiten“ – klingt das richtig? „aßen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „aßen“ → „essen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „liest“?",
+    "satz": "Sie *liest* ein Buch.",
+    "optionen": [
+     "lesen",
+     "liesten",
+     "lieen",
+     "liest"
+    ],
+    "loesung": "lesen",
+    "tipps": {
+     "liesten": "Probe: Setz „Ich will …“ davor. „Ich will liesten“ – klingt das richtig? „liest“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "lieen": "Probe: Setz „Ich will …“ davor. „Ich will lieen“ – klingt das richtig? „liest“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "liest": "Probe: Setz „Ich will …“ davor. „Ich will liest“ – klingt das richtig? „liest“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „liest“ → „lesen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „las“?",
+    "satz": "Lena *las* die Zeitung.",
+    "optionen": [
+     "lesen",
+     "lasen",
+     "regnen",
+     "schlafen"
+    ],
+    "loesung": "lesen",
+    "tipps": {
+     "lasen": "Probe: Setz „Ich will …“ davor. „Ich will lasen“ – klingt das richtig? „las“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "regnen": "Probe: Setz „Ich will …“ davor. „Ich will regnen“ – klingt das richtig? „las“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schlafen": "Probe: Setz „Ich will …“ davor. „Ich will schlafen“ – klingt das richtig? „las“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „las“ → „lesen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „fährt“?",
+    "satz": "Der Zug *fährt* nach München.",
+    "optionen": [
+     "fahren",
+     "fährten",
+     "fähren",
+     "fährt"
+    ],
+    "loesung": "fahren",
+    "tipps": {
+     "fährten": "Probe: Setz „Ich will …“ davor. „Ich will fährten“ – klingt das richtig? „fährt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fähren": "Probe: Setz „Ich will …“ davor. „Ich will fähren“ – klingt das richtig? „fährt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fährt": "Probe: Setz „Ich will …“ davor. „Ich will fährt“ – klingt das richtig? „fährt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „fährt“ → „fahren“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „fuhren“?",
+    "satz": "Wir *fuhren* ans Meer.",
+    "optionen": [
+     "fahren",
+     "fuhrenen",
+     "fuhren",
+     "malen"
+    ],
+    "loesung": "fahren",
+    "tipps": {
+     "fuhrenen": "Probe: Setz „Ich will …“ davor. „Ich will fuhrenen“ – klingt das richtig? „fuhren“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fuhren": "Probe: Setz „Ich will …“ davor. „Ich will fuhren“ – klingt das richtig? „fuhren“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "malen": "Probe: Setz „Ich will …“ davor. „Ich will malen“ – klingt das richtig? „fuhren“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „fuhren“ → „fahren“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „läuft“?",
+    "satz": "Ben *läuft* zur Schule.",
+    "optionen": [
+     "laufen",
+     "läuften",
+     "läufen",
+     "läuft"
+    ],
+    "loesung": "laufen",
+    "tipps": {
+     "läuften": "Probe: Setz „Ich will …“ davor. „Ich will läuften“ – klingt das richtig? „läuft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "läufen": "Probe: Setz „Ich will …“ davor. „Ich will läufen“ – klingt das richtig? „läuft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "läuft": "Probe: Setz „Ich will …“ davor. „Ich will läuft“ – klingt das richtig? „läuft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „läuft“ → „laufen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „lief“?",
+    "satz": "Der Hund *lief* weg.",
+    "optionen": [
+     "laufen",
+     "liefen",
+     "lief",
+     "schleichen"
+    ],
+    "loesung": "laufen",
+    "tipps": {
+     "liefen": "Probe: Setz „Ich will …“ davor. „Ich will liefen“ – klingt das richtig? „lief“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "lief": "Probe: Setz „Ich will …“ davor. „Ich will lief“ – klingt das richtig? „lief“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schleichen": "Probe: Setz „Ich will …“ davor. „Ich will schleichen“ – klingt das richtig? „lief“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „lief“ → „laufen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „gingen“?",
+    "satz": "Wir *gingen* nach Hause.",
+    "optionen": [
+     "gehen",
+     "gingenen",
+     "gingen",
+     "fallen"
+    ],
+    "loesung": "gehen",
+    "tipps": {
+     "gingenen": "Probe: Setz „Ich will …“ davor. „Ich will gingenen“ – klingt das richtig? „gingen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "gingen": "Probe: Setz „Ich will …“ davor. „Ich will gingen“ – klingt das richtig? „gingen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fallen": "Probe: Setz „Ich will …“ davor. „Ich will fallen“ – klingt das richtig? „gingen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „gingen“ → „gehen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „sah“?",
+    "satz": "Lisa *sah* einen Regenbogen.",
+    "optionen": [
+     "sehen",
+     "sahen",
+     "suchen",
+     "laufen"
+    ],
+    "loesung": "sehen",
+    "tipps": {
+     "sahen": "Probe: Setz „Ich will …“ davor. „Ich will sahen“ – klingt das richtig? „sah“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "suchen": "Probe: Setz „Ich will …“ davor. „Ich will suchen“ – klingt das richtig? „sah“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "laufen": "Probe: Setz „Ich will …“ davor. „Ich will laufen“ – klingt das richtig? „sah“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „sah“ → „sehen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „sieht“?",
+    "satz": "Er *sieht* den Mond.",
+    "optionen": [
+     "sehen",
+     "siehten",
+     "siehen",
+     "sieht"
+    ],
+    "loesung": "sehen",
+    "tipps": {
+     "siehten": "Probe: Setz „Ich will …“ davor. „Ich will siehten“ – klingt das richtig? „sieht“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "siehen": "Probe: Setz „Ich will …“ davor. „Ich will siehen“ – klingt das richtig? „sieht“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "sieht": "Probe: Setz „Ich will …“ davor. „Ich will sieht“ – klingt das richtig? „sieht“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „sieht“ → „sehen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „schläft“?",
+    "satz": "Das Baby *schläft* tief.",
+    "optionen": [
+     "schlafen",
+     "schläften",
+     "schläfen",
+     "schläft"
+    ],
+    "loesung": "schlafen",
+    "tipps": {
+     "schläften": "Probe: Setz „Ich will …“ davor. „Ich will schläften“ – klingt das richtig? „schläft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schläfen": "Probe: Setz „Ich will …“ davor. „Ich will schläfen“ – klingt das richtig? „schläft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schläft": "Probe: Setz „Ich will …“ davor. „Ich will schläft“ – klingt das richtig? „schläft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „schläft“ → „schlafen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „fiel“?",
+    "satz": "Der Ball *fiel* ins Wasser.",
+    "optionen": [
+     "fallen",
+     "fielen",
+     "fiel",
+     "fahren"
+    ],
+    "loesung": "fallen",
+    "tipps": {
+     "fielen": "Probe: Setz „Ich will …“ davor. „Ich will fielen“ – klingt das richtig? „fiel“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fiel": "Probe: Setz „Ich will …“ davor. „Ich will fiel“ – klingt das richtig? „fiel“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fahren": "Probe: Setz „Ich will …“ davor. „Ich will fahren“ – klingt das richtig? „fiel“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „fiel“ → „fallen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „kann“?",
+    "satz": "Ich *kann* schon schwimmen.",
+    "optionen": [
+     "können",
+     "kannen",
+     "kann",
+     "singen"
+    ],
+    "loesung": "können",
+    "tipps": {
+     "kannen": "Probe: Setz „Ich will …“ davor. „Ich will kannen“ – klingt das richtig? „kann“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "kann": "Probe: Setz „Ich will …“ davor. „Ich will kann“ – klingt das richtig? „kann“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "singen": "Probe: Setz „Ich will …“ davor. „Ich will singen“ – klingt das richtig? „kann“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „kann“ → „können“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „darfst“?",
+    "satz": "Du *darfst* mitspielen.",
+    "optionen": [
+     "dürfen",
+     "darfsten",
+     "darfen",
+     "darfst"
+    ],
+    "loesung": "dürfen",
+    "tipps": {
+     "darfsten": "Probe: Setz „Ich will …“ davor. „Ich will darfsten“ – klingt das richtig? „darfst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "darfen": "Probe: Setz „Ich will …“ davor. „Ich will darfen“ – klingt das richtig? „darfst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "darfst": "Probe: Setz „Ich will …“ davor. „Ich will darfst“ – klingt das richtig? „darfst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „darfst“ → „dürfen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „will“?",
+    "satz": "Er *will* ein Eis.",
+    "optionen": [
+     "wollen",
+     "willen",
+     "will",
+     "wohnen"
+    ],
+    "loesung": "wollen",
+    "tipps": {
+     "willen": "Probe: Setz „Ich will …“ davor. „Ich will willen“ – klingt das richtig? „will“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "will": "Probe: Setz „Ich will …“ davor. „Ich will will“ – klingt das richtig? „will“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "wohnen": "Probe: Setz „Ich will …“ davor. „Ich will wohnen“ – klingt das richtig? „will“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „will“ → „wollen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „mag“?",
+    "satz": "Paul *mag* Spaghetti.",
+    "optionen": [
+     "mögen",
+     "magen",
+     "schießen",
+     "holen"
+    ],
+    "loesung": "mögen",
+    "tipps": {
+     "magen": "Probe: Setz „Ich will …“ davor. „Ich will magen“ – klingt das richtig? „mag“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schießen": "Probe: Setz „Ich will …“ davor. „Ich will schießen“ – klingt das richtig? „mag“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "holen": "Probe: Setz „Ich will …“ davor. „Ich will holen“ – klingt das richtig? „mag“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „mag“ → „mögen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „wird“?",
+    "satz": "Es *wird* dunkel.",
+    "optionen": [
+     "werden",
+     "wirden",
+     "wird",
+     "backen"
+    ],
+    "loesung": "werden",
+    "tipps": {
+     "wirden": "Probe: Setz „Ich will …“ davor. „Ich will wirden“ – klingt das richtig? „wird“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "wird": "Probe: Setz „Ich will …“ davor. „Ich will wird“ – klingt das richtig? „wird“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "backen": "Probe: Setz „Ich will …“ davor. „Ich will backen“ – klingt das richtig? „wird“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „wird“ → „werden“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „schien“?",
+    "satz": "Die Sonne *schien* hell.",
+    "optionen": [
+     "scheinen",
+     "schienen",
+     "schien",
+     "loben"
+    ],
+    "loesung": "scheinen",
+    "tipps": {
+     "schienen": "Probe: Setz „Ich will …“ davor. „Ich will schienen“ – klingt das richtig? „schien“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schien": "Probe: Setz „Ich will …“ davor. „Ich will schien“ – klingt das richtig? „schien“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "loben": "Probe: Setz „Ich will …“ davor. „Ich will loben“ – klingt das richtig? „schien“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „schien“ → „scheinen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „trägt“?",
+    "satz": "Mia *trägt* eine Mütze.",
+    "optionen": [
+     "tragen",
+     "trägten",
+     "trägen",
+     "trägt"
+    ],
+    "loesung": "tragen",
+    "tipps": {
+     "trägten": "Probe: Setz „Ich will …“ davor. „Ich will trägten“ – klingt das richtig? „trägt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "trägen": "Probe: Setz „Ich will …“ davor. „Ich will trägen“ – klingt das richtig? „trägt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "trägt": "Probe: Setz „Ich will …“ davor. „Ich will trägt“ – klingt das richtig? „trägt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „trägt“ → „tragen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „flog“?",
+    "satz": "Der Vogel *flog* davon.",
+    "optionen": [
+     "fliegen",
+     "flogen",
+     "flog",
+     "wissen"
+    ],
+    "loesung": "fliegen",
+    "tipps": {
+     "flogen": "Probe: Setz „Ich will …“ davor. „Ich will flogen“ – klingt das richtig? „flog“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "flog": "Probe: Setz „Ich will …“ davor. „Ich will flog“ – klingt das richtig? „flog“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "wissen": "Probe: Setz „Ich will …“ davor. „Ich will wissen“ – klingt das richtig? „flog“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „flog“ → „fliegen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „trank“?",
+    "satz": "Tim *trank* Kakao.",
+    "optionen": [
+     "trinken",
+     "tranken",
+     "trank",
+     "fahren"
+    ],
+    "loesung": "trinken",
+    "tipps": {
+     "tranken": "Probe: Setz „Ich will …“ davor. „Ich will tranken“ – klingt das richtig? „trank“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "trank": "Probe: Setz „Ich will …“ davor. „Ich will trank“ – klingt das richtig? „trank“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fahren": "Probe: Setz „Ich will …“ davor. „Ich will fahren“ – klingt das richtig? „trank“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „trank“ → „trinken“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „sangen“?",
+    "satz": "Die Kinder *sangen* ein Lied.",
+    "optionen": [
+     "singen",
+     "sangenen",
+     "sangen",
+     "bekommen"
+    ],
+    "loesung": "singen",
+    "tipps": {
+     "sangenen": "Probe: Setz „Ich will …“ davor. „Ich will sangenen“ – klingt das richtig? „sangen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "sangen": "Probe: Setz „Ich will …“ davor. „Ich will sangen“ – klingt das richtig? „sangen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "bekommen": "Probe: Setz „Ich will …“ davor. „Ich will bekommen“ – klingt das richtig? „sangen“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „sangen“ → „singen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „schrieb“?",
+    "satz": "Lena *schrieb* einen Brief.",
+    "optionen": [
+     "schreiben",
+     "schrieben",
+     "schrieb",
+     "klingen"
+    ],
+    "loesung": "schreiben",
+    "tipps": {
+     "schrieben": "Probe: Setz „Ich will …“ davor. „Ich will schrieben“ – klingt das richtig? „schrieb“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schrieb": "Probe: Setz „Ich will …“ davor. „Ich will schrieb“ – klingt das richtig? „schrieb“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "klingen": "Probe: Setz „Ich will …“ davor. „Ich will klingen“ – klingt das richtig? „schrieb“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „schrieb“ → „schreiben“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „hilft“?",
+    "satz": "Er *hilft* seiner Oma.",
+    "optionen": [
+     "helfen",
+     "hilften",
+     "hilfen",
+     "hilft"
+    ],
+    "loesung": "helfen",
+    "tipps": {
+     "hilften": "Probe: Setz „Ich will …“ davor. „Ich will hilften“ – klingt das richtig? „hilft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "hilfen": "Probe: Setz „Ich will …“ davor. „Ich will hilfen“ – klingt das richtig? „hilft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "hilft": "Probe: Setz „Ich will …“ davor. „Ich will hilft“ – klingt das richtig? „hilft“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „hilft“ → „helfen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „rief“?",
+    "satz": "Sie *rief* laut.",
+    "optionen": [
+     "rufen",
+     "riefen",
+     "rief",
+     "machen"
+    ],
+    "loesung": "rufen",
+    "tipps": {
+     "riefen": "Probe: Setz „Ich will …“ davor. „Ich will riefen“ – klingt das richtig? „rief“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "rief": "Probe: Setz „Ich will …“ davor. „Ich will rief“ – klingt das richtig? „rief“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "machen": "Probe: Setz „Ich will …“ davor. „Ich will machen“ – klingt das richtig? „rief“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „rief“ → „rufen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „spielt“?",
+    "satz": "Der kleine Hund *spielt* im Garten.",
+    "optionen": [
+     "spielen",
+     "spielten",
+     "spielt",
+     "steigen"
+    ],
+    "loesung": "spielen",
+    "tipps": {
+     "spielten": "Probe: Setz „Ich will …“ davor. „Ich will spielten“ – klingt das richtig?",
+     "spielt": "Probe: Setz „Ich will …“ davor. „Ich will spielt“ – klingt das richtig?",
+     "steigen": "Probe: Setz „Ich will …“ davor. „Ich will steigen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „spielt“ → „spielen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „holt“?",
+    "satz": "Er *holt* einen roten Ball.",
+    "optionen": [
+     "holen",
+     "holten",
+     "holt",
+     "glitzern"
+    ],
+    "loesung": "holen",
+    "tipps": {
+     "holten": "Probe: Setz „Ich will …“ davor. „Ich will holten“ – klingt das richtig?",
+     "holt": "Probe: Setz „Ich will …“ davor. „Ich will holt“ – klingt das richtig?",
+     "glitzern": "Probe: Setz „Ich will …“ davor. „Ich will glitzern“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „holt“ → „holen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „malt“?",
+    "satz": "Lena *malt* ein buntes Bild.",
+    "optionen": [
+     "malen",
+     "malten",
+     "malt",
+     "tragen"
+    ],
+    "loesung": "malen",
+    "tipps": {
+     "malten": "Probe: Setz „Ich will …“ davor. „Ich will malten“ – klingt das richtig?",
+     "malt": "Probe: Setz „Ich will …“ davor. „Ich will malt“ – klingt das richtig?",
+     "tragen": "Probe: Setz „Ich will …“ davor. „Ich will tragen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „malt“ → „malen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „findet“?",
+    "satz": "Die Mutter *findet* das Bild schön.",
+    "optionen": [
+     "finden",
+     "findeten",
+     "findeen",
+     "findet"
+    ],
+    "loesung": "finden",
+    "tipps": {
+     "findeten": "Probe: Setz „Ich will …“ davor. „Ich will findeten“ – klingt das richtig? „findet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "findeen": "Probe: Setz „Ich will …“ davor. „Ich will findeen“ – klingt das richtig? „findet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "findet": "Probe: Setz „Ich will …“ davor. „Ich will findet“ – klingt das richtig? „findet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „findet“ → „finden“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „sammelt“?",
+    "satz": "Tim *sammelt* die schönsten Blätter.",
+    "optionen": [
+     "sammeln",
+     "sammelten",
+     "sammelen",
+     "sammelt"
+    ],
+    "loesung": "sammeln",
+    "tipps": {
+     "sammelten": "Probe: Setz „Ich will …“ davor. „Ich will sammelten“ – klingt das richtig? „sammelt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "sammelen": "Probe: Setz „Ich will …“ davor. „Ich will sammelen“ – klingt das richtig? „sammelt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "sammelt": "Probe: Setz „Ich will …“ davor. „Ich will sammelt“ – klingt das richtig? „sammelt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „sammelt“ → „sammeln“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „trinkt“?",
+    "satz": "Später *trinkt* sie frische Milch.",
+    "optionen": [
+     "trinken",
+     "trinkten",
+     "trinkt",
+     "essen"
+    ],
+    "loesung": "trinken",
+    "tipps": {
+     "trinkten": "Probe: Setz „Ich will …“ davor. „Ich will trinkten“ – klingt das richtig?",
+     "trinkt": "Probe: Setz „Ich will …“ davor. „Ich will trinkt“ – klingt das richtig?",
+     "essen": "Probe: Setz „Ich will …“ davor. „Ich will essen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „trinkt“ → „trinken“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „backt“?",
+    "satz": "Opa *backt* einen leckeren Kuchen.",
+    "optionen": [
+     "backen",
+     "backten",
+     "backt",
+     "loben"
+    ],
+    "loesung": "backen",
+    "tipps": {
+     "backten": "Probe: Setz „Ich will …“ davor. „Ich will backten“ – klingt das richtig?",
+     "backt": "Probe: Setz „Ich will …“ davor. „Ich will backt“ – klingt das richtig?",
+     "loben": "Probe: Setz „Ich will …“ davor. „Ich will loben“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „backt“ → „backen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „darf“?",
+    "satz": "Ben *darf* die Schüssel auslecken.",
+    "optionen": [
+     "dürfen",
+     "darfen",
+     "darf",
+     "regnen"
+    ],
+    "loesung": "dürfen",
+    "tipps": {
+     "darfen": "Probe: Setz „Ich will …“ davor. „Ich will darfen“ – klingt das richtig? „darf“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "darf": "Probe: Setz „Ich will …“ davor. „Ich will darf“ – klingt das richtig? „darf“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "regnen": "Probe: Setz „Ich will …“ davor. „Ich will regnen“ – klingt das richtig? „darf“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „darf“ → „dürfen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „glitzert“?",
+    "satz": "Der Schnee ist weiß und *glitzert*.",
+    "optionen": [
+     "glitzern",
+     "glitzerten",
+     "glitzeren",
+     "glitzert"
+    ],
+    "loesung": "glitzern",
+    "tipps": {
+     "glitzerten": "Probe: Setz „Ich will …“ davor. „Ich will glitzerten“ – klingt das richtig? „glitzert“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "glitzeren": "Probe: Setz „Ich will …“ davor. „Ich will glitzeren“ – klingt das richtig? „glitzert“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "glitzert": "Probe: Setz „Ich will …“ davor. „Ich will glitzert“ – klingt das richtig? „glitzert“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „glitzert“ → „glitzern“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „bekommt“?",
+    "satz": "Er *bekommt* eine lange Nase aus einer Karotte.",
+    "optionen": [
+     "bekommen",
+     "bekommten",
+     "bekommt",
+     "dürfen"
+    ],
+    "loesung": "bekommen",
+    "tipps": {
+     "bekommten": "Probe: Setz „Ich will …“ davor. „Ich will bekommten“ – klingt das richtig?",
+     "bekommt": "Probe: Setz „Ich will …“ davor. „Ich will bekommt“ – klingt das richtig?",
+     "dürfen": "Probe: Setz „Ich will …“ davor. „Ich will dürfen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „bekommt“ → „bekommen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „sucht“?",
+    "satz": "Ein Igel *sucht* im Laub nach Futter.",
+    "optionen": [
+     "suchen",
+     "suchten",
+     "sucht",
+     "vergessen"
+    ],
+    "loesung": "suchen",
+    "tipps": {
+     "suchten": "Probe: Setz „Ich will …“ davor. „Ich will suchten“ – klingt das richtig?",
+     "sucht": "Probe: Setz „Ich will …“ davor. „Ich will sucht“ – klingt das richtig?",
+     "vergessen": "Probe: Setz „Ich will …“ davor. „Ich will vergessen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „sucht“ → „suchen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „sind“?",
+    "satz": "Seine Stacheln *sind* spitz.",
+    "optionen": [
+     "sein",
+     "sinden",
+     "sind",
+     "backen"
+    ],
+    "loesung": "sein",
+    "tipps": {
+     "sinden": "Probe: Setz „Ich will …“ davor. „Ich will sinden“ – klingt das richtig? „sind“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "sind": "Probe: Setz „Ich will …“ davor. „Ich will sind“ – klingt das richtig? „sind“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "backen": "Probe: Setz „Ich will …“ davor. „Ich will backen“ – klingt das richtig? „sind“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „sind“ → „sein“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „arbeitet“?",
+    "satz": "Der Bäcker *arbeitet* in der Nacht.",
+    "optionen": [
+     "arbeiten",
+     "arbeiteten",
+     "arbeiteen",
+     "arbeitet"
+    ],
+    "loesung": "arbeiten",
+    "tipps": {
+     "arbeiteten": "Probe: Setz „Ich will …“ davor. „Ich will arbeiteten“ – klingt das richtig? „arbeitet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "arbeiteen": "Probe: Setz „Ich will …“ davor. „Ich will arbeiteen“ – klingt das richtig? „arbeitet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "arbeitet": "Probe: Setz „Ich will …“ davor. „Ich will arbeitet“ – klingt das richtig? „arbeitet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „arbeitet“ → „arbeiten“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „formt“?",
+    "satz": "Er *formt* runde Brötchen und lange Brote.",
+    "optionen": [
+     "formen",
+     "formten",
+     "formt",
+     "spielen"
+    ],
+    "loesung": "formen",
+    "tipps": {
+     "formten": "Probe: Setz „Ich will …“ davor. „Ich will formten“ – klingt das richtig?",
+     "formt": "Probe: Setz „Ich will …“ davor. „Ich will formt“ – klingt das richtig?",
+     "spielen": "Probe: Setz „Ich will …“ davor. „Ich will spielen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „formt“ → „formen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „wohnt“?",
+    "satz": "Im Zoo *wohnt* ein riesiger Elefant.",
+    "optionen": [
+     "wohnen",
+     "wohnten",
+     "wohnt",
+     "wollen"
+    ],
+    "loesung": "wohnen",
+    "tipps": {
+     "wohnten": "Probe: Setz „Ich will …“ davor. „Ich will wohnten“ – klingt das richtig?",
+     "wohnt": "Probe: Setz „Ich will …“ davor. „Ich will wohnt“ – klingt das richtig?",
+     "wollen": "Probe: Setz „Ich will …“ davor. „Ich will wollen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „wohnt“ → „wohnen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „schießt“?",
+    "satz": "Paul *schießt* den Ball ins Tor.",
+    "optionen": [
+     "schießen",
+     "schießten",
+     "schießt",
+     "schlafen"
+    ],
+    "loesung": "schießen",
+    "tipps": {
+     "schießten": "Probe: Setz „Ich will …“ davor. „Ich will schießten“ – klingt das richtig?",
+     "schießt": "Probe: Setz „Ich will …“ davor. „Ich will schießt“ – klingt das richtig?",
+     "schlafen": "Probe: Setz „Ich will …“ davor. „Ich will schlafen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „schießt“ → „schießen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „braucht“?",
+    "satz": "Die Blume *braucht* Wasser und Licht.",
+    "optionen": [
+     "brauchen",
+     "brauchten",
+     "braucht",
+     "werden"
+    ],
+    "loesung": "brauchen",
+    "tipps": {
+     "brauchten": "Probe: Setz „Ich will …“ davor. „Ich will brauchten“ – klingt das richtig?",
+     "braucht": "Probe: Setz „Ich will …“ davor. „Ich will braucht“ – klingt das richtig?",
+     "werden": "Probe: Setz „Ich will …“ davor. „Ich will werden“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „braucht“ → „brauchen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „regnet“?",
+    "satz": "Es *regnet* seit dem Morgen.",
+    "optionen": [
+     "regnen",
+     "regneten",
+     "regneen",
+     "regnet"
+    ],
+    "loesung": "regnen",
+    "tipps": {
+     "regneten": "Probe: Setz „Ich will …“ davor. „Ich will regneten“ – klingt das richtig? „regnet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "regneen": "Probe: Setz „Ich will …“ davor. „Ich will regneen“ – klingt das richtig? „regnet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "regnet": "Probe: Setz „Ich will …“ davor. „Ich will regnet“ – klingt das richtig? „regnet“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „regnet“ → „regnen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „springt“?",
+    "satz": "Er *springt* in eine tiefe Pfütze.",
+    "optionen": [
+     "springen",
+     "springten",
+     "springt",
+     "trinken"
+    ],
+    "loesung": "springen",
+    "tipps": {
+     "springten": "Probe: Setz „Ich will …“ davor. „Ich will springten“ – klingt das richtig?",
+     "springt": "Probe: Setz „Ich will …“ davor. „Ich will springt“ – klingt das richtig?",
+     "trinken": "Probe: Setz „Ich will …“ davor. „Ich will trinken“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „springt“ → „springen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „macht“?",
+    "satz": "Die Klasse *macht* einen Ausflug.",
+    "optionen": [
+     "machen",
+     "machten",
+     "macht",
+     "schlafen"
+    ],
+    "loesung": "machen",
+    "tipps": {
+     "machten": "Probe: Setz „Ich will …“ davor. „Ich will machten“ – klingt das richtig?",
+     "macht": "Probe: Setz „Ich will …“ davor. „Ich will macht“ – klingt das richtig?",
+     "schlafen": "Probe: Setz „Ich will …“ davor. „Ich will schlafen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „macht“ → „machen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „schleicht“?",
+    "satz": "In der Nacht *schleicht* er durch den Wald.",
+    "optionen": [
+     "schleichen",
+     "schleichten",
+     "schleicht",
+     "arbeiten"
+    ],
+    "loesung": "schleichen",
+    "tipps": {
+     "schleichten": "Probe: Setz „Ich will …“ davor. „Ich will schleichten“ – klingt das richtig?",
+     "schleicht": "Probe: Setz „Ich will …“ davor. „Ich will schleicht“ – klingt das richtig?",
+     "arbeiten": "Probe: Setz „Ich will …“ davor. „Ich will arbeiten“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „schleicht“ → „schleichen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „strickt“?",
+    "satz": "Oma *strickt* einen warmen Schal.",
+    "optionen": [
+     "stricken",
+     "strickten",
+     "strickt",
+     "mögen"
+    ],
+    "loesung": "stricken",
+    "tipps": {
+     "strickten": "Probe: Setz „Ich will …“ davor. „Ich will strickten“ – klingt das richtig?",
+     "strickt": "Probe: Setz „Ich will …“ davor. „Ich will strickt“ – klingt das richtig?",
+     "mögen": "Probe: Setz „Ich will …“ davor. „Ich will mögen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „strickt“ → „stricken“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „klaut“?",
+    "satz": "Eine freche Möwe *klaut* ein Brot.",
+    "optionen": [
+     "klauen",
+     "klauten",
+     "klaut",
+     "nehmen"
+    ],
+    "loesung": "klauen",
+    "tipps": {
+     "klauten": "Probe: Setz „Ich will …“ davor. „Ich will klauten“ – klingt das richtig?",
+     "klaut": "Probe: Setz „Ich will …“ davor. „Ich will klaut“ – klingt das richtig?",
+     "nehmen": "Probe: Setz „Ich will …“ davor. „Ich will nehmen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „klaut“ → „klauen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „steigt“?",
+    "satz": "Der Drache *steigt* in den Himmel.",
+    "optionen": [
+     "steigen",
+     "steigten",
+     "steigt",
+     "backen"
+    ],
+    "loesung": "steigen",
+    "tipps": {
+     "steigten": "Probe: Setz „Ich will …“ davor. „Ich will steigten“ – klingt das richtig?",
+     "steigt": "Probe: Setz „Ich will …“ davor. „Ich will steigt“ – klingt das richtig?",
+     "backen": "Probe: Setz „Ich will …“ davor. „Ich will backen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „steigt“ → „steigen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „hält“?",
+    "satz": "Die Schnur ist dünn, aber sie *hält*.",
+    "optionen": [
+     "halten",
+     "hälten",
+     "hälen",
+     "hält"
+    ],
+    "loesung": "halten",
+    "tipps": {
+     "hälten": "Probe: Setz „Ich will …“ davor. „Ich will hälten“ – klingt das richtig? „hält“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "hälen": "Probe: Setz „Ich will …“ davor. „Ich will hälen“ – klingt das richtig? „hält“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "hält": "Probe: Setz „Ich will …“ davor. „Ich will hält“ – klingt das richtig? „hält“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „hält“ → „halten“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „schwimmt“?",
+    "satz": "Sie *schwimmt* schneller als ihr Bruder.",
+    "optionen": [
+     "schwimmen",
+     "schwimmten",
+     "schwimmt",
+     "sammeln"
+    ],
+    "loesung": "schwimmen",
+    "tipps": {
+     "schwimmten": "Probe: Setz „Ich will …“ davor. „Ich will schwimmten“ – klingt das richtig?",
+     "schwimmt": "Probe: Setz „Ich will …“ davor. „Ich will schwimmt“ – klingt das richtig?",
+     "sammeln": "Probe: Setz „Ich will …“ davor. „Ich will sammeln“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „schwimmt“ → „schwimmen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „vergisst“?",
+    "satz": "Beim Lesen *vergisst* Tom die Zeit.",
+    "optionen": [
+     "vergessen",
+     "vergissten",
+     "vergisen",
+     "vergisst"
+    ],
+    "loesung": "vergessen",
+    "tipps": {
+     "vergissten": "Probe: Setz „Ich will …“ davor. „Ich will vergissten“ – klingt das richtig? „vergisst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "vergisen": "Probe: Setz „Ich will …“ davor. „Ich will vergisen“ – klingt das richtig? „vergisst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "vergisst": "Probe: Setz „Ich will …“ davor. „Ich will vergisst“ – klingt das richtig? „vergisst“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „vergisst“ → „vergessen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „regnete“?",
+    "satz": "Gestern *regnete* es stark.",
+    "optionen": [
+     "regnen",
+     "regneteen",
+     "regnete",
+     "gehen"
+    ],
+    "loesung": "regnen",
+    "tipps": {
+     "regneteen": "Probe: Setz „Ich will …“ davor. „Ich will regneteen“ – klingt das richtig? „regnete“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "regnete": "Probe: Setz „Ich will …“ davor. „Ich will regnete“ – klingt das richtig? „regnete“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "gehen": "Probe: Setz „Ich will …“ davor. „Ich will gehen“ – klingt das richtig? „regnete“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „regnete“ → „regnen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „blieben“?",
+    "satz": "Die Kinder *blieben* im Haus.",
+    "optionen": [
+     "bleiben",
+     "bliebenen",
+     "blieben",
+     "lesen"
+    ],
+    "loesung": "bleiben",
+    "tipps": {
+     "bliebenen": "Probe: Setz „Ich will …“ davor. „Ich will bliebenen“ – klingt das richtig? „blieben“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "blieben": "Probe: Setz „Ich will …“ davor. „Ich will blieben“ – klingt das richtig? „blieben“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "lesen": "Probe: Setz „Ich will …“ davor. „Ich will lesen“ – klingt das richtig? „blieben“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „blieben“ → „bleiben“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „spielten“?",
+    "satz": "Sie *spielten* ein lustiges Spiel.",
+    "optionen": [
+     "spielen",
+     "spieltenen",
+     "spielten",
+     "glitzern"
+    ],
+    "loesung": "spielen",
+    "tipps": {
+     "spieltenen": "Probe: Setz „Ich will …“ davor. „Ich will spieltenen“ – klingt das richtig? „spielten“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "spielten": "Probe: Setz „Ich will …“ davor. „Ich will spielten“ – klingt das richtig? „spielten“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "glitzern": "Probe: Setz „Ich will …“ davor. „Ich will glitzern“ – klingt das richtig? „spielten“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „spielten“ → „spielen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „klingt“?",
+    "satz": "Das Lachen der Kinder *klingt* fröhlich.",
+    "optionen": [
+     "klingen",
+     "klingten",
+     "klingt",
+     "machen"
+    ],
+    "loesung": "klingen",
+    "tipps": {
+     "klingten": "Probe: Setz „Ich will …“ davor. „Ich will klingten“ – klingt das richtig?",
+     "klingt": "Probe: Setz „Ich will …“ davor. „Ich will klingt“ – klingt das richtig?",
+     "machen": "Probe: Setz „Ich will …“ davor. „Ich will machen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „klingt“ → „klingen“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „rannte“?",
+    "satz": "Der Hase *rannte* blitzschnell über das Feld.",
+    "optionen": [
+     "rennen",
+     "rannteen",
+     "rannte",
+     "werden"
+    ],
+    "loesung": "rennen",
+    "tipps": {
+     "rannteen": "Probe: Setz „Ich will …“ davor. „Ich will rannteen“ – klingt das richtig? „rannte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "rannte": "Probe: Setz „Ich will …“ davor. „Ich will rannte“ – klingt das richtig? „rannte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "werden": "Probe: Setz „Ich will …“ davor. „Ich will werden“ – klingt das richtig? „rannte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „rannte“ → „rennen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „bellte“?",
+    "satz": "Ein Hund *bellte* laut.",
+    "optionen": [
+     "bellen",
+     "bellteen",
+     "bellte",
+     "schwimmen"
+    ],
+    "loesung": "bellen",
+    "tipps": {
+     "bellteen": "Probe: Setz „Ich will …“ davor. „Ich will bellteen“ – klingt das richtig? „bellte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "bellte": "Probe: Setz „Ich will …“ davor. „Ich will bellte“ – klingt das richtig? „bellte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schwimmen": "Probe: Setz „Ich will …“ davor. „Ich will schwimmen“ – klingt das richtig? „bellte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „bellte“ → „bellen“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „übt“?",
+    "satz": "Lisa *übt* das Schreiben.",
+    "optionen": [
+     "üben",
+     "übten",
+     "rufen",
+     "vergessen"
+    ],
+    "loesung": "üben",
+    "tipps": {
+     "übten": "Probe: Setz „Ich will …“ davor. „Ich will übten“ – klingt das richtig?",
+     "rufen": "Probe: Setz „Ich will …“ davor. „Ich will rufen“ – klingt das richtig?",
+     "vergessen": "Probe: Setz „Ich will …“ davor. „Ich will vergessen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „übt“ → „üben“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „lobt“?",
+    "satz": "Die Lehrerin *lobt* sie freundlich.",
+    "optionen": [
+     "loben",
+     "lobten",
+     "lobt",
+     "bleiben"
+    ],
+    "loesung": "loben",
+    "tipps": {
+     "lobten": "Probe: Setz „Ich will …“ davor. „Ich will lobten“ – klingt das richtig?",
+     "lobt": "Probe: Setz „Ich will …“ davor. „Ich will lobt“ – klingt das richtig?",
+     "bleiben": "Probe: Setz „Ich will …“ davor. „Ich will bleiben“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „lobt“ → „loben“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „fütterte“?",
+    "satz": "Ein alter Mann *fütterte* die Enten.",
+    "optionen": [
+     "füttern",
+     "fütterteen",
+     "fütterte",
+     "spielen"
+    ],
+    "loesung": "füttern",
+    "tipps": {
+     "fütterteen": "Probe: Setz „Ich will …“ davor. „Ich will fütterteen“ – klingt das richtig? „fütterte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "fütterte": "Probe: Setz „Ich will …“ davor. „Ich will fütterte“ – klingt das richtig? „fütterte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "spielen": "Probe: Setz „Ich will …“ davor. „Ich will spielen“ – klingt das richtig? „fütterte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „fütterte“ → „füttern“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „klingelte“?",
+    "satz": "Der Wecker *klingelte* früh.",
+    "optionen": [
+     "klingeln",
+     "klingelteen",
+     "klingelte",
+     "schleichen"
+    ],
+    "loesung": "klingeln",
+    "tipps": {
+     "klingelteen": "Probe: Setz „Ich will …“ davor. „Ich will klingelteen“ – klingt das richtig? „klingelte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "klingelte": "Probe: Setz „Ich will …“ davor. „Ich will klingelte“ – klingt das richtig? „klingelte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "schleichen": "Probe: Setz „Ich will …“ davor. „Ich will schleichen“ – klingt das richtig? „klingelte“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „klingelte“ → „klingeln“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „kitzelt“?",
+    "satz": "Ihr Krabbeln *kitzelt* an der Hand.",
+    "optionen": [
+     "kitzeln",
+     "kitzelten",
+     "kitzelen",
+     "kitzelt"
+    ],
+    "loesung": "kitzeln",
+    "tipps": {
+     "kitzelten": "Probe: Setz „Ich will …“ davor. „Ich will kitzelten“ – klingt das richtig? „kitzelt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "kitzelen": "Probe: Setz „Ich will …“ davor. „Ich will kitzelen“ – klingt das richtig? „kitzelt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus.",
+     "kitzelt": "Probe: Setz „Ich will …“ davor. „Ich will kitzelt“ – klingt das richtig? „kitzelt“ ist ein unregelmäßiges Verb – die Grundform sieht ganz anders aus."
+    },
+    "erklaerung": "Richtig! „kitzelt“ → „kitzeln“. Das ist ein unregelmäßiges Verb – gut gemerkt!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Grundform von „träumt“?",
+    "satz": "Leo *träumt* vom Fliegen.",
+    "optionen": [
+     "träumen",
+     "träumten",
+     "träumt",
+     "lesen"
+    ],
+    "loesung": "träumen",
+    "tipps": {
+     "träumten": "Probe: Setz „Ich will …“ davor. „Ich will träumten“ – klingt das richtig?",
+     "träumt": "Probe: Setz „Ich will …“ davor. „Ich will träumt“ – klingt das richtig?",
+     "lesen": "Probe: Setz „Ich will …“ davor. „Ich will lesen“ – klingt das richtig?"
+    },
+    "erklaerung": "Richtig! „träumt“ → „träumen“."
+   }
+  ]
+ },
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05"
+}

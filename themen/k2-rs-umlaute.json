@@ -1,0 +1,430 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-umlaute",
+ "titel": "Umlaute in der Mehrzahl (Fallschirmmaus)",
+ "passtZu": "Rechtschreibbild „Fallschirmmaus“",
+ "merksatz": "In der Mehrzahl wird oft a zu ä, o zu ö, u zu ü und au zu äu. Denk an die Einzahl: der Baum – die Bäume.",
+ "beispiele": [
+  "Baum – Bäume",
+  "Hand – Hände",
+  "Topf – Töpfe"
+ ],
+ "erzieherHinweis": "Umlautschreibung ableiten: Gibt es ein verwandtes Wort mit a/au? Dann ä/äu (Bäume von Baum). Häufiger Fehler: e statt ä (Hende).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Bäume",
+     "Beume",
+     "Baume"
+    ],
+    "loesung": "Bäume",
+    "tipps": {
+     "Beume": "Denk an die Einzahl: der Baum – die Bäume.",
+     "Baume": "Denk an die Einzahl: der Baum – die Bäume."
+    },
+    "tipp": "Denk an die Einzahl: der Baum – die Bäume."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Hände",
+     "Hende",
+     "Hande"
+    ],
+    "loesung": "Hände",
+    "tipps": {
+     "Hende": "Denk an die Einzahl: die Hand – die Hände.",
+     "Hande": "Denk an die Einzahl: die Hand – die Hände."
+    },
+    "tipp": "Denk an die Einzahl: die Hand – die Hände."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Äpfel",
+     "Epfel",
+     "Äppfel"
+    ],
+    "loesung": "Äpfel",
+    "tipps": {
+     "Epfel": "Denk an die Einzahl: der Apfel – die Äpfel.",
+     "Äppfel": "Denk an die Einzahl: der Apfel – die Äpfel."
+    },
+    "tipp": "Denk an die Einzahl: der Apfel – die Äpfel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Mäuse",
+     "Meuse",
+     "Mause"
+    ],
+    "loesung": "Mäuse",
+    "tipps": {
+     "Meuse": "Denk an die Einzahl: die Maus – die Mäuse.",
+     "Mause": "Denk an die Einzahl: die Maus – die Mäuse."
+    },
+    "tipp": "Denk an die Einzahl: die Maus – die Mäuse."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Füße",
+     "Füsse",
+     "Fuße"
+    ],
+    "loesung": "Füße",
+    "tipps": {
+     "Füsse": "Denk an die Einzahl: der Fuß – die Füße.",
+     "Fuße": "Denk an die Einzahl: der Fuß – die Füße."
+    },
+    "tipp": "Denk an die Einzahl: der Fuß – die Füße."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Hühner",
+     "Hüner",
+     "Huhner"
+    ],
+    "loesung": "Hühner",
+    "tipps": {
+     "Hüner": "Denk an die Einzahl: das Huhn – die Hühner.",
+     "Huhner": "Denk an die Einzahl: das Huhn – die Hühner."
+    },
+    "tipp": "Denk an die Einzahl: das Huhn – die Hühner."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Töpfe",
+     "Tepfe",
+     "Topfe"
+    ],
+    "loesung": "Töpfe",
+    "tipps": {
+     "Tepfe": "Denk an die Einzahl: der Topf – die Töpfe.",
+     "Topfe": "Denk an die Einzahl: der Topf – die Töpfe."
+    },
+    "tipp": "Denk an die Einzahl: der Topf – die Töpfe."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Räder",
+     "Reder",
+     "Rader"
+    ],
+    "loesung": "Räder",
+    "tipps": {
+     "Reder": "Denk an die Einzahl: das Rad – die Räder.",
+     "Rader": "Denk an die Einzahl: das Rad – die Räder."
+    },
+    "tipp": "Denk an die Einzahl: das Rad – die Räder."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Häuser",
+     "Heuser",
+     "Hauser"
+    ],
+    "loesung": "Häuser",
+    "tipps": {
+     "Heuser": "Denk an die Einzahl: das Haus – die Häuser.",
+     "Hauser": "Denk an die Einzahl: das Haus – die Häuser."
+    },
+    "tipp": "Denk an die Einzahl: das Haus – die Häuser."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Wälder",
+     "Welder",
+     "Walder"
+    ],
+    "loesung": "Wälder",
+    "tipps": {
+     "Welder": "Denk an die Einzahl: der Wald – die Wälder.",
+     "Walder": "Denk an die Einzahl: der Wald – die Wälder."
+    },
+    "tipp": "Denk an die Einzahl: der Wald – die Wälder."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Park stehen viele ___.",
+    "optionen": [
+     "Bäume",
+     "Beume",
+     "Baume"
+    ],
+    "loesung": "Bäume",
+    "tipps": {
+     "Beume": "Denk an die Einzahl: der Baum – die Bäume.",
+     "Baume": "Denk an die Einzahl: der Baum – die Bäume."
+    },
+    "tipp": "Denk an die Einzahl: der Baum – die Bäume."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich wasche meine ___.",
+    "optionen": [
+     "Hände",
+     "Hende",
+     "Hande"
+    ],
+    "loesung": "Hände",
+    "tipps": {
+     "Hende": "Denk an die Einzahl: die Hand – die Hände.",
+     "Hande": "Denk an die Einzahl: die Hand – die Hände."
+    },
+    "tipp": "Denk an die Einzahl: die Hand – die Hände."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Korb liegen drei ___.",
+    "optionen": [
+     "Äpfel",
+     "Epfel",
+     "Äppfel"
+    ],
+    "loesung": "Äpfel",
+    "tipps": {
+     "Epfel": "Denk an die Einzahl: der Apfel – die Äpfel.",
+     "Äppfel": "Denk an die Einzahl: der Apfel – die Äpfel."
+    },
+    "tipp": "Denk an die Einzahl: der Apfel – die Äpfel."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ sind klein.",
+    "optionen": [
+     "Mäuse",
+     "Meuse",
+     "Mause"
+    ],
+    "loesung": "Mäuse",
+    "tipps": {
+     "Meuse": "Denk an die Einzahl: die Maus – die Mäuse.",
+     "Mause": "Denk an die Einzahl: die Maus – die Mäuse."
+    },
+    "tipp": "Denk an die Einzahl: die Maus – die Mäuse."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Meine ___ sind kalt.",
+    "optionen": [
+     "Füße",
+     "Füsse",
+     "Fuße"
+    ],
+    "loesung": "Füße",
+    "tipps": {
+     "Füsse": "Denk an die Einzahl: der Fuß – die Füße.",
+     "Fuße": "Denk an die Einzahl: der Fuß – die Füße."
+    },
+    "tipp": "Denk an die Einzahl: der Fuß – die Füße."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ legen Eier.",
+    "optionen": [
+     "Hühner",
+     "Hüner",
+     "Huhner"
+    ],
+    "loesung": "Hühner",
+    "tipps": {
+     "Hüner": "Denk an die Einzahl: das Huhn – die Hühner.",
+     "Huhner": "Denk an die Einzahl: das Huhn – die Hühner."
+    },
+    "tipp": "Denk an die Einzahl: das Huhn – die Hühner."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "In der Küche hängen ___.",
+    "optionen": [
+     "Töpfe",
+     "Tepfe",
+     "Topfe"
+    ],
+    "loesung": "Töpfe",
+    "tipps": {
+     "Tepfe": "Denk an die Einzahl: der Topf – die Töpfe.",
+     "Topfe": "Denk an die Einzahl: der Topf – die Töpfe."
+    },
+    "tipp": "Denk an die Einzahl: der Topf – die Töpfe."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das Auto hat vier ___.",
+    "optionen": [
+     "Räder",
+     "Reder",
+     "Rader"
+    ],
+    "loesung": "Räder",
+    "tipps": {
+     "Reder": "Denk an die Einzahl: das Rad – die Räder.",
+     "Rader": "Denk an die Einzahl: das Rad – die Räder."
+    },
+    "tipp": "Denk an die Einzahl: das Rad – die Räder."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "In der Stadt gibt es viele ___.",
+    "optionen": [
+     "Häuser",
+     "Heuser",
+     "Hauser"
+    ],
+    "loesung": "Häuser",
+    "tipps": {
+     "Heuser": "Denk an die Einzahl: das Haus – die Häuser.",
+     "Hauser": "Denk an die Einzahl: das Haus – die Häuser."
+    },
+    "tipp": "Denk an die Einzahl: das Haus – die Häuser."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Süden gibt es große ___.",
+    "optionen": [
+     "Wälder",
+     "Welder",
+     "Walder"
+    ],
+    "loesung": "Wälder",
+    "tipps": {
+     "Welder": "Denk an die Einzahl: der Wald – die Wälder.",
+     "Walder": "Denk an die Einzahl: der Wald – die Wälder."
+    },
+    "tipp": "Denk an die Einzahl: der Wald – die Wälder."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Park stehen viele Beume.",
+    "fehlerwort": "Beume",
+    "richtig": "Bäume",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Baum – die Bäume."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich wasche meine Hende.",
+    "fehlerwort": "Hende",
+    "richtig": "Hände",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: die Hand – die Hände."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Korb liegen drei Epfel.",
+    "fehlerwort": "Epfel",
+    "richtig": "Äpfel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Apfel – die Äpfel."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Meuse sind klein.",
+    "fehlerwort": "Meuse",
+    "richtig": "Mäuse",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: die Maus – die Mäuse."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Meine Füsse sind kalt.",
+    "fehlerwort": "Füsse",
+    "richtig": "Füße",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Fuß – die Füße."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Hüner legen Eier.",
+    "fehlerwort": "Hüner",
+    "richtig": "Hühner",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: das Huhn – die Hühner."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "In der Küche hängen Tepfe.",
+    "fehlerwort": "Tepfe",
+    "richtig": "Töpfe",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Topf – die Töpfe."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Auto hat vier Reder.",
+    "fehlerwort": "Reder",
+    "richtig": "Räder",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: das Rad – die Räder."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "In der Stadt gibt es viele Heuser.",
+    "fehlerwort": "Heuser",
+    "richtig": "Häuser",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: das Haus – die Häuser."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Süden gibt es große Welder.",
+    "fehlerwort": "Welder",
+    "richtig": "Wälder",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Wald – die Wälder."
+   }
+  ]
+ }
+}

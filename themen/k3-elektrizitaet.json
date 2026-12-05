@@ -1,0 +1,304 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "hsu",
+ "id": "k3-elektrizitaet",
+ "titel": "Strom und Stromkreis",
+ "lehrplan": "HSU 3/4 Lernbereich 3: Natur und Umwelt",
+ "passtZu": "Elektrizität",
+ "merksatz": "Eine Lampe leuchtet nur, wenn der Stromkreis geschlossen ist: Batterie – Kabel – Lampe – Kabel – zurück zur Batterie. Metalle leiten Strom, Holz und Plastik nicht.",
+ "beispiele": [
+  "Leiter: Metall",
+  "Nichtleiter: Holz, Plastik",
+  "Schalter öffnet und schließt den Stromkreis"
+ ],
+ "erzieherHinweis": "Versuche nur mit Flachbatterie (4,5 V) – niemals mit der Steckdose! Strom aus der Steckdose ist lebensgefährlich.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Leiter",
+     "Nichtleiter"
+    ],
+    "loesung": "Leiter",
+    "tipps": {
+     "Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Büroklammer aus Metall"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Nichtleiter",
+     "Leiter"
+    ],
+    "loesung": "Nichtleiter",
+    "tipps": {
+     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+    },
+    "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
+    "satz": "Holzstab"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Leiter",
+     "Nichtleiter"
+    ],
+    "loesung": "Leiter",
+    "tipps": {
+     "Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Alufolie"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Nichtleiter",
+     "Leiter"
+    ],
+    "loesung": "Nichtleiter",
+    "tipps": {
+     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+    },
+    "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
+    "satz": "Radiergummi"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Leiter",
+     "Nichtleiter"
+    ],
+    "loesung": "Leiter",
+    "tipps": {
+     "Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Schlüssel aus Metall"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Nichtleiter",
+     "Leiter"
+    ],
+    "loesung": "Nichtleiter",
+    "tipps": {
+     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+    },
+    "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
+    "satz": "Plastiklineal"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Leiter",
+     "Nichtleiter"
+    ],
+    "loesung": "Leiter",
+    "tipps": {
+     "Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Münze"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "Nichtleiter",
+     "Leiter"
+    ],
+    "loesung": "Nichtleiter",
+    "tipps": {
+     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+    },
+    "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
+    "satz": "Glas"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wann leuchtet die Lampe?",
+    "optionen": [
+     "wenn der Stromkreis geschlossen ist",
+     "wenn ein Kabel fehlt",
+     "wenn der Schalter offen ist"
+    ],
+    "loesung": "wenn der Stromkreis geschlossen ist",
+    "tipps": {
+     "wenn ein Kabel fehlt": "Der Strom muss im Kreis fließen können.",
+     "wenn der Schalter offen ist": "Der Strom muss im Kreis fließen können."
+    },
+    "tipp": "Der Strom muss im Kreis fließen können."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was macht ein Schalter?",
+    "optionen": [
+     "Er öffnet und schließt den Stromkreis.",
+     "Er macht Strom.",
+     "Er kühlt die Lampe."
+    ],
+    "loesung": "Er öffnet und schließt den Stromkreis.",
+    "tipps": {
+     "Er macht Strom.": "Mit dem Schalter unterbrichst du den Kreis.",
+     "Er kühlt die Lampe.": "Mit dem Schalter unterbrichst du den Kreis."
+    },
+    "tipp": "Mit dem Schalter unterbrichst du den Kreis."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Woraus ist der Draht in einem Kabel?",
+    "optionen": [
+     "aus Metall, z. B. Kupfer",
+     "aus Holz",
+     "aus Glas"
+    ],
+    "loesung": "aus Metall, z. B. Kupfer",
+    "tipps": {
+     "aus Holz": "Der Draht muss den Strom leiten.",
+     "aus Glas": "Der Draht muss den Strom leiten."
+    },
+    "tipp": "Der Draht muss den Strom leiten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum ist ein Kabel mit Plastik umhüllt?",
+    "optionen": [
+     "damit man keinen Schlag bekommt",
+     "damit es bunt ist",
+     "damit es schwerer ist"
+    ],
+    "loesung": "damit man keinen Schlag bekommt",
+    "tipps": {
+     "damit es bunt ist": "Plastik ist ein Nichtleiter – es schützt.",
+     "damit es schwerer ist": "Plastik ist ein Nichtleiter – es schützt."
+    },
+    "tipp": "Plastik ist ein Nichtleiter – es schützt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bau den Stromkreis in der richtigen Reihenfolge.",
+    "teile": [
+     "Batterie",
+     "Kabel",
+     "Lampe",
+     "Kabel",
+     "zurück zur Batterie"
+    ],
+    "tipp": "Der Strom fließt von der Batterie durch das Kabel zur Lampe und wieder zurück."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Die Lampe leuchtet nicht. Was kann der Grund sein?",
+    "optionen": [
+     "Ein Kabel hat keinen Kontakt.",
+     "Die Batterie ist zu neu.",
+     "Die Lampe ist zu hell."
+    ],
+    "loesung": "Ein Kabel hat keinen Kontakt.",
+    "tipps": {
+     "Die Batterie ist zu neu.": "Prüfe, ob der Kreis überall geschlossen ist.",
+     "Die Lampe ist zu hell.": "Prüfe, ob der Kreis überall geschlossen ist."
+    },
+    "tipp": "Prüfe, ob der Kreis überall geschlossen ist."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Was ist gefährlich?",
+    "optionen": [
+     "Mit einer Gabel in die Steckdose fassen",
+     "Mit einer Flachbatterie experimentieren",
+     "Einen Lichtschalter benutzen"
+    ],
+    "loesung": "Mit einer Gabel in die Steckdose fassen",
+    "tipps": {
+     "Mit einer Flachbatterie experimentieren": "Strom aus der Steckdose ist lebensgefährlich.",
+     "Einen Lichtschalter benutzen": "Strom aus der Steckdose ist lebensgefährlich."
+    },
+    "tipp": "Strom aus der Steckdose ist lebensgefährlich."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Drachen hängt in einer Stromleitung. Was tust du?",
+    "optionen": [
+     "Nicht anfassen und Erwachsene holen",
+     "Am Drachen ziehen",
+     "Auf den Mast klettern"
+    ],
+    "loesung": "Nicht anfassen und Erwachsene holen",
+    "tipps": {
+     "Am Drachen ziehen": "Hochspannung ist lebensgefährlich – auch schon in der Nähe.",
+     "Auf den Mast klettern": "Hochspannung ist lebensgefährlich – auch schon in der Nähe."
+    },
+    "tipp": "Hochspannung ist lebensgefährlich – auch schon in der Nähe."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie kann man Strom sparen?",
+    "optionen": [
+     "Licht ausschalten, wenn man rausgeht",
+     "Den Fernseher immer anlassen",
+     "Den Kühlschrank offen lassen"
+    ],
+    "loesung": "Licht ausschalten, wenn man rausgeht",
+    "tipps": {
+     "Den Fernseher immer anlassen": "Was verbraucht Strom, obwohl es niemand braucht?",
+     "Den Kühlschrank offen lassen": "Was verbraucht Strom, obwohl es niemand braucht?"
+    },
+    "tipp": "Was verbraucht Strom, obwohl es niemand braucht?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was darf nie in die Nähe von Wasser?",
+    "optionen": [
+     "ein eingestecktes Elektrogerät",
+     "ein Holzlöffel",
+     "ein Handtuch"
+    ],
+    "loesung": "ein eingestecktes Elektrogerät",
+    "tipps": {
+     "ein Holzlöffel": "Wasser und Strom zusammen sind lebensgefährlich.",
+     "ein Handtuch": "Wasser und Strom zusammen sind lebensgefährlich."
+    },
+    "tipp": "Wasser und Strom zusammen sind lebensgefährlich."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Gerät braucht Strom?",
+    "optionen": [
+     "Toaster",
+     "Fahrrad",
+     "Schere"
+    ],
+    "loesung": "Toaster",
+    "tipps": {
+     "Fahrrad": "Welches Gerät hat ein Kabel oder eine Batterie?",
+     "Schere": "Welches Gerät hat ein Kabel oder eine Batterie?"
+    },
+    "tipp": "Welches Gerät hat ein Kabel oder eine Batterie?"
+   }
+  ]
+ }
+}

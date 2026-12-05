@@ -1,0 +1,294 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "hsu",
+ "id": "k2-wasser-temperatur",
+ "titel": "Wasser und Temperatur",
+ "lehrplan": "HSU 1/2 Lernbereich 3: Natur und Umwelt",
+ "passtZu": "Wasser und Temperatur",
+ "merksatz": "Wasser kann fest (Eis), flüssig (Wasser) und gasförmig (Wasserdampf) sein. Bei 0 °C gefriert es, bei 100 °C kocht es. Die Temperatur misst man mit dem Thermometer.",
+ "beispiele": [
+  "Eis: fest",
+  "Wasser: flüssig",
+  "Dampf: gasförmig"
+ ],
+ "erzieherHinweis": "Versuche: Eiswürfel schmelzen lassen, Wasserdampf am kalten Deckel sehen (Vorsicht heiß!). Thermometer ablesen üben.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Wasser, wenn es fest ist?",
+    "optionen": [
+     "Eis",
+     "Dampf",
+     "Regen"
+    ],
+    "loesung": "Eis",
+    "tipps": {
+     "Dampf": "Im Gefrierfach wird Wasser hart.",
+     "Regen": "Im Gefrierfach wird Wasser hart."
+    },
+    "tipp": "Im Gefrierfach wird Wasser hart."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt Wasser, wenn es gasförmig ist?",
+    "optionen": [
+     "Wasserdampf",
+     "Eis",
+     "Schnee"
+    ],
+    "loesung": "Wasserdampf",
+    "tipps": {
+     "Eis": "Über dem kochenden Topf steigt er auf.",
+     "Schnee": "Über dem kochenden Topf steigt er auf."
+    },
+    "tipp": "Über dem kochenden Topf steigt er auf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert mit Eis in der Sonne?",
+    "optionen": [
+     "Es schmilzt.",
+     "Es gefriert.",
+     "Es kocht."
+    ],
+    "loesung": "Es schmilzt.",
+    "tipps": {
+     "Es gefriert.": "Wärme macht Eis wieder flüssig.",
+     "Es kocht.": "Wärme macht Eis wieder flüssig."
+    },
+    "tipp": "Wärme macht Eis wieder flüssig."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert mit Wasser im Gefrierfach?",
+    "optionen": [
+     "Es gefriert zu Eis.",
+     "Es verdampft.",
+     "Es wird warm."
+    ],
+    "loesung": "Es gefriert zu Eis.",
+    "tipps": {
+     "Es verdampft.": "Im Gefrierfach ist es sehr kalt.",
+     "Es wird warm.": "Im Gefrierfach ist es sehr kalt."
+    },
+    "tipp": "Im Gefrierfach ist es sehr kalt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit misst man die Temperatur?",
+    "optionen": [
+     "Thermometer",
+     "Lineal",
+     "Waage"
+    ],
+    "loesung": "Thermometer",
+    "tipps": {
+     "Lineal": "Thermo heißt warm.",
+     "Waage": "Thermo heißt warm."
+    },
+    "tipp": "Thermo heißt warm."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert mit einer Pfütze in der Sonne?",
+    "optionen": [
+     "Sie verdunstet.",
+     "Sie gefriert.",
+     "Sie wird größer."
+    ],
+    "loesung": "Sie verdunstet.",
+    "tipps": {
+     "Sie gefriert.": "Das Wasser wird zu unsichtbarem Wasserdampf.",
+     "Sie wird größer.": "Das Wasser wird zu unsichtbarem Wasserdampf."
+    },
+    "tipp": "Das Wasser wird zu unsichtbarem Wasserdampf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie ist Wasser bei Zimmertemperatur?",
+    "optionen": [
+     "flüssig",
+     "fest",
+     "gasförmig"
+    ],
+    "loesung": "flüssig",
+    "tipps": {
+     "fest": "Aus dem Wasserhahn fließt es.",
+     "gasförmig": "Aus dem Wasserhahn fließt es."
+    },
+    "tipp": "Aus dem Wasserhahn fließt es."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist Schnee?",
+    "optionen": [
+     "gefrorenes Wasser",
+     "Wasserdampf",
+     "Zucker"
+    ],
+    "loesung": "gefrorenes Wasser",
+    "tipps": {
+     "Wasserdampf": "Schnee fällt, wenn es sehr kalt ist.",
+     "Zucker": "Schnee fällt, wenn es sehr kalt ist."
+    },
+    "tipp": "Schnee fällt, wenn es sehr kalt ist."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zahl",
+    "frage": "Wasser gefriert bei ? °C.",
+    "loesung": 0,
+    "tipp": "Null Grad ist der Gefrierpunkt."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Wasser kocht bei ? °C.",
+    "loesung": 100,
+    "tipp": "Hundert Grad ist der Siedepunkt."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Unser Körper hat etwa ? °C.",
+    "loesung": 37,
+    "tipp": "Bei Fieber ist es mehr als 38 °C."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist wärmer?",
+    "optionen": [
+     "25 °C",
+     "5 °C",
+     "−5 °C"
+    ],
+    "loesung": "25 °C",
+    "tipps": {
+     "5 °C": "Je größer die Zahl, desto wärmer.",
+     "−5 °C": "Je größer die Zahl, desto wärmer."
+    },
+    "tipp": "Je größer die Zahl, desto wärmer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist kälter?",
+    "optionen": [
+     "−3 °C",
+     "3 °C",
+     "13 °C"
+    ],
+    "loesung": "−3 °C",
+    "tipps": {
+     "3 °C": "Minus-Grade sind kälter als null.",
+     "13 °C": "Minus-Grade sind kälter als null."
+    },
+    "tipp": "Minus-Grade sind kälter als null."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Bei welcher Temperatur kann es schneien?",
+    "optionen": [
+     "−2 °C",
+     "20 °C",
+     "30 °C"
+    ],
+    "loesung": "−2 °C",
+    "tipps": {
+     "20 °C": "Schnee braucht Frost: unter 0 °C.",
+     "30 °C": "Schnee braucht Frost: unter 0 °C."
+    },
+    "tipp": "Schnee braucht Frost: unter 0 °C."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Gestern waren es 12 °C, heute ist es 5 Grad wärmer. Es sind ? °C.",
+    "loesung": 17,
+    "tipp": "12 + 5."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Warum soll man Wasser sparen?",
+    "optionen": [
+     "Sauberes Wasser ist wertvoll.",
+     "Wasser ist giftig.",
+     "Wasser macht krank."
+    ],
+    "loesung": "Sauberes Wasser ist wertvoll.",
+    "tipps": {
+     "Wasser ist giftig.": "Nicht überall auf der Welt gibt es genug sauberes Wasser.",
+     "Wasser macht krank.": "Nicht überall auf der Welt gibt es genug sauberes Wasser."
+    },
+    "tipp": "Nicht überall auf der Welt gibt es genug sauberes Wasser."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie kann man Wasser sparen?",
+    "optionen": [
+     "beim Zähneputzen den Hahn zudrehen",
+     "den Hahn laufen lassen",
+     "jeden Tag baden"
+    ],
+    "loesung": "beim Zähneputzen den Hahn zudrehen",
+    "tipps": {
+     "den Hahn laufen lassen": "Wann läuft Wasser einfach weg?",
+     "jeden Tag baden": "Wann läuft Wasser einfach weg?"
+    },
+    "tipp": "Wann läuft Wasser einfach weg?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo verdunstet nasse Wäsche am schnellsten?",
+    "optionen": [
+     "draußen in Sonne und Wind",
+     "im kalten Keller",
+     "in einer Tüte"
+    ],
+    "loesung": "draußen in Sonne und Wind",
+    "tipps": {
+     "im kalten Keller": "Wärme und Wind helfen beim Verdunsten.",
+     "in einer Tüte": "Wärme und Wind helfen beim Verdunsten."
+    },
+    "tipp": "Wärme und Wind helfen beim Verdunsten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum beschlägt der Spiegel nach dem Duschen?",
+    "optionen": [
+     "Wasserdampf wird am kalten Spiegel wieder zu Wasser.",
+     "Der Spiegel schwitzt.",
+     "Das Licht macht ihn nass."
+    ],
+    "loesung": "Wasserdampf wird am kalten Spiegel wieder zu Wasser.",
+    "tipps": {
+     "Der Spiegel schwitzt.": "Warmer Dampf trifft auf etwas Kaltes.",
+     "Das Licht macht ihn nass.": "Warmer Dampf trifft auf etwas Kaltes."
+    },
+    "tipp": "Warmer Dampf trifft auf etwas Kaltes."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Woher kommt der Regen?",
+    "optionen": [
+     "aus Wolken, in denen Wasserdampf zu Tropfen wird",
+     "aus dem Meer direkt",
+     "aus den Bäumen"
+    ],
+    "loesung": "aus Wolken, in denen Wasserdampf zu Tropfen wird",
+    "tipps": {
+     "aus dem Meer direkt": "Das ist der Wasserkreislauf.",
+     "aus den Bäumen": "Das ist der Wasserkreislauf."
+    },
+    "tipp": "Das ist der Wasserkreislauf."
+   }
+  ]
+ }
+}

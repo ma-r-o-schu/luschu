@@ -1,0 +1,279 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "hsu",
+ "id": "k2-uhr",
+ "titel": "Die Uhr lesen",
+ "lehrplan": "HSU 1/2 Lernbereich 4: Zeit und Wandel",
+ "passtZu": "Uhr",
+ "merksatz": "Der kleine Zeiger zeigt die Stunden, der große die Minuten. Großer Zeiger auf 12: volle Stunde. Auf 6: halb. Auf 3: Viertel nach. Auf 9: Viertel vor.",
+ "beispiele": [
+  "großer Zeiger auf 12: 3 Uhr",
+  "auf 6: halb 4",
+  "auf 3: Viertel nach 4"
+ ],
+ "erzieherHinweis": "Mit einer Lernuhr üben. Achtung bei „halb“: halb 8 ist 7:30 – der kleine Zeiger steht schon auf dem Weg zur 8. Ein Tag hat 24 Stunden: 15 Uhr = 3 Uhr nachmittags.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "3 Uhr",
+     "12 Uhr",
+     "halb 3"
+    ],
+    "loesung": "3 Uhr",
+    "tipps": {
+     "12 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "halb 3": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger zeigt auf die 3, der große auf die 12."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "halb 8",
+     "halb 7",
+     "6 Uhr"
+    ],
+    "loesung": "halb 8",
+    "tipps": {
+     "halb 7": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "6 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger steht zwischen 7 und 8, der große zeigt auf die 6."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "9 Uhr",
+     "12 Uhr",
+     "halb 9"
+    ],
+    "loesung": "9 Uhr",
+    "tipps": {
+     "12 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "halb 9": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger zeigt auf die 9, der große auf die 12."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "Viertel nach 4",
+     "Viertel vor 4",
+     "halb 4"
+    ],
+    "loesung": "Viertel nach 4",
+    "tipps": {
+     "Viertel vor 4": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "halb 4": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger steht kurz nach der 4, der große zeigt auf die 3."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "Viertel vor 6",
+     "Viertel nach 6",
+     "9 Uhr"
+    ],
+    "loesung": "Viertel vor 6",
+    "tipps": {
+     "Viertel nach 6": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "9 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger steht kurz vor der 6, der große zeigt auf die 9."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "halb 2",
+     "halb 1",
+     "6 Uhr"
+    ],
+    "loesung": "halb 2",
+    "tipps": {
+     "halb 1": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "6 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger steht zwischen 1 und 2, der große zeigt auf die 6."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "12 Uhr",
+     "6 Uhr",
+     "halb 12"
+    ],
+    "loesung": "12 Uhr",
+    "tipps": {
+     "6 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "halb 12": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger zeigt auf die 12, der große auf die 12."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es?",
+    "optionen": [
+     "Viertel nach 10",
+     "Viertel vor 10",
+     "halb 11"
+    ],
+    "loesung": "Viertel nach 10",
+    "tipps": {
+     "Viertel vor 10": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+     "halb 11": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
+    },
+    "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
+    "satz": "Der kleine Zeiger steht kurz nach der 10, der große zeigt auf die 3."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man „halb 8“ (morgens) in Ziffern?",
+    "optionen": [
+     "7:30",
+     "8:30",
+     "8:00"
+    ],
+    "loesung": "7:30",
+    "tipps": {
+     "8:30": "Halb 8 heißt: eine halbe Stunde vor 8.",
+     "8:00": "Halb 8 heißt: eine halbe Stunde vor 8."
+    },
+    "tipp": "Halb 8 heißt: eine halbe Stunde vor 8."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man „Viertel nach 3“ (nachmittags) mit 24 Stunden?",
+    "optionen": [
+     "15:15",
+     "3:45",
+     "15:45"
+    ],
+    "loesung": "15:15",
+    "tipps": {
+     "3:45": "Nachmittags: 3 + 12 = 15. Viertel nach = 15 Minuten.",
+     "15:45": "Nachmittags: 3 + 12 = 15. Viertel nach = 15 Minuten."
+    },
+    "tipp": "Nachmittags: 3 + 12 = 15. Viertel nach = 15 Minuten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man „Viertel vor 9“ (morgens) in Ziffern?",
+    "optionen": [
+     "8:45",
+     "9:45",
+     "9:15"
+    ],
+    "loesung": "8:45",
+    "tipps": {
+     "9:45": "Viertel vor 9 heißt: 15 Minuten vor 9.",
+     "9:15": "Viertel vor 9 heißt: 15 Minuten vor 9."
+    },
+    "tipp": "Viertel vor 9 heißt: 15 Minuten vor 9."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es? 14:00",
+    "optionen": [
+     "2 Uhr nachmittags",
+     "4 Uhr nachmittags",
+     "2 Uhr nachts"
+    ],
+    "loesung": "2 Uhr nachmittags",
+    "tipps": {
+     "4 Uhr nachmittags": "14 − 12 = 2.",
+     "2 Uhr nachts": "14 − 12 = 2."
+    },
+    "tipp": "14 − 12 = 2."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie spät ist es? 18:30",
+    "optionen": [
+     "halb 7 abends",
+     "halb 6 abends",
+     "8 Uhr abends"
+    ],
+    "loesung": "halb 7 abends",
+    "tipps": {
+     "halb 6 abends": "18 − 12 = 6, also 6:30 = halb 7.",
+     "8 Uhr abends": "18 − 12 = 6, also 6:30 = halb 7."
+    },
+    "tipp": "18 − 12 = 6, also 6:30 = halb 7."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Eine Stunde hat ? Minuten.",
+    "loesung": 60,
+    "tipp": "Der große Zeiger läuft einmal ganz herum."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Tag hat ? Stunden.",
+    "loesung": 24,
+    "tipp": "Der kleine Zeiger läuft zweimal herum: 2 · 12."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Eine halbe Stunde hat ? Minuten.",
+    "loesung": 30,
+    "tipp": "Die Hälfte von 60."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "frage": "? Minuten",
+    "loesung": 30,
+    "tipp": "Von 8:00 bis 8:30.",
+    "text": "Die Pause beginnt um 8:00 Uhr und endet um 8:30 Uhr. Wie lange dauert sie?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? Uhr",
+    "loesung": 9,
+    "tipp": "Eine Stunde nach 8 Uhr.",
+    "text": "Der Film beginnt um 8 Uhr und dauert eine Stunde. Um wie viel Uhr ist er zu Ende?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? Minuten",
+    "loesung": 15,
+    "tipp": "Von Viertel nach bis halb sind 15 Minuten.",
+    "text": "Lea wartet von Viertel nach 4 bis halb 5 auf den Bus. Wie viele Minuten wartet sie?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? Stunden",
+    "loesung": 2,
+    "tipp": "Von 14 Uhr bis 16 Uhr.",
+    "text": "Das Fußballtraining geht von 14 Uhr bis 16 Uhr. Wie viele Stunden sind das?"
+   }
+  ]
+ }
+}

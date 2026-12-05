@@ -1,0 +1,542 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 4: Sprache untersuchen",
+ "id": "k2-satzarten",
+ "titel": "Satzarten und Satzzeichen",
+ "passtZu": "Satzarten (Sprache untersuchen)",
+ "merksatz": "Aussagesatz: Er erzählt etwas – Punkt. Fragesatz: Er fragt – Fragezeichen. Ausrufesatz: Er ruft oder fordert – Ausrufezeichen.",
+ "beispiele": [
+  "Ich male.",
+  "Malst du?",
+  "Mal schneller!"
+ ],
+ "erzieherHinweis": "Satzarten am Satzzeichen und an der Stimme erkennen: Frage – Stimme geht hoch, oft mit Fragewort (wer, wo, was) oder Verb vorne.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Wie heißt du …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "? Fragezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "! Ausrufezeichen": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Ich heiße Lena …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": ". Punkt",
+    "tipps": {
+     "? Fragezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "! Ausrufezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Pass auf …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "! Ausrufezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "? Fragezeichen": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Wo wohnst du …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "? Fragezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "! Ausrufezeichen": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Der Hund bellt …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": ". Punkt",
+    "tipps": {
+     "? Fragezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "! Ausrufezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Hilfe …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "! Ausrufezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "? Fragezeichen": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Kommst du mit …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "? Fragezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "! Ausrufezeichen": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Heute regnet es …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": ". Punkt",
+    "tipps": {
+     "? Fragezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "! Ausrufezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Das ist ja toll …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "! Ausrufezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "? Fragezeichen": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Hast du Hunger …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "? Fragezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "! Ausrufezeichen": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Wir gehen in den Park …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": ". Punkt",
+    "tipps": {
+     "? Fragezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "! Ausrufezeichen": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen fehlt?",
+    "satz": "Komm sofort her …",
+    "optionen": [
+     ". Punkt",
+     "? Fragezeichen",
+     "! Ausrufezeichen"
+    ],
+    "loesung": "! Ausrufezeichen",
+    "tipps": {
+     ". Punkt": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "? Fragezeichen": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Fragesatz",
+     "Aussagesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Fragesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "Ausrufesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+    "satz": "Wie heißt du?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Aussagesatz",
+     "Fragesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Aussagesatz",
+    "tipps": {
+     "Fragesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "Ausrufesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+    "satz": "Ich heiße Lena."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Ausrufesatz",
+     "Aussagesatz",
+     "Fragesatz"
+    ],
+    "loesung": "Ausrufesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "Fragesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+    "satz": "Pass auf!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Fragesatz",
+     "Aussagesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Fragesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "Ausrufesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+    "satz": "Wo wohnst du?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Aussagesatz",
+     "Fragesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Aussagesatz",
+    "tipps": {
+     "Fragesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "Ausrufesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+    "satz": "Der Hund bellt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Ausrufesatz",
+     "Aussagesatz",
+     "Fragesatz"
+    ],
+    "loesung": "Ausrufesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "Fragesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+    "satz": "Hilfe!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Fragesatz",
+     "Aussagesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Fragesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "Ausrufesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+    "satz": "Kommst du mit?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Aussagesatz",
+     "Fragesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Aussagesatz",
+    "tipps": {
+     "Fragesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "Ausrufesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+    "satz": "Heute regnet es."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Ausrufesatz",
+     "Aussagesatz",
+     "Fragesatz"
+    ],
+    "loesung": "Ausrufesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "Fragesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+    "satz": "Das ist ja toll!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Fragesatz",
+     "Aussagesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Fragesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+     "Ausrufesatz": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen."
+    },
+    "tipp": "Der Satz fragt etwas. Am Ende steht ein Fragezeichen.",
+    "satz": "Hast du Hunger?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Aussagesatz",
+     "Fragesatz",
+     "Ausrufesatz"
+    ],
+    "loesung": "Aussagesatz",
+    "tipps": {
+     "Fragesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+     "Ausrufesatz": "Der Satz erzählt etwas. Am Ende steht ein Punkt."
+    },
+    "tipp": "Der Satz erzählt etwas. Am Ende steht ein Punkt.",
+    "satz": "Wir gehen in den Park."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was für ein Satz ist das?",
+    "optionen": [
+     "Ausrufesatz",
+     "Aussagesatz",
+     "Fragesatz"
+    ],
+    "loesung": "Ausrufesatz",
+    "tipps": {
+     "Aussagesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+     "Fragesatz": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen."
+    },
+    "tipp": "Der Satz ruft oder fordert etwas. Am Ende steht ein Ausrufezeichen.",
+    "satz": "Komm sofort her!"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Fragewort passt?",
+    "text": "___ wohnst du?",
+    "optionen": [
+     "Wo",
+     "Wer",
+     "Was"
+    ],
+    "loesung": "Wo",
+    "tipps": {
+     "Wer": "Es geht um einen Ort. Welches Fragewort fragt nach dem Ort?",
+     "Was": "Es geht um einen Ort. Welches Fragewort fragt nach dem Ort?"
+    },
+    "tipp": "Es geht um einen Ort. Welches Fragewort fragt nach dem Ort?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Fragewort passt?",
+    "text": "___ heißt dein Hund?",
+    "optionen": [
+     "Wie",
+     "Wo",
+     "Wann"
+    ],
+    "loesung": "Wie",
+    "tipps": {
+     "Wo": "Es geht um den Namen. Wie …?",
+     "Wann": "Es geht um den Namen. Wie …?"
+    },
+    "tipp": "Es geht um den Namen. Wie …?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Fragewort passt?",
+    "text": "___ hat Geburtstag?",
+    "optionen": [
+     "Wer",
+     "Was",
+     "Wo"
+    ],
+    "loesung": "Wer",
+    "tipps": {
+     "Was": "Es geht um eine Person. Wer …?",
+     "Wo": "Es geht um eine Person. Wer …?"
+    },
+    "tipp": "Es geht um eine Person. Wer …?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Fragewort passt?",
+    "text": "___ isst du gern?",
+    "optionen": [
+     "Was",
+     "Wer",
+     "Wo"
+    ],
+    "loesung": "Was",
+    "tipps": {
+     "Wer": "Es geht um eine Sache. Was …?",
+     "Wo": "Es geht um eine Sache. Was …?"
+    },
+    "tipp": "Es geht um eine Sache. Was …?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Fragewort passt?",
+    "text": "___ beginnt die Schule?",
+    "optionen": [
+     "Wann",
+     "Wo",
+     "Wer"
+    ],
+    "loesung": "Wann",
+    "tipps": {
+     "Wo": "Es geht um die Zeit. Wann …?",
+     "Wer": "Es geht um die Zeit. Wann …?"
+    },
+    "tipp": "Es geht um die Zeit. Wann …?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Fragewort passt?",
+    "text": "___ weinst du?",
+    "optionen": [
+     "Warum",
+     "Wo",
+     "Wer"
+    ],
+    "loesung": "Warum",
+    "tipps": {
+     "Wo": "Es geht um den Grund. Warum …?",
+     "Wer": "Es geht um den Grund. Warum …?"
+    },
+    "tipp": "Es geht um den Grund. Warum …?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Kannst du mir helfen___",
+    "optionen": [
+     "?",
+     ".",
+     "!"
+    ],
+    "loesung": "?",
+    "tipps": {
+     ".": "Das ist eine Frage.",
+     "!": "Das ist eine Frage."
+    },
+    "tipp": "Das ist eine Frage."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Mein Bruder ist sechs Jahre alt___",
+    "optionen": [
+     ".",
+     "?",
+     "!"
+    ],
+    "loesung": ".",
+    "tipps": {
+     "?": "Der Satz erzählt etwas.",
+     "!": "Der Satz erzählt etwas."
+    },
+    "tipp": "Der Satz erzählt etwas."
+   }
+  ]
+ }
+}

@@ -1,0 +1,430 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-eu",
+ "titel": "Wörter mit Eu/eu (Eule)",
+ "passtZu": "Rechtschreibbild „Eule“",
+ "merksatz": "Den Laut „oi“ schreibt man meistens eu: Eule, heute, Feuer.",
+ "beispiele": [
+  "Eule",
+  "heute",
+  "Freund"
+ ],
+ "erzieherHinweis": "Der Laut „oi“ wird meist eu geschrieben, äu nur bei verwandten Wörtern mit au (Haus – Häuser). Häufiger Fehler: oi.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Eule",
+     "Oile",
+     "Euhle"
+    ],
+    "loesung": "Eule",
+    "tipps": {
+     "Oile": "Den Laut „oi“ schreibt man eu.",
+     "Euhle": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Feuer",
+     "Foier",
+     "Feuher"
+    ],
+    "loesung": "Feuer",
+    "tipps": {
+     "Foier": "Den Laut „oi“ schreibt man eu.",
+     "Feuher": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "heute",
+     "hoite",
+     "heite"
+    ],
+    "loesung": "heute",
+    "tipps": {
+     "hoite": "Den Laut „oi“ schreibt man eu.",
+     "heite": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "neu",
+     "noi",
+     "nei"
+    ],
+    "loesung": "neu",
+    "tipps": {
+     "noi": "Den Laut „oi“ schreibt man eu.",
+     "nei": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Freund",
+     "Froind",
+     "Freunt"
+    ],
+    "loesung": "Freund",
+    "tipps": {
+     "Froind": "Den Laut „oi“ schreibt man eu.",
+     "Freunt": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Leute",
+     "Loite",
+     "Leite"
+    ],
+    "loesung": "Leute",
+    "tipps": {
+     "Loite": "Den Laut „oi“ schreibt man eu.",
+     "Leite": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Euro",
+     "Oiro",
+     "Ero"
+    ],
+    "loesung": "Euro",
+    "tipps": {
+     "Oiro": "Den Laut „oi“ schreibt man eu.",
+     "Ero": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Zeugnis",
+     "Zoignis",
+     "Zeuknis"
+    ],
+    "loesung": "Zeugnis",
+    "tipps": {
+     "Zoignis": "Den Laut „oi“ schreibt man eu.",
+     "Zeuknis": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "teuer",
+     "toier",
+     "teua"
+    ],
+    "loesung": "teuer",
+    "tipps": {
+     "toier": "Den Laut „oi“ schreibt man eu.",
+     "teua": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Beule",
+     "Boile",
+     "Beuhle"
+    ],
+    "loesung": "Beule",
+    "tipps": {
+     "Boile": "Den Laut „oi“ schreibt man eu.",
+     "Beuhle": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ruft nachts.",
+    "optionen": [
+     "Eule",
+     "Oile",
+     "Euhle"
+    ],
+    "loesung": "Eule",
+    "tipps": {
+     "Oile": "Den Laut „oi“ schreibt man eu.",
+     "Euhle": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ ist heiß.",
+    "optionen": [
+     "Feuer",
+     "Foier",
+     "Feuher"
+    ],
+    "loesung": "Feuer",
+    "tipps": {
+     "Foier": "Den Laut „oi“ schreibt man eu.",
+     "Feuher": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir spielen ___ im Park.",
+    "optionen": [
+     "heute",
+     "hoite",
+     "heite"
+    ],
+    "loesung": "heute",
+    "tipps": {
+     "hoite": "Den Laut „oi“ schreibt man eu.",
+     "heite": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mein Fahrrad ist ___.",
+    "optionen": [
+     "neu",
+     "noi",
+     "nei"
+    ],
+    "loesung": "neu",
+    "tipps": {
+     "noi": "Den Laut „oi“ schreibt man eu.",
+     "nei": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mein ___ heißt Ali.",
+    "optionen": [
+     "Freund",
+     "Froind",
+     "Freunt"
+    ],
+    "loesung": "Freund",
+    "tipps": {
+     "Froind": "Den Laut „oi“ schreibt man eu.",
+     "Freunt": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Viele ___ warten.",
+    "optionen": [
+     "Leute",
+     "Loite",
+     "Leite"
+    ],
+    "loesung": "Leute",
+    "tipps": {
+     "Loite": "Den Laut „oi“ schreibt man eu.",
+     "Leite": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das Eis kostet einen ___.",
+    "optionen": [
+     "Euro",
+     "Oiro",
+     "Ero"
+    ],
+    "loesung": "Euro",
+    "tipps": {
+     "Oiro": "Den Laut „oi“ schreibt man eu.",
+     "Ero": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Sommer gibt es ein ___.",
+    "optionen": [
+     "Zeugnis",
+     "Zoignis",
+     "Zeuknis"
+    ],
+    "loesung": "Zeugnis",
+    "tipps": {
+     "Zoignis": "Den Laut „oi“ schreibt man eu.",
+     "Zeuknis": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das Auto ist ___.",
+    "optionen": [
+     "teuer",
+     "toier",
+     "teua"
+    ],
+    "loesung": "teuer",
+    "tipps": {
+     "toier": "Den Laut „oi“ schreibt man eu.",
+     "teua": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich habe eine ___.",
+    "optionen": [
+     "Beule",
+     "Boile",
+     "Beuhle"
+    ],
+    "loesung": "Beule",
+    "tipps": {
+     "Boile": "Den Laut „oi“ schreibt man eu.",
+     "Beuhle": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Oile ruft nachts.",
+    "fehlerwort": "Oile",
+    "richtig": "Eule",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Foier ist heiß.",
+    "fehlerwort": "Foier",
+    "richtig": "Feuer",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir spielen hoite im Park.",
+    "fehlerwort": "hoite",
+    "richtig": "heute",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mein Fahrrad ist noi.",
+    "fehlerwort": "noi",
+    "richtig": "neu",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mein Froind heißt Ali.",
+    "fehlerwort": "Froind",
+    "richtig": "Freund",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Viele Loite warten.",
+    "fehlerwort": "Loite",
+    "richtig": "Leute",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Eis kostet einen Oiro.",
+    "fehlerwort": "Oiro",
+    "richtig": "Euro",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Sommer gibt es ein Zoignis.",
+    "fehlerwort": "Zoignis",
+    "richtig": "Zeugnis",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Auto ist toier.",
+    "fehlerwort": "toier",
+    "richtig": "teuer",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich habe eine Boile.",
+    "fehlerwort": "Boile",
+    "richtig": "Beule",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   }
+  ]
+ }
+}

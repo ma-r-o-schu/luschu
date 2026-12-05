@@ -1,0 +1,306 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "hsu",
+ "id": "k2-kalender",
+ "titel": "Kalender: Tage, Monate, Jahreszeiten",
+ "lehrplan": "HSU 1/2 Lernbereich 4: Zeit und Wandel",
+ "passtZu": "Kalender",
+ "merksatz": "Eine Woche hat 7 Tage, ein Jahr hat 12 Monate und 4 Jahreszeiten: Frühling, Sommer, Herbst, Winter.",
+ "beispiele": [
+  "Montag bis Sonntag",
+  "Januar bis Dezember",
+  "Frühling, Sommer, Herbst, Winter"
+ ],
+ "erzieherHinweis": "Reihenfolge der Wochentage und Monate sicher können. Merkhilfe für die Monatslängen: Knöchelregel (Knöchel = 31 Tage).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Wochentage in die richtige Reihenfolge.",
+    "teile": [
+     "Montag",
+     "Dienstag",
+     "Mittwoch",
+     "Donnerstag"
+    ],
+    "tipp": "Die Woche beginnt mit Montag."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Wochentage in die richtige Reihenfolge.",
+    "teile": [
+     "Donnerstag",
+     "Freitag",
+     "Samstag",
+     "Sonntag"
+    ],
+    "tipp": "Nach Donnerstag kommt Freitag."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Monate in die richtige Reihenfolge.",
+    "teile": [
+     "Januar",
+     "Februar",
+     "März",
+     "April"
+    ],
+    "tipp": "Das Jahr beginnt mit Januar."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Monate in die richtige Reihenfolge.",
+    "teile": [
+     "Mai",
+     "Juni",
+     "Juli",
+     "August"
+    ],
+    "tipp": "Nach April kommt Mai."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Monate in die richtige Reihenfolge.",
+    "teile": [
+     "September",
+     "Oktober",
+     "November",
+     "Dezember"
+    ],
+    "tipp": "Nach August kommt September."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Jahreszeiten in die richtige Reihenfolge (beginne mit dem Frühling).",
+    "teile": [
+     "Frühling",
+     "Sommer",
+     "Herbst",
+     "Winter"
+    ],
+    "tipp": "Nach dem Frühling wird es warm."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Eine Woche hat ? Tage.",
+    "loesung": 7,
+    "tipp": "Zähle: Montag, Dienstag, … Sonntag."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Jahr hat ? Monate.",
+    "loesung": 12,
+    "tipp": "Zähle von Januar bis Dezember."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Tag kommt nach Mittwoch?",
+    "optionen": [
+     "Donnerstag",
+     "Dienstag",
+     "Freitag"
+    ],
+    "loesung": "Donnerstag",
+    "tipps": {
+     "Dienstag": "Mitt-woch ist die Mitte der Woche. Danach kommt Donnerstag.",
+     "Freitag": "Mitt-woch ist die Mitte der Woche. Danach kommt Donnerstag."
+    },
+    "tipp": "Mitt-woch ist die Mitte der Woche. Danach kommt Donnerstag."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Tag kommt vor Montag?",
+    "optionen": [
+     "Sonntag",
+     "Dienstag",
+     "Samstag"
+    ],
+    "loesung": "Sonntag",
+    "tipps": {
+     "Dienstag": "Die Woche endet mit dem Sonntag.",
+     "Samstag": "Die Woche endet mit dem Sonntag."
+    },
+    "tipp": "Die Woche endet mit dem Sonntag."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Monat kommt nach Juni?",
+    "optionen": [
+     "Juli",
+     "Mai",
+     "August"
+    ],
+    "loesung": "Juli",
+    "tipps": {
+     "Mai": "Juni, Juli, August.",
+     "August": "Juni, Juli, August."
+    },
+    "tipp": "Juni, Juli, August."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Monat kommt vor März?",
+    "optionen": [
+     "Februar",
+     "April",
+     "Januar"
+    ],
+    "loesung": "Februar",
+    "tipps": {
+     "April": "Januar, Februar, März.",
+     "Januar": "Januar, Februar, März."
+    },
+    "tipp": "Januar, Februar, März."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Monat ist der letzte im Jahr?",
+    "optionen": [
+     "Dezember",
+     "November",
+     "Januar"
+    ],
+    "loesung": "Dezember",
+    "tipps": {
+     "November": "Im letzten Monat ist Weihnachten.",
+     "Januar": "Im letzten Monat ist Weihnachten."
+    },
+    "tipp": "Im letzten Monat ist Weihnachten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welchem Monat beginnt das neue Jahr?",
+    "optionen": [
+     "Januar",
+     "Dezember",
+     "Februar"
+    ],
+    "loesung": "Januar",
+    "tipps": {
+     "Dezember": "An Silvester endet das Jahr, danach beginnt der erste Monat.",
+     "Februar": "An Silvester endet das Jahr, danach beginnt der erste Monat."
+    },
+    "tipp": "An Silvester endet das Jahr, danach beginnt der erste Monat."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Heute ist Freitag. Welcher Tag war gestern?",
+    "optionen": [
+     "Donnerstag",
+     "Samstag",
+     "Mittwoch"
+    ],
+    "loesung": "Donnerstag",
+    "tipps": {
+     "Samstag": "Gestern ist der Tag davor.",
+     "Mittwoch": "Gestern ist der Tag davor."
+    },
+    "tipp": "Gestern ist der Tag davor."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Heute ist Samstag. Welcher Tag ist übermorgen?",
+    "optionen": [
+     "Montag",
+     "Sonntag",
+     "Dienstag"
+    ],
+    "loesung": "Montag",
+    "tipps": {
+     "Sonntag": "Morgen ist Sonntag, übermorgen der Tag danach.",
+     "Dienstag": "Morgen ist Sonntag, übermorgen der Tag danach."
+    },
+    "tipp": "Morgen ist Sonntag, übermorgen der Tag danach."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit fallen die Blätter von den Bäumen?",
+    "optionen": [
+     "Herbst",
+     "Frühling",
+     "Sommer"
+    ],
+    "loesung": "Herbst",
+    "tipps": {
+     "Frühling": "Die Blätter werden bunt und fallen ab.",
+     "Sommer": "Die Blätter werden bunt und fallen ab."
+    },
+    "tipp": "Die Blätter werden bunt und fallen ab."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist Weihnachten?",
+    "optionen": [
+     "Winter",
+     "Herbst",
+     "Frühling"
+    ],
+    "loesung": "Winter",
+    "tipps": {
+     "Herbst": "Weihnachten ist im Dezember.",
+     "Frühling": "Weihnachten ist im Dezember."
+    },
+    "tipp": "Weihnachten ist im Dezember."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit sind die großen Ferien?",
+    "optionen": [
+     "Sommer",
+     "Winter",
+     "Frühling"
+    ],
+    "loesung": "Sommer",
+    "tipps": {
+     "Winter": "Dann ist es warm und man geht ins Freibad.",
+     "Frühling": "Dann ist es warm und man geht ins Freibad."
+    },
+    "tipp": "Dann ist es warm und man geht ins Freibad."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit blühen die ersten Blumen?",
+    "optionen": [
+     "Frühling",
+     "Herbst",
+     "Winter"
+    ],
+    "loesung": "Frühling",
+    "tipps": {
+     "Herbst": "Nach dem Winter wird es wärmer.",
+     "Winter": "Nach dem Winter wird es wärmer."
+    },
+    "tipp": "Nach dem Winter wird es wärmer."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der Januar hat ? Tage.",
+    "loesung": 31,
+    "tipp": "Knöchelregel: Januar ist ein Knöchel – 31 Tage."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der Februar hat meistens ? Tage.",
+    "loesung": 28,
+    "tipp": "Der Februar ist der kürzeste Monat."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Jahr hat ? Jahreszeiten.",
+    "loesung": 4,
+    "tipp": "Frühling, Sommer, Herbst, Winter."
+   }
+  ]
+ }
+}

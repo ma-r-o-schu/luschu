@@ -1,0 +1,340 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "hsu",
+ "id": "k3-wald",
+ "titel": "Lebensraum Wald",
+ "lehrplan": "HSU 3/4 Lernbereich 3: Natur und Umwelt",
+ "passtZu": "Wald",
+ "merksatz": "Der Wald hat Stockwerke: Boden-, Moos-, Kraut-, Strauch- und Baumschicht. Laubbäume haben Blätter, Nadelbäume Nadeln. Im Wald frisst einer den anderen: die Nahrungskette.",
+ "beispiele": [
+  "Laubbaum: Buche, Eiche",
+  "Nadelbaum: Fichte, Kiefer",
+  "Blatt → Raupe → Meise → Habicht"
+ ],
+ "erzieherHinweis": "Passt zum Waldlexikon. Stockwerke des Waldes, Laub- und Nadelbäume, Nahrungskette, Verhalten im Wald. Ein Waldspaziergang mit Blättersammeln vertieft das.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Laubbaum",
+     "Nadelbaum"
+    ],
+    "loesung": "Laubbaum",
+    "tipps": {
+     "Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Buche"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Nadelbaum",
+     "Laubbaum"
+    ],
+    "loesung": "Nadelbaum",
+    "tipps": {
+     "Laubbaum": "Dieser Baum hat Nadeln."
+    },
+    "tipp": "Dieser Baum hat Nadeln.",
+    "satz": "Fichte"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Laubbaum",
+     "Nadelbaum"
+    ],
+    "loesung": "Laubbaum",
+    "tipps": {
+     "Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Eiche"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Nadelbaum",
+     "Laubbaum"
+    ],
+    "loesung": "Nadelbaum",
+    "tipps": {
+     "Laubbaum": "Dieser Baum hat Nadeln."
+    },
+    "tipp": "Dieser Baum hat Nadeln.",
+    "satz": "Kiefer"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Laubbaum",
+     "Nadelbaum"
+    ],
+    "loesung": "Laubbaum",
+    "tipps": {
+     "Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Ahorn"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Nadelbaum",
+     "Laubbaum"
+    ],
+    "loesung": "Nadelbaum",
+    "tipps": {
+     "Laubbaum": "Dieser Baum hat Nadeln."
+    },
+    "tipp": "Dieser Baum hat Nadeln.",
+    "satz": "Tanne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Laubbaum",
+     "Nadelbaum"
+    ],
+    "loesung": "Laubbaum",
+    "tipps": {
+     "Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Birke"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "Nadelbaum",
+     "Laubbaum"
+    ],
+    "loesung": "Nadelbaum",
+    "tipps": {
+     "Laubbaum": "Dieser Baum hat Nadeln."
+    },
+    "tipp": "Dieser Baum hat Nadeln.",
+    "satz": "Lärche"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Schicht wachsen Farne und Waldblumen?",
+    "optionen": [
+     "Krautschicht",
+     "Baumschicht",
+     "Moosschicht"
+    ],
+    "loesung": "Krautschicht",
+    "tipps": {
+     "Baumschicht": "Sie sind höher als Moos, aber niedriger als Sträucher.",
+     "Moosschicht": "Sie sind höher als Moos, aber niedriger als Sträucher."
+    },
+    "tipp": "Sie sind höher als Moos, aber niedriger als Sträucher."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Schicht wachsen Haselnuss und Holunder?",
+    "optionen": [
+     "Strauchschicht",
+     "Krautschicht",
+     "Bodenschicht"
+    ],
+    "loesung": "Strauchschicht",
+    "tipps": {
+     "Krautschicht": "Sträucher sind etwa so groß wie ein Erwachsener.",
+     "Bodenschicht": "Sträucher sind etwa so groß wie ein Erwachsener."
+    },
+    "tipp": "Sträucher sind etwa so groß wie ein Erwachsener."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Schicht leben Regenwürmer und Asseln?",
+    "optionen": [
+     "Bodenschicht",
+     "Baumschicht",
+     "Strauchschicht"
+    ],
+    "loesung": "Bodenschicht",
+    "tipps": {
+     "Baumschicht": "Ganz unten, im und auf dem Boden.",
+     "Strauchschicht": "Ganz unten, im und auf dem Boden."
+    },
+    "tipp": "Ganz unten, im und auf dem Boden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Schicht baut der Specht seine Höhle?",
+    "optionen": [
+     "Baumschicht",
+     "Krautschicht",
+     "Moosschicht"
+    ],
+    "loesung": "Baumschicht",
+    "tipps": {
+     "Krautschicht": "Der Specht hämmert in Baumstämme.",
+     "Moosschicht": "Der Specht hämmert in Baumstämme."
+    },
+    "tipp": "Der Specht hämmert in Baumstämme."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Ordne die Stockwerke von unten nach oben.",
+    "teile": [
+     "Bodenschicht",
+     "Moosschicht",
+     "Krautschicht",
+     "Strauchschicht",
+     "Baumschicht"
+    ],
+    "tipp": "Ganz unten ist der Boden, ganz oben die Baumkronen."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde die Nahrungskette.",
+    "teile": [
+     "Blatt",
+     "Raupe",
+     "Meise",
+     "Habicht"
+    ],
+    "tipp": "Am Anfang steht immer eine Pflanze. Dann kommt, wer sie frisst."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde die Nahrungskette.",
+    "teile": [
+     "Eichel",
+     "Maus",
+     "Fuchs"
+    ],
+    "tipp": "Am Anfang steht immer eine Pflanze."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was steht am Anfang jeder Nahrungskette?",
+    "optionen": [
+     "eine Pflanze",
+     "ein Raubtier",
+     "ein Pilz"
+    ],
+    "loesung": "eine Pflanze",
+    "tipps": {
+     "ein Raubtier": "Pflanzen machen ihre Nahrung mit Sonnenlicht selbst.",
+     "ein Pilz": "Pflanzen machen ihre Nahrung mit Sonnenlicht selbst."
+    },
+    "tipp": "Pflanzen machen ihre Nahrung mit Sonnenlicht selbst."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie verhältst du dich richtig im Wald?",
+    "optionen": [
+     "auf den Wegen bleiben und leise sein",
+     "laut schreien",
+     "Pilze probieren"
+    ],
+    "loesung": "auf den Wegen bleiben und leise sein",
+    "tipps": {
+     "laut schreien": "Der Wald ist das Zuhause vieler Tiere.",
+     "Pilze probieren": "Der Wald ist das Zuhause vieler Tiere."
+    },
+    "tipp": "Der Wald ist das Zuhause vieler Tiere."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum darf man im Wald kein Feuer machen?",
+    "optionen": [
+     "Der Wald kann leicht brennen.",
+     "Weil es verboten aussieht.",
+     "Weil der Rauch gut riecht."
+    ],
+    "loesung": "Der Wald kann leicht brennen.",
+    "tipps": {
+     "Weil es verboten aussieht.": "Trockene Blätter und Äste brennen schnell.",
+     "Weil der Rauch gut riecht.": "Trockene Blätter und Äste brennen schnell."
+    },
+    "tipp": "Trockene Blätter und Äste brennen schnell."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was macht der Wald für uns?",
+    "optionen": [
+     "Er macht Sauerstoff und reinigt die Luft.",
+     "Er macht die Luft schmutzig.",
+     "Er macht Lärm."
+    ],
+    "loesung": "Er macht Sauerstoff und reinigt die Luft.",
+    "tipps": {
+     "Er macht die Luft schmutzig.": "Bäume nehmen Kohlendioxid auf und geben Sauerstoff ab.",
+     "Er macht Lärm.": "Bäume nehmen Kohlendioxid auf und geben Sauerstoff ab."
+    },
+    "tipp": "Bäume nehmen Kohlendioxid auf und geben Sauerstoff ab."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert mit dem Laub auf dem Waldboden?",
+    "optionen": [
+     "Kleine Tiere und Pilze machen Erde daraus.",
+     "Es bleibt für immer liegen.",
+     "Es fliegt zurück an den Baum."
+    ],
+    "loesung": "Kleine Tiere und Pilze machen Erde daraus.",
+    "tipps": {
+     "Es bleibt für immer liegen.": "Regenwürmer und Asseln zersetzen das Laub.",
+     "Es fliegt zurück an den Baum.": "Regenwürmer und Asseln zersetzen das Laub."
+    },
+    "tipp": "Regenwürmer und Asseln zersetzen das Laub."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Woran erkennst du das Alter eines gefällten Baumes?",
+    "optionen": [
+     "an den Jahresringen",
+     "an der Farbe der Rinde",
+     "an der Zahl der Äste"
+    ],
+    "loesung": "an den Jahresringen",
+    "tipps": {
+     "an der Farbe der Rinde": "Jedes Jahr wächst ein Ring dazu.",
+     "an der Zahl der Äste": "Jedes Jahr wächst ein Ring dazu."
+    },
+    "tipp": "Jedes Jahr wächst ein Ring dazu."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was darfst du im Wald nicht tun?",
+    "optionen": [
+     "Müll liegen lassen",
+     "Vögel beobachten",
+     "Blätter anschauen"
+    ],
+    "loesung": "Müll liegen lassen",
+    "tipps": {
+     "Vögel beobachten": "Müll schadet Tieren und Pflanzen.",
+     "Blätter anschauen": "Müll schadet Tieren und Pflanzen."
+    },
+    "tipp": "Müll schadet Tieren und Pflanzen."
+   }
+  ]
+ }
+}

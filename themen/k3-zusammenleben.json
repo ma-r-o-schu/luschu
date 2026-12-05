@@ -1,0 +1,247 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "hsu",
+ "id": "k3-zusammenleben",
+ "titel": "Zusammenleben und Demokratie",
+ "lehrplan": "HSU 3/4 Lernbereich 1: Demokratie und Gesellschaft",
+ "passtZu": "Zusammenleben in Familie, Schule und Gemeinschaft",
+ "merksatz": "Regeln helfen beim Zusammenleben. In der Demokratie dürfen alle mitreden und abstimmen. Bei Streit hilft: zuhören, Ich-Botschaften, gemeinsam eine Lösung suchen.",
+ "beispiele": [
+  "Klassenrat",
+  "Abstimmung: Mehrheit entscheidet",
+  "Ich-Botschaft: Ich bin traurig, weil …"
+ ],
+ "erzieherHinweis": "Klassenrat, Klassensprecherwahl, Regeln aushandeln, Streit schlichten. In der KoGa gut übertragbar auf Gruppenregeln und Konflikte.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wozu gibt es Regeln?",
+    "optionen": [
+     "damit alle gut zusammenleben können",
+     "damit Erwachsene bestimmen",
+     "damit es langweilig ist"
+    ],
+    "loesung": "damit alle gut zusammenleben können",
+    "tipps": {
+     "damit Erwachsene bestimmen": "Regeln schützen alle.",
+     "damit es langweilig ist": "Regeln schützen alle."
+    },
+    "tipp": "Regeln schützen alle."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie wird ein Klassensprecher gewählt?",
+    "optionen": [
+     "Alle Kinder stimmen geheim ab.",
+     "Die Lehrerin bestimmt allein.",
+     "Der Lauteste wird es."
+    ],
+    "loesung": "Alle Kinder stimmen geheim ab.",
+    "tipps": {
+     "Die Lehrerin bestimmt allein.": "In einer Demokratie wählen alle.",
+     "Der Lauteste wird es.": "In einer Demokratie wählen alle."
+    },
+    "tipp": "In einer Demokratie wählen alle."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was heißt Mehrheit?",
+    "optionen": [
+     "Die meisten haben dafür gestimmt.",
+     "Einer hat dafür gestimmt.",
+     "Niemand hat abgestimmt."
+    ],
+    "loesung": "Die meisten haben dafür gestimmt.",
+    "tipps": {
+     "Einer hat dafür gestimmt.": "Wenn mehr als die Hälfte dafür ist.",
+     "Niemand hat abgestimmt.": "Wenn mehr als die Hälfte dafür ist."
+    },
+    "tipp": "Wenn mehr als die Hälfte dafür ist."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Klassenrat?",
+    "optionen": [
+     "Die Klasse bespricht gemeinsam Probleme und Wünsche.",
+     "Ein Test",
+     "Ein Pausenspiel"
+    ],
+    "loesung": "Die Klasse bespricht gemeinsam Probleme und Wünsche.",
+    "tipps": {
+     "Ein Test": "Im Klassenrat reden alle mit.",
+     "Ein Pausenspiel": "Im Klassenrat reden alle mit."
+    },
+    "tipp": "Im Klassenrat reden alle mit."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer wählt in Deutschland den Bundestag?",
+    "optionen": [
+     "die erwachsenen Bürgerinnen und Bürger",
+     "die Kinder",
+     "der Bürgermeister allein"
+    ],
+    "loesung": "die erwachsenen Bürgerinnen und Bürger",
+    "tipps": {
+     "die Kinder": "Ab 18 Jahren darf man den Bundestag wählen.",
+     "der Bürgermeister allein": "Ab 18 Jahren darf man den Bundestag wählen."
+    },
+    "tipp": "Ab 18 Jahren darf man den Bundestag wählen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer leitet eine Gemeinde oder Stadt?",
+    "optionen": [
+     "der Bürgermeister oder die Bürgermeisterin",
+     "der Polizist",
+     "der Schulleiter"
+    ],
+    "loesung": "der Bürgermeister oder die Bürgermeisterin",
+    "tipps": {
+     "der Polizist": "In München heißt das Amt Oberbürgermeister.",
+     "der Schulleiter": "In München heißt das Amt Oberbürgermeister."
+    },
+    "tipp": "In München heißt das Amt Oberbürgermeister."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Aussage ist eine Ich-Botschaft?",
+    "optionen": [
+     "Ich bin traurig, weil du mich ausgelacht hast.",
+     "Du bist so gemein!",
+     "Immer machst du alles kaputt!"
+    ],
+    "loesung": "Ich bin traurig, weil du mich ausgelacht hast.",
+    "tipps": {
+     "Du bist so gemein!": "Eine Ich-Botschaft beginnt mit „Ich“ und sagt, wie du dich fühlst.",
+     "Immer machst du alles kaputt!": "Eine Ich-Botschaft beginnt mit „Ich“ und sagt, wie du dich fühlst."
+    },
+    "tipp": "Eine Ich-Botschaft beginnt mit „Ich“ und sagt, wie du dich fühlst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zwei Kinder wollen dieselbe Schaukel. Was ist eine faire Lösung?",
+    "optionen": [
+     "Sie wechseln sich nach 5 Minuten ab.",
+     "Der Stärkere bekommt sie.",
+     "Keiner darf schaukeln und sie streiten."
+    ],
+    "loesung": "Sie wechseln sich nach 5 Minuten ab.",
+    "tipps": {
+     "Der Stärkere bekommt sie.": "Fair heißt: Beide kommen dran.",
+     "Keiner darf schaukeln und sie streiten.": "Fair heißt: Beide kommen dran."
+    },
+    "tipp": "Fair heißt: Beide kommen dran."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist beim Streitschlichten wichtig?",
+    "optionen": [
+     "Jeder darf ausreden, die anderen hören zu.",
+     "Wer lauter ist, hat recht.",
+     "Man redet gleichzeitig."
+    ],
+    "loesung": "Jeder darf ausreden, die anderen hören zu.",
+    "tipps": {
+     "Wer lauter ist, hat recht.": "Zuhören hilft, den anderen zu verstehen.",
+     "Man redet gleichzeitig.": "Zuhören hilft, den anderen zu verstehen."
+    },
+    "tipp": "Zuhören hilft, den anderen zu verstehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Kinderrecht?",
+    "optionen": [
+     "das Recht auf Bildung",
+     "das Recht, nie Hausaufgaben zu machen",
+     "das Recht auf ein eigenes Handy"
+    ],
+    "loesung": "das Recht auf Bildung",
+    "tipps": {
+     "das Recht, nie Hausaufgaben zu machen": "Alle Kinder auf der Welt haben das Recht, zur Schule zu gehen.",
+     "das Recht auf ein eigenes Handy": "Alle Kinder auf der Welt haben das Recht, zur Schule zu gehen."
+    },
+    "tipp": "Alle Kinder auf der Welt haben das Recht, zur Schule zu gehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Kinderrecht?",
+    "optionen": [
+     "das Recht, ohne Gewalt aufzuwachsen",
+     "das Recht auf Süßigkeiten",
+     "das Recht, immer zu bestimmen"
+    ],
+    "loesung": "das Recht, ohne Gewalt aufzuwachsen",
+    "tipps": {
+     "das Recht auf Süßigkeiten": "Kinder müssen geschützt werden.",
+     "das Recht, immer zu bestimmen": "Kinder müssen geschützt werden."
+    },
+    "tipp": "Kinder müssen geschützt werden."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "In der Klasse wird über den Ausflug abgestimmt: 14 Kinder wollen in den Zoo, 9 ins Museum. Wohin geht es?",
+    "optionen": [
+     "in den Zoo",
+     "ins Museum",
+     "nirgendwohin"
+    ],
+    "loesung": "in den Zoo",
+    "tipps": {
+     "ins Museum": "Die Mehrheit entscheidet: Wo sind mehr Stimmen?",
+     "nirgendwohin": "Die Mehrheit entscheidet: Wo sind mehr Stimmen?"
+    },
+    "tipp": "Die Mehrheit entscheidet: Wo sind mehr Stimmen?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "14 − 9 = ?",
+    "loesung": 5,
+    "tipp": "Ziehe die kleinere von der größeren Zahl ab.",
+    "text": "14 Kinder stimmen für den Zoo, 9 für das Museum. Wie viele Stimmen hat der Zoo mehr?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Kind wird in der Pause immer ausgeschlossen. Was tust du?",
+    "optionen": [
+     "Es zum Mitspielen einladen oder eine Betreuerin holen",
+     "Mitlachen",
+     "Wegschauen"
+    ],
+    "loesung": "Es zum Mitspielen einladen oder eine Betreuerin holen",
+    "tipps": {
+     "Mitlachen": "Jeder soll dazugehören dürfen.",
+     "Wegschauen": "Jeder soll dazugehören dürfen."
+    },
+    "tipp": "Jeder soll dazugehören dürfen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist eine gute Gruppenregel für die KoGa?",
+    "optionen": [
+     "Wir hören einander zu.",
+     "Wer zuerst kommt, bestimmt alles.",
+     "Leise Kinder dürfen nichts sagen."
+    ],
+    "loesung": "Wir hören einander zu.",
+    "tipps": {
+     "Wer zuerst kommt, bestimmt alles.": "Eine gute Regel ist fair für alle.",
+     "Leise Kinder dürfen nichts sagen.": "Eine gute Regel ist fair für alle."
+    },
+    "tipp": "Eine gute Regel ist fair für alle."
+   }
+  ]
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "mathe",
+ "id": "k2-geometrie",
+ "titel": "Formen und Körper",
+ "lehrplan": "M 1/2 Lernbereich 2: Raum und Form",
+ "passtZu": "Geometrie",
+ "merksatz": "Flache Formen: Dreieck, Viereck, Kreis. Körper kann man anfassen: Würfel, Quader, Kugel, Zylinder, Kegel, Pyramide.",
+ "beispiele": [
+  "Würfel: 6 Flächen, 8 Ecken",
+  "Dreieck: 3 Ecken",
+  "Kugel: keine Ecke"
+ ],
+ "erzieherHinweis": "Mit echten Gegenständen arbeiten: Würfel, Dose (Zylinder), Ball (Kugel), Schachtel (Quader). Ecken und Kanten mit dem Finger zählen lassen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "zahl",
+    "frage": "Ein Dreieck hat ? Ecken.",
+    "loesung": 3,
+    "tipp": "Zeichne ein Dreieck und zähle die Ecken."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Viereck hat ? Ecken.",
+    "loesung": 4,
+    "tipp": "Zeichne ein Viereck und zähle die Ecken."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Quadrat hat ? Ecken.",
+    "loesung": 4,
+    "tipp": "Zeichne ein Quadrat und zähle die Ecken."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Rechteck hat ? Ecken.",
+    "loesung": 4,
+    "tipp": "Zeichne ein Rechteck und zähle die Ecken."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Fünfeck hat ? Ecken.",
+    "loesung": 5,
+    "tipp": "Zeichne ein Fünfeck und zähle die Ecken."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Sechseck hat ? Ecken.",
+    "loesung": 6,
+    "tipp": "Zeichne ein Sechseck und zähle die Ecken."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper bin ich?",
+    "optionen": [
+     "Würfel",
+     "Zylinder",
+     "Quader"
+    ],
+    "loesung": "Würfel",
+    "tipps": {
+     "Zylinder": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Quader": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+    },
+    "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+    "satz": "Ich habe 6 gleich große quadratische Flächen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper bin ich?",
+    "optionen": [
+     "Kugel",
+     "Pyramide",
+     "Würfel"
+    ],
+    "loesung": "Kugel",
+    "tipps": {
+     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Würfel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+    },
+    "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+    "satz": "Ich bin rund wie ein Ball und kann in alle Richtungen rollen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper bin ich?",
+    "optionen": [
+     "Quader",
+     "Zylinder",
+     "Würfel"
+    ],
+    "loesung": "Quader",
+    "tipps": {
+     "Zylinder": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Würfel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+    },
+    "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+    "satz": "Ich sehe aus wie eine Schachtel und habe 6 rechteckige Flächen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper bin ich?",
+    "optionen": [
+     "Zylinder",
+     "Kugel",
+     "Pyramide"
+    ],
+    "loesung": "Zylinder",
+    "tipps": {
+     "Kugel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+    },
+    "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+    "satz": "Ich sehe aus wie eine Dose: oben und unten ein Kreis."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper bin ich?",
+    "optionen": [
+     "Kegel",
+     "Pyramide",
+     "Würfel"
+    ],
+    "loesung": "Kegel",
+    "tipps": {
+     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Würfel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+    },
+    "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+    "satz": "Ich sehe aus wie eine Eistüte: unten ein Kreis, oben eine Spitze."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper bin ich?",
+    "optionen": [
+     "Pyramide",
+     "Quader",
+     "Kugel"
+    ],
+    "loesung": "Pyramide",
+    "tipps": {
+     "Quader": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Kugel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+    },
+    "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+    "satz": "Unten habe ich ein Viereck, an den Seiten Dreiecke, oben eine Spitze."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper ist ein Fußball?",
+    "optionen": [
+     "Kugel",
+     "Würfel",
+     "Zylinder"
+    ],
+    "loesung": "Kugel",
+    "tipps": {
+     "Würfel": "Ein Fußball ist rund und rollt in alle Richtungen.",
+     "Zylinder": "Ein Fußball ist rund und rollt in alle Richtungen."
+    },
+    "tipp": "Ein Fußball ist rund und rollt in alle Richtungen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper ist eine Dose?",
+    "optionen": [
+     "Zylinder",
+     "Kegel",
+     "Quader"
+    ],
+    "loesung": "Zylinder",
+    "tipps": {
+     "Kegel": "Eine Dose hat oben und unten einen Kreis.",
+     "Quader": "Eine Dose hat oben und unten einen Kreis."
+    },
+    "tipp": "Eine Dose hat oben und unten einen Kreis."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper ist eine Schuhschachtel?",
+    "optionen": [
+     "Quader",
+     "Würfel",
+     "Pyramide"
+    ],
+    "loesung": "Quader",
+    "tipps": {
+     "Würfel": "Die Flächen sind Rechtecke, nicht alle gleich groß.",
+     "Pyramide": "Die Flächen sind Rechtecke, nicht alle gleich groß."
+    },
+    "tipp": "Die Flächen sind Rechtecke, nicht alle gleich groß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper ist ein Spielwürfel?",
+    "optionen": [
+     "Würfel",
+     "Quader",
+     "Kugel"
+    ],
+    "loesung": "Würfel",
+    "tipps": {
+     "Quader": "Alle 6 Flächen sind gleich große Quadrate.",
+     "Kugel": "Alle 6 Flächen sind gleich große Quadrate."
+    },
+    "tipp": "Alle 6 Flächen sind gleich große Quadrate."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper ist eine Eistüte?",
+    "optionen": [
+     "Kegel",
+     "Zylinder",
+     "Pyramide"
+    ],
+    "loesung": "Kegel",
+    "tipps": {
+     "Zylinder": "Unten rund, oben eine Spitze.",
+     "Pyramide": "Unten rund, oben eine Spitze."
+    },
+    "tipp": "Unten rund, oben eine Spitze."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Würfel hat ? Ecken.",
+    "loesung": 8,
+    "tipp": "Zähle die Ecken oben (4) und unten (4)."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Würfel hat ? Flächen.",
+    "loesung": 6,
+    "tipp": "Oben, unten, vorne, hinten, links, rechts."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form hat keine Ecken?",
+    "optionen": [
+     "Kreis",
+     "Dreieck",
+     "Quadrat"
+    ],
+    "loesung": "Kreis",
+    "tipps": {
+     "Dreieck": "Diese Form ist ganz rund.",
+     "Quadrat": "Diese Form ist ganz rund."
+    },
+    "tipp": "Diese Form ist ganz rund."
+   }
+  ]
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 3: Richtig schreiben",
+ "id": "k2-rs-ss-ck",
+ "titel": "ß und ck (messerscharf)",
+ "passtZu": "Rechtschreibbild „messerscharf“",
+ "merksatz": "Nach einem langen Selbstlaut schreibt man ß (Fuß, Straße). Nach einem kurzen Selbstlaut schreibt man ck (Jacke, Zucker).",
+ "beispiele": [
+  "lang: Fuß, groß",
+  "kurz: Jacke, backen"
+ ],
+ "erzieherHinweis": "ß nach langem Vokal oder Doppellaut (Fuß, heiß), ck nach kurzem Vokal (Decke). Vokal lang oder kurz sprechen lassen. Häufige Fehler: ss statt ß, k statt ck.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Fuß",
+     "Fuss",
+     "Fus"
+    ],
+    "loesung": "Fuß",
+    "tipps": {
+     "Fuss": "Das u in Fuß ist lang – danach kommt ß.",
+     "Fus": "Das u in Fuß ist lang – danach kommt ß."
+    },
+    "tipp": "Das u in Fuß ist lang – danach kommt ß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Straße",
+     "Strasse",
+     "Strase"
+    ],
+    "loesung": "Straße",
+    "tipps": {
+     "Strasse": "Das a in Straße ist lang – danach kommt ß.",
+     "Strase": "Das a in Straße ist lang – danach kommt ß."
+    },
+    "tipp": "Das a in Straße ist lang – danach kommt ß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "groß",
+     "gross",
+     "gros"
+    ],
+    "loesung": "groß",
+    "tipps": {
+     "gross": "Das o in groß ist lang – danach kommt ß.",
+     "gros": "Das o in groß ist lang – danach kommt ß."
+    },
+    "tipp": "Das o in groß ist lang – danach kommt ß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Soße",
+     "Sosse",
+     "Sose"
+    ],
+    "loesung": "Soße",
+    "tipps": {
+     "Sosse": "Das o in Soße ist lang – danach kommt ß.",
+     "Sose": "Das o in Soße ist lang – danach kommt ß."
+    },
+    "tipp": "Das o in Soße ist lang – danach kommt ß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "heiß",
+     "heis",
+     "heiss"
+    ],
+    "loesung": "heiß",
+    "tipps": {
+     "heis": "Nach dem Doppellaut ei kommt ß.",
+     "heiss": "Nach dem Doppellaut ei kommt ß."
+    },
+    "tipp": "Nach dem Doppellaut ei kommt ß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Jacke",
+     "Jake",
+     "Jakke"
+    ],
+    "loesung": "Jacke",
+    "tipps": {
+     "Jake": "Das a in Jacke ist kurz – danach kommt ck.",
+     "Jakke": "Das a in Jacke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das a in Jacke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Zucker",
+     "Zuker",
+     "Zukker"
+    ],
+    "loesung": "Zucker",
+    "tipps": {
+     "Zuker": "Das u in Zucker ist kurz – danach kommt ck.",
+     "Zukker": "Das u in Zucker ist kurz – danach kommt ck."
+    },
+    "tipp": "Das u in Zucker ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Decke",
+     "Deke",
+     "Dekke"
+    ],
+    "loesung": "Decke",
+    "tipps": {
+     "Deke": "Das e in Decke ist kurz – danach kommt ck.",
+     "Dekke": "Das e in Decke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das e in Decke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Glocke",
+     "Gloke",
+     "Glokke"
+    ],
+    "loesung": "Glocke",
+    "tipps": {
+     "Gloke": "Das o in Glocke ist kurz – danach kommt ck.",
+     "Glokke": "Das o in Glocke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das o in Glocke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "backen",
+     "baken",
+     "bakken"
+    ],
+    "loesung": "backen",
+    "tipps": {
+     "baken": "Das a in backen ist kurz – danach kommt ck.",
+     "bakken": "Das a in backen ist kurz – danach kommt ck."
+    },
+    "tipp": "Das a in backen ist kurz – danach kommt ck."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mein ___ tut weh.",
+    "optionen": [
+     "Fuß",
+     "Fuss",
+     "Fus"
+    ],
+    "loesung": "Fuß",
+    "tipps": {
+     "Fuss": "Das u in Fuß ist lang – danach kommt ß.",
+     "Fus": "Das u in Fuß ist lang – danach kommt ß."
+    },
+    "tipp": "Das u in Fuß ist lang – danach kommt ß."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ist nass.",
+    "optionen": [
+     "Straße",
+     "Strasse",
+     "Strase"
+    ],
+    "loesung": "Straße",
+    "tipps": {
+     "Strasse": "Das a in Straße ist lang – danach kommt ß.",
+     "Strase": "Das a in Straße ist lang – danach kommt ß."
+    },
+    "tipp": "Das a in Straße ist lang – danach kommt ß."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Elefant ist ___.",
+    "optionen": [
+     "groß",
+     "gross",
+     "gros"
+    ],
+    "loesung": "groß",
+    "tipps": {
+     "gross": "Das o in groß ist lang – danach kommt ß.",
+     "gros": "Das o in groß ist lang – danach kommt ß."
+    },
+    "tipp": "Das o in groß ist lang – danach kommt ß."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ist lecker.",
+    "optionen": [
+     "Soße",
+     "Sosse",
+     "Sose"
+    ],
+    "loesung": "Soße",
+    "tipps": {
+     "Sosse": "Das o in Soße ist lang – danach kommt ß.",
+     "Sose": "Das o in Soße ist lang – danach kommt ß."
+    },
+    "tipp": "Das o in Soße ist lang – danach kommt ß."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Tee ist ___.",
+    "optionen": [
+     "heiß",
+     "heis",
+     "heiss"
+    ],
+    "loesung": "heiß",
+    "tipps": {
+     "heis": "Nach dem Doppellaut ei kommt ß.",
+     "heiss": "Nach dem Doppellaut ei kommt ß."
+    },
+    "tipp": "Nach dem Doppellaut ei kommt ß."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ist warm.",
+    "optionen": [
+     "Jacke",
+     "Jake",
+     "Jakke"
+    ],
+    "loesung": "Jacke",
+    "tipps": {
+     "Jake": "Das a in Jacke ist kurz – danach kommt ck.",
+     "Jakke": "Das a in Jacke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das a in Jacke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Tee ist ___.",
+    "optionen": [
+     "Zucker",
+     "Zuker",
+     "Zukker"
+    ],
+    "loesung": "Zucker",
+    "tipps": {
+     "Zuker": "Das u in Zucker ist kurz – danach kommt ck.",
+     "Zukker": "Das u in Zucker ist kurz – danach kommt ck."
+    },
+    "tipp": "Das u in Zucker ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ist weich.",
+    "optionen": [
+     "Decke",
+     "Deke",
+     "Dekke"
+    ],
+    "loesung": "Decke",
+    "tipps": {
+     "Deke": "Das e in Decke ist kurz – danach kommt ck.",
+     "Dekke": "Das e in Decke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das e in Decke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ läutet.",
+    "optionen": [
+     "Glocke",
+     "Gloke",
+     "Glokke"
+    ],
+    "loesung": "Glocke",
+    "tipps": {
+     "Gloke": "Das o in Glocke ist kurz – danach kommt ck.",
+     "Glokke": "Das o in Glocke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das o in Glocke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir ___ Kekse.",
+    "optionen": [
+     "backen",
+     "baken",
+     "bakken"
+    ],
+    "loesung": "backen",
+    "tipps": {
+     "baken": "Das a in backen ist kurz – danach kommt ck.",
+     "bakken": "Das a in backen ist kurz – danach kommt ck."
+    },
+    "tipp": "Das a in backen ist kurz – danach kommt ck."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mein Fuss tut weh.",
+    "fehlerwort": "Fuss",
+    "richtig": "Fuß",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das u in Fuß ist lang – danach kommt ß."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Strasse ist nass.",
+    "fehlerwort": "Strasse",
+    "richtig": "Straße",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das a in Straße ist lang – danach kommt ß."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Elefant ist gross.",
+    "fehlerwort": "gross",
+    "richtig": "groß",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das o in groß ist lang – danach kommt ß."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Sosse ist lecker.",
+    "fehlerwort": "Sosse",
+    "richtig": "Soße",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das o in Soße ist lang – danach kommt ß."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Tee ist heis.",
+    "fehlerwort": "heis",
+    "richtig": "heiß",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Nach dem Doppellaut ei kommt ß."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Jake ist warm.",
+    "fehlerwort": "Jake",
+    "richtig": "Jacke",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das a in Jacke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Tee ist Zuker.",
+    "fehlerwort": "Zuker",
+    "richtig": "Zucker",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das u in Zucker ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Deke ist weich.",
+    "fehlerwort": "Deke",
+    "richtig": "Decke",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das e in Decke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Gloke läutet.",
+    "fehlerwort": "Gloke",
+    "richtig": "Glocke",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das o in Glocke ist kurz – danach kommt ck."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir baken Kekse.",
+    "fehlerwort": "baken",
+    "richtig": "backen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das a in backen ist kurz – danach kommt ck."
+   }
+  ]
+ }
+}

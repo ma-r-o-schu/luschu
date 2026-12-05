@@ -1,0 +1,296 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "3",
+ "fach": "hsu",
+ "id": "k3-orientierung",
+ "titel": "Himmelsrichtungen und Karten",
+ "lehrplan": "HSU 3/4 Lernbereich 5: Raum und Mobilität",
+ "passtZu": "Räume wahrnehmen und sich orientieren",
+ "merksatz": "Die vier Himmelsrichtungen: Norden (oben auf der Karte), Osten (rechts), Süden (unten), Westen (links). Merksatz: Nie Ohne Seife Waschen. Mittags steht die Sonne im Süden.",
+ "beispiele": [
+  "Nie Ohne Seife Waschen",
+  "Sonne geht im Osten auf",
+  "Karte: Norden oben"
+ ],
+ "erzieherHinweis": "Himmelsrichtungen im Uhrzeigersinn: N – O – S – W. Kompass zeigt nach Norden. Kartenzeichen (Legende) und Maßstab werden im Unterricht vertieft.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "ordnen",
+    "frage": "Ordne die Himmelsrichtungen im Uhrzeigersinn, beginne mit Norden.",
+    "teile": [
+     "Norden",
+     "Osten",
+     "Süden",
+     "Westen"
+    ],
+    "tipp": "Merksatz: Nie Ohne Seife Waschen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo ist auf einer Karte Norden?",
+    "optionen": [
+     "oben",
+     "unten",
+     "links"
+    ],
+    "loesung": "oben",
+    "tipps": {
+     "unten": "Auf fast allen Karten zeigt Norden nach oben.",
+     "links": "Auf fast allen Karten zeigt Norden nach oben."
+    },
+    "tipp": "Auf fast allen Karten zeigt Norden nach oben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo ist auf einer Karte Osten?",
+    "optionen": [
+     "rechts",
+     "links",
+     "unten"
+    ],
+    "loesung": "rechts",
+    "tipps": {
+     "links": "N – O – S – W im Uhrzeigersinn: Osten ist rechts.",
+     "unten": "N – O – S – W im Uhrzeigersinn: Osten ist rechts."
+    },
+    "tipp": "N – O – S – W im Uhrzeigersinn: Osten ist rechts."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo ist auf einer Karte Westen?",
+    "optionen": [
+     "links",
+     "rechts",
+     "oben"
+    ],
+    "loesung": "links",
+    "tipps": {
+     "rechts": "Westen liegt gegenüber von Osten.",
+     "oben": "Westen liegt gegenüber von Osten."
+    },
+    "tipp": "Westen liegt gegenüber von Osten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo geht die Sonne auf?",
+    "optionen": [
+     "im Osten",
+     "im Westen",
+     "im Norden"
+    ],
+    "loesung": "im Osten",
+    "tipps": {
+     "im Westen": "Im Osten geht sie auf, im Westen unter.",
+     "im Norden": "Im Osten geht sie auf, im Westen unter."
+    },
+    "tipp": "Im Osten geht sie auf, im Westen unter."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo geht die Sonne unter?",
+    "optionen": [
+     "im Westen",
+     "im Osten",
+     "im Süden"
+    ],
+    "loesung": "im Westen",
+    "tipps": {
+     "im Osten": "Im Osten geht sie auf, im Westen unter.",
+     "im Süden": "Im Osten geht sie auf, im Westen unter."
+    },
+    "tipp": "Im Osten geht sie auf, im Westen unter."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin zeigt die Kompassnadel?",
+    "optionen": [
+     "nach Norden",
+     "nach Süden",
+     "nach Osten"
+    ],
+    "loesung": "nach Norden",
+    "tipps": {
+     "nach Süden": "Die Nadel ist ein Magnet.",
+     "nach Osten": "Die Nadel ist ein Magnet."
+    },
+    "tipp": "Die Nadel ist ein Magnet."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Was liegt gegenüber von Norden?",
+    "optionen": [
+     "Süden",
+     "Osten",
+     "Westen"
+    ],
+    "loesung": "Süden",
+    "tipps": {
+     "Osten": "Gegenüber heißt: genau auf der anderen Seite.",
+     "Westen": "Gegenüber heißt: genau auf der anderen Seite."
+    },
+    "tipp": "Gegenüber heißt: genau auf der anderen Seite."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was liegt gegenüber von Osten?",
+    "optionen": [
+     "Westen",
+     "Norden",
+     "Süden"
+    ],
+    "loesung": "Westen",
+    "tipps": {
+     "Norden": "Gegenüber heißt: genau auf der anderen Seite.",
+     "Süden": "Gegenüber heißt: genau auf der anderen Seite."
+    },
+    "tipp": "Gegenüber heißt: genau auf der anderen Seite."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du schaust nach Norden. Was ist rechts von dir?",
+    "optionen": [
+     "Osten",
+     "Westen",
+     "Süden"
+    ],
+    "loesung": "Osten",
+    "tipps": {
+     "Westen": "N – O – S – W im Uhrzeigersinn.",
+     "Süden": "N – O – S – W im Uhrzeigersinn."
+    },
+    "tipp": "N – O – S – W im Uhrzeigersinn."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du schaust nach Süden. Was ist hinter dir?",
+    "optionen": [
+     "Norden",
+     "Osten",
+     "Westen"
+    ],
+    "loesung": "Norden",
+    "tipps": {
+     "Osten": "Hinter dir ist die Gegenrichtung.",
+     "Westen": "Hinter dir ist die Gegenrichtung."
+    },
+    "tipp": "Hinter dir ist die Gegenrichtung."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo steht die Sonne mittags?",
+    "optionen": [
+     "im Süden",
+     "im Norden",
+     "im Osten"
+    ],
+    "loesung": "im Süden",
+    "tipps": {
+     "im Norden": "Mittags steht sie am höchsten, im Süden.",
+     "im Osten": "Mittags steht sie am höchsten, im Süden."
+    },
+    "tipp": "Mittags steht sie am höchsten, im Süden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was erklärt die Legende einer Karte?",
+    "optionen": [
+     "was die Zeichen auf der Karte bedeuten",
+     "wie alt die Karte ist",
+     "wer die Karte gemalt hat"
+    ],
+    "loesung": "was die Zeichen auf der Karte bedeuten",
+    "tipps": {
+     "wie alt die Karte ist": "In der Legende stehen die Kartenzeichen.",
+     "wer die Karte gemalt hat": "In der Legende stehen die Kartenzeichen."
+    },
+    "tipp": "In der Legende stehen die Kartenzeichen."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "München liegt im … von Deutschland.",
+    "optionen": [
+     "Süden",
+     "Norden",
+     "Westen"
+    ],
+    "loesung": "Süden",
+    "tipps": {
+     "Norden": "Bayern liegt ganz unten auf der Deutschlandkarte.",
+     "Westen": "Bayern liegt ganz unten auf der Deutschlandkarte."
+    },
+    "tipp": "Bayern liegt ganz unten auf der Deutschlandkarte."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hamburg liegt im … von Deutschland.",
+    "optionen": [
+     "Norden",
+     "Süden",
+     "Osten"
+    ],
+    "loesung": "Norden",
+    "tipps": {
+     "Süden": "Hamburg ist nah an der Nordsee.",
+     "Osten": "Hamburg ist nah an der Nordsee."
+    },
+    "tipp": "Hamburg ist nah an der Nordsee."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Die Alpen liegen von München aus im …",
+    "optionen": [
+     "Süden",
+     "Norden",
+     "Westen"
+    ],
+    "loesung": "Süden",
+    "tipps": {
+     "Norden": "Bei Föhn sieht man die Berge Richtung Süden.",
+     "Westen": "Bei Föhn sieht man die Berge Richtung Süden."
+    },
+    "tipp": "Bei Föhn sieht man die Berge Richtung Süden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet auf einer Karte meistens die blaue Farbe?",
+    "optionen": [
+     "Wasser",
+     "Wald",
+     "Straße"
+    ],
+    "loesung": "Wasser",
+    "tipps": {
+     "Wald": "Flüsse und Seen sind blau.",
+     "Straße": "Flüsse und Seen sind blau."
+    },
+    "tipp": "Flüsse und Seen sind blau."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet auf einer Karte meistens die grüne Farbe?",
+    "optionen": [
+     "Wald oder Wiese",
+     "Wasser",
+     "Häuser"
+    ],
+    "loesung": "Wald oder Wiese",
+    "tipps": {
+     "Wasser": "Grün wie Pflanzen.",
+     "Häuser": "Grün wie Pflanzen."
+    },
+    "tipp": "Grün wie Pflanzen."
+   }
+  ]
+ }
+}
