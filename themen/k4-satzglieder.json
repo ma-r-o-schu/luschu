@@ -1,0 +1,290 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "deutsch",
+ "id": "k4-satzglieder",
+ "titel": "Satzglieder bestimmen",
+ "icon": "🧩",
+ "passtZu": "Subjekt, Prädikat, Objekte, Orts- und Zeitangabe",
+ "lehrplan": "D 4 Lernbereich 3: Sprachgebrauch untersuchen",
+ "merksatz": "Mit der Umstellprobe findest du Satzglieder: Ein Satzglied kann man als Ganzes an den Satzanfang stellen. „Die Katze schläft auf dem Sofa.“ → „Auf dem Sofa schläft die Katze.“",
+ "beispiele": [
+  "Wer oder was? → Subjekt",
+  "Was tut …? → Prädikat",
+  "Wem? → Dativobjekt",
+  "Wen/was? → Akkusativobjekt"
+ ],
+ "erzieherHinweis": "Die Umstellprobe ist der wichtigste Trick: Ein Satzglied lässt sich als Block verschieben, einzelne Wörter nicht. Satzglieder laut mitsprechen hilft.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Prädikat",
+     "Subjekt",
+     "Dativobjekt"
+    ],
+    "loesung": "Subjekt",
+    "tipp": "Wer oder was schläft?",
+    "satz": "*Die Katze* schläft auf dem Sofa."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Dativobjekt",
+     "Prädikat",
+     "Subjekt"
+    ],
+    "loesung": "Prädikat",
+    "tipp": "Was tut die Katze?",
+    "satz": "Die Katze *schläft* auf dem Sofa."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Dativobjekt",
+     "Subjekt",
+     "Ortsangabe"
+    ],
+    "loesung": "Dativobjekt",
+    "tipp": "Wem gibt Tim das Buch?",
+    "satz": "Tim gibt *seiner Schwester* das Buch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Ortsangabe",
+     "Zeitangabe",
+     "Akkusativobjekt"
+    ],
+    "loesung": "Akkusativobjekt",
+    "tipp": "Was gibt Tim ihr?",
+    "satz": "Tim gibt seiner Schwester *das Buch*."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Prädikat",
+     "Dativobjekt",
+     "Zeitangabe"
+    ],
+    "loesung": "Zeitangabe",
+    "tipp": "Wann fährt die Familie?",
+    "satz": "*Am Montag* fährt die Familie ans Meer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Prädikat",
+     "Dativobjekt",
+     "Ortsangabe"
+    ],
+    "loesung": "Ortsangabe",
+    "tipp": "Wohin fährt die Familie?",
+    "satz": "Am Montag fährt die Familie *ans Meer*."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Ortsangabe",
+     "Dativobjekt",
+     "Subjekt"
+    ],
+    "loesung": "Dativobjekt",
+    "tipp": "Wem erklärt der Lehrer die Regel?",
+    "satz": "Der Lehrer erklärt *den Schülern* die Regel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Akkusativobjekt",
+     "Zeitangabe",
+     "Dativobjekt"
+    ],
+    "loesung": "Akkusativobjekt",
+    "tipp": "Was erklärt der Lehrer?",
+    "satz": "Der Lehrer erklärt den Schülern *die Regel*."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Ortsangabe",
+     "Dativobjekt",
+     "Akkusativobjekt"
+    ],
+    "loesung": "Ortsangabe",
+    "tipp": "Wo schneit es oft?",
+    "satz": "Im Winter schneit es oft in den Bergen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Dativobjekt",
+     "Zeitangabe",
+     "Ortsangabe"
+    ],
+    "loesung": "Zeitangabe",
+    "tipp": "Wann schneit es oft?",
+    "satz": "*Im Winter* schneit es oft in den Bergen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Subjekt",
+     "Prädikat",
+     "Dativobjekt"
+    ],
+    "loesung": "Subjekt",
+    "tipp": "Wer baut die Sandburg?",
+    "satz": "*Die Kinder* bauen im Garten eine Sandburg."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzglied ist markiert?",
+    "optionen": [
+     "Akkusativobjekt",
+     "Dativobjekt",
+     "Ortsangabe"
+    ],
+    "loesung": "Akkusativobjekt",
+    "tipp": "Was bauen die Kinder?",
+    "satz": "Die Kinder bauen im Garten *eine Sandburg*."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring den Satz in eine andere, aber richtige Reihenfolge (Umstellprobe): Beginne mit der Ortsangabe.",
+    "teile": [
+     "Im Garten",
+     "spielen",
+     "die Kinder",
+     "Fußball."
+    ],
+    "tipp": "Die Ortsangabe kommt jetzt an den Satzanfang, der Rest bleibt als Block erhalten."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring den Satz in eine andere, aber richtige Reihenfolge: Beginne mit der Zeitangabe.",
+    "teile": [
+     "Am Abend",
+     "liest",
+     "Oma",
+     "eine Geschichte vor."
+    ],
+    "tipp": "Die Zeitangabe steht jetzt zuerst."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde den Satz: Beginne mit dem Prädikat (Frage- oder Aufforderungssatz).",
+    "teile": [
+     "Gibst",
+     "du",
+     "mir",
+     "das Buch?"
+    ],
+    "tipp": "Bei einer Frage steht das Prädikat oft ganz vorne."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Frage und Satzglied.",
+    "paare": [
+     [
+      "Wer oder was?",
+      "Subjekt"
+     ],
+     [
+      "Was tut jemand?",
+      "Prädikat"
+     ],
+     [
+      "Wem?",
+      "Dativobjekt"
+     ],
+     [
+      "Wen oder was?",
+      "Akkusativobjekt"
+     ]
+    ],
+    "tipp": "Jedes Satzglied hat eine eigene Frage."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In „Die Vase steht auf dem Tisch.“ – welches Satzglied ist „auf dem Tisch“?",
+    "optionen": [
+     "Zeitangabe",
+     "Subjekt",
+     "Ortsangabe"
+    ],
+    "loesung": "Ortsangabe",
+    "tipp": "Wo steht die Vase? – Das ist eine Ortsangabe."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "„Am Nachmittag spielen die Kinder im Park Fußball.“ Welches Satzglied antwortet auf „Wo?“",
+    "optionen": [
+     "Am Nachmittag",
+     "die Kinder",
+     "im Park"
+    ],
+    "loesung": "im Park",
+    "tipp": "Wo spielen die Kinder? – im Park."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Der Opa erzählt den Enkeln eine Geschichte.“ Welches Satzglied antwortet auf „Wem?“",
+    "optionen": [
+     "den Enkeln",
+     "Der Opa",
+     "eine Geschichte"
+    ],
+    "loesung": "den Enkeln",
+    "tipp": "Wem erzählt der Opa die Geschichte?",
+    "satz": "Der Opa erzählt *den Enkeln* eine Geschichte."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Nach der Schule geht Mia zum Sport.“ Welches Satzglied ist „Nach der Schule“?",
+    "optionen": [
+     "Zeitangabe",
+     "Subjekt",
+     "Ortsangabe"
+    ],
+    "loesung": "Zeitangabe",
+    "tipp": "Wann geht Mia zum Sport?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Der Hund bringt seinem Herrn den Ball.“ Welches Satzglied ist „den Ball“?",
+    "optionen": [
+     "Dativobjekt",
+     "Subjekt",
+     "Akkusativobjekt"
+    ],
+    "loesung": "Akkusativobjekt",
+    "tipp": "Was bringt der Hund?"
+   }
+  ]
+ },
+ "gruppe": "Sprache untersuchen",
+ "reihe": 77
+}

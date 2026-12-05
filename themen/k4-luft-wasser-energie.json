@@ -1,0 +1,178 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "hsu",
+ "vorlesen": true,
+ "id": "k4-luft-wasser-energie",
+ "titel": "Wasser, Wetter und Energie",
+ "icon": "💧",
+ "passtZu": "Wasserkreislauf, Aggregatzustände, erneuerbare Energien, Notruf",
+ "lehrplan": "HSU 4 Lernbereich 3: Natur und Umwelt – Wasser, Wetter, Energie",
+ "merksatz": "Der Wasserkreislauf: Wasser verdunstet, steigt als Wasserdampf auf, kühlt ab, wird zu Wolken und fällt als Regen wieder herunter. Wasser kommt in drei Zuständen vor: fest (Eis), flüssig (Wasser), gasförmig (Wasserdampf). Erneuerbare Energien (Sonne, Wind, Wasser) gehen nicht aus, fossile (Kohle, Öl, Gas) schon.",
+ "beispiele": [
+  "☀️ Verdunsten",
+  "☁️ Wolken bilden sich",
+  "🌧️ Regen fällt",
+  "⚡ Notruf: 112"
+ ],
+ "erzieherHinweis": "Der Wasserkreislauf lässt sich gut mit einem einfachen Experiment zeigen (Wasser erhitzen, Deckel beschlagen). Notrufnummern sollten alle Kinder sicher wissen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Übergang von flüssigem Wasser zu Wasserdampf?",
+    "optionen": [
+     "Gefrieren",
+     "Schmelzen",
+     "Verdunsten"
+    ],
+    "loesung": "Verdunsten",
+    "tipp": "Wasser wird durch Wärme zu Dampf – das heißt Verdunsten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Übergang von Wasserdampf zu Wassertropfen (Wolken)?",
+    "optionen": [
+     "Kondensieren",
+     "Schmelzen",
+     "Verdunsten"
+    ],
+    "loesung": "Kondensieren",
+    "tipp": "Beim Abkühlen wird Dampf wieder zu kleinen Tropfen – Kondensieren."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Zustand von Wasser ist Eis?",
+    "optionen": [
+     "gasförmig",
+     "flüssig",
+     "fest"
+    ],
+    "loesung": "fest",
+    "tipp": "Eis ist die feste Form von Wasser."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Energiequelle ist erneuerbar?",
+    "optionen": [
+     "Erdöl",
+     "Kohle",
+     "Sonnenenergie"
+    ],
+    "loesung": "Sonnenenergie",
+    "tipp": "Die Sonne scheint immer weiter – sie geht nicht aus."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Energiequelle ist NICHT erneuerbar?",
+    "optionen": [
+     "Windkraft",
+     "Erdgas",
+     "Wasserkraft"
+    ],
+    "loesung": "Erdgas",
+    "tipp": "Erdgas ist ein fossiler Rohstoff, der zur Neige geht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Notrufnummer gilt für Feuerwehr und Rettungsdienst in Deutschland?",
+    "optionen": [
+     "116",
+     "110",
+     "112"
+    ],
+    "loesung": "112",
+    "tipp": "112 ist die europaweite Notrufnummer für Feuerwehr und Rettungsdienst."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring den Wasserkreislauf in die richtige Reihenfolge.",
+    "teile": [
+     "Die Sonne erwärmt das Wasser.",
+     "Das Wasser verdunstet.",
+     "Wasserdampf kühlt ab und wird zu Wolken.",
+     "Es regnet."
+    ],
+    "tipp": "Von der Erwärmung bis zum Regen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Nummer wählst du für die Polizei?",
+    "optionen": [
+     "112",
+     "118",
+     "110"
+    ],
+    "loesung": "110",
+    "tipp": "110 ist die Notrufnummer der Polizei in Deutschland."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum ist Windkraft eine erneuerbare Energie?",
+    "optionen": [
+     "weil sie aus der Erde kommt",
+     "weil sie am billigsten ist",
+     "weil der Wind nicht ausgeht"
+    ],
+    "loesung": "weil der Wind nicht ausgeht",
+    "tipp": "Wind entsteht immer wieder neu, er geht nicht zur Neige."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert mit Wasser bei 0 °C?",
+    "optionen": [
+     "es gefriert zu Eis",
+     "es verdunstet",
+     "es wird heiß"
+    ],
+    "loesung": "es gefriert zu Eis",
+    "tipp": "Bei 0 °C wird aus flüssigem Wasser Eis."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Ein Glas kaltes Wasser beschlägt außen. Warum?",
+    "optionen": [
+     "es ist ein Zaubertrick",
+     "Wasserdampf aus der Luft kondensiert an der kalten Scheibe",
+     "das Glas schwitzt Wasser aus"
+    ],
+    "loesung": "Wasserdampf aus der Luft kondensiert an der kalten Scheibe",
+    "tipp": "Die kalte Oberfläche lässt Wasserdampf aus der Luft zu Tropfen werden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Bei einem Unfall mit Verletzten rufst du am besten:",
+    "optionen": [
+     "die Auskunft",
+     "das Wetteramt",
+     "112"
+    ],
+    "loesung": "112",
+    "tipp": "112 verbindet dich mit Rettungsdienst und Feuerwehr."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum sollte man Energie sparen, auch wenn sie erneuerbar ist?",
+    "optionen": [
+     "weil die Erzeugung trotzdem Aufwand und Technik braucht",
+     "weil erneuerbare Energie schädlich ist",
+     "das muss man nicht"
+    ],
+    "loesung": "weil die Erzeugung trotzdem Aufwand und Technik braucht",
+    "tipp": "Auch erneuerbare Energie zu erzeugen braucht Anlagen, Material und Platz."
+   }
+  ]
+ },
+ "gruppe": "Natur und Umwelt",
+ "reihe": 87
+}

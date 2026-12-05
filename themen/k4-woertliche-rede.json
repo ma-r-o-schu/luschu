@@ -1,0 +1,169 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "deutsch",
+ "id": "k4-woertliche-rede",
+ "titel": "Wörtliche Rede",
+ "icon": "💬",
+ "passtZu": "Begleitsatz vorangestellt, nachgestellt, eingeschoben",
+ "lehrplan": "D 4 Lernbereich 3: Richtig schreiben – wörtliche Rede",
+ "merksatz": "Die wörtliche Rede steht in Anführungszeichen. Der Begleitsatz kann davor, dahinter oder mittendrin stehen. Nach dem Begleitsatz vor der Rede steht ein Doppelpunkt.",
+ "beispiele": [
+  "Mama sagt: „Komm bitte her!“",
+  "„Ich komme gleich“, ruft Tim.",
+  "„Pass auf“, sagt Papa, „die Straße ist nass.“"
+ ],
+ "erzieherHinweis": "Gerade die eingeschobene Form ist schwierig: zweimal Anführungszeichen, dazwischen Komma vor und nach dem Begleitsatz. Viel an echten Beispielen üben.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wo steht der Doppelpunkt? Begleitsatz vorangestellt: Lena fragt ___ \"Kommst du mit?\"",
+    "optionen": [
+     ".",
+     ":",
+     ","
+    ],
+    "loesung": ":",
+    "tipp": "Vor der wörtlichen Rede steht nach dem Begleitsatz ein Doppelpunkt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Ich habe Hunger“___ sagt Ben. Welches Satzzeichen fehlt vor „sagt“?",
+    "optionen": [
+     ":",
+     ",",
+     "."
+    ],
+    "loesung": ",",
+    "tipp": "Nach der wörtlichen Rede, vor dem nachgestellten Begleitsatz, steht ein Komma."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Satzzeichen muss anstelle des Punktes stehen? „Oma ruft___ „Das Essen ist fertig!““",
+    "optionen": [
+     ";",
+     ":",
+     ","
+    ],
+    "loesung": ":",
+    "tipp": "Vor der wörtlichen Rede steht nach dem Begleitsatz ein Doppelpunkt, kein Punkt."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Zeichen gehört an die Lücke?",
+    "text": "Papa sagt___ „Zieh deine Jacke an!“",
+    "optionen": [
+     ":",
+     ",",
+     ";"
+    ],
+    "loesung": ":",
+    "tipps": {
+     ",": "Begleitsatz vorangestellt → Doppelpunkt.",
+     ";": "Begleitsatz vorangestellt → Doppelpunkt."
+    },
+    "tipp": "Begleitsatz vorangestellt → Doppelpunkt."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Zeichen gehört an die Lücke?",
+    "text": "„Ich bin müde“___ seufzt Mia.",
+    "optionen": [
+     ",",
+     ":",
+     "."
+    ],
+    "loesung": ",",
+    "tipps": {
+     ":": "Begleitsatz nachgestellt → Komma davor.",
+     ".": "Begleitsatz nachgestellt → Komma davor."
+    },
+    "tipp": "Begleitsatz nachgestellt → Komma davor."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Teile in die richtige Reihenfolge (Begleitsatz vorangestellt).",
+    "teile": [
+     "Der Lehrer sagt:",
+     "„Öffnet",
+     "eure",
+     "Bücher!“"
+    ],
+    "tipp": "Begleitsatz, Doppelpunkt, dann die wörtliche Rede."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Teile in die richtige Reihenfolge (Begleitsatz nachgestellt).",
+    "teile": [
+     "„Wir",
+     "gewinnen!“,",
+     "ruft",
+     "Paul."
+    ],
+    "tipp": "Erst die wörtliche Rede, dann Komma und Begleitsatz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie beginnt die wörtliche Rede in „Tim ruft: „Warte auf mich!““?",
+    "optionen": [
+     "mit einem Punkt",
+     "mit einem großen Anfangsbuchstaben",
+     "mit einem kleinen Anfangsbuchstaben"
+    ],
+    "loesung": "mit einem großen Anfangsbuchstaben",
+    "tipp": "Ein neuer Satz – auch in der wörtlichen Rede – beginnt groß."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde das Wort mit dem Fehler:",
+    "text": "die Mutter fragt: „Wo warst du?“",
+    "fehlerwort": "die",
+    "richtig": "Die",
+    "tipp": "Satzanfänge beginnen groß – auch der Begleitsatz."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "„Pass auf“___ sagt Papa, „die Straße ist nass.“ Welches Zeichen passt an die erste Lücke?",
+    "optionen": [
+     ".",
+     ":",
+     ","
+    ],
+    "loesung": ",",
+    "tipp": "Begleitsatz eingeschoben: Komma nach dem ersten Teil der Rede."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die eingeschobene Rede in die richtige Reihenfolge.",
+    "teile": [
+     "„Heute“,",
+     "sagt",
+     "die Lehrerin,",
+     "„schreiben wir eine Probe.“"
+    ],
+    "tipp": "Erster Teil der Rede, Komma, Begleitsatz, Komma, zweiter Teil der Rede."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Fehler in der wörtlichen Rede:",
+    "text": "Er fragt: „wo ist mein Ball?“",
+    "fehlerwort": "wo",
+    "richtig": "Wo",
+    "tipp": "Die wörtliche Rede beginnt mit großem Anfangsbuchstaben."
+   }
+  ]
+ },
+ "gruppe": "Richtig schreiben",
+ "reihe": 79
+}

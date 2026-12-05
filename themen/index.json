@@ -75,6 +75,18 @@
     "k3-en-body-clothes.json",
     "k3-en-food.json",
     "k3-en-animals.json",
-    "k3-en-days-weather.json"
+    "k3-en-days-weather.json",
+    "k4-satzglieder.json",
+    "k4-faelle.json",
+    "k4-woertliche-rede.json",
+    "k4-rechtschreibung.json",
+    "k4-zahlenraum-million.json",
+    "k4-schriftlich-mal-geteilt.json",
+    "k4-groessen-komma.json",
+    "k4-geometrie.json",
+    "k4-verkehr-fahrrad.json",
+    "k4-bayern-europa.json",
+    "k4-luft-wasser-energie.json",
+    "k4-en-everyday.json"
   ]
 }

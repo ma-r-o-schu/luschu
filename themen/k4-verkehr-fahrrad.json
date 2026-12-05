@@ -1,0 +1,189 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "hsu",
+ "vorlesen": true,
+ "id": "k4-verkehr-fahrrad",
+ "titel": "Sicher Fahrrad fahren",
+ "icon": "🚲",
+ "passtZu": "Radfahrprüfung, Vorfahrt, Abbiegen",
+ "lehrplan": "HSU 4 Lernbereich 5: Verkehrserziehung – Radfahrausbildung",
+ "merksatz": "Rechts vor links gilt, wenn keine Schilder oder Ampeln etwas anderes sagen. Zum Linksabbiegen: umschauen, einordnen zur Mitte, Handzeichen geben, nochmals umschauen, abbiegen.",
+ "beispiele": [
+  "🚲 Handzeichen vor dem Abbiegen",
+  "🦺 Helm tragen",
+  "👀 Schulterblick vor jedem Fahrstreifenwechsel"
+ ],
+ "erzieherHinweis": "Die Radfahrprüfung in Klasse 4 prüft genau diese Schritte. Übungen mit echtem Fahrrad oder Parcours vertiefen das Verständnis zusätzlich zur App.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "An einer Kreuzung ohne Schilder und Ampel gilt:",
+    "optionen": [
+     "rechts vor links",
+     "Der Schnellere zuerst",
+     "Der Größere zuerst"
+    ],
+    "loesung": "rechts vor links",
+    "tipp": "Ohne andere Regelung hat immer das Fahrzeug von rechts Vorfahrt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was machst du als Erstes beim Linksabbiegen?",
+    "optionen": [
+     "sofort abbiegen",
+     "klingeln",
+     "umschauen (Schulterblick)"
+    ],
+    "loesung": "umschauen (Schulterblick)",
+    "tipp": "Zuerst prüfen, ob die Straße hinter dir frei ist."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann gibst du beim Abbiegen ein Handzeichen?",
+    "optionen": [
+     "erst während des Abbiegens",
+     "gar nicht",
+     "bevor du abbiegst"
+    ],
+    "loesung": "bevor du abbiegst",
+    "tipp": "Andere müssen rechtzeitig sehen, wohin du fährst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was schützt deinen Kopf beim Radfahren?",
+    "optionen": [
+     "🎧 Kopfhörer",
+     "⛑️ der Fahrradhelm",
+     "🧢 eine Mütze"
+    ],
+    "loesung": "⛑️ der Fahrradhelm",
+    "tipp": "Der Helm ist beim Radfahren besonders wichtig."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo fährst du mit dem Fahrrad, wenn ein Radweg vorhanden ist?",
+    "optionen": [
+     "mitten auf der Straße",
+     "auf dem Gehweg",
+     "auf dem Radweg"
+    ],
+    "loesung": "auf dem Radweg",
+    "tipp": "Ein vorhandener Radweg muss benutzt werden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet ein rundes Schild mit rotem Rand und einem Fahrrad drauf (durchgestrichen)?",
+    "optionen": [
+     "Radfahren verboten",
+     "Radweg beginnt hier",
+     "Fahrradladen in der Nähe"
+    ],
+    "loesung": "Radfahren verboten",
+    "tipp": "Ein roter Rand verbietet meistens etwas."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Vor dem Abbiegen schaust du zuerst:",
+    "optionen": [
+     "über die Schulter nach hinten",
+     "nach vorne auf dein Lenkrad",
+     "auf dein Handy"
+    ],
+    "loesung": "über die Schulter nach hinten",
+    "tipp": "Der Schulterblick zeigt, ob jemand von hinten kommt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Reihenfolge beim Linksabbiegen richtig?",
+    "optionen": [
+     "Handzeichen – abbiegen – umschauen",
+     "abbiegen – umschauen – Handzeichen",
+     "umschauen – einordnen – Handzeichen – umschauen – abbiegen"
+    ],
+    "loesung": "umschauen – einordnen – Handzeichen – umschauen – abbiegen",
+    "tipp": "Erst sichern, dann einordnen, dann noch einmal sichern."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet „rechts vor links“ genau?",
+    "optionen": [
+     "Fahrzeuge von links dürfen zuerst fahren",
+     "Alle fahren gleichzeitig",
+     "Fahrzeuge von rechts dürfen zuerst fahren"
+    ],
+    "loesung": "Fahrzeuge von rechts dürfen zuerst fahren",
+    "tipp": "Der Blick nach rechts entscheidet, wer zuerst fährt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Verkehrszeichen hat Vorrang vor der Regel „rechts vor links“?",
+    "optionen": [
+     "eine Hausnummer",
+     "ein Werbeschild",
+     "ein Vorfahrtsschild oder eine Ampel"
+    ],
+    "loesung": "ein Vorfahrtsschild oder eine Ampel",
+    "tipp": "Schilder und Ampeln gehen immer vor der allgemeinen Regel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zu einem verkehrssicheren Fahrrad?",
+    "optionen": [
+     "bunte Aufkleber",
+     "funktionierende Bremsen und Licht",
+     "eine laute Hupe"
+    ],
+    "loesung": "funktionierende Bremsen und Licht",
+    "tipp": "Bremsen und Licht sind für die Sicherheit entscheidend."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Schritte beim Linksabbiegen in die richtige Reihenfolge.",
+    "teile": [
+     "Umschauen",
+     "Zur Mitte einordnen",
+     "Handzeichen geben",
+     "Nochmal umschauen",
+     "Abbiegen"
+    ],
+    "tipp": "Sicherheit zuerst, dann erst die Bewegung."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zwei Radfahrer kommen gleichzeitig an eine Kreuzung ohne Schilder, einer von rechts, einer von links. Wer hat Vorfahrt?",
+    "optionen": [
+     "der von links",
+     "wer zuerst da war",
+     "der von rechts"
+    ],
+    "loesung": "der von rechts",
+    "tipp": "Rechts vor links gilt auch für Radfahrer."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du willst die Straße überqueren, aber kein Zebrastreifen ist da. Was ist am sichersten?",
+    "optionen": [
+     "schnell rüberrennen",
+     "warten, bis eine gute Lücke im Verkehr ist und gut schauen",
+     "mit geschlossenen Augen gehen"
+    ],
+    "loesung": "warten, bis eine gute Lücke im Verkehr ist und gut schauen",
+    "tipp": "Lieber warten als ein Risiko eingehen."
+   }
+  ]
+ },
+ "gruppe": "Sicher unterwegs",
+ "reihe": 85
+}

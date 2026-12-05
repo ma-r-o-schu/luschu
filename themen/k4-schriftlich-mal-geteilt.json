@@ -1,0 +1,132 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "mathe",
+ "id": "k4-schriftlich-mal-geteilt",
+ "titel": "Schriftlich multiplizieren und dividieren",
+ "icon": "✖️",
+ "passtZu": "Schriftliche Multiplikation und Division",
+ "lehrplan": "M 4 Lernbereich 1: Zahlen und Operationen",
+ "merksatz": "Schriftlich multiplizieren: Rechne stellenweise von rechts (Einer, Zehner, Hunderter) und addiere die Teilergebnisse. Schriftlich dividieren: Teile von links nach rechts, Stelle für Stelle.",
+ "beispiele": [
+  "240 · 3 = 720",
+  "1792 : 7 = 256"
+ ],
+ "erzieherHinweis": "Beide Verfahren brauchen das kleine Einmaleins sicher. Zwischenschritte laut aufsagen hilft, Überträge nicht zu vergessen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "gen",
+    "gen": "schriftlich-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-mal"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "gen",
+    "gen": "schriftlich-geteilt"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-geteilt"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-geteilt"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-geteilt"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-geteilt"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-geteilt"
+   },
+   {
+    "typ": "gen",
+    "gen": "schriftlich-geteilt"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Eine Packung hat 125 Stifte. Wie viele Stifte sind in 4 Packungen?",
+    "optionen": [
+     "500",
+     "480",
+     "520"
+    ],
+    "loesung": "500",
+    "tipp": "Rechne 125 · 4 schriftlich: Einer, Zehner, Hunderter."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "240 Äpfel werden auf 6 Kisten verteilt. Wie viele Äpfel sind in jeder Kiste?",
+    "optionen": [
+     "40",
+     "45",
+     "36"
+    ],
+    "loesung": "40",
+    "tipp": "Rechne 240 : 6 schriftlich."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bus fährt 365 Tage im Jahr jeweils 3 Fahrten. Wie viele Fahrten sind das im Jahr?",
+    "optionen": [
+     "1100",
+     "1085",
+     "1095"
+    ],
+    "loesung": "1095",
+    "tipp": "Rechne 365 · 3 schriftlich."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "876 Bonbons werden gerecht auf 4 Kinder verteilt. Wie viele bekommt jedes Kind?",
+    "optionen": [
+     "219",
+     "209",
+     "229"
+    ],
+    "loesung": "219",
+    "tipp": "Rechne 876 : 4 schriftlich."
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Rechnen",
+ "reihe": 82
+}

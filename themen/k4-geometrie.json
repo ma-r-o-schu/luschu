@@ -1,0 +1,147 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "mathe",
+ "id": "k4-geometrie",
+ "titel": "Umfang, Fläche, Symmetrie und Körper",
+ "icon": "📐",
+ "passtZu": "Rechteck, Quadrat, Symmetrie, Körper und Netze",
+ "lehrplan": "M 4 Lernbereich 2: Raum und Form",
+ "merksatz": "Umfang eines Rechtecks = 2 · (Länge + Breite). Flächeninhalt = Länge · Breite. Eine Figur ist achsensymmetrisch, wenn man sie an einer Linie falten kann, sodass beide Seiten genau aufeinanderpassen.",
+ "beispiele": [
+  "Umfang = 2 · (16 cm + 3 cm) = 38 cm",
+  "Fläche = 6 cm · 5 cm = 30 cm²",
+  "Ein Würfel hat 6 quadratische Seiten"
+ ],
+ "erzieherHinweis": "Umfang und Fläche werden oft verwechselt: Umfang misst den Rand (cm), Fläche misst die Größe der Fläche (cm²). Mit echten Gegenständen (Tischplatte, Zimmer) verdeutlichen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "gen",
+    "gen": "umfang-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "umfang-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "umfang-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "umfang-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "umfang-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "umfang-rechteck"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "gen",
+    "gen": "flaeche-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "flaeche-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "flaeche-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "flaeche-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "flaeche-rechteck"
+   },
+   {
+    "typ": "gen",
+    "gen": "flaeche-rechteck"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit gehört zum Umfang?",
+    "optionen": [
+     "cm",
+     "cm³",
+     "cm²"
+    ],
+    "loesung": "cm",
+    "tipp": "Der Umfang ist eine Länge – also cm, nicht cm²."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Einheit gehört zum Flächeninhalt?",
+    "optionen": [
+     "cm²",
+     "cm³",
+     "cm"
+    ],
+    "loesung": "cm²",
+    "tipp": "Eine Fläche wird in Quadratzentimetern (cm²) gemessen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Würfel hat wie viele Seitenflächen?",
+    "optionen": [
+     "4",
+     "6",
+     "8"
+    ],
+    "loesung": "6",
+    "tipp": "Stell dir einen Spielwürfel vor – er hat sechs Seiten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Figur ist sicher achsensymmetrisch?",
+    "optionen": [
+     "unregelmäßiges Dreieck",
+     "Kreis",
+     "Trapez ohne gleiche Seiten"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Ein Kreis lässt sich an jeder Linie durch die Mitte falten – beide Seiten passen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Quadrat hat eine Seitenlänge von 5 cm. Wie groß ist der Umfang?",
+    "optionen": [
+     "10 cm",
+     "25 cm",
+     "20 cm"
+    ],
+    "loesung": "20 cm",
+    "tipp": "Umfang = 4 · Seitenlänge = 4 · 5 cm."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Quadrat hat eine Seitenlänge von 4 cm. Wie groß ist die Fläche?",
+    "optionen": [
+     "12 cm²",
+     "16 cm²",
+     "8 cm²"
+    ],
+    "loesung": "16 cm²",
+    "tipp": "Fläche = Seitenlänge · Seitenlänge = 4 cm · 4 cm."
+   }
+  ]
+ },
+ "gruppe": "Raum und Form",
+ "reihe": 84
+}

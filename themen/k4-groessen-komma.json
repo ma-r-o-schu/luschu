@@ -1,0 +1,152 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "mathe",
+ "id": "k4-groessen-komma",
+ "titel": "Größen und Kommaschreibweise",
+ "icon": "📏",
+ "passtZu": "Längen, Gewichte, Hohlmaße, Geld",
+ "lehrplan": "M 4 Lernbereich 1: Größen",
+ "merksatz": "1 m = 100 cm, 1 km = 1000 m, 1 kg = 1000 g, 1 t = 1000 kg, 1 l = 1000 ml, 1 € = 100 ct. Kommazahlen: 2,50 € sind 2 Euro und 50 Cent.",
+ "beispiele": [
+  "4 kg = 4000 g",
+  "2,50 € = 250 ct",
+  "1,5 m = 150 cm"
+ ],
+ "erzieherHinweis": "Die Einheiten-Tabelle (1 Einheit = wie viele kleinere Einheiten) immer wieder abfragen. Kommazahlen bei Geld sind für viele Kinder in Klasse 4 noch ungewohnt.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-k4"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Was ist größer: 2,5 m oder 205 cm?",
+    "optionen": [
+     "205 cm",
+     "2,5 m"
+    ],
+    "loesung": "2,5 m",
+    "tipp": "2,5 m = 250 cm, das ist mehr als 205 cm."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist größer: 3 kg oder 2900 g?",
+    "optionen": [
+     "3 kg",
+     "2900 g"
+    ],
+    "loesung": "3 kg",
+    "tipp": "3 kg = 3000 g, das ist mehr als 2900 g."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man 3 Euro und 5 Cent als Kommazahl?",
+    "optionen": [
+     "3,50 €",
+     "3,5 €",
+     "3,05 €"
+    ],
+    "loesung": "3,05 €",
+    "tipp": "5 Cent sind die Nachkommastelle 05, nicht 5."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "1,25 € = ? ct",
+    "optionen": [
+     "12",
+     "125",
+     "1250"
+    ],
+    "loesung": "125",
+    "tipp": "1,25 € sind 1 Euro und 25 Cent, also 125 Cent."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zuordnen",
+    "frage": "Ordne zu: Welche Einheit passt zur Größe?",
+    "paare": [
+     [
+      "Gewicht eines Autos",
+      "t"
+     ],
+     [
+      "Länge eines Fingers",
+      "cm"
+     ],
+     [
+      "Inhalt einer Badewanne",
+      "l"
+     ],
+     [
+      "Strecke München–Berlin",
+      "km"
+     ]
+    ],
+    "tipp": "Überleg, wie groß das Ding wirklich ist."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Saft kostet 1,35 €. Wie viel kosten 2 Flaschen?",
+    "optionen": [
+     "2,70 €",
+     "2,35 €",
+     "2,60 €"
+    ],
+    "loesung": "2,70 €",
+    "tipp": "Rechne 1,35 € + 1,35 €, am besten getrennt nach Euro und Cent."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Paket wiegt 2,5 kg. Wie viele Gramm sind das?",
+    "optionen": [
+     "2500 g",
+     "250 g",
+     "25 g"
+    ],
+    "loesung": "2500 g",
+    "tipp": "1 kg = 1000 g, also 2,5 kg = 2500 g."
+   }
+  ]
+ },
+ "gruppe": "Größen und Messen",
+ "reihe": 83
+}

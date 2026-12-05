@@ -99,6 +99,60 @@ const G = {
   "mehr-weniger": () => { const [e] = pick(ZD), a = ri(1, 5), c = a + ri(1, 3), mehr = Math.random() < .5; return wahl(mehr ? "Wo sind mehr?" : "Wo sind weniger?", e.repeat(mehr ? c : a), [e.repeat(mehr ? a : c)], "Zähl in beiden Reihen und vergleiche.", { bild: mehr ? "⬆️" : "⬇️" }); },
   "nach-vor": () => { const n = ri(2, 9), vor = Math.random() < .5, r = vor ? n - 1 : n + 1; return wahl(vor ? `Welche Zahl kommt vor ${n}?` : `Welche Zahl kommt nach ${n}?`, String(r), near(r, 1, 10).filter(x => x !== n).map(String), "Sag die Zahlenreihe laut auf: eins, zwei, drei …", { bild: "🔢" }); }
 };
+/* ================= Klasse 4 Erweiterungen ================= */
+const K4_UNITS = [
+  ["m", "cm", 100, "1 m = 100 cm"], ["km", "m", 1000, "1 km = 1000 m"], ["kg", "g", 1000, "1 kg = 1000 g"],
+  ["t", "kg", 1000, "1 t = 1000 kg"], ["l", "ml", 1000, "1 l = 1000 ml"], ["cm", "mm", 10, "1 cm = 10 mm"]
+];
+const K4_STELLEN = ["Einer", "Zehner", "Hunderter", "Tausender", "Zehntausender", "Hunderttausender"];
+const k4DigitAt = (n, posFromRight) => Math.floor(n / Math.pow(10, posFromRight)) % 10;
+const K4_ICON = { m: "📏", km: "🛣️", kg: "⚖️", t: "🚚", l: "🫙", cm: "📐" };
+
+Object.assign(G, {
+  "stellenwert-mio": () => {
+    const n = ri(10245, 894726), pos = ri(0, 5), name = K4_STELLEN[pos];
+    return zahl(`${n}: Die ${name}ziffer ist ?`, k4DigitAt(n, pos), "Von rechts nach links: Einer, Zehner, Hunderter, Tausender, Zehntausender, Hunderttausender.", null, "🧮");
+  },
+  "bauen-mio": () => {
+    const ht = ri(1, 8), zt = ri(0, 9), t = ri(0, 9), h = ri(0, 9), z = ri(0, 9), e = ri(0, 9);
+    return zahl(`${ht} HT + ${zt} ZT + ${t} T + ${h} H + ${z} Z + ${e} E = ?`, ht * 100000 + zt * 10000 + t * 1000 + h * 100 + z * 10 + e, "Setze die Stellenwerte der Reihe nach zusammen. Leere Stellen bekommen eine 0.", null, "🧮");
+  },
+  "runden": () => {
+    const s = pick([
+      { label: "Zehner", f: 10, tip: "Schau auf die Einerstelle: 0–4 abrunden, 5–9 aufrunden." },
+      { label: "Hunderter", f: 100, tip: "Schau auf die Zehnerstelle: 0–4 abrunden, 5–9 aufrunden." },
+      { label: "Tausender", f: 1000, tip: "Schau auf die Hunderterstelle: 0–4 abrunden, 5–9 aufrunden." }
+    ]);
+    const n = ri(1250, 98749);
+    return zahl(`Runde ${n} auf ${s.label}: ?`, Math.round(n / s.f) * s.f, s.tip);
+  },
+  "schriftlich-mal": () => {
+    const a = ri(112, 489), b = ri(2, 9);
+    return zahl(`${a} · ${b} = ?`, a * b, `Rechne stellenweise von rechts: erst die Einer (${(a % 10) * b}), dann Zehner, dann Hunderter – Überträge merken!`);
+  },
+  "schriftlich-geteilt": () => {
+    const b = ri(2, 9), erg = ri(112, 498), a = erg * b;
+    return zahl(`${a} : ${b} = ?`, erg, `Teile stellenweise von links nach rechts durch ${b}.`);
+  },
+  "umrechnen-k4": () => {
+    const [g, k, f, tip] = pick(K4_UNITS);
+    if (Math.random() < 0.3) {
+      const eur = ri(1, 25), ct = ri(1, 9) * 10;
+      return zahl(`${eur},${String(ct).padStart(2, "0")} € = ? ct`, eur * 100 + ct, "1 € = 100 ct. Erst Euro in Cent umrechnen, dann Cent dazuzählen.", null, "💶");
+    }
+    const n = ri(1, f === 1000 ? 12 : 8);
+    return zahl(`${n} ${g} = ? ${k}`, n * f, tip + ".", null, K4_ICON[g] || "📐");
+  },
+  "umfang-rechteck": () => {
+    const a = ri(3, 18), b = ri(2, 14);
+    return zahl(`Umfang = ? cm`, 2 * (a + b), `Umfang = 2 · (${a} + ${b}) oder ${a} + ${b} + ${a} + ${b}.`, `Ein Rechteck ist ${a} cm lang und ${b} cm breit. Wie groß ist sein Umfang?`, "📐");
+  },
+  "flaeche-rechteck": () => {
+    const a = ri(3, 15), b = ri(2, 12);
+    return zahl(`Flächeninhalt = ? cm²`, a * b, `Flächeninhalt eines Rechtecks = Länge · Breite (${a} · ${b}).`, `Ein Rechteck ist ${a} cm lang und ${b} cm breit. Wie groß ist sein Flächeninhalt?`, "🟩");
+  }
+});
+
 window.LUSCHU_GEN = (t) => { const f = G[t.gen]; if (!f) return { typ: "auswahl", frage: "Aufgabe fehlt: " + t.gen, optionen: ["ok"], loesung: "ok" }; const a = f(t); a.gen = t.gen; return a; };
 window.LUSCHU_GEN_NAMES = Object.keys(G);
 })();

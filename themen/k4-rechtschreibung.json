@@ -1,0 +1,221 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "deutsch",
+ "id": "k4-rechtschreibung",
+ "titel": "Richtig schreiben: das/dass, Wortbausteine",
+ "icon": "🧠",
+ "passtZu": "das/dass, Verlängern, Nominalisierung",
+ "lehrplan": "D 4 Lernbereich 3: Richtig schreiben",
+ "merksatz": "das kannst du durch „dieses“ ersetzen. dass leitet einen Nebensatz ein und lässt sich nicht ersetzen. Bei unsicheren Endungen hilft Verlängern: Wald → Wälder, man hört den letzten Buchstaben.",
+ "beispiele": [
+  "Das Buch ist spannend. (das = dieses)",
+  "Ich glaube, dass es regnet.",
+  "Wald → Wälder"
+ ],
+ "erzieherHinweis": "Die Ersatzprobe „dieses“ ist der zuverlässigste Trick für das/dass. Bei Wortbausteinen hilft Verlängern oder Ableiten (laufen → der Lauf).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Ich hoffe, ___ du kommst.",
+    "optionen": [
+     "dass",
+     "das"
+    ],
+    "loesung": "dass",
+    "tipps": {
+     "das": "dass nach Verben wie hoffen, glauben, denken – man kann es nicht durch „dieses“ ersetzen."
+    },
+    "tipp": "dass nach Verben wie hoffen, glauben, denken – man kann es nicht durch „dieses“ ersetzen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Ich mag ___ Haus.",
+    "optionen": [
+     "das",
+     "dass"
+    ],
+    "loesung": "das",
+    "tipps": {
+     "dass": "das kann man durch „dieses“ ersetzen."
+    },
+    "tipp": "das kann man durch „dieses“ ersetzen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Ich nehme ___ Buch mit.",
+    "optionen": [
+     "das",
+     "dass"
+    ],
+    "loesung": "das",
+    "tipps": {
+     "dass": "das kann man durch „dieses“ ersetzen."
+    },
+    "tipp": "das kann man durch „dieses“ ersetzen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Er sagt, ___ er müde ist.",
+    "optionen": [
+     "dass",
+     "das"
+    ],
+    "loesung": "dass",
+    "tipps": {
+     "das": "dass leitet hier einen Nebensatz ein."
+    },
+    "tipp": "dass leitet hier einen Nebensatz ein."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Ihre ___ hält schon lange.",
+    "optionen": [
+     "Freundschaft",
+     "Freundschafd"
+    ],
+    "loesung": "Freundschaft",
+    "tipps": {
+     "Freundschafd": "Verlängern: Freundschaften – man hört das t."
+    },
+    "tipp": "Verlängern: Freundschaften – man hört das t."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Heute ist ihr ___.",
+    "optionen": [
+     "Geburtstag",
+     "Geburtstak"
+    ],
+    "loesung": "Geburtstag",
+    "tipps": {
+     "Geburtstak": "Verlängern: Geburtstage – man hört das g."
+    },
+    "tipp": "Verlängern: Geburtstage – man hört das g."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Wir gehen in den ___.",
+    "optionen": [
+     "Wald",
+     "Walt"
+    ],
+    "loesung": "Wald",
+    "tipps": {
+     "Walt": "Verlängern: Wälder – man hört das d."
+    },
+    "tipp": "Verlängern: Wälder – man hört das d."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt in die Lücke?",
+    "text": "Der ___ bellt laut.",
+    "optionen": [
+     "Hund",
+     "Hunt"
+    ],
+    "loesung": "Hund",
+    "tipps": {
+     "Hunt": "Verlängern: Hunde – man hört das d."
+    },
+    "tipp": "Verlängern: Hunde – man hört das d."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Kann man „das“ in diesem Satz durch „dieses“ ersetzen? „Ich weiß, ___ du Recht hast.“",
+    "optionen": [
+     "dass",
+     "das"
+    ],
+    "loesung": "dass",
+    "tipp": "Nein – also schreibt man dass."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Kann man „das“ in diesem Satz durch „dieses“ ersetzen? „___ Auto ist neu.“",
+    "optionen": [
+     "Dass",
+     "Das"
+    ],
+    "loesung": "Das",
+    "tipp": "Ja – „Dieses Auto ist neu“ funktioniert, also das."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Nominalisierung: Welches Wort passt?",
+    "text": "Beim ___ macht sie keine Pause.",
+    "optionen": [
+     "Lesen",
+     "lesen",
+     "Liest"
+    ],
+    "loesung": "Lesen",
+    "tipps": {
+     "lesen": "Nach „beim“ steht ein nominalisiertes Verb – großgeschrieben.",
+     "Liest": "Nach „beim“ steht ein nominalisiertes Verb – großgeschrieben."
+    },
+    "tipp": "Nach „beim“ steht ein nominalisiertes Verb – großgeschrieben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Nominalisierung: Welches Wort passt?",
+    "text": "___ macht ihr Freude.",
+    "optionen": [
+     "Schwimmen",
+     "schwimmen",
+     "Schwimmt"
+    ],
+    "loesung": "Schwimmen",
+    "tipps": {
+     "schwimmen": "Ein Verb als Satzanfang (Subjekt) wird großgeschrieben: das Schwimmen.",
+     "Schwimmt": "Ein Verb als Satzanfang (Subjekt) wird großgeschrieben: das Schwimmen."
+    },
+    "tipp": "Ein Verb als Satzanfang (Subjekt) wird großgeschrieben: das Schwimmen."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Rechtschreibfehler:",
+    "text": "Ich glaube, das es bald schneit.",
+    "fehlerwort": "das",
+    "richtig": "dass",
+    "tipp": "Hier leitet das Wort einen Nebensatz ein und lässt sich nicht durch „dieses“ ersetzen – also dass."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Rechtschreibfehler:",
+    "text": "Dass Fahrrad steht in der Garage.",
+    "fehlerwort": "Dass",
+    "richtig": "Das",
+    "tipp": "Hier kann man „dieses Fahrrad“ sagen, also das."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Rechtschreibfehler:",
+    "text": "Er hat eine lange Freundschafd geschlossen.",
+    "fehlerwort": "Freundschafd",
+    "richtig": "Freundschaft",
+    "tipp": "Verlängern: Freundschaften – man hört das t."
+   }
+  ]
+ },
+ "gruppe": "Richtig schreiben",
+ "reihe": 80
+}

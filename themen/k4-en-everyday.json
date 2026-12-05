@@ -1,0 +1,338 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "englisch",
+ "sprache": "en-GB",
+ "id": "k4-en-everyday",
+ "titel": "Everyday English",
+ "icon": "🕒",
+ "passtZu": "Uhrzeiten, Tagesablauf, Wegbeschreibung, Einkaufen",
+ "vorlesen": true,
+ "lehrplan": "Englisch 4: Hör- und Hörsehverstehen, Sprechen",
+ "merksatz": "Uhrzeiten: o'clock, half past, quarter past/to. Tagesablauf: I get up, I have breakfast, I go to school. Wegbeschreibung: turn left, turn right, go straight on. Einkaufen: How much is it? – It's two pounds.",
+ "beispiele": [
+  "It's half past four.",
+  "I go to school at eight o'clock.",
+  "Turn left at the corner."
+ ],
+ "erzieherHinweis": "Diese vier Themen (Uhrzeit, Tagesablauf, Weg, Einkaufen) sind typische Prüfungsinhalte am Ende der 4. Klasse. Laut nachsprechen hilft bei Aussprache und Betonung.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's three o'clock.",
+    "lang": "en-GB",
+    "bild": "🕒 3:00",
+    "optionen": [
+     "six o'clock",
+     "three o'clock",
+     "nine o'clock"
+    ],
+    "loesung": "three o'clock",
+    "tipp": "Die Uhr zeigt 3:00: „three o'clock“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's six o'clock.",
+    "lang": "en-GB",
+    "bild": "🕒 6:00",
+    "optionen": [
+     "six o'clock",
+     "three o'clock",
+     "nine o'clock"
+    ],
+    "loesung": "six o'clock",
+    "tipp": "Die Uhr zeigt 6:00: „six o'clock“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's nine o'clock.",
+    "lang": "en-GB",
+    "bild": "🕒 9:00",
+    "optionen": [
+     "three o'clock",
+     "six o'clock",
+     "nine o'clock"
+    ],
+    "loesung": "nine o'clock",
+    "tipp": "Die Uhr zeigt 9:00: „nine o'clock“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's half past four.",
+    "lang": "en-GB",
+    "bild": "🕒 4:30",
+    "optionen": [
+     "half past four",
+     "three o'clock",
+     "six o'clock"
+    ],
+    "loesung": "half past four",
+    "tipp": "Die Uhr zeigt 4:30: „half past four“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's half past seven.",
+    "lang": "en-GB",
+    "bild": "🕒 7:30",
+    "optionen": [
+     "three o'clock",
+     "half past seven",
+     "six o'clock"
+    ],
+    "loesung": "half past seven",
+    "tipp": "Die Uhr zeigt 7:30: „half past seven“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's half past ten.",
+    "lang": "en-GB",
+    "bild": "🕒 10:30",
+    "optionen": [
+     "three o'clock",
+     "half past ten",
+     "six o'clock"
+    ],
+    "loesung": "half past ten",
+    "tipp": "Die Uhr zeigt 10:30: „half past ten“."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „aufstehen“ auf Englisch?",
+    "optionen": [
+     "go to school",
+     "have breakfast",
+     "get up"
+    ],
+    "loesung": "get up",
+    "tipp": "aufstehen = get up.",
+    "bild": "🛏️",
+    "sprichRichtig": "get up",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „frühstücken“ auf Englisch?",
+    "optionen": [
+     "have breakfast",
+     "have dinner",
+     "go to bed"
+    ],
+    "loesung": "have breakfast",
+    "tipp": "frühstücken = have breakfast.",
+    "bild": "🥣",
+    "sprichRichtig": "have breakfast",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „zur Schule gehen“ auf Englisch?",
+    "optionen": [
+     "get up",
+     "go to school",
+     "do homework"
+    ],
+    "loesung": "go to school",
+    "tipp": "zur Schule gehen = go to school.",
+    "bild": "🎒",
+    "sprichRichtig": "go to school",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „Hausaufgaben machen“ auf Englisch?",
+    "optionen": [
+     "have breakfast",
+     "go to school",
+     "do homework"
+    ],
+    "loesung": "do homework",
+    "tipp": "Hausaufgaben machen = do homework.",
+    "bild": "📝",
+    "sprichRichtig": "do homework",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „zu Abend essen“ auf Englisch?",
+    "optionen": [
+     "have dinner",
+     "have breakfast",
+     "do homework"
+    ],
+    "loesung": "have dinner",
+    "tipp": "zu Abend essen = have dinner.",
+    "bild": "🍽️",
+    "sprichRichtig": "have dinner",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „ins Bett gehen“ auf Englisch?",
+    "optionen": [
+     "get up",
+     "go to school",
+     "go to bed"
+    ],
+    "loesung": "go to bed",
+    "tipp": "ins Bett gehen = go to bed.",
+    "bild": "🌙",
+    "sprichRichtig": "go to bed",
+    "langRichtig": "en-GB"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's quarter past two.",
+    "lang": "en-GB",
+    "bild": "🕒 2:15",
+    "optionen": [
+     "six o'clock",
+     "three o'clock",
+     "quarter past two"
+    ],
+    "loesung": "quarter past two",
+    "tipp": "Die Uhr zeigt 2:15: „quarter past two“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's quarter past five.",
+    "lang": "en-GB",
+    "bild": "🕒 5:15",
+    "optionen": [
+     "three o'clock",
+     "quarter past five",
+     "six o'clock"
+    ],
+    "loesung": "quarter past five",
+    "tipp": "Die Uhr zeigt 5:15: „quarter past five“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's quarter to nine.",
+    "lang": "en-GB",
+    "bild": "🕒 8:45",
+    "optionen": [
+     "three o'clock",
+     "quarter to nine",
+     "six o'clock"
+    ],
+    "loesung": "quarter to nine",
+    "tipp": "Die Uhr zeigt 8:45: „quarter to nine“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Uhrzeit ist das?",
+    "sprich": "What time is it? It's quarter to twelve.",
+    "lang": "en-GB",
+    "bild": "🕒 11:45",
+    "optionen": [
+     "three o'clock",
+     "six o'clock",
+     "quarter to twelve"
+    ],
+    "loesung": "quarter to twelve",
+    "tipp": "Die Uhr zeigt 11:45: „quarter to twelve“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „links abbiegen“ auf Englisch?",
+    "optionen": [
+     "go straight on",
+     "turn left",
+     "turn right"
+    ],
+    "loesung": "turn left",
+    "tipp": "links abbiegen = turn left.",
+    "bild": "⬅️",
+    "sprichRichtig": "turn left",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „rechts abbiegen“ auf Englisch?",
+    "optionen": [
+     "turn right",
+     "go straight on",
+     "cross the street"
+    ],
+    "loesung": "turn right",
+    "tipp": "rechts abbiegen = turn right.",
+    "bild": "➡️",
+    "sprichRichtig": "turn right",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „geradeaus gehen“ auf Englisch?",
+    "optionen": [
+     "go straight on",
+     "turn left",
+     "turn right"
+    ],
+    "loesung": "go straight on",
+    "tipp": "geradeaus gehen = go straight on.",
+    "bild": "⬆️",
+    "sprichRichtig": "go straight on",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt „die Straße überqueren“ auf Englisch?",
+    "optionen": [
+     "cross the street",
+     "go straight on",
+     "turn left"
+    ],
+    "loesung": "cross the street",
+    "tipp": "die Straße überqueren = cross the street.",
+    "bild": "🚦",
+    "sprichRichtig": "cross the street",
+    "langRichtig": "en-GB"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt beim Einkaufen?",
+    "text": "___ much is it? – It's two pounds.",
+    "optionen": [
+     "How",
+     "What",
+     "Where"
+    ],
+    "loesung": "How",
+    "tipp": "Nach dem Preis fragst du: How much is it?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring das Einkaufsgespräch in die richtige Reihenfolge.",
+    "teile": [
+     "Can I help you?",
+     "How much is it?",
+     "It's two pounds.",
+     "Thank you!"
+    ],
+    "tipp": "Erst wird gefragt, was man möchte, dann nach dem Preis."
+   }
+  ]
+ },
+ "gruppe": "Englisch",
+ "reihe": 88
+}

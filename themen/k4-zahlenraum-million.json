@@ -1,0 +1,138 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "mathe",
+ "id": "k4-zahlenraum-million",
+ "titel": "Zahlenraum bis 1 000 000",
+ "icon": "🔢",
+ "passtZu": "Stellenwerte, Nachbarzahlen, Runden",
+ "lehrplan": "M 4 Lernbereich 1: Zahlen und Operationen",
+ "merksatz": "Stellenwerte von rechts nach links: Einer, Zehner, Hunderter, Tausender, Zehntausender, Hunderttausender. Beim Runden schaust du auf die Stelle direkt rechts daneben: 0–4 abrunden, 5–9 aufrunden.",
+ "beispiele": [
+  "708 419 = 7 HT + 0 ZT + 8 T + 4 H + 1 Z + 9 E",
+  "69 910 auf Hunderter gerundet: 69 900"
+ ],
+ "erzieherHinweis": "Stellenwerttafeln helfen beim Zerlegen großer Zahlen. Beim Runden immer erst die Nachbarstelle anschauen, dann entscheiden.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "gen",
+    "gen": "stellenwert-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "stellenwert-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "stellenwert-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "stellenwert-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "stellenwert-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "stellenwert-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "stellenwert-mio"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "gen",
+    "gen": "bauen-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "bauen-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "bauen-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "bauen-mio"
+   },
+   {
+    "typ": "gen",
+    "gen": "runden"
+   },
+   {
+    "typ": "gen",
+    "gen": "runden"
+   },
+   {
+    "typ": "gen",
+    "gen": "runden"
+   },
+   {
+    "typ": "gen",
+    "gen": "runden"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl ist größer: 489 712 oder 498 712?",
+    "optionen": [
+     "498 712",
+     "489 712"
+    ],
+    "loesung": "498 712",
+    "tipp": "Vergleiche von links: Bei der Zehntausenderstelle ist 9 größer als 8."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl ist die Nachbarzahl (eins mehr) von 199 999?",
+    "optionen": [
+     "190 000",
+     "199 998",
+     "200 000"
+    ],
+    "loesung": "200 000",
+    "tipp": "Nach 199 999 kommt 200 000 – ein großer Übertrag."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Nullen hat eine Million (1 000 000)?",
+    "optionen": [
+     "5",
+     "7",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "1 000 000 hat sechs Nullen."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welche Zahl passt in die Lücke?",
+    "text": "Tausender-Nachbarzahl von 245 999: ___",
+    "optionen": [
+     "246 000",
+     "245 000"
+    ],
+    "loesung": "246 000",
+    "tipps": {
+     "245 000": "Zähl einen Tausender weiter: 245 999 + 1 = 246 000."
+    },
+    "tipp": "Zähl einen Tausender weiter: 245 999 + 1 = 246 000."
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Rechnen",
+ "reihe": 81
+}

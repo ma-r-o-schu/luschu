@@ -1,0 +1,199 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "deutsch",
+ "id": "k4-faelle",
+ "titel": "Die vier Fälle",
+ "icon": "🔎",
+ "passtZu": "Nominativ, Genitiv, Dativ, Akkusativ",
+ "lehrplan": "D 4 Lernbereich 3: Sprachgebrauch untersuchen",
+ "merksatz": "Jeder Fall hat eine eigene Frage: Nominativ – Wer oder was? Genitiv – Wessen? Dativ – Wem? Akkusativ – Wen oder was?",
+ "beispiele": [
+  "der Hund (Nominativ)",
+  "des Hundes (Genitiv)",
+  "dem Hund (Dativ)",
+  "den Hund (Akkusativ)"
+ ],
+ "erzieherHinweis": "Die Fälle mit der passenden Frage und einer Testfrage im Kopf einüben: Wen frage ich, um „dem Hund“ zu bekommen? – Wem?",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Frage findet man den Nominativ?",
+    "optionen": [
+     "Wer oder was?",
+     "Wessen?",
+     "Wem?"
+    ],
+    "loesung": "Wer oder was?",
+    "tipp": "Nominativ-Beispiel: der Hund."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Frage findet man den Genitiv?",
+    "optionen": [
+     "Wessen?",
+     "Wer oder was?",
+     "Wem?"
+    ],
+    "loesung": "Wessen?",
+    "tipp": "Genitiv-Beispiel: des Hundes."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Frage findet man den Dativ?",
+    "optionen": [
+     "Wem?",
+     "Wessen?",
+     "Wer oder was?"
+    ],
+    "loesung": "Wem?",
+    "tipp": "Dativ-Beispiel: dem Hund."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Mit welcher Frage findet man den Akkusativ?",
+    "optionen": [
+     "Wer oder was?",
+     "Wessen?",
+     "Wen oder was?"
+    ],
+    "loesung": "Wen oder was?",
+    "tipp": "Akkusativ-Beispiel: den Hund."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "„Das ist das Fahrrad meines Bruders.“ In welchem Fall steht „meines Bruders“?",
+    "optionen": [
+     "Akkusativ",
+     "Dativ",
+     "Genitiv"
+    ],
+    "loesung": "Genitiv",
+    "tipp": "Wessen Fahrrad ist das? → Genitiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Ich schenke meiner Oma Blumen.“ In welchem Fall steht „meiner Oma“?",
+    "optionen": [
+     "Akkusativ",
+     "Dativ",
+     "Nominativ"
+    ],
+    "loesung": "Dativ",
+    "tipp": "Wem schenkst du Blumen? → Dativ."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Ich sehe den Vogel im Baum.“ In welchem Fall steht „den Vogel“?",
+    "optionen": [
+     "Dativ",
+     "Nominativ",
+     "Akkusativ"
+    ],
+    "loesung": "Akkusativ",
+    "tipp": "Wen oder was siehst du? → Akkusativ."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Artikel passt? (Dativ)",
+    "text": "Ich helfe ___ Lehrerin.",
+    "optionen": [
+     "der",
+     "die",
+     "den"
+    ],
+    "loesung": "der",
+    "tipps": {
+     "die": "Wem helfe ich? Dativ: der Lehrerin.",
+     "den": "Wem helfe ich? Dativ: der Lehrerin."
+    },
+    "tipp": "Wem helfe ich? Dativ: der Lehrerin."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Artikel passt? (Akkusativ)",
+    "text": "Ich sehe ___ Lehrerin.",
+    "optionen": [
+     "die",
+     "der",
+     "dem"
+    ],
+    "loesung": "die",
+    "tipps": {
+     "der": "Wen sehe ich? Akkusativ: die Lehrerin.",
+     "dem": "Wen sehe ich? Akkusativ: die Lehrerin."
+    },
+    "tipp": "Wen sehe ich? Akkusativ: die Lehrerin."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zuordnen",
+    "frage": "Ordne den Fall der richtigen Frage zu.",
+    "paare": [
+     [
+      "Nominativ",
+      "Wer oder was?"
+     ],
+     [
+      "Genitiv",
+      "Wessen?"
+     ],
+     [
+      "Dativ",
+      "Wem?"
+     ],
+     [
+      "Akkusativ",
+      "Wen oder was?"
+     ]
+    ],
+    "tipp": "Jeder Fall hat genau eine Frage."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Der Ball des Kindes rollt ins Tor.“ In welchem Fall steht „des Kindes“?",
+    "optionen": [
+     "Nominativ",
+     "Genitiv",
+     "Dativ"
+    ],
+    "loesung": "Genitiv",
+    "tipp": "Wessen Ball? → Genitiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Die Sonne wärmt die Erde.“ Welcher Fall ist „die Erde“?",
+    "optionen": [
+     "Dativ",
+     "Nominativ",
+     "Akkusativ"
+    ],
+    "loesung": "Akkusativ",
+    "tipp": "Wen oder was wärmt die Sonne?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„Der Baum verliert seine Blätter.“ Welcher Fall ist „der Baum“?",
+    "optionen": [
+     "Genitiv",
+     "Akkusativ",
+     "Nominativ"
+    ],
+    "loesung": "Nominativ",
+    "tipp": "Wer oder was verliert die Blätter? → Nominativ."
+   }
+  ]
+ },
+ "gruppe": "Sprache untersuchen",
+ "reihe": 78
+}

@@ -1,0 +1,203 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "hsu",
+ "vorlesen": true,
+ "id": "k4-bayern-europa",
+ "titel": "Bayern und seine Nachbarn",
+ "icon": "🗺️",
+ "passtZu": "Regierungsbezirke, Landeshauptstadt, Nachbarländer, Flüsse und Gebirge",
+ "lehrplan": "HSU 4 Lernbereich 4: Heimat- und Sachunterricht – Bayern in Deutschland und Europa",
+ "merksatz": "Bayern hat 7 Regierungsbezirke, die Landeshauptstadt ist München. Deutschland grenzt an neun Nachbarländer. Wichtige Flüsse in Bayern: Donau und Main; wichtiges Gebirge: die Alpen.",
+ "beispiele": [
+  "🏛️ München – Landeshauptstadt Bayerns",
+  "🏔️ Alpen im Süden Bayerns",
+  "🌊 Donau fließt durch Bayern"
+ ],
+ "erzieherHinweis": "Eine Deutschland- oder Bayernkarte neben der App hilft sehr beim Einprägen der Lage. Regierungsbezirke und Nachbarländer werden oft in Klassenarbeiten abgefragt.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Landeshauptstadt von Bayern?",
+    "optionen": [
+     "Nürnberg",
+     "München",
+     "Augsburg"
+    ],
+    "loesung": "München",
+    "tipp": "München ist Sitz der bayerischen Staatsregierung."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Regierungsbezirke hat Bayern?",
+    "optionen": [
+     "5",
+     "9",
+     "7"
+    ],
+    "loesung": "7",
+    "tipp": "Bayern ist in sieben Regierungsbezirke eingeteilt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welchem Regierungsbezirk liegt München?",
+    "optionen": [
+     "Niederbayern",
+     "Schwaben",
+     "Oberbayern"
+    ],
+    "loesung": "Oberbayern",
+    "tipp": "München liegt im Regierungsbezirk Oberbayern."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Fluss fließt durch Bayern von West nach Ost?",
+    "optionen": [
+     "Donau",
+     "Elbe",
+     "Rhein"
+    ],
+    "loesung": "Donau",
+    "tipp": "Die Donau durchquert Bayern von Westen nach Osten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Gebirge liegt im Süden Bayerns?",
+    "optionen": [
+     "die Alpen",
+     "der Harz",
+     "der Schwarzwald"
+    ],
+    "loesung": "die Alpen",
+    "tipp": "Die Alpen bilden die Grenze im Süden Bayerns."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der zweite wichtige Fluss, der durch Nordbayern fließt?",
+    "optionen": [
+     "Neckar",
+     "Isar",
+     "Main"
+    ],
+    "loesung": "Main",
+    "tipp": "Der Main fließt durch Unter- und Oberfranken."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zuordnen",
+    "frage": "Ordne Stadt und Regierungsbezirk zu.",
+    "paare": [
+     [
+      "München",
+      "Oberbayern"
+     ],
+     [
+      "Nürnberg",
+      "Mittelfranken"
+     ],
+     [
+      "Würzburg",
+      "Unterfranken"
+     ],
+     [
+      "Augsburg",
+      "Schwaben"
+     ]
+    ],
+    "tipp": "Überlege, in welchem Teil Bayerns die Stadt liegt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Land grenzt direkt südlich an Bayern?",
+    "optionen": [
+     "Schweiz",
+     "Tschechien",
+     "Österreich"
+    ],
+    "loesung": "Österreich",
+    "tipp": "Österreich liegt südlich von Bayern."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Land grenzt östlich an Bayern?",
+    "optionen": [
+     "Frankreich",
+     "Tschechien",
+     "Österreich"
+    ],
+    "loesung": "Tschechien",
+    "tipp": "Tschechien liegt im Osten Bayerns."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Nachbarländer hat Deutschland insgesamt?",
+    "optionen": [
+     "12",
+     "9",
+     "6"
+    ],
+    "loesung": "9",
+    "tipp": "Deutschland grenzt an neun Länder."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bundesland ist der nördliche Nachbar Bayerns?",
+    "optionen": [
+     "Sachsen",
+     "Hessen",
+     "Thüringen"
+    ],
+    "loesung": "Thüringen",
+    "tipp": "Thüringen grenzt nördlich an Bayern (neben Sachsen, Hessen und Baden-Württemberg)."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "ordnen",
+    "frage": "Ordne die Regierungsbezirke so, wie sie oft im Unterricht aufgezählt werden (irgendeine gültige Reihenfolge von Süden nach Norden ist ok – hier: alphabetisch).",
+    "teile": [
+     "Mittelfranken",
+     "Niederbayern",
+     "Oberbayern",
+     "Oberfranken",
+     "Oberpfalz",
+     "Schwaben",
+     "Unterfranken"
+    ],
+    "tipp": "Es gibt keine einzig richtige Reihenfolge – wichtig ist, alle sieben zu kennen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Stadt ist die größte Stadt Bayerns?",
+    "optionen": [
+     "Nürnberg",
+     "München",
+     "Regensburg"
+    ],
+    "loesung": "München",
+    "tipp": "München ist sowohl Landeshauptstadt als auch größte Stadt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum ist die Donau für Bayern wichtig?",
+    "optionen": [
+     "sie ist nicht wichtig",
+     "für Transport, Trinkwasser und Natur",
+     "nur zum Baden"
+    ],
+    "loesung": "für Transport, Trinkwasser und Natur",
+    "tipp": "Flüsse sind für Verkehr, Wasser und Natur bedeutsam."
+   }
+  ]
+ },
+ "gruppe": "Heimat und Welt",
+ "reihe": 86
+}
