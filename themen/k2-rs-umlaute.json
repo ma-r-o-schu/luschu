@@ -34,7 +34,9 @@
      "Beume": "Denk an die Einzahl: der Baum – die Bäume.",
      "Baume": "Denk an die Einzahl: der Baum – die Bäume."
     },
-    "tipp": "Denk an die Einzahl: der Baum – die Bäume."
+    "tipp": "Denk an die Einzahl: der Baum – die Bäume.",
+    "bild": "🌳",
+    "sprich": "Bäume"
    },
    {
     "typ": "auswahl",
@@ -49,7 +51,9 @@
      "Hende": "Denk an die Einzahl: die Hand – die Hände.",
      "Hande": "Denk an die Einzahl: die Hand – die Hände."
     },
-    "tipp": "Denk an die Einzahl: die Hand – die Hände."
+    "tipp": "Denk an die Einzahl: die Hand – die Hände.",
+    "bild": "🙌",
+    "sprich": "Hände"
    },
    {
     "typ": "auswahl",
@@ -64,7 +68,9 @@
      "Epfel": "Denk an die Einzahl: der Apfel – die Äpfel.",
      "Äppfel": "Denk an die Einzahl: der Apfel – die Äpfel."
     },
-    "tipp": "Denk an die Einzahl: der Apfel – die Äpfel."
+    "tipp": "Denk an die Einzahl: der Apfel – die Äpfel.",
+    "bild": "🍎",
+    "sprich": "Äpfel"
    },
    {
     "typ": "auswahl",
@@ -79,7 +85,9 @@
      "Meuse": "Denk an die Einzahl: die Maus – die Mäuse.",
      "Mause": "Denk an die Einzahl: die Maus – die Mäuse."
     },
-    "tipp": "Denk an die Einzahl: die Maus – die Mäuse."
+    "tipp": "Denk an die Einzahl: die Maus – die Mäuse.",
+    "bild": "🐭",
+    "sprich": "Mäuse"
    },
    {
     "typ": "auswahl",
@@ -94,7 +102,9 @@
      "Füsse": "Denk an die Einzahl: der Fuß – die Füße.",
      "Fuße": "Denk an die Einzahl: der Fuß – die Füße."
     },
-    "tipp": "Denk an die Einzahl: der Fuß – die Füße."
+    "tipp": "Denk an die Einzahl: der Fuß – die Füße.",
+    "bild": "🦶",
+    "sprich": "Füße"
    },
    {
     "typ": "auswahl",
@@ -109,7 +119,9 @@
      "Hüner": "Denk an die Einzahl: das Huhn – die Hühner.",
      "Huhner": "Denk an die Einzahl: das Huhn – die Hühner."
     },
-    "tipp": "Denk an die Einzahl: das Huhn – die Hühner."
+    "tipp": "Denk an die Einzahl: das Huhn – die Hühner.",
+    "bild": "🐔",
+    "sprich": "Hühner"
    },
    {
     "typ": "auswahl",
@@ -124,7 +136,9 @@
      "Tepfe": "Denk an die Einzahl: der Topf – die Töpfe.",
      "Topfe": "Denk an die Einzahl: der Topf – die Töpfe."
     },
-    "tipp": "Denk an die Einzahl: der Topf – die Töpfe."
+    "tipp": "Denk an die Einzahl: der Topf – die Töpfe.",
+    "bild": "🍲",
+    "sprich": "Töpfe"
    },
    {
     "typ": "auswahl",
@@ -139,7 +153,8 @@
      "Reder": "Denk an die Einzahl: das Rad – die Räder.",
      "Rader": "Denk an die Einzahl: das Rad – die Räder."
     },
-    "tipp": "Denk an die Einzahl: das Rad – die Räder."
+    "tipp": "Denk an die Einzahl: das Rad – die Räder.",
+    "sprich": "Räder"
    },
    {
     "typ": "auswahl",
@@ -154,7 +169,9 @@
      "Heuser": "Denk an die Einzahl: das Haus – die Häuser.",
      "Hauser": "Denk an die Einzahl: das Haus – die Häuser."
     },
-    "tipp": "Denk an die Einzahl: das Haus – die Häuser."
+    "tipp": "Denk an die Einzahl: das Haus – die Häuser.",
+    "bild": "🏘️",
+    "sprich": "Häuser"
    },
    {
     "typ": "auswahl",
@@ -169,7 +186,9 @@
      "Welder": "Denk an die Einzahl: der Wald – die Wälder.",
      "Walder": "Denk an die Einzahl: der Wald – die Wälder."
     },
-    "tipp": "Denk an die Einzahl: der Wald – die Wälder."
+    "tipp": "Denk an die Einzahl: der Wald – die Wälder.",
+    "bild": "🌲",
+    "sprich": "Wälder"
    }
   ],
   "vertiefen": [
@@ -187,7 +206,8 @@
      "Beume": "Denk an die Einzahl: der Baum – die Bäume.",
      "Baume": "Denk an die Einzahl: der Baum – die Bäume."
     },
-    "tipp": "Denk an die Einzahl: der Baum – die Bäume."
+    "tipp": "Denk an die Einzahl: der Baum – die Bäume.",
+    "bild": "🌳"
    },
    {
     "typ": "luecke",
@@ -203,7 +223,8 @@
      "Hende": "Denk an die Einzahl: die Hand – die Hände.",
      "Hande": "Denk an die Einzahl: die Hand – die Hände."
     },
-    "tipp": "Denk an die Einzahl: die Hand – die Hände."
+    "tipp": "Denk an die Einzahl: die Hand – die Hände.",
+    "bild": "🙌"
    },
    {
     "typ": "luecke",
@@ -219,7 +240,8 @@
      "Epfel": "Denk an die Einzahl: der Apfel – die Äpfel.",
      "Äppfel": "Denk an die Einzahl: der Apfel – die Äpfel."
     },
-    "tipp": "Denk an die Einzahl: der Apfel – die Äpfel."
+    "tipp": "Denk an die Einzahl: der Apfel – die Äpfel.",
+    "bild": "🍎"
    },
    {
     "typ": "luecke",
@@ -235,7 +257,8 @@
      "Meuse": "Denk an die Einzahl: die Maus – die Mäuse.",
      "Mause": "Denk an die Einzahl: die Maus – die Mäuse."
     },
-    "tipp": "Denk an die Einzahl: die Maus – die Mäuse."
+    "tipp": "Denk an die Einzahl: die Maus – die Mäuse.",
+    "bild": "🐭"
    },
    {
     "typ": "luecke",
@@ -251,7 +274,8 @@
      "Füsse": "Denk an die Einzahl: der Fuß – die Füße.",
      "Fuße": "Denk an die Einzahl: der Fuß – die Füße."
     },
-    "tipp": "Denk an die Einzahl: der Fuß – die Füße."
+    "tipp": "Denk an die Einzahl: der Fuß – die Füße.",
+    "bild": "🦶"
    },
    {
     "typ": "luecke",
@@ -267,7 +291,8 @@
      "Hüner": "Denk an die Einzahl: das Huhn – die Hühner.",
      "Huhner": "Denk an die Einzahl: das Huhn – die Hühner."
     },
-    "tipp": "Denk an die Einzahl: das Huhn – die Hühner."
+    "tipp": "Denk an die Einzahl: das Huhn – die Hühner.",
+    "bild": "🐔"
    },
    {
     "typ": "luecke",
@@ -283,7 +308,8 @@
      "Tepfe": "Denk an die Einzahl: der Topf – die Töpfe.",
      "Topfe": "Denk an die Einzahl: der Topf – die Töpfe."
     },
-    "tipp": "Denk an die Einzahl: der Topf – die Töpfe."
+    "tipp": "Denk an die Einzahl: der Topf – die Töpfe.",
+    "bild": "🍲"
    },
    {
     "typ": "luecke",
@@ -315,7 +341,8 @@
      "Heuser": "Denk an die Einzahl: das Haus – die Häuser.",
      "Hauser": "Denk an die Einzahl: das Haus – die Häuser."
     },
-    "tipp": "Denk an die Einzahl: das Haus – die Häuser."
+    "tipp": "Denk an die Einzahl: das Haus – die Häuser.",
+    "bild": "🏘️"
    },
    {
     "typ": "luecke",
@@ -331,7 +358,8 @@
      "Welder": "Denk an die Einzahl: der Wald – die Wälder.",
      "Walder": "Denk an die Einzahl: der Wald – die Wälder."
     },
-    "tipp": "Denk an die Einzahl: der Wald – die Wälder."
+    "tipp": "Denk an die Einzahl: der Wald – die Wälder.",
+    "bild": "🌲"
    }
   ],
   "anwenden": [
@@ -342,7 +370,8 @@
     "fehlerwort": "Beume",
     "richtig": "Bäume",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: der Baum – die Bäume."
+    "erklaerung": "Denk an die Einzahl: der Baum – die Bäume.",
+    "bild": "🌳"
    },
    {
     "typ": "fehler_finden",
@@ -351,7 +380,8 @@
     "fehlerwort": "Hende",
     "richtig": "Hände",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: die Hand – die Hände."
+    "erklaerung": "Denk an die Einzahl: die Hand – die Hände.",
+    "bild": "🙌"
    },
    {
     "typ": "fehler_finden",
@@ -360,7 +390,8 @@
     "fehlerwort": "Epfel",
     "richtig": "Äpfel",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: der Apfel – die Äpfel."
+    "erklaerung": "Denk an die Einzahl: der Apfel – die Äpfel.",
+    "bild": "🍎"
    },
    {
     "typ": "fehler_finden",
@@ -369,7 +400,8 @@
     "fehlerwort": "Meuse",
     "richtig": "Mäuse",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: die Maus – die Mäuse."
+    "erklaerung": "Denk an die Einzahl: die Maus – die Mäuse.",
+    "bild": "🐭"
    },
    {
     "typ": "fehler_finden",
@@ -378,7 +410,8 @@
     "fehlerwort": "Füsse",
     "richtig": "Füße",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: der Fuß – die Füße."
+    "erklaerung": "Denk an die Einzahl: der Fuß – die Füße.",
+    "bild": "🦶"
    },
    {
     "typ": "fehler_finden",
@@ -387,7 +420,8 @@
     "fehlerwort": "Hüner",
     "richtig": "Hühner",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: das Huhn – die Hühner."
+    "erklaerung": "Denk an die Einzahl: das Huhn – die Hühner.",
+    "bild": "🐔"
    },
    {
     "typ": "fehler_finden",
@@ -396,7 +430,8 @@
     "fehlerwort": "Tepfe",
     "richtig": "Töpfe",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: der Topf – die Töpfe."
+    "erklaerung": "Denk an die Einzahl: der Topf – die Töpfe.",
+    "bild": "🍲"
    },
    {
     "typ": "fehler_finden",
@@ -414,7 +449,8 @@
     "fehlerwort": "Heuser",
     "richtig": "Häuser",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: das Haus – die Häuser."
+    "erklaerung": "Denk an die Einzahl: das Haus – die Häuser.",
+    "bild": "🏘️"
    },
    {
     "typ": "fehler_finden",
@@ -423,8 +459,12 @@
     "fehlerwort": "Welder",
     "richtig": "Wälder",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: der Wald – die Wälder."
+    "erklaerung": "Denk an die Einzahl: der Wald – die Wälder.",
+    "bild": "🌲"
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "🪂",
+ "reihe": 24
 }

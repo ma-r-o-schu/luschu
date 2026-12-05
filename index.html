@@ -21,7 +21,8 @@
 @font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 :root{color-scheme:light;--bg:#f4f1e8;--paper:#fffdf7;--ink:#22303f;--soft:#5d6b7a;--line:#e3ddcc;
 --de:#2f6fd6;--ma:#d9622b;--hs:#2e8b57;--ok:#2e9e5b;--x:#d64545;--sun:#f2b705;--c:var(--de)}
-*{box-sizing:border-box}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.45 Andika,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--de);outline-offset:2px}
@@ -33,25 +34,38 @@ h1,h2,h3{font-family:Fredoka,Andika,sans-serif;font-weight:600;line-height:1.15;
 .pill svg{width:22px;height:22px}
 main{max-width:980px;margin:0 auto;padding:22px 18px 40px}
 .lead{color:var(--soft);margin:6px 0 20px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
-.tile{border:0;background:var(--paper);border-radius:22px;padding:20px 16px;min-height:120px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:10px;box-shadow:0 2px 0 var(--line);text-decoration:none;color:var(--ink);border-top:8px solid var(--c)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.tile{position:relative;overflow:hidden;border:0;background:var(--paper);border-radius:22px;padding:24px 16px 16px;min-height:120px;text-align:left;display:flex;flex-direction:column;gap:8px;box-shadow:0 2px 0 var(--line);text-decoration:none;color:var(--ink);hyphens:auto;overflow-wrap:break-word}
+.tile::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--c)}
+.tile .tt{font-weight:700;font-size:20px;line-height:1.25}
+.tile .ti{font-size:40px;line-height:1}
+.tile .step{position:absolute;top:18px;right:14px;font-size:13px;font-weight:700;color:var(--c);background:var(--bg);border-radius:999px;padding:2px 9px}
+.tile .stars{margin-top:auto}
+.gruppe{font-size:15px;font-weight:700;color:var(--soft);margin:14px 0 8px;text-transform:none}
 .tile:active{transform:translateY(2px)}
 .tile .big{font:600 30px Fredoka,sans-serif}
 .tile .sub{color:var(--soft);font-size:16px}
 .tile.off{opacity:.45;pointer-events:none}
 .fach{margin:26px 0 12px;display:flex;align-items:center;gap:10px}
 .fach svg{width:34px;height:34px}
-.de{--c:var(--de)}.ma{--c:var(--ma)}.hs{--c:var(--hs)}
+.de{--c:var(--de)}.ma{--c:var(--ma)}.hs{--c:var(--hs)}.mo{--c:#8a4fc7}
+.bild{font-size:clamp(56px,9vw,84px);line-height:1.1;text-align:center;margin:0 0 12px;letter-spacing:4px}
+.opt.emo{font-size:26px}
+.spur{position:relative;background:var(--bg);border-radius:18px;touch-action:none;user-select:none}
+.spur svg{display:block;width:100%;height:auto}
+.spur .row{display:flex;gap:10px;margin-top:10px}
 .stars{display:inline-flex;gap:2px}.stars svg{width:20px;height:20px;fill:var(--line)}.stars svg.on{fill:var(--sun)}
 .thead{background:var(--paper);border-radius:22px;padding:18px 20px;border-left:10px solid var(--c);display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
 .thead .meta{color:var(--soft);font-size:16px;margin-top:4px}
+.thead .hi{font-size:52px;line-height:1}
+.thead h1{hyphens:auto;overflow-wrap:break-word}
 .thead .act{margin-left:auto;display:flex;gap:8px}
 .tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
 .tabs button{border:0;border-radius:16px;padding:10px 18px;min-height:52px;background:var(--paper);font-weight:700;display:flex;align-items:center;gap:8px}
 .tabs button[aria-pressed=true]{background:var(--c);color:#fff}
 .tabs button[aria-pressed=true] .stars svg{fill:rgba(255,255,255,.35)}.tabs button[aria-pressed=true] .stars svg.on{fill:#fff3b0}
 .card{background:var(--paper);border-radius:22px;padding:22px}
-.merk{border-left:8px solid var(--sun);background:#fff8dc;border-radius:16px;padding:14px 18px;font-size:21px;font-weight:700}
+.merk{flex:1;border-left:8px solid var(--sun);background:#fff8dc;border-radius:16px;padding:14px 18px;font-size:clamp(17px,2.4vw,21px);font-weight:700}
 .bsp{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.bsp span{background:var(--bg);border-radius:12px;padding:6px 12px}
 .video{margin-top:18px;border-radius:18px;overflow:hidden;background:var(--c);color:#fff;aspect-ratio:16/9;position:relative;display:grid;place-items:center;text-align:center;padding:20px}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -104,7 +118,7 @@ footer{max-width:980px;margin:0 auto;padding:10px 18px 30px;color:var(--soft);fo
 footer a{color:var(--soft)}
 .empty{color:var(--soft);font-style:italic}
 #print{display:none}
-@media (max-width:640px){html,body{font-size:17px}.pad{grid-template-columns:repeat(5,1fr)}.satz,.words{font-size:22px}.pairs{gap:10px 14px}}
+@media (max-width:640px){html,body{font-size:17px}.brand span{font-size:18px}.brand svg{width:30px;height:30px}.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs button{justify-content:center;padding:8px}.tabs .stars svg{width:14px;height:14px}.thead{padding:14px}.thead .act{margin-left:0}.grid{grid-template-columns:1fr 1fr;gap:12px}.tile .tt{font-size:17px}.pad{grid-template-columns:repeat(5,1fr)}.satz,.words{font-size:22px}.pairs{gap:10px 14px}}
 @media print{
  @page{size:A4;margin:16mm 16mm 14mm}
  html,body{background:#fff;font-size:12.5pt;line-height:1.5}
@@ -153,9 +167,10 @@ const KLASSEN = [["v","Vorschule","Vor-schule"],["1","1. Klasse","1"],["2","2. K
 const ICON = {
   deutsch:'<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="10" fill="none" stroke="#2f6fd6" stroke-width="4"/><path d="M25 25l9 9" stroke="#2f6fd6" stroke-width="5" stroke-linecap="round"/><text x="17" y="22" font-size="13" text-anchor="middle" font-family="Fredoka" fill="#2f6fd6">Aa</text></svg>',
   mathe:'<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="4" width="32" height="32" rx="8" fill="#d9622b"/><path d="M13 20h14M20 13v14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>',
-  hsu:'<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4C9 12 7 26 20 36 33 26 31 12 20 4z" fill="#2e8b57"/><path d="M20 10v24" stroke="#fff" stroke-width="2.5"/></svg>'
+  hsu:'<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4C9 12 7 26 20 36 33 26 31 12 20 4z" fill="#2e8b57"/><path d="M20 10v24" stroke="#fff" stroke-width="2.5"/></svg>',
+  motorik:'<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 32l4-12L28 4l8 8-16 16z" fill="#8a4fc7"/><path d="M8 32l4-12 8 8z" fill="#f2d4a7"/></svg>'
 };
-const FACH = {deutsch:{name:"Deutsch",cls:"de"},mathe:{name:"Mathe",cls:"ma"},hsu:{name:"HSU",cls:"hs"}};
+const FACH = {deutsch:{name:"Deutsch",cls:"de"},mathe:{name:"Mathe",cls:"ma"},hsu:{name:"HSU",cls:"hs"},motorik:{name:"Malen und Schreiben",cls:"mo"}};
 const BEREICHE = [["erklaeren","Erklären"],["ueben","Üben"],["vertiefen","Vertiefen"],["anwenden","Anwenden"]];
 const STAR = on => `<svg viewBox="0 0 24 24" class="${on?"on":""}"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>`;
 const SAY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
@@ -186,6 +201,7 @@ async function load(){
   const all = await Promise.all(idx.themen.map(f => fetch("themen/" + f, {cache:"no-cache"}).then(r => r.json()).catch(() => null)));
   THEMEN = all.filter(t => t && t.sichtbar !== false);
 }
+const klName = k => !k ? "" : k === "v" ? "Vorschule" : k + ". Klasse";
 const byId = id => id === "lernwoerter" ? lwTopic() : THEMEN.find(t => t.id === id);
 
 /* ================= Ansichten ================= */
@@ -201,16 +217,18 @@ function viewStart(){
   <h2 class="fach">Für alle Klassen</h2><div class="grid"><a class="tile" href="#lernwoerter" style="--c:#f2b705"><span class="big" style="font-size:24px">Lernwörter der Woche</span><span class="sub">eigene Wörter eintragen und üben</span></a></div>
   ${last.length ? `<h2 class="fach">Zuletzt geübt</h2><div class="grid">${last.map(tile).join("")}</div>` : ""}`;
 }
-function tile(t){ const f = FACH[t.fach] || FACH.deutsch;
-  return `<a class="tile ${f.cls}" href="#t-${esc(t.id)}"><span style="font-weight:700;font-size:21px">${esc(t.titel)}</span><span class="sub">${esc(t.passtZu || "")}</span>${stars(topicStars(t))}</a>`; }
+function tile(t, step){ const f = FACH[t.fach] || FACH.deutsch;
+  return `<a class="tile ${f.cls}" href="#t-${esc(t.id)}">${step ? `<span class="step">Schritt ${step}</span>` : ""}${t.icon ? `<span class="ti" aria-hidden="true">${esc(t.icon)}</span>` : ""}<span class="tt">${esc(t.titel)}</span><span class="sub">${esc(t.passtZu || "")}</span>${stars(topicStars(t))}</a>`; }
 
 function viewKlasse(k){
   setBack("#start");
   const name = (KLASSEN.find(x => x[0] === k) || [k, k + ". Klasse"])[1];
   const list = THEMEN.filter(t => String(t.klasse) === k);
   app.innerHTML = `<h1>${esc(name)}</h1><p class="lead">Such dir ein Thema aus.</p>` +
-    Object.entries(FACH).map(([fk, f]) => { const ts = list.filter(t => t.fach === fk); if (!ts.length) return "";
-      return `<h2 class="fach ${f.cls}">${ICON[fk]}${f.name}</h2><div class="grid">${ts.map(tile).join("")}</div>`; }).join("") +
+    Object.entries(FACH).map(([fk, f]) => { const ts = list.filter(t => t.fach === fk).sort((a, b) => (a.reihe || 99) - (b.reihe || 99)); if (!ts.length) return "";
+      const gruppen = [...new Set(ts.map(t => t.gruppe || ""))];
+      return `<h2 class="fach ${f.cls}">${ICON[fk]}${f.name}</h2>` + gruppen.map(g => { const gs = ts.filter(t => (t.gruppe || "") === g);
+        return `${g && gruppen.length > 1 ? `<div class="gruppe">${esc(g)}</div>` : ""}<div class="grid">${gs.map(t => tile(t, ts.indexOf(t) + 1)).join("")}</div>`; }).join(""); }).join("") +
     (list.length ? "" : `<p class="empty">Hier kommen bald Themen dazu.</p>`);
 }
 
@@ -222,7 +240,7 @@ function viewThema(id, tab){
   const f = FACH[t.fach] || FACH.deutsch;
   setBack(t.klasse ? "#k-" + t.klasse : "#lernwoerter");
   app.className = f.cls;
-  app.innerHTML = `<div class="thead"><div><h1>${esc(t.titel)}</h1><div class="meta">${esc(f.name)}${t.klasse ? " · " + (t.klasse === "v" ? "Vorschule" : t.klasse + ". Klasse") : ""}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</div></div>
+  app.innerHTML = `<div class="thead">${t.icon ? `<div class="hi" aria-hidden="true">${esc(t.icon)}</div>` : ""}<div style="flex:1;min-width:200px"><h1>${esc(t.titel)}</h1><div class="meta">${esc(f.name)}${t.klasse ? " · " + (t.klasse === "v" ? "Vorschule" : t.klasse + ". Klasse") : ""}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</div></div>
    <div class="act"><button class="pill" data-act="print" aria-label="Arbeitsblatt drucken">${PRINT}Drucken</button></div></div>
    <div class="tabs" role="group" aria-label="Bereich wählen">${BEREICHE.map(([k, n]) => { if (k !== "erklaeren" && !(t.bereiche[k] || []).length) return "";
      return `<button data-tab="${k}" aria-pressed="${k === cur.tab}">${n}${k === "erklaeren" ? "" : stars(starsOf(t.id, k))}</button>`; }).join("")}</div>
@@ -256,11 +274,15 @@ function startRound(t, b){
   next();
 }
 function next(){
+  if (!$("#pane") || !R) return;
   if (!R.queue.length) return finish();
   R.task = R.queue.shift(); R.wrong = false; window.__aufgabe = R.task;
   const p = $("#pane");
   p.innerHTML = `<div class="prog"><i style="width:${Math.round(R.done / R.total * 100)}%"></i></div><div id="ex"></div><div class="tip" id="tip" aria-live="polite"></div>`;
   (TYPES[R.task.typ] || TYPES.auswahl)(R.task, $("#ex"));
+  if (R.task.bild) $("#ex").insertAdjacentHTML("afterbegin", `<div class="bild" aria-hidden="true">${esc(R.task.bild)}</div>`);
+  $("#ex").querySelectorAll(".opt").forEach(b => { if (/^\P{L}/u.test(b.textContent) && /\p{Extended_Pictographic}/u.test(b.textContent)) b.classList.add("emo"); });
+  if (R.t.vorlesen) { const sb = $("#ex .say"); if (sb) setTimeout(() => sb.click(), 250); }
 }
 function sayBtn(text){ return `<button class="say" aria-label="Vorlesen" data-say="${esc(text)}">${SAY}</button>`; }
 function wireSay(root){ root.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say)); }
@@ -291,7 +313,7 @@ const TYPES = {
     if (/\*.+?\*/.test(satz)) satz = satz.replace(/\*(.+?)\*/, "<mark>$1</mark>");
     else if (task.markiert) satz = satz.replace(esc(task.markiert), `<mark>${esc(task.markiert)}</mark>`);
     const lang = task.optionen.some(o => o.length > 28);
-    el.innerHTML = `<div class="q">${sayBtn((task.frage || "") + " " + (task.satz || "").replace(/\*/g, ""))}<span>${esc(task.frage)}</span></div>
+    el.innerHTML = `<div class="q">${sayBtn((task.frage || "") + " " + (task.sprich || task.satz || "").replace(/\*/g, ""))}<span>${esc(task.frage)}</span></div>
       ${task.satz ? `<div class="satz">${satz}</div>` : ""}
       <div class="opts${lang ? " long" : ""}">${shuffle(task.optionen).map(o => `<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
     wireSay(el);
@@ -344,6 +366,29 @@ const TYPES = {
       if (sel.dataset.i === b.dataset.i) { [sel, b].forEach(x => { x.classList.remove("sel"); x.classList.add("done"); x.disabled = true; }); sel = null; left--; $("#tip").innerHTML = ""; if (!left) right(); }
       else { b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 700); wrong(task, null); } });
   },
+  spuren(task, el){
+    el.innerHTML = `<div class="q">${sayBtn(task.frage || "Fahre die Linie mit dem Finger nach.")}<span>${esc(task.frage || "Fahre die Linie mit dem Finger nach. Starte beim grünen Punkt.")}</span></div>
+      <div class="spur"><svg viewBox="0 0 600 240" id="sp"><path id="spP" d="${esc(task.pfad)}" fill="none" stroke="#c9c2ae" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 14"/><g id="spU"></g><circle id="spS" r="13" fill="#2e9e5b"/></svg></div>
+      <div class="row" style="display:flex;gap:10px;margin-top:10px"><button class="ghost" id="spX">Nochmal</button></div>`;
+    wireSay(el);
+    const svg = $("#sp"), P = $("#spP"), U = $("#spU"), L = P.getTotalLength(), N = Math.max(40, Math.round(L / 12));
+    const pts = Array.from({length: N + 1}, (_, i) => P.getPointAtLength(L * i / N)), hit = new Array(N + 1).fill(false);
+    $("#spS").setAttribute("cx", pts[0].x); $("#spS").setAttribute("cy", pts[0].y);
+    let line = null, done = false;
+    const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; return p.matrixTransform(svg.getScreenCTM().inverse()); };
+    const mark = q => pts.forEach((p, i) => { if (!hit[i] && Math.hypot(p.x - q.x, p.y - q.y) < 26) hit[i] = true; });
+    const cover = () => hit.filter(Boolean).length / hit.length;
+    svg.addEventListener("pointerdown", e => { if (done) return; e.preventDefault(); svg.setPointerCapture(e.pointerId); const q = pos(e);
+      line = document.createElementNS("http://www.w3.org/2000/svg", "polyline"); line.setAttribute("fill", "none"); line.setAttribute("stroke", "var(--c)"); line.setAttribute("stroke-width", "10"); line.setAttribute("stroke-linecap", "round"); line.setAttribute("stroke-linejoin", "round");
+      line.setAttribute("points", `${q.x},${q.y}`); U.appendChild(line); mark(q); });
+    svg.addEventListener("pointermove", e => { if (!line || done) return; const q = pos(e); line.setAttribute("points", line.getAttribute("points") + ` ${q.x},${q.y}`); mark(q); });
+    const up = () => { if (!line || done) return; line = null; const c = cover();
+      if (c >= 0.85) { done = true; P.setAttribute("stroke", "#2e9e5b"); right(task.erklaerung || "Super nachgespurt!"); }
+      else showTip(`Schon ${Math.round(c * 100)} % geschafft – spur weiter, bis die ganze Linie bunt ist.`, false); };
+    svg.addEventListener("pointerup", up); svg.addEventListener("pointercancel", up);
+    $("#spX").onclick = () => { if (done) return; U.innerHTML = ""; hit.fill(false); $("#tip").innerHTML = ""; };
+    window.__spur = { pts, mark, up: () => { line = {}; up(); } };
+  },
   zahl(task, el){
     let val = "";
     const f = esc(task.frage).replace("?", `<span class="show" id="show">&nbsp;</span>`);
@@ -362,6 +407,11 @@ const TYPES = {
 
 /* ================= Druck (A4) ================= */
 function paper(task){
+  if (task.typ === "spuren") return `${esc(task.frage || "Spure nach.")}<br><svg viewBox="0 0 600 240" style="width:100%;max-height:52mm"><path d="${esc(task.pfad)}" fill="none" stroke="#999" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/></svg>`;
+  const pre = task.bild ? `<span style="font-size:22pt">${esc(task.bild)}</span><br>` : "";
+  return pre + paper2(task);
+}
+function paper2(task){
   const o = a => shuffle(a).map(x => `☐ ${esc(x)}`).join("&nbsp;&nbsp;&nbsp;");
   switch (task.typ) {
     case "auswahl": { let s = esc(task.satz || ""); if (/\*.+?\*/.test(s)) s = s.replace(/\*(.+?)\*/, "<u>$1</u>"); else if (task.markiert) s = s.replace(esc(task.markiert), `<u>${esc(task.markiert)}</u>`);
@@ -381,6 +431,7 @@ function solution(task){
     case "fehler_finden": return `${esc(task.fehlerwort)} → ${esc(task.richtig)}`;
     case "ordnen": return esc(task.teile.join(" "));
     case "zuordnen": return task.paare.map(p => `${esc(p[0])} – ${esc(p[1])}`).join(", ");
+    case "spuren": return "nachgespurt";
     default: return esc(task.loesung);
   }
 }
@@ -389,7 +440,7 @@ function printSheet(t){
   const f = FACH[t.fach] || FACH.deutsch, secs = ["ueben","vertiefen","anwenden"].filter(k => (t.bereiche[k] || []).length);
   const pick = k => t.bereiche[k].slice(0, CONFIG.druckProBereich);
   let n = 0, m = 0;
-  $("#print").innerHTML = `<div class="ws"><h1>${esc(t.titel)}</h1><div class="meta">LuSchu Übungsecke · ${esc(f.name)}${t.klasse ? " · " + t.klasse + ". Klasse" : ""}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</div>
+  $("#print").innerHTML = `<div class="ws"><h1>${esc(t.titel)}</h1><div class="meta">LuSchu Übungsecke · ${esc(f.name)}${t.klasse ? " · " + klName(t.klasse) : ""}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</div>
     <div class="nd"><span>Name</span><span>Datum</span></div><div class="merk">${esc(t.merksatz)}</div>
     ${secs.map(k => `<h2>${BEREICHE.find(x => x[0] === k)[1]}</h2><ol start="${n + 1}">${pick(k).map(x => { n++; return `<li>${paper(x)}</li>`; }).join("")}</ol>`).join("")}
     <div class="fb"><b>Rückmeldung (Erzieher/Eltern):</b></div>
@@ -402,10 +453,10 @@ function printSheet(t){
 /* ================= Für Erzieher ================= */
 function viewErzieher(){
   setBack("#start"); app.className = "";
-  const list = THEMEN.slice().sort((a, b) => String(a.klasse).localeCompare(String(b.klasse)) || a.fach.localeCompare(b.fach));
+  const list = THEMEN.slice().sort((a, b) => (a.klasse === "v" ? "0" : a.klasse).localeCompare(b.klasse === "v" ? "0" : b.klasse) || (a.reihe || 99) - (b.reihe || 99));
   app.innerHTML = `<h1>Für Erzieher</h1><p class="lead">Alle Themen mit Hinweis und Arbeitsblatt. Jedes Blatt hat eine Lösungsseite.</p>
    <div class="erzl">${list.map(t => { const f = FACH[t.fach] || FACH.deutsch; return `<div class="card ${f.cls}"><div><b>${esc(t.titel)}</b>
-     <small>${t.klasse}. Klasse · ${f.name}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</small><small>${esc(t.erzieherHinweis || "")}</small></div>
+     <small>${klName(t.klasse)} · ${f.name}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</small><small>${esc(t.erzieherHinweis || "")}</small></div>
      <a class="pill" href="#t-${esc(t.id)}">Öffnen</a><button class="pill" data-p="${esc(t.id)}">${PRINT}Drucken</button></div>`; }).join("")}</div>`;
   app.querySelectorAll("[data-p]").forEach(b => b.onclick = () => printSheet(byId(b.dataset.p)));
 }

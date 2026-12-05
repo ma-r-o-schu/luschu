@@ -1,0 +1,412 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "deutsch",
+ "id": "v-lauschen",
+ "titel": "Gut zuhören",
+ "icon": "👂",
+ "passtZu": "Lauschspiele, Wörter und Sätze",
+ "merksatz": "Hör ganz genau hin! Klingen zwei Wörter gleich oder anders? Welches Tier macht dieses Geräusch?",
+ "beispiele": [
+  "Tasse – Kasse: anders",
+  "Maus – Maus: gleich",
+  "Muh: Kuh"
+ ],
+ "erzieherHinweis": "Aufgaben werden automatisch vorgelesen (Lautsprecher-Knopf wiederholt). Wörter selbst noch einmal deutlich vorsprechen. Stufe 1 der phonologischen Bewusstheit: genau hinhören, Wörter im Satz erkennen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Tasse – Kasse. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👎 anders",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Tasse – Kasse"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Maus – Maus. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👍 gleich",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Maus – Maus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Hund – Mund. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👍 gleich",
+     "👎 anders"
+    ],
+    "loesung": "👎 anders",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Hund – Mund"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Ball – Ball. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👍 gleich",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Ball – Ball"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Nase – Hase. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👎 anders",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Nase – Hase"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Kanne – Kanne. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👍 gleich",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Kanne – Kanne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Bein – Wein. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👎 anders",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Bein – Wein"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Fisch – Tisch. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👍 gleich",
+     "👎 anders"
+    ],
+    "loesung": "👎 anders",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Fisch – Tisch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Sonne – Sonne. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👍 gleich",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Sonne – Sonne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Haus – Maus. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👎 anders",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Haus – Maus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Kuh – Schuh. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👎 anders",
+     "👍 gleich"
+    ],
+    "loesung": "👎 anders",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Kuh – Schuh"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hör gut zu: Mond – Mond. Klingen die Wörter gleich oder anders?",
+    "optionen": [
+     "👍 gleich",
+     "👎 anders"
+    ],
+    "loesung": "👍 gleich",
+    "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
+    "bild": "👂",
+    "satz": "Mond – Mond"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Muh“?",
+    "optionen": [
+     "🐱 Katze",
+     "🦉 Eule",
+     "🐄 Kuh"
+    ],
+    "loesung": "🐄 Kuh",
+    "tipp": "Mach das Geräusch selbst: Muh. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Muh“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Wau wau“?",
+    "optionen": [
+     "🐶 Hund",
+     "🐷 Schwein",
+     "🐓 Hahn"
+    ],
+    "loesung": "🐶 Hund",
+    "tipp": "Mach das Geräusch selbst: Wau wau. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Wau wau“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Miau“?",
+    "optionen": [
+     "🐸 Frosch",
+     "🐱 Katze",
+     "🐑 Schaf"
+    ],
+    "loesung": "🐱 Katze",
+    "tipp": "Mach das Geräusch selbst: Miau. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Miau“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Määäh“?",
+    "optionen": [
+     "🐑 Schaf",
+     "🚂 Zug",
+     "🐱 Katze"
+    ],
+    "loesung": "🐑 Schaf",
+    "tipp": "Mach das Geräusch selbst: Määäh. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Määäh“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Kikeriki“?",
+    "optionen": [
+     "🐝 Biene",
+     "🐓 Hahn",
+     "🐑 Schaf"
+    ],
+    "loesung": "🐓 Hahn",
+    "tipp": "Mach das Geräusch selbst: Kikeriki. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Kikeriki“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Quak“?",
+    "optionen": [
+     "🐸 Frosch",
+     "🐱 Katze",
+     "🐓 Hahn"
+    ],
+    "loesung": "🐸 Frosch",
+    "tipp": "Mach das Geräusch selbst: Quak. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Quak“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Summ summ“?",
+    "optionen": [
+     "🐝 Biene",
+     "🐑 Schaf",
+     "🦉 Eule"
+    ],
+    "loesung": "🐝 Biene",
+    "tipp": "Mach das Geräusch selbst: Summ summ. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Summ summ“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Grunz“?",
+    "optionen": [
+     "🐶 Hund",
+     "🐷 Schwein",
+     "🦉 Eule"
+    ],
+    "loesung": "🐷 Schwein",
+    "tipp": "Mach das Geräusch selbst: Grunz. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Grunz“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Huhu“?",
+    "optionen": [
+     "🐸 Frosch",
+     "🦉 Eule",
+     "🚂 Zug"
+    ],
+    "loesung": "🦉 Eule",
+    "tipp": "Mach das Geräusch selbst: Huhu. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Huhu“"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer macht „Tuut tuut“?",
+    "optionen": [
+     "🐝 Biene",
+     "🚂 Zug",
+     "🐄 Kuh"
+    ],
+    "loesung": "🚂 Zug",
+    "tipp": "Mach das Geräusch selbst: Tuut tuut. Welches Tier ist das?",
+    "bild": "🔊",
+    "satz": "„Tuut tuut“"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Ich esse Eis.",
+    "optionen": [
+     "3",
+     "2",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Ich esse Eis."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Der Hund bellt.",
+    "optionen": [
+     "3",
+     "2",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Der Hund bellt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Mama lacht.",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Mama lacht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Ich spiele mit dem Ball.",
+    "optionen": [
+     "4",
+     "5",
+     "6"
+    ],
+    "loesung": "5",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Ich spiele mit dem Ball."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Die Sonne scheint.",
+    "optionen": [
+     "3",
+     "4",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Die Sonne scheint."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Tim malt ein Haus.",
+    "optionen": [
+     "3",
+     "4",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Tim malt ein Haus."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Wir singen.",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Wir singen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Die Katze trinkt Milch.",
+    "optionen": [
+     "3",
+     "5",
+     "4"
+    ],
+    "loesung": "4",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Die Katze trinkt Milch."
+   }
+  ]
+ },
+ "gruppe": "Hören und Sprache",
+ "reihe": 1
+}

@@ -33,7 +33,9 @@
      "Bine": "Das i ist lang – man schreibt ie.",
      "Bihne": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🐝",
+    "sprich": "Biene"
    },
    {
     "typ": "auswahl",
@@ -48,7 +50,9 @@
      "Spil": "Das i ist lang – man schreibt ie.",
      "Spihl": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🎲",
+    "sprich": "Spiel"
    },
    {
     "typ": "auswahl",
@@ -63,7 +67,9 @@
      "Brif": "Das i ist lang – man schreibt ie.",
      "Brihf": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "✉️",
+    "sprich": "Brief"
    },
    {
     "typ": "auswahl",
@@ -78,7 +84,9 @@
      "Wise": "Das i ist lang – man schreibt ie.",
      "Wihse": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🌼",
+    "sprich": "Wiese"
    },
    {
     "typ": "auswahl",
@@ -93,7 +101,8 @@
      "tif": "Das i ist lang – man schreibt ie.",
      "tihf": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "sprich": "tief"
    },
    {
     "typ": "auswahl",
@@ -108,7 +117,9 @@
      "Ku": "Kuh hat ein stummes h am Ende – merk es dir.",
      "Kuuh": "Kuh hat ein stummes h am Ende – merk es dir."
     },
-    "tipp": "Kuh hat ein stummes h am Ende – merk es dir."
+    "tipp": "Kuh hat ein stummes h am Ende – merk es dir.",
+    "bild": "🐄",
+    "sprich": "Kuh"
    },
    {
     "typ": "auswahl",
@@ -123,7 +134,9 @@
      "Zan": "Zahn hat ein stummes h – merk es dir.",
      "Zaan": "Zahn hat ein stummes h – merk es dir."
     },
-    "tipp": "Zahn hat ein stummes h – merk es dir."
+    "tipp": "Zahn hat ein stummes h – merk es dir.",
+    "bild": "🦷",
+    "sprich": "Zahn"
    },
    {
     "typ": "auswahl",
@@ -138,7 +151,9 @@
      "Ur": "Uhr hat ein stummes h – merk es dir.",
      "Uur": "Uhr hat ein stummes h – merk es dir."
     },
-    "tipp": "Uhr hat ein stummes h – merk es dir."
+    "tipp": "Uhr hat ein stummes h – merk es dir.",
+    "bild": "⌚",
+    "sprich": "Uhr"
    },
    {
     "typ": "auswahl",
@@ -153,7 +168,8 @@
      "faren": "fahren hat ein stummes h – merk es dir.",
      "faaren": "fahren hat ein stummes h – merk es dir."
     },
-    "tipp": "fahren hat ein stummes h – merk es dir."
+    "tipp": "fahren hat ein stummes h – merk es dir.",
+    "sprich": "fahren"
    },
    {
     "typ": "auswahl",
@@ -168,7 +184,9 @@
      "Schu": "Schuh hat ein stummes h am Ende – merk es dir.",
      "Schuuh": "Schuh hat ein stummes h am Ende – merk es dir."
     },
-    "tipp": "Schuh hat ein stummes h am Ende – merk es dir."
+    "tipp": "Schuh hat ein stummes h am Ende – merk es dir.",
+    "bild": "👟",
+    "sprich": "Schuh"
    }
   ],
   "vertiefen": [
@@ -186,7 +204,8 @@
      "Bine": "Das i ist lang – man schreibt ie.",
      "Bihne": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🐝"
    },
    {
     "typ": "luecke",
@@ -202,7 +221,8 @@
      "Spil": "Das i ist lang – man schreibt ie.",
      "Spihl": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🎲"
    },
    {
     "typ": "luecke",
@@ -218,7 +238,8 @@
      "Brif": "Das i ist lang – man schreibt ie.",
      "Brihf": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "✉️"
    },
    {
     "typ": "luecke",
@@ -234,7 +255,8 @@
      "Wise": "Das i ist lang – man schreibt ie.",
      "Wihse": "Das i ist lang – man schreibt ie."
     },
-    "tipp": "Das i ist lang – man schreibt ie."
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🌼"
    },
    {
     "typ": "luecke",
@@ -266,7 +288,8 @@
      "Ku": "Kuh hat ein stummes h am Ende – merk es dir.",
      "Kuuh": "Kuh hat ein stummes h am Ende – merk es dir."
     },
-    "tipp": "Kuh hat ein stummes h am Ende – merk es dir."
+    "tipp": "Kuh hat ein stummes h am Ende – merk es dir.",
+    "bild": "🐄"
    },
    {
     "typ": "luecke",
@@ -282,7 +305,8 @@
      "Zan": "Zahn hat ein stummes h – merk es dir.",
      "Zaan": "Zahn hat ein stummes h – merk es dir."
     },
-    "tipp": "Zahn hat ein stummes h – merk es dir."
+    "tipp": "Zahn hat ein stummes h – merk es dir.",
+    "bild": "🦷"
    },
    {
     "typ": "luecke",
@@ -298,7 +322,8 @@
      "Ur": "Uhr hat ein stummes h – merk es dir.",
      "Uur": "Uhr hat ein stummes h – merk es dir."
     },
-    "tipp": "Uhr hat ein stummes h – merk es dir."
+    "tipp": "Uhr hat ein stummes h – merk es dir.",
+    "bild": "⌚"
    },
    {
     "typ": "luecke",
@@ -330,7 +355,8 @@
      "Schu": "Schuh hat ein stummes h am Ende – merk es dir.",
      "Schuuh": "Schuh hat ein stummes h am Ende – merk es dir."
     },
-    "tipp": "Schuh hat ein stummes h am Ende – merk es dir."
+    "tipp": "Schuh hat ein stummes h am Ende – merk es dir.",
+    "bild": "👟"
    }
   ],
   "anwenden": [
@@ -341,7 +367,8 @@
     "fehlerwort": "Bine",
     "richtig": "Biene",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das i ist lang – man schreibt ie."
+    "erklaerung": "Das i ist lang – man schreibt ie.",
+    "bild": "🐝"
    },
    {
     "typ": "fehler_finden",
@@ -350,7 +377,8 @@
     "fehlerwort": "Spil",
     "richtig": "Spiel",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das i ist lang – man schreibt ie."
+    "erklaerung": "Das i ist lang – man schreibt ie.",
+    "bild": "🎲"
    },
    {
     "typ": "fehler_finden",
@@ -359,7 +387,8 @@
     "fehlerwort": "Brif",
     "richtig": "Brief",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das i ist lang – man schreibt ie."
+    "erklaerung": "Das i ist lang – man schreibt ie.",
+    "bild": "✉️"
    },
    {
     "typ": "fehler_finden",
@@ -368,7 +397,8 @@
     "fehlerwort": "Wise",
     "richtig": "Wiese",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das i ist lang – man schreibt ie."
+    "erklaerung": "Das i ist lang – man schreibt ie.",
+    "bild": "🌼"
    },
    {
     "typ": "fehler_finden",
@@ -386,7 +416,8 @@
     "fehlerwort": "Ku",
     "richtig": "Kuh",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Kuh hat ein stummes h am Ende – merk es dir."
+    "erklaerung": "Kuh hat ein stummes h am Ende – merk es dir.",
+    "bild": "🐄"
    },
    {
     "typ": "fehler_finden",
@@ -395,7 +426,8 @@
     "fehlerwort": "Zan",
     "richtig": "Zahn",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Zahn hat ein stummes h – merk es dir."
+    "erklaerung": "Zahn hat ein stummes h – merk es dir.",
+    "bild": "🦷"
    },
    {
     "typ": "fehler_finden",
@@ -404,7 +436,8 @@
     "fehlerwort": "Ur",
     "richtig": "Uhr",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Uhr hat ein stummes h – merk es dir."
+    "erklaerung": "Uhr hat ein stummes h – merk es dir.",
+    "bild": "⌚"
    },
    {
     "typ": "fehler_finden",
@@ -422,8 +455,12 @@
     "fehlerwort": "Schu",
     "richtig": "Schuh",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Schuh hat ein stummes h am Ende – merk es dir."
+    "erklaerung": "Schuh hat ein stummes h am Ende – merk es dir.",
+    "bild": "👟"
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "🪢",
+ "reihe": 21
 }

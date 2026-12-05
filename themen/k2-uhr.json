@@ -35,7 +35,8 @@
      "halb 3": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
     },
     "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
-    "satz": "Der kleine Zeiger zeigt auf die 3, der große auf die 12."
+    "satz": "Der kleine Zeiger zeigt auf die 3, der große auf die 12.",
+    "bild": "🕒"
    },
    {
     "typ": "auswahl",
@@ -51,7 +52,8 @@
      "6 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
     },
     "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
-    "satz": "Der kleine Zeiger steht zwischen 7 und 8, der große zeigt auf die 6."
+    "satz": "Der kleine Zeiger steht zwischen 7 und 8, der große zeigt auf die 6.",
+    "bild": "🕢"
    },
    {
     "typ": "auswahl",
@@ -67,7 +69,8 @@
      "halb 9": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
     },
     "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
-    "satz": "Der kleine Zeiger zeigt auf die 9, der große auf die 12."
+    "satz": "Der kleine Zeiger zeigt auf die 9, der große auf die 12.",
+    "bild": "🕘"
    },
    {
     "typ": "auswahl",
@@ -115,7 +118,8 @@
      "6 Uhr": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
     },
     "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
-    "satz": "Der kleine Zeiger steht zwischen 1 und 2, der große zeigt auf die 6."
+    "satz": "Der kleine Zeiger steht zwischen 1 und 2, der große zeigt auf die 6.",
+    "bild": "🕜"
    },
    {
     "typ": "auswahl",
@@ -131,7 +135,8 @@
      "halb 12": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor."
     },
     "tipp": "Schau zuerst auf den großen Zeiger: 12 = volle Stunde, 6 = halb, 3 = Viertel nach, 9 = Viertel vor.",
-    "satz": "Der kleine Zeiger zeigt auf die 12, der große auf die 12."
+    "satz": "Der kleine Zeiger zeigt auf die 12, der große auf die 12.",
+    "bild": "🕛"
    },
    {
     "typ": "auswahl",
@@ -275,5 +280,8 @@
     "text": "Das Fußballtraining geht von 14 Uhr bis 16 Uhr. Wie viele Stunden sind das?"
    }
   ]
- }
+ },
+ "gruppe": "Zeit",
+ "icon": "🕒",
+ "reihe": 31
 }

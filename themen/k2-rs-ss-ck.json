@@ -33,7 +33,9 @@
      "Fuss": "Das u in Fuß ist lang – danach kommt ß.",
      "Fus": "Das u in Fuß ist lang – danach kommt ß."
     },
-    "tipp": "Das u in Fuß ist lang – danach kommt ß."
+    "tipp": "Das u in Fuß ist lang – danach kommt ß.",
+    "bild": "🦶",
+    "sprich": "Fuß"
    },
    {
     "typ": "auswahl",
@@ -48,7 +50,9 @@
      "Strasse": "Das a in Straße ist lang – danach kommt ß.",
      "Strase": "Das a in Straße ist lang – danach kommt ß."
     },
-    "tipp": "Das a in Straße ist lang – danach kommt ß."
+    "tipp": "Das a in Straße ist lang – danach kommt ß.",
+    "bild": "🛣️",
+    "sprich": "Straße"
    },
    {
     "typ": "auswahl",
@@ -63,7 +67,8 @@
      "gross": "Das o in groß ist lang – danach kommt ß.",
      "gros": "Das o in groß ist lang – danach kommt ß."
     },
-    "tipp": "Das o in groß ist lang – danach kommt ß."
+    "tipp": "Das o in groß ist lang – danach kommt ß.",
+    "sprich": "groß"
    },
    {
     "typ": "auswahl",
@@ -78,7 +83,8 @@
      "Sosse": "Das o in Soße ist lang – danach kommt ß.",
      "Sose": "Das o in Soße ist lang – danach kommt ß."
     },
-    "tipp": "Das o in Soße ist lang – danach kommt ß."
+    "tipp": "Das o in Soße ist lang – danach kommt ß.",
+    "sprich": "Soße"
    },
    {
     "typ": "auswahl",
@@ -93,7 +99,8 @@
      "heis": "Nach dem Doppellaut ei kommt ß.",
      "heiss": "Nach dem Doppellaut ei kommt ß."
     },
-    "tipp": "Nach dem Doppellaut ei kommt ß."
+    "tipp": "Nach dem Doppellaut ei kommt ß.",
+    "sprich": "heiß"
    },
    {
     "typ": "auswahl",
@@ -108,7 +115,9 @@
      "Jake": "Das a in Jacke ist kurz – danach kommt ck.",
      "Jakke": "Das a in Jacke ist kurz – danach kommt ck."
     },
-    "tipp": "Das a in Jacke ist kurz – danach kommt ck."
+    "tipp": "Das a in Jacke ist kurz – danach kommt ck.",
+    "bild": "🧥",
+    "sprich": "Jacke"
    },
    {
     "typ": "auswahl",
@@ -123,7 +132,9 @@
      "Zuker": "Das u in Zucker ist kurz – danach kommt ck.",
      "Zukker": "Das u in Zucker ist kurz – danach kommt ck."
     },
-    "tipp": "Das u in Zucker ist kurz – danach kommt ck."
+    "tipp": "Das u in Zucker ist kurz – danach kommt ck.",
+    "bild": "🍬",
+    "sprich": "Zucker"
    },
    {
     "typ": "auswahl",
@@ -138,7 +149,8 @@
      "Deke": "Das e in Decke ist kurz – danach kommt ck.",
      "Dekke": "Das e in Decke ist kurz – danach kommt ck."
     },
-    "tipp": "Das e in Decke ist kurz – danach kommt ck."
+    "tipp": "Das e in Decke ist kurz – danach kommt ck.",
+    "sprich": "Decke"
    },
    {
     "typ": "auswahl",
@@ -153,7 +165,9 @@
      "Gloke": "Das o in Glocke ist kurz – danach kommt ck.",
      "Glokke": "Das o in Glocke ist kurz – danach kommt ck."
     },
-    "tipp": "Das o in Glocke ist kurz – danach kommt ck."
+    "tipp": "Das o in Glocke ist kurz – danach kommt ck.",
+    "bild": "🔔",
+    "sprich": "Glocke"
    },
    {
     "typ": "auswahl",
@@ -168,7 +182,8 @@
      "baken": "Das a in backen ist kurz – danach kommt ck.",
      "bakken": "Das a in backen ist kurz – danach kommt ck."
     },
-    "tipp": "Das a in backen ist kurz – danach kommt ck."
+    "tipp": "Das a in backen ist kurz – danach kommt ck.",
+    "sprich": "backen"
    }
   ],
   "vertiefen": [
@@ -186,7 +201,8 @@
      "Fuss": "Das u in Fuß ist lang – danach kommt ß.",
      "Fus": "Das u in Fuß ist lang – danach kommt ß."
     },
-    "tipp": "Das u in Fuß ist lang – danach kommt ß."
+    "tipp": "Das u in Fuß ist lang – danach kommt ß.",
+    "bild": "🦶"
    },
    {
     "typ": "luecke",
@@ -202,7 +218,8 @@
      "Strasse": "Das a in Straße ist lang – danach kommt ß.",
      "Strase": "Das a in Straße ist lang – danach kommt ß."
     },
-    "tipp": "Das a in Straße ist lang – danach kommt ß."
+    "tipp": "Das a in Straße ist lang – danach kommt ß.",
+    "bild": "🛣️"
    },
    {
     "typ": "luecke",
@@ -266,7 +283,8 @@
      "Jake": "Das a in Jacke ist kurz – danach kommt ck.",
      "Jakke": "Das a in Jacke ist kurz – danach kommt ck."
     },
-    "tipp": "Das a in Jacke ist kurz – danach kommt ck."
+    "tipp": "Das a in Jacke ist kurz – danach kommt ck.",
+    "bild": "🧥"
    },
    {
     "typ": "luecke",
@@ -282,7 +300,8 @@
      "Zuker": "Das u in Zucker ist kurz – danach kommt ck.",
      "Zukker": "Das u in Zucker ist kurz – danach kommt ck."
     },
-    "tipp": "Das u in Zucker ist kurz – danach kommt ck."
+    "tipp": "Das u in Zucker ist kurz – danach kommt ck.",
+    "bild": "🍬"
    },
    {
     "typ": "luecke",
@@ -314,7 +333,8 @@
      "Gloke": "Das o in Glocke ist kurz – danach kommt ck.",
      "Glokke": "Das o in Glocke ist kurz – danach kommt ck."
     },
-    "tipp": "Das o in Glocke ist kurz – danach kommt ck."
+    "tipp": "Das o in Glocke ist kurz – danach kommt ck.",
+    "bild": "🔔"
    },
    {
     "typ": "luecke",
@@ -341,7 +361,8 @@
     "fehlerwort": "Fuss",
     "richtig": "Fuß",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das u in Fuß ist lang – danach kommt ß."
+    "erklaerung": "Das u in Fuß ist lang – danach kommt ß.",
+    "bild": "🦶"
    },
    {
     "typ": "fehler_finden",
@@ -350,7 +371,8 @@
     "fehlerwort": "Strasse",
     "richtig": "Straße",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das a in Straße ist lang – danach kommt ß."
+    "erklaerung": "Das a in Straße ist lang – danach kommt ß.",
+    "bild": "🛣️"
    },
    {
     "typ": "fehler_finden",
@@ -386,7 +408,8 @@
     "fehlerwort": "Jake",
     "richtig": "Jacke",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das a in Jacke ist kurz – danach kommt ck."
+    "erklaerung": "Das a in Jacke ist kurz – danach kommt ck.",
+    "bild": "🧥"
    },
    {
     "typ": "fehler_finden",
@@ -395,7 +418,8 @@
     "fehlerwort": "Zuker",
     "richtig": "Zucker",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das u in Zucker ist kurz – danach kommt ck."
+    "erklaerung": "Das u in Zucker ist kurz – danach kommt ck.",
+    "bild": "🍬"
    },
    {
     "typ": "fehler_finden",
@@ -413,7 +437,8 @@
     "fehlerwort": "Gloke",
     "richtig": "Glocke",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das o in Glocke ist kurz – danach kommt ck."
+    "erklaerung": "Das o in Glocke ist kurz – danach kommt ck.",
+    "bild": "🔔"
    },
    {
     "typ": "fehler_finden",
@@ -425,5 +450,8 @@
     "erklaerung": "Das a in backen ist kurz – danach kommt ck."
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "✂️",
+ "reihe": 19
 }

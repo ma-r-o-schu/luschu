@@ -33,7 +33,9 @@
      "Schpinne": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Spine": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🕷️",
+    "sprich": "Spinne"
    },
    {
     "typ": "auswahl",
@@ -48,7 +50,9 @@
      "Schtern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Sdern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "⭐",
+    "sprich": "Stern"
    },
    {
     "typ": "auswahl",
@@ -63,7 +67,8 @@
      "schpielen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "spilen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "spielen"
    },
    {
     "typ": "auswahl",
@@ -78,7 +83,8 @@
      "Schtuhl": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Stul": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "Stuhl"
    },
    {
     "typ": "auswahl",
@@ -93,7 +99,9 @@
      "Schpiegel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Spigel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🪞",
+    "sprich": "Spiegel"
    },
    {
     "typ": "auswahl",
@@ -108,7 +116,8 @@
      "schtark": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "stak": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "stark"
    },
    {
     "typ": "auswahl",
@@ -123,7 +132,9 @@
      "Schtein": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Stain": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🪨",
+    "sprich": "Stein"
    },
    {
     "typ": "auswahl",
@@ -138,7 +149,8 @@
      "schpitz": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "spiz": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "spitz"
    },
    {
     "typ": "auswahl",
@@ -153,7 +165,9 @@
      "Schtift": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Stieft": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "✏️",
+    "sprich": "Stift"
    },
    {
     "typ": "auswahl",
@@ -168,7 +182,8 @@
      "schpringen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "sprinen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "springen"
    }
   ],
   "vertiefen": [
@@ -186,7 +201,8 @@
      "Schpinne": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Spine": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🕷️"
    },
    {
     "typ": "luecke",
@@ -202,7 +218,8 @@
      "Schtern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Sdern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "⭐"
    },
    {
     "typ": "luecke",
@@ -250,7 +267,8 @@
      "Schpiegel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Spigel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🪞"
    },
    {
     "typ": "luecke",
@@ -282,7 +300,8 @@
      "Schtein": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Stain": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🪨"
    },
    {
     "typ": "luecke",
@@ -314,7 +333,8 @@
      "Schtift": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "Stieft": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "✏️"
    },
    {
     "typ": "luecke",
@@ -330,7 +350,8 @@
      "schpringen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "sprinen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🧒"
    }
   ],
   "anwenden": [
@@ -341,7 +362,8 @@
     "fehlerwort": "Schpinne",
     "richtig": "Spinne",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🕷️"
    },
    {
     "typ": "fehler_finden",
@@ -350,7 +372,8 @@
     "fehlerwort": "Schtern",
     "richtig": "Stern",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "⭐"
    },
    {
     "typ": "fehler_finden",
@@ -377,7 +400,8 @@
     "fehlerwort": "Schpiegel",
     "richtig": "Spiegel",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🪞"
    },
    {
     "typ": "fehler_finden",
@@ -395,7 +419,8 @@
     "fehlerwort": "Schtein",
     "richtig": "Stein",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🪨"
    },
    {
     "typ": "fehler_finden",
@@ -413,7 +438,8 @@
     "fehlerwort": "Schtift",
     "richtig": "Stift",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "✏️"
    },
    {
     "typ": "fehler_finden",
@@ -422,8 +448,12 @@
     "fehlerwort": "schpringen",
     "richtig": "springen",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🧒"
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "🕷️",
+ "reihe": 22
 }

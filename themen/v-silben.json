@@ -1,0 +1,366 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "deutsch",
+ "id": "v-silben",
+ "titel": "Silben klatschen",
+ "icon": "👏",
+ "passtZu": "Silben",
+ "merksatz": "Klatsch das Wort beim Sprechen: Ba – na – ne. Jeder Klatscher ist eine Silbe.",
+ "beispiele": [
+  "Ball: 1",
+  "Son-ne: 2",
+  "Ba-na-ne: 3"
+ ],
+ "erzieherHinweis": "Gemeinsam klatschen, stampfen oder hüpfen. Robotersprache hilft: Ba – na – ne.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Ball?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "1",
+    "tipp": "Klatsch mit: Ball.",
+    "bild": "⚽",
+    "satz": "Ball"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Maus?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "1",
+    "tipp": "Klatsch mit: Maus.",
+    "bild": "🐭",
+    "satz": "Maus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Hund?",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "1",
+    "tipp": "Klatsch mit: Hund.",
+    "bild": "🐶",
+    "satz": "Hund"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Sonne?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Klatsch mit: Son-ne.",
+    "bild": "☀️",
+    "satz": "Sonne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Hase?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Klatsch mit: Ha-se.",
+    "bild": "🐰",
+    "satz": "Hase"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Tasse?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Klatsch mit: Tas-se.",
+    "bild": "☕",
+    "satz": "Tasse"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Katze?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Klatsch mit: Kat-ze.",
+    "bild": "🐱",
+    "satz": "Katze"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Banane?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Ba-na-ne.",
+    "bild": "🍌",
+    "satz": "Banane"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Tomate?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: To-ma-te.",
+    "bild": "🍅",
+    "satz": "Tomate"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Giraffe?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Gi-raf-fe.",
+    "bild": "🦒",
+    "satz": "Giraffe"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Katze?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Klatsch mit: Kat-ze.",
+    "bild": "🐱",
+    "satz": "Katze"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Banane?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Ba-na-ne.",
+    "bild": "🍌",
+    "satz": "Banane"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Tomate?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: To-ma-te.",
+    "bild": "🍅",
+    "satz": "Tomate"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Giraffe?",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Gi-raf-fe.",
+    "bild": "🦒",
+    "satz": "Giraffe"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Rakete?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Ra-ke-te.",
+    "bild": "🚀",
+    "satz": "Rakete"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Krokodil?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Kro-ko-dil.",
+    "bild": "🐊",
+    "satz": "Krokodil"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Elefant?",
+    "optionen": [
+     "1",
+     "3",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: E-le-fant.",
+    "bild": "🐘",
+    "satz": "Elefant"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Schmetterling?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Schmet-ter-ling.",
+    "bild": "🦋",
+    "satz": "Schmetterling"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Regenschirm?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Re-gen-schirm.",
+    "bild": "☂️",
+    "satz": "Regenschirm"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie oft klatschst du bei Erdbeere?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Klatsch mit: Erd-bee-re.",
+    "bild": "🍓",
+    "satz": "Erdbeere"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort hat 3 Silben?",
+    "optionen": [
+     "⚽ Ball",
+     "🐶 Hund",
+     "🍌 Banane"
+    ],
+    "loesung": "🍌 Banane",
+    "tipp": "Klatsch jedes Wort und zähle mit.",
+    "bild": "👏"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort hat 2 Silben?",
+    "optionen": [
+     "☀️ Sonne",
+     "🐭 Maus",
+     "🐊 Krokodil"
+    ],
+    "loesung": "☀️ Sonne",
+    "tipp": "Klatsch jedes Wort und zähle mit.",
+    "bild": "👏"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort hat 1 Silbe?",
+    "optionen": [
+     "⚽ Ball",
+     "🐰 Hase",
+     "🍅 Tomate"
+    ],
+    "loesung": "⚽ Ball",
+    "tipp": "Klatsch jedes Wort und zähle mit.",
+    "bild": "👏"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort hat 3 Silben?",
+    "optionen": [
+     "🐘 Elefant",
+     "🐱 Katze",
+     "🐶 Hund"
+    ],
+    "loesung": "🐘 Elefant",
+    "tipp": "Klatsch jedes Wort und zähle mit.",
+    "bild": "👏"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort hat 2 Silben?",
+    "optionen": [
+     "🚀 Rakete",
+     "☕ Tasse",
+     "🐭 Maus"
+    ],
+    "loesung": "☕ Tasse",
+    "tipp": "Klatsch jedes Wort und zähle mit.",
+    "bild": "👏"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort hat 1 Silbe?",
+    "optionen": [
+     "🦒 Giraffe",
+     "🐶 Hund",
+     "☀️ Sonne"
+    ],
+    "loesung": "🐶 Hund",
+    "tipp": "Klatsch jedes Wort und zähle mit.",
+    "bild": "👏"
+   }
+  ]
+ },
+ "gruppe": "Hören und Sprache",
+ "reihe": 3
+}

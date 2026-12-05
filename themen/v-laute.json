@@ -1,0 +1,567 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "deutsch",
+ "id": "v-laute",
+ "titel": "Besondere Laute: sch, ei, au, ng …",
+ "icon": "💍",
+ "passtZu": "Laute mit zwei oder drei Buchstaben",
+ "merksatz": "Manche Laute schreibt man mit mehreren Buchstaben: sch wie Schaf, ei wie Eis, au wie Auto, eu wie Eule, ng wie Ring, pf wie Pferd.",
+ "beispiele": [
+  "sch 🐑 Schaf",
+  "ei 🍦 Eis",
+  "au 🚗 Auto",
+  "ng 💍 Ring"
+ ],
+ "erzieherHinweis": "Diese Laute hört man als einen Laut, schreibt sie aber mit mehreren Buchstaben. sp und st spricht man am Wortanfang wie „schp“ und „scht“.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Schaf?",
+    "optionen": [
+     "sch",
+     "s",
+     "ch"
+    ],
+    "loesung": "sch",
+    "tipp": "Sprich langsam: Schaf. Achte auf den Laut am Anfang.",
+    "bild": "🐑",
+    "satz": "Schaf"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Schuh?",
+    "optionen": [
+     "s",
+     "sch",
+     "ch"
+    ],
+    "loesung": "sch",
+    "tipp": "Sprich langsam: Schuh. Achte auf den Laut am Anfang.",
+    "bild": "👟",
+    "satz": "Schuh"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Eis?",
+    "optionen": [
+     "ei",
+     "e",
+     "ie"
+    ],
+    "loesung": "ei",
+    "tipp": "Sprich langsam: Eis. Achte auf den Laut am Anfang.",
+    "bild": "🍦",
+    "satz": "Eis"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Auto?",
+    "optionen": [
+     "eu",
+     "a",
+     "au"
+    ],
+    "loesung": "au",
+    "tipp": "Sprich langsam: Auto. Achte auf den Laut am Anfang.",
+    "bild": "🚗",
+    "satz": "Auto"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Haus?",
+    "optionen": [
+     "a",
+     "eu",
+     "au"
+    ],
+    "loesung": "au",
+    "tipp": "Sprich langsam: Haus. Achte auf den Laut in der Mitte.",
+    "bild": "🏠",
+    "satz": "Haus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Eule?",
+    "optionen": [
+     "eu",
+     "ei",
+     "au"
+    ],
+    "loesung": "eu",
+    "tipp": "Sprich langsam: Eule. Achte auf den Laut am Anfang.",
+    "bild": "🦉",
+    "satz": "Eule"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Biene?",
+    "optionen": [
+     "i",
+     "ei",
+     "ie"
+    ],
+    "loesung": "ie",
+    "tipp": "Sprich langsam: Biene. Achte auf den Laut in der Mitte.",
+    "bild": "🐝",
+    "satz": "Biene"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Ring?",
+    "optionen": [
+     "ng",
+     "g",
+     "n"
+    ],
+    "loesung": "ng",
+    "tipp": "Sprich langsam: Ring. Achte auf den Laut am Ende.",
+    "bild": "💍",
+    "satz": "Ring"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Schlange?",
+    "optionen": [
+     "n",
+     "g",
+     "ng"
+    ],
+    "loesung": "ng",
+    "tipp": "Sprich langsam: Schlange. Achte auf den Laut in der Mitte.",
+    "bild": "🐍",
+    "satz": "Schlange"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Pferd?",
+    "optionen": [
+     "pf",
+     "p",
+     "f"
+    ],
+    "loesung": "pf",
+    "tipp": "Sprich langsam: Pferd. Achte auf den Laut am Anfang.",
+    "bild": "🐴",
+    "satz": "Pferd"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Spinne?",
+    "optionen": [
+     "sch",
+     "s",
+     "sp"
+    ],
+    "loesung": "sp",
+    "tipp": "Sprich langsam: Spinne. Achte auf den Laut am Anfang.",
+    "bild": "🕷️",
+    "satz": "Spinne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Stern?",
+    "optionen": [
+     "sch",
+     "s",
+     "st"
+    ],
+    "loesung": "st",
+    "tipp": "Sprich langsam: Stern. Achte auf den Laut am Anfang.",
+    "bild": "⭐",
+    "satz": "Stern"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Buch?",
+    "optionen": [
+     "ch",
+     "sch",
+     "k"
+    ],
+    "loesung": "ch",
+    "tipp": "Sprich langsam: Buch. Achte auf den Laut am Ende.",
+    "bild": "📖",
+    "satz": "Buch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Laut hörst du in Bauch?",
+    "optionen": [
+     "k",
+     "sch",
+     "ch"
+    ],
+    "loesung": "ch",
+    "tipp": "Sprich langsam: Bauch. Achte auf den Laut am Ende.",
+    "bild": "🫃",
+    "satz": "Bauch"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „sch“?",
+    "optionen": [
+     "🐑 Schaf",
+     "🍦 Eis",
+     "⭐ Stern"
+    ],
+    "loesung": "🐑 Schaf",
+    "tipp": "sch wie Schaf.",
+    "bild": "sch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „sch“?",
+    "optionen": [
+     "🐝 Biene",
+     "👟 Schuh",
+     "🚗 Auto"
+    ],
+    "loesung": "👟 Schuh",
+    "tipp": "sch wie Schuh.",
+    "bild": "sch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „ei“?",
+    "optionen": [
+     "🏠 Haus",
+     "🐴 Pferd",
+     "🍦 Eis"
+    ],
+    "loesung": "🍦 Eis",
+    "tipp": "ei wie Eis.",
+    "bild": "ei"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „au“?",
+    "optionen": [
+     "🚗 Auto",
+     "🐝 Biene",
+     "🐑 Schaf"
+    ],
+    "loesung": "🚗 Auto",
+    "tipp": "au wie Auto.",
+    "bild": "au"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „au“?",
+    "optionen": [
+     "🏠 Haus",
+     "🫃 Bauch",
+     "🐍 Schlange"
+    ],
+    "loesung": "🏠 Haus",
+    "tipp": "au wie Haus.",
+    "bild": "au"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „eu“?",
+    "optionen": [
+     "🐴 Pferd",
+     "🦉 Eule",
+     "💍 Ring"
+    ],
+    "loesung": "🦉 Eule",
+    "tipp": "eu wie Eule.",
+    "bild": "eu"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „ie“?",
+    "optionen": [
+     "🐝 Biene",
+     "💍 Ring",
+     "🫃 Bauch"
+    ],
+    "loesung": "🐝 Biene",
+    "tipp": "ie wie Biene.",
+    "bild": "ie"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „ng“?",
+    "optionen": [
+     "💍 Ring",
+     "🐴 Pferd",
+     "🐑 Schaf"
+    ],
+    "loesung": "💍 Ring",
+    "tipp": "ng wie Ring.",
+    "bild": "ng"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „ng“?",
+    "optionen": [
+     "🏠 Haus",
+     "🐍 Schlange",
+     "🚗 Auto"
+    ],
+    "loesung": "🐍 Schlange",
+    "tipp": "ng wie Schlange.",
+    "bild": "ng"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „pf“?",
+    "optionen": [
+     "🐴 Pferd",
+     "💍 Ring",
+     "📖 Buch"
+    ],
+    "loesung": "🐴 Pferd",
+    "tipp": "pf wie Pferd.",
+    "bild": "pf"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „sp“?",
+    "optionen": [
+     "🏠 Haus",
+     "🕷️ Spinne",
+     "💍 Ring"
+    ],
+    "loesung": "🕷️ Spinne",
+    "tipp": "sp wie Spinne.",
+    "bild": "sp"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „st“?",
+    "optionen": [
+     "🦉 Eule",
+     "🐝 Biene",
+     "⭐ Stern"
+    ],
+    "loesung": "⭐ Stern",
+    "tipp": "st wie Stern.",
+    "bild": "st"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „ch“?",
+    "optionen": [
+     "⭐ Stern",
+     "🕷️ Spinne",
+     "📖 Buch"
+    ],
+    "loesung": "📖 Buch",
+    "tipp": "ch wie Buch.",
+    "bild": "ch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo hörst du „ch“?",
+    "optionen": [
+     "🫃 Bauch",
+     "🐑 Schaf",
+     "👟 Schuh"
+    ],
+    "loesung": "🫃 Bauch",
+    "tipp": "ch wie Bauch.",
+    "bild": "ch"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „sch“ am Anfang, in der Mitte oder am Ende? Schaf",
+    "optionen": [
+     "in der Mitte",
+     "am Ende",
+     "am Anfang"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Schaf.",
+    "bild": "🐑",
+    "satz": "Schaf"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „sch“ am Anfang, in der Mitte oder am Ende? Schuh",
+    "optionen": [
+     "am Ende",
+     "in der Mitte",
+     "am Anfang"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Schuh.",
+    "bild": "👟",
+    "satz": "Schuh"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „ei“ am Anfang, in der Mitte oder am Ende? Eis",
+    "optionen": [
+     "am Ende",
+     "am Anfang",
+     "in der Mitte"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Eis.",
+    "bild": "🍦",
+    "satz": "Eis"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „au“ am Anfang, in der Mitte oder am Ende? Auto",
+    "optionen": [
+     "in der Mitte",
+     "am Anfang",
+     "am Ende"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Auto.",
+    "bild": "🚗",
+    "satz": "Auto"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „au“ am Anfang, in der Mitte oder am Ende? Haus",
+    "optionen": [
+     "am Ende",
+     "in der Mitte",
+     "am Anfang"
+    ],
+    "loesung": "in der Mitte",
+    "tipp": "Sprich ganz langsam: Haus.",
+    "bild": "🏠",
+    "satz": "Haus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „eu“ am Anfang, in der Mitte oder am Ende? Eule",
+    "optionen": [
+     "in der Mitte",
+     "am Anfang",
+     "am Ende"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Eule.",
+    "bild": "🦉",
+    "satz": "Eule"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „ie“ am Anfang, in der Mitte oder am Ende? Biene",
+    "optionen": [
+     "am Ende",
+     "am Anfang",
+     "in der Mitte"
+    ],
+    "loesung": "in der Mitte",
+    "tipp": "Sprich ganz langsam: Biene.",
+    "bild": "🐝",
+    "satz": "Biene"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „ng“ am Anfang, in der Mitte oder am Ende? Ring",
+    "optionen": [
+     "am Anfang",
+     "am Ende",
+     "in der Mitte"
+    ],
+    "loesung": "am Ende",
+    "tipp": "Sprich ganz langsam: Ring.",
+    "bild": "💍",
+    "satz": "Ring"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „ng“ am Anfang, in der Mitte oder am Ende? Schlange",
+    "optionen": [
+     "am Ende",
+     "in der Mitte",
+     "am Anfang"
+    ],
+    "loesung": "in der Mitte",
+    "tipp": "Sprich ganz langsam: Schlange.",
+    "bild": "🐍",
+    "satz": "Schlange"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „pf“ am Anfang, in der Mitte oder am Ende? Pferd",
+    "optionen": [
+     "am Anfang",
+     "am Ende",
+     "in der Mitte"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Pferd.",
+    "bild": "🐴",
+    "satz": "Pferd"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „sp“ am Anfang, in der Mitte oder am Ende? Spinne",
+    "optionen": [
+     "am Ende",
+     "am Anfang",
+     "in der Mitte"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Spinne.",
+    "bild": "🕷️",
+    "satz": "Spinne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „st“ am Anfang, in der Mitte oder am Ende? Stern",
+    "optionen": [
+     "am Ende",
+     "in der Mitte",
+     "am Anfang"
+    ],
+    "loesung": "am Anfang",
+    "tipp": "Sprich ganz langsam: Stern.",
+    "bild": "⭐",
+    "satz": "Stern"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „ch“ am Anfang, in der Mitte oder am Ende? Buch",
+    "optionen": [
+     "am Anfang",
+     "am Ende",
+     "in der Mitte"
+    ],
+    "loesung": "am Ende",
+    "tipp": "Sprich ganz langsam: Buch.",
+    "bild": "📖",
+    "satz": "Buch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Hörst du „ch“ am Anfang, in der Mitte oder am Ende? Bauch",
+    "optionen": [
+     "am Anfang",
+     "in der Mitte",
+     "am Ende"
+    ],
+    "loesung": "am Ende",
+    "tipp": "Sprich ganz langsam: Bauch.",
+    "bild": "🫃",
+    "satz": "Bauch"
+   }
+  ]
+ },
+ "gruppe": "Buchstaben und Laute",
+ "reihe": 6
+}

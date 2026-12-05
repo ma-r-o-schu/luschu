@@ -378,5 +378,8 @@
     "tipp": "Sprich das Wort langsam: Bein."
    }
   ]
- }
+ },
+ "gruppe": "Sprache untersuchen",
+ "icon": "🔤",
+ "reihe": 12
 }

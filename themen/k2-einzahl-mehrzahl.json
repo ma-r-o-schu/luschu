@@ -1,46 +1,384 @@
 {
-  "id": "k2-einzahl-mehrzahl",
-  "titel": "Einzahl und Mehrzahl",
-  "klasse": "2",
-  "fach": "deutsch",
-  "lehrplan": "D 1/2 Lernbereich 4: Sprachgebrauch und Sprache untersuchen; Lernbereich 3: Richtig schreiben",
-  "passtZu": "Nomen in der Einzahl und Mehrzahl",
-  "sichtbar": true,
-  "video": { "youtubeId": "", "titel": "", "kanal": "" },
-  "merksatz": "Einzahl: Es gibt eins (der Baum). Mehrzahl: Es gibt viele (die Bäume). In der Mehrzahl heißt der Begleiter immer „die“. Oft wird a zu ä, o zu ö, u zu ü.",
-  "beispiele": ["der Baum – die Bäume", "die Blume – die Blumen", "das Kind – die Kinder"],
-  "erzieherHinweis": "Ziel: Mehrzahl von Nomen bilden und Einzahl/Mehrzahl im Satz passend verwenden. Tipp beim Schreiben: Die Mehrzahl hilft bei ä/äu (Baum – Bäume). Häufige Fehler: angehängtes -s (Asts), Umlaut vergessen, Verb passt nicht zur Mehrzahl (die Bienen fliegt).",
-  "bereiche": {
-    "ueben": [
-      { "typ": "zuordnen", "frage": "Was gehört zusammen? Tippe links die Einzahl, dann rechts die Mehrzahl.", "paare": [["der Baum", "die Bäume"], ["die Blume", "die Blumen"], ["das Blatt", "die Blätter"], ["der Wurm", "die Würmer"]], "tipp": "Sprich beide Wörter laut. Welches klingt wie „viele davon“?" },
-      { "typ": "zuordnen", "frage": "Was gehört zusammen? Tippe links die Einzahl, dann rechts die Mehrzahl.", "paare": [["die Biene", "die Bienen"], ["der Stein", "die Steine"], ["das Beet", "die Beete"], ["die Maus", "die Mäuse"]], "tipp": "Sprich beide Wörter laut. Welches klingt wie „viele davon“?" },
-      { "typ": "zuordnen", "frage": "Was gehört zusammen? Tippe links die Einzahl, dann rechts die Mehrzahl.", "paare": [["der Apfel", "die Äpfel"], ["die Schnecke", "die Schnecken"], ["das Nest", "die Nester"], ["der Vogel", "die Vögel"]], "tipp": "Sprich beide Wörter laut. Welches klingt wie „viele davon“?" },
-      { "typ": "auswahl", "frage": "Wie heißt die Mehrzahl?", "satz": "der Ast", "optionen": ["die Äste", "die Asts", "die Aste"], "loesung": "die Äste", "tipps": { "die Asts": "Bei diesem Wort hängt man kein -s an. Sprich: viele Ä-ste.", "die Aste": "Fast! Hör genau hin: Aus a wird ä." } },
-      { "typ": "auswahl", "frage": "Wie heißt die Mehrzahl?", "satz": "die Gans", "optionen": ["die Gänse", "die Ganse", "die Gänsen"], "loesung": "die Gänse", "tipps": { "die Ganse": "Hör genau hin: Aus a wird ä.", "die Gänsen": "Fast! Am Ende steht nur ein e: Gän-se." } },
-      { "typ": "auswahl", "frage": "Wie heißt die Mehrzahl?", "satz": "das Kind", "optionen": ["die Kinder", "die Kinds", "die Kinde"], "loesung": "die Kinder", "tipps": { "die Kinds": "Bei diesem Wort hängt man kein -s an. Sprich: viele Kin-der.", "die Kinde": "Fast! Hör auf das Ende: Kin-der." } },
-      { "typ": "auswahl", "frage": "Wie heißt die Mehrzahl?", "satz": "der Hase", "optionen": ["die Hasen", "die Häse", "die Hases"], "loesung": "die Hasen", "tipps": { "die Häse": "Hier bleibt das a. Hör auf das Ende: Ha-sen.", "die Hases": "Bei diesem Wort hängt man kein -s an. Sprich: viele Ha-sen." } },
-      { "typ": "auswahl", "frage": "Wie heißt die Mehrzahl?", "satz": "die Nuss", "optionen": ["die Nüsse", "die Nusse", "die Nüssen"], "loesung": "die Nüsse", "tipps": { "die Nusse": "Hör genau hin: Aus u wird ü.", "die Nüssen": "Fast! Am Ende steht nur ein e: Nüs-se." } },
-      { "typ": "auswahl", "frage": "Wie heißt die Mehrzahl?", "satz": "das Haus", "optionen": ["die Häuser", "die Hauser", "die Hauses"], "loesung": "die Häuser", "tipps": { "die Hauser": "Hör genau hin: Aus au wird äu.", "die Hauses": "Bei diesem Wort hängt man kein -s an. Sprich: viele Häu-ser." } },
-      { "typ": "auswahl", "frage": "Wie heißt die Mehrzahl?", "satz": "der Fuchs", "optionen": ["die Füchse", "die Fuchse", "die Fuchsen"], "loesung": "die Füchse", "tipps": { "die Fuchse": "Hör genau hin: Aus u wird ü.", "die Fuchsen": "Hier bleibt es kurz: Füch-se." } }
+ "id": "k2-einzahl-mehrzahl",
+ "titel": "Einzahl und Mehrzahl",
+ "klasse": "2",
+ "fach": "deutsch",
+ "lehrplan": "D 1/2 Lernbereich 4: Sprachgebrauch und Sprache untersuchen; Lernbereich 3: Richtig schreiben",
+ "passtZu": "Nomen in der Einzahl und Mehrzahl",
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "merksatz": "Einzahl: Es gibt eins (der Baum). Mehrzahl: Es gibt viele (die Bäume). In der Mehrzahl heißt der Begleiter immer „die“. Oft wird a zu ä, o zu ö, u zu ü.",
+ "beispiele": [
+  "der Baum – die Bäume",
+  "die Blume – die Blumen",
+  "das Kind – die Kinder"
+ ],
+ "erzieherHinweis": "Ziel: Mehrzahl von Nomen bilden und Einzahl/Mehrzahl im Satz passend verwenden. Tipp beim Schreiben: Die Mehrzahl hilft bei ä/äu (Baum – Bäume). Häufige Fehler: angehängtes -s (Asts), Umlaut vergessen, Verb passt nicht zur Mehrzahl (die Bienen fliegt).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links die Einzahl, dann rechts die Mehrzahl.",
+    "paare": [
+     [
+      "der Baum",
+      "die Bäume"
+     ],
+     [
+      "die Blume",
+      "die Blumen"
+     ],
+     [
+      "das Blatt",
+      "die Blätter"
+     ],
+     [
+      "der Wurm",
+      "die Würmer"
+     ]
     ],
-    "vertiefen": [
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Im Teich schwimmt ein Frosch. Im Teich schwimmen viele ___.", "optionen": ["Frösche", "Froschs", "Frosche"], "loesung": "Frösche", "tipps": { "Froschs": "Kein -s! Sprich: viele Frö-sche.", "Frosche": "Hör genau hin: Aus o wird ö." } },
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Auf dem Baum sitzt ein Vogel. Auf dem Baum sitzen drei ___.", "optionen": ["Vögel", "Vogels", "Vögeln"], "loesung": "Vögel", "tipps": { "Vogels": "Kein -s! Sprich: drei Vö-gel.", "Vögeln": "Fast! Hier kommt kein n ans Ende." } },
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Im Beet wächst eine Möhre. Im Beet wachsen viele ___.", "optionen": ["Möhren", "Möhres", "Möhre"], "loesung": "Möhren", "tipps": { "Möhres": "Kein -s! Sprich: viele Möh-ren.", "Möhre": "Das ist die Einzahl. Es sind viele!" } },
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Ich sehe ein Blatt. Ich sehe viele ___.", "optionen": ["Blätter", "Blatts", "Blatte"], "loesung": "Blätter", "tipps": { "Blatts": "Kein -s! Sprich: viele Blät-ter.", "Blatte": "Hör genau hin: Aus a wird ä, am Ende -er." } },
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Da liegt ein Ei. Da liegen zehn ___.", "optionen": ["Eier", "Eis", "Eie"], "loesung": "Eier", "tipps": { "Eis": "„Eis“ ist etwas zum Schlecken! Viele Eier.", "Eie": "Fast! Am Ende steht -er: Ei-er." } },
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Da krabbelt eine Ameise. Da krabbeln viele ___.", "optionen": ["Ameisen", "Ameises", "Ameiser"], "loesung": "Ameisen", "tipps": { "Ameises": "Kein -s! Sprich: viele A-mei-sen.", "Ameiser": "Fast! Am Ende steht -n: A-mei-sen." } },
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Am Zaun hängt ein Korb. Am Zaun hängen zwei ___.", "optionen": ["Körbe", "Korbs", "Korben"], "loesung": "Körbe", "tipps": { "Korbs": "Kein -s! Sprich: zwei Kör-be.", "Korben": "Hör genau hin: Aus o wird ö, am Ende -e." } },
-      { "typ": "luecke", "frage": "Setze die Mehrzahl ein.", "text": "Das ist eine Hand. Das sind zwei ___.", "optionen": ["Hände", "Hands", "Handen"], "loesung": "Hände", "tipps": { "Hands": "Das ist Englisch! Auf Deutsch: zwei Hän-de.", "Handen": "Hör genau hin: Aus a wird ä, am Ende -e." } }
+    "tipp": "Sprich beide Wörter laut. Welches klingt wie „viele davon“?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links die Einzahl, dann rechts die Mehrzahl.",
+    "paare": [
+     [
+      "die Biene",
+      "die Bienen"
+     ],
+     [
+      "der Stein",
+      "die Steine"
+     ],
+     [
+      "das Beet",
+      "die Beete"
+     ],
+     [
+      "die Maus",
+      "die Mäuse"
+     ]
     ],
-    "anwenden": [
-      { "typ": "fehler_finden", "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.", "text": "Im Garten wachsen zwei Baum.", "fehlerwort": "Baum", "richtig": "Bäume", "tipp": "Zwei sind mehr als eins. Wie heißt die Mehrzahl von Baum?" },
-      { "typ": "fehler_finden", "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.", "text": "Die Bienen fliegt zur Blume.", "fehlerwort": "fliegt", "richtig": "fliegen", "tipp": "Viele Bienen – dann heißt es: sie fliegen." },
-      { "typ": "fehler_finden", "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.", "text": "Drei Mäuse wohnt unter dem Stein.", "fehlerwort": "wohnt", "richtig": "wohnen", "tipp": "Drei Mäuse – dann heißt es: sie wohnen." },
-      { "typ": "fehler_finden", "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.", "text": "Ich pflücke viele Blume.", "fehlerwort": "Blume", "richtig": "Blumen", "tipp": "Viele – dann brauchst du die Mehrzahl." },
-      { "typ": "ordnen", "frage": "Bilde einen Satz. Tippe die Teile der Reihe nach an.", "teile": ["Die", "Vögel", "singen", "im", "Baum."], "tipp": "Ein Satz beginnt mit einem großen Wort. Wer singt?" },
-      { "typ": "ordnen", "frage": "Bilde einen Satz. Tippe die Teile der Reihe nach an.", "teile": ["Viele", "Schnecken", "kriechen", "über", "das", "Beet."], "tipp": "Ein Satz beginnt mit einem großen Wort. Am Ende steht der Punkt." }
-    ]
-  },
-  "stand": "2026-12-05"
+    "tipp": "Sprich beide Wörter laut. Welches klingt wie „viele davon“?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links die Einzahl, dann rechts die Mehrzahl.",
+    "paare": [
+     [
+      "der Apfel",
+      "die Äpfel"
+     ],
+     [
+      "die Schnecke",
+      "die Schnecken"
+     ],
+     [
+      "das Nest",
+      "die Nester"
+     ],
+     [
+      "der Vogel",
+      "die Vögel"
+     ]
+    ],
+    "tipp": "Sprich beide Wörter laut. Welches klingt wie „viele davon“?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "der Ast",
+    "optionen": [
+     "die Äste",
+     "die Asts",
+     "die Aste"
+    ],
+    "loesung": "die Äste",
+    "tipps": {
+     "die Asts": "Bei diesem Wort hängt man kein -s an. Sprich: viele Ä-ste.",
+     "die Aste": "Fast! Hör genau hin: Aus a wird ä."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "die Gans",
+    "optionen": [
+     "die Gänse",
+     "die Ganse",
+     "die Gänsen"
+    ],
+    "loesung": "die Gänse",
+    "tipps": {
+     "die Ganse": "Hör genau hin: Aus a wird ä.",
+     "die Gänsen": "Fast! Am Ende steht nur ein e: Gän-se."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "das Kind",
+    "optionen": [
+     "die Kinder",
+     "die Kinds",
+     "die Kinde"
+    ],
+    "loesung": "die Kinder",
+    "tipps": {
+     "die Kinds": "Bei diesem Wort hängt man kein -s an. Sprich: viele Kin-der.",
+     "die Kinde": "Fast! Hör auf das Ende: Kin-der."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "der Hase",
+    "optionen": [
+     "die Hasen",
+     "die Häse",
+     "die Hases"
+    ],
+    "loesung": "die Hasen",
+    "tipps": {
+     "die Häse": "Hier bleibt das a. Hör auf das Ende: Ha-sen.",
+     "die Hases": "Bei diesem Wort hängt man kein -s an. Sprich: viele Ha-sen."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "die Nuss",
+    "optionen": [
+     "die Nüsse",
+     "die Nusse",
+     "die Nüssen"
+    ],
+    "loesung": "die Nüsse",
+    "tipps": {
+     "die Nusse": "Hör genau hin: Aus u wird ü.",
+     "die Nüssen": "Fast! Am Ende steht nur ein e: Nüs-se."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "das Haus",
+    "optionen": [
+     "die Häuser",
+     "die Hauser",
+     "die Hauses"
+    ],
+    "loesung": "die Häuser",
+    "tipps": {
+     "die Hauser": "Hör genau hin: Aus au wird äu.",
+     "die Hauses": "Bei diesem Wort hängt man kein -s an. Sprich: viele Häu-ser."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "der Fuchs",
+    "optionen": [
+     "die Füchse",
+     "die Fuchse",
+     "die Fuchsen"
+    ],
+    "loesung": "die Füchse",
+    "tipps": {
+     "die Fuchse": "Hör genau hin: Aus u wird ü.",
+     "die Fuchsen": "Hier bleibt es kurz: Füch-se."
+    }
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Im Teich schwimmt ein Frosch. Im Teich schwimmen viele ___.",
+    "optionen": [
+     "Frösche",
+     "Froschs",
+     "Frosche"
+    ],
+    "loesung": "Frösche",
+    "tipps": {
+     "Froschs": "Kein -s! Sprich: viele Frö-sche.",
+     "Frosche": "Hör genau hin: Aus o wird ö."
+    }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Auf dem Baum sitzt ein Vogel. Auf dem Baum sitzen drei ___.",
+    "optionen": [
+     "Vögel",
+     "Vogels",
+     "Vögeln"
+    ],
+    "loesung": "Vögel",
+    "tipps": {
+     "Vogels": "Kein -s! Sprich: drei Vö-gel.",
+     "Vögeln": "Fast! Hier kommt kein n ans Ende."
+    }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Im Beet wächst eine Möhre. Im Beet wachsen viele ___.",
+    "optionen": [
+     "Möhren",
+     "Möhres",
+     "Möhre"
+    ],
+    "loesung": "Möhren",
+    "tipps": {
+     "Möhres": "Kein -s! Sprich: viele Möh-ren.",
+     "Möhre": "Das ist die Einzahl. Es sind viele!"
+    }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Ich sehe ein Blatt. Ich sehe viele ___.",
+    "optionen": [
+     "Blätter",
+     "Blatts",
+     "Blatte"
+    ],
+    "loesung": "Blätter",
+    "tipps": {
+     "Blatts": "Kein -s! Sprich: viele Blät-ter.",
+     "Blatte": "Hör genau hin: Aus a wird ä, am Ende -er."
+    }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Da liegt ein Ei. Da liegen zehn ___.",
+    "optionen": [
+     "Eier",
+     "Eis",
+     "Eie"
+    ],
+    "loesung": "Eier",
+    "tipps": {
+     "Eis": "„Eis“ ist etwas zum Schlecken! Viele Eier.",
+     "Eie": "Fast! Am Ende steht -er: Ei-er."
+    }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Da krabbelt eine Ameise. Da krabbeln viele ___.",
+    "optionen": [
+     "Ameisen",
+     "Ameises",
+     "Ameiser"
+    ],
+    "loesung": "Ameisen",
+    "tipps": {
+     "Ameises": "Kein -s! Sprich: viele A-mei-sen.",
+     "Ameiser": "Fast! Am Ende steht -n: A-mei-sen."
+    }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Am Zaun hängt ein Korb. Am Zaun hängen zwei ___.",
+    "optionen": [
+     "Körbe",
+     "Korbs",
+     "Korben"
+    ],
+    "loesung": "Körbe",
+    "tipps": {
+     "Korbs": "Kein -s! Sprich: zwei Kör-be.",
+     "Korben": "Hör genau hin: Aus o wird ö, am Ende -e."
+    }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Das ist eine Hand. Das sind zwei ___.",
+    "optionen": [
+     "Hände",
+     "Hands",
+     "Handen"
+    ],
+    "loesung": "Hände",
+    "tipps": {
+     "Hands": "Das ist Englisch! Auf Deutsch: zwei Hän-de.",
+     "Handen": "Hör genau hin: Aus a wird ä, am Ende -e."
+    }
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Im Garten wachsen zwei Baum.",
+    "fehlerwort": "Baum",
+    "richtig": "Bäume",
+    "tipp": "Zwei sind mehr als eins. Wie heißt die Mehrzahl von Baum?"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Die Bienen fliegt zur Blume.",
+    "fehlerwort": "fliegt",
+    "richtig": "fliegen",
+    "tipp": "Viele Bienen – dann heißt es: sie fliegen."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Drei Mäuse wohnt unter dem Stein.",
+    "fehlerwort": "wohnt",
+    "richtig": "wohnen",
+    "tipp": "Drei Mäuse – dann heißt es: sie wohnen."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Ich pflücke viele Blume.",
+    "fehlerwort": "Blume",
+    "richtig": "Blumen",
+    "tipp": "Viele – dann brauchst du die Mehrzahl."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde einen Satz. Tippe die Teile der Reihe nach an.",
+    "teile": [
+     "Die",
+     "Vögel",
+     "singen",
+     "im",
+     "Baum."
+    ],
+    "tipp": "Ein Satz beginnt mit einem großen Wort. Wer singt?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde einen Satz. Tippe die Teile der Reihe nach an.",
+    "teile": [
+     "Viele",
+     "Schnecken",
+     "kriechen",
+     "über",
+     "das",
+     "Beet."
+    ],
+    "tipp": "Ein Satz beginnt mit einem großen Wort. Am Ende steht der Punkt."
+   }
+  ]
+ },
+ "stand": "2026-12-05",
+ "gruppe": "Sprache untersuchen",
+ "icon": "🍏",
+ "reihe": 14
 }

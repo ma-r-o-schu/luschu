@@ -302,5 +302,8 @@
     "tipp": "Frühling, Sommer, Herbst, Winter."
    }
   ]
- }
+ },
+ "gruppe": "Zeit",
+ "icon": "📅",
+ "reihe": 30
 }

@@ -926,5 +926,8 @@
   "titel": "",
   "kanal": ""
  },
- "stand": "2026-12-05"
+ "stand": "2026-12-05",
+ "gruppe": "Schreiben",
+ "icon": "📚",
+ "reihe": 40
 }

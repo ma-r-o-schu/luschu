@@ -34,7 +34,9 @@
      "Banne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Bahnane": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍌",
+    "sprich": "Banane"
    },
    {
     "typ": "auswahl",
@@ -49,7 +51,9 @@
      "Tomte": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Tohmate": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍅",
+    "sprich": "Tomate"
    },
    {
     "typ": "auswahl",
@@ -64,7 +68,9 @@
      "Sova": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Sohfa": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🛋️",
+    "sprich": "Sofa"
    },
    {
     "typ": "auswahl",
@@ -79,7 +85,9 @@
      "Limmo": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Lino": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🥤",
+    "sprich": "Limo"
    },
    {
     "typ": "auswahl",
@@ -94,7 +102,9 @@
      "Rosiene": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Rosne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍇",
+    "sprich": "Rosine"
    },
    {
     "typ": "auswahl",
@@ -109,7 +119,8 @@
      "Salamie": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Slami": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "sprich": "Salami"
    },
    {
     "typ": "auswahl",
@@ -124,7 +135,8 @@
      "maln": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "mallen": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "sprich": "malen"
    },
    {
     "typ": "auswahl",
@@ -139,7 +151,9 @@
      "Hohse": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Hoose": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "👖",
+    "sprich": "Hose"
    },
    {
     "typ": "auswahl",
@@ -154,7 +168,9 @@
      "Kiehno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Kinno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🎬",
+    "sprich": "Kino"
    },
    {
     "typ": "auswahl",
@@ -169,7 +185,8 @@
      "rutern": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "rudan": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "sprich": "rudern"
    }
   ],
   "vertiefen": [
@@ -187,7 +204,8 @@
      "Banne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Bahnane": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍌"
    },
    {
     "typ": "luecke",
@@ -203,7 +221,8 @@
      "Tomte": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Tohmate": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍅"
    },
    {
     "typ": "luecke",
@@ -219,7 +238,8 @@
      "Sova": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Sohfa": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🛋️"
    },
    {
     "typ": "luecke",
@@ -235,7 +255,8 @@
      "Limmo": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Lino": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🥤"
    },
    {
     "typ": "luecke",
@@ -251,7 +272,8 @@
      "Rosiene": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Rosne": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍇"
    },
    {
     "typ": "luecke",
@@ -267,7 +289,8 @@
      "Salamie": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Slami": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍞"
    },
    {
     "typ": "luecke",
@@ -283,7 +306,8 @@
      "maln": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "mallen": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🖼️"
    },
    {
     "typ": "luecke",
@@ -299,7 +323,8 @@
      "Hohse": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Hoose": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "👖"
    },
    {
     "typ": "luecke",
@@ -315,7 +340,8 @@
      "Kiehno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
      "Kinno": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
     },
-    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "tipp": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🎬"
    },
    {
     "typ": "luecke",
@@ -342,7 +368,8 @@
     "fehlerwort": "Banne",
     "richtig": "Banane",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍌"
    },
    {
     "typ": "fehler_finden",
@@ -351,7 +378,8 @@
     "fehlerwort": "Tomte",
     "richtig": "Tomate",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍅"
    },
    {
     "typ": "fehler_finden",
@@ -360,7 +388,8 @@
     "fehlerwort": "Sova",
     "richtig": "Sofa",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🛋️"
    },
    {
     "typ": "fehler_finden",
@@ -369,7 +398,8 @@
     "fehlerwort": "Limmo",
     "richtig": "Limo",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🥤"
    },
    {
     "typ": "fehler_finden",
@@ -378,7 +408,8 @@
     "fehlerwort": "Rosiene",
     "richtig": "Rosine",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍇"
    },
    {
     "typ": "fehler_finden",
@@ -387,7 +418,8 @@
     "fehlerwort": "Salamie",
     "richtig": "Salami",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🍞"
    },
    {
     "typ": "fehler_finden",
@@ -396,7 +428,8 @@
     "fehlerwort": "maln",
     "richtig": "malen",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🖼️"
    },
    {
     "typ": "fehler_finden",
@@ -405,7 +438,8 @@
     "fehlerwort": "Hohse",
     "richtig": "Hose",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "👖"
    },
    {
     "typ": "fehler_finden",
@@ -414,7 +448,8 @@
     "fehlerwort": "Kiehno",
     "richtig": "Kino",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
+    "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst.",
+    "bild": "🎬"
    },
    {
     "typ": "fehler_finden",
@@ -426,5 +461,8 @@
     "erklaerung": "Sprich das Wort langsam in Silben und schreib jeden Laut, den du hörst."
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "👵",
+ "reihe": 16
 }

@@ -1,0 +1,358 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "mathe",
+ "id": "v-wuerfel",
+ "titel": "Würfelbilder blitzschnell",
+ "icon": "🎲",
+ "passtZu": "Mengen auf einen Blick erkennen",
+ "merksatz": "Würfelbilder erkennt man auf einen Blick, ohne zu zählen. Die 5 ist wie die 4 mit einem Punkt in der Mitte.",
+ "beispiele": [
+  "⚂ = 3",
+  "⚃ = 4",
+  "⚄ = 5"
+ ],
+ "erzieherHinweis": "Blitzblick üben: Würfelbild kurz zeigen, dann abdecken. Mit echten Würfeln und Fingerbildern spielen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "1",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚁"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "3",
+     "2",
+     "5"
+    ],
+    "loesung": "3",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "2",
+     "3",
+     "4"
+    ],
+    "loesung": "4",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚃"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "5",
+     "6",
+     "3"
+    ],
+    "loesung": "5",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "4",
+     "6",
+     "5"
+    ],
+    "loesung": "6",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚅"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "1",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚁"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "1",
+     "5",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "3",
+     "4",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚃"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "4",
+     "6",
+     "5"
+    ],
+    "loesung": "5",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl zeigt der Würfel?",
+    "optionen": [
+     "4",
+     "5",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Schau auf die Punkte. Erkennst du das Bild ohne zu zählen?",
+    "bild": "⚅"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Finger sind das?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "1",
+    "tipp": "Eine ganze Hand sind 5 Finger.",
+    "bild": "☝️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Finger sind das?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Eine ganze Hand sind 5 Finger.",
+    "bild": "✌️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Finger sind das?",
+    "optionen": [
+     "6",
+     "5",
+     "4"
+    ],
+    "loesung": "5",
+    "tipp": "Eine ganze Hand sind 5 Finger.",
+    "bild": "🖐️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Finger sind das?",
+    "optionen": [
+     "2",
+     "3",
+     "5"
+    ],
+    "loesung": "3",
+    "tipp": "Eine ganze Hand sind 5 Finger.",
+    "bild": "🤟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Finger sind das?",
+    "optionen": [
+     "6",
+     "5",
+     "7"
+    ],
+    "loesung": "6",
+    "tipp": "Eine ganze Hand sind 5 Finger.",
+    "bild": "🖐️☝️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Finger sind das?",
+    "optionen": [
+     "5",
+     "9",
+     "7"
+    ],
+    "loesung": "7",
+    "tipp": "Eine ganze Hand sind 5 Finger.",
+    "bild": "🖐️✌️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Finger sind das?",
+    "optionen": [
+     "9",
+     "8",
+     "10"
+    ],
+    "loesung": "10",
+    "tipp": "Eine ganze Hand sind 5 Finger.",
+    "bild": "🖐️🖐️"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "5",
+     "3",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚀ ⚁"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "2",
+     "4",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚁ ⚁"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "4",
+     "2",
+     "6"
+    ],
+    "loesung": "4",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚂ ⚀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "6",
+     "4",
+     "5"
+    ],
+    "loesung": "5",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚁ ⚂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "3",
+     "6",
+     "5"
+    ],
+    "loesung": "5",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚃ ⚀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "4",
+     "8",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚂ ⚂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "5",
+     "8",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚄ ⚀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Punkte sind es zusammen?",
+    "optionen": [
+     "5",
+     "7",
+     "9"
+    ],
+    "loesung": "7",
+    "tipp": "Erkenne das erste Würfelbild und zähl beim zweiten weiter.",
+    "bild": "⚂ ⚃"
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Mengen",
+ "reihe": 8
+}

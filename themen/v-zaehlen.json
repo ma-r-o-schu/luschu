@@ -1,0 +1,369 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "mathe",
+ "id": "v-zaehlen",
+ "titel": "Zählen bis 10",
+ "icon": "🍎",
+ "passtZu": "Zählen, Menge und Zahl",
+ "merksatz": "Zeig auf jedes Ding und zähl laut: eins, zwei, drei … Die letzte Zahl sagt, wie viele es sind.",
+ "beispiele": [
+  "🍎🍎🍎 = 3",
+  "⭐⭐⭐⭐⭐ = 5"
+ ],
+ "erzieherHinweis": "Beim Zählen mit dem Finger antippen lassen (jedes Ding genau einmal). Die zuletzt genannte Zahl ist die Anzahl.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Äpfel siehst du?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "1",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🍎"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Fische siehst du?",
+    "optionen": [
+     "1",
+     "4",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🐟🐟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Sterne siehst du?",
+    "optionen": [
+     "4",
+     "3",
+     "5"
+    ],
+    "loesung": "3",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "⭐⭐⭐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Autos siehst du?",
+    "optionen": [
+     "4",
+     "5",
+     "6"
+    ],
+    "loesung": "4",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🚗🚗🚗🚗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Blumen siehst du?",
+    "optionen": [
+     "5",
+     "6",
+     "4"
+    ],
+    "loesung": "5",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🌷🌷🌷🌷🌷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Küken siehst du?",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "1",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🐤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Luftballons siehst du?",
+    "optionen": [
+     "4",
+     "3",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🎈🎈"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Erdbeeren siehst du?",
+    "optionen": [
+     "4",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🍓🍓🍓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Bälle siehst du?",
+    "optionen": [
+     "4",
+     "5",
+     "2"
+    ],
+    "loesung": "4",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "⚽⚽⚽⚽"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Marienkäfer siehst du?",
+    "optionen": [
+     "5",
+     "3",
+     "6"
+    ],
+    "loesung": "5",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🐞🐞🐞🐞🐞"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Autos siehst du?",
+    "optionen": [
+     "4",
+     "7",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🚗🚗🚗🚗🚗🚗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Blumen siehst du?",
+    "optionen": [
+     "7",
+     "9",
+     "6"
+    ],
+    "loesung": "7",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🌷🌷🌷🌷🌷🌷🌷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Küken siehst du?",
+    "optionen": [
+     "9",
+     "7",
+     "8"
+    ],
+    "loesung": "8",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🐤🐤🐤🐤🐤🐤🐤🐤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Luftballons siehst du?",
+    "optionen": [
+     "10",
+     "8",
+     "9"
+    ],
+    "loesung": "9",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🎈🎈🎈🎈🎈🎈🎈🎈🎈"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Erdbeeren siehst du?",
+    "optionen": [
+     "10",
+     "9",
+     "8"
+    ],
+    "loesung": "10",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🍓🍓🍓🍓🍓🍓🍓🍓🍓🍓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Bälle siehst du?",
+    "optionen": [
+     "7",
+     "8",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "⚽⚽⚽⚽⚽⚽"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Marienkäfer siehst du?",
+    "optionen": [
+     "9",
+     "5",
+     "7"
+    ],
+    "loesung": "7",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🐞🐞🐞🐞🐞🐞🐞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Äpfel siehst du?",
+    "optionen": [
+     "10",
+     "8",
+     "7"
+    ],
+    "loesung": "8",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🍎🍎🍎🍎🍎🍎🍎🍎"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Fische siehst du?",
+    "optionen": [
+     "7",
+     "9",
+     "8"
+    ],
+    "loesung": "9",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "🐟🐟🐟🐟🐟🐟🐟🐟🐟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Sterne siehst du?",
+    "optionen": [
+     "8",
+     "9",
+     "10"
+    ],
+    "loesung": "10",
+    "tipp": "Tipp jedes Bild einmal an und zähl laut mit.",
+    "bild": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 3?",
+    "bild": "3",
+    "optionen": [
+     "🐤🐤",
+     "🐤🐤🐤🐤🐤",
+     "🐤🐤🐤"
+    ],
+    "loesung": "🐤🐤🐤",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 3?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 5?",
+    "bild": "5",
+    "optionen": [
+     "🎈🎈🎈🎈",
+     "🎈🎈🎈🎈🎈",
+     "🎈🎈🎈🎈🎈🎈"
+    ],
+    "loesung": "🎈🎈🎈🎈🎈",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 5?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 2?",
+    "bild": "2",
+    "optionen": [
+     "🍓🍓🍓🍓",
+     "🍓🍓",
+     "🍓🍓🍓"
+    ],
+    "loesung": "🍓🍓",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 2?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 7?",
+    "bild": "7",
+    "optionen": [
+     "⚽⚽⚽⚽⚽⚽⚽",
+     "⚽⚽⚽⚽⚽",
+     "⚽⚽⚽⚽⚽⚽⚽⚽⚽"
+    ],
+    "loesung": "⚽⚽⚽⚽⚽⚽⚽",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 7?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 4?",
+    "bild": "4",
+    "optionen": [
+     "🐞🐞🐞🐞",
+     "🐞🐞🐞",
+     "🐞🐞"
+    ],
+    "loesung": "🐞🐞🐞🐞",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 4?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 6?",
+    "bild": "6",
+    "optionen": [
+     "🍎🍎🍎🍎🍎",
+     "🍎🍎🍎🍎🍎🍎",
+     "🍎🍎🍎🍎🍎🍎🍎"
+    ],
+    "loesung": "🍎🍎🍎🍎🍎🍎",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 6?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 8?",
+    "bild": "8",
+    "optionen": [
+     "🐟🐟🐟🐟🐟🐟🐟🐟🐟",
+     "🐟🐟🐟🐟🐟🐟🐟🐟",
+     "🐟🐟🐟🐟🐟🐟🐟"
+    ],
+    "loesung": "🐟🐟🐟🐟🐟🐟🐟🐟",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 8?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind genau 10?",
+    "bild": "10",
+    "optionen": [
+     "⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+     "⭐⭐⭐⭐⭐⭐⭐⭐",
+     "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐"
+    ],
+    "loesung": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+    "tipp": "Zähl in jeder Reihe. Welche hat genau 10?"
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Mengen",
+ "reihe": 7
+}

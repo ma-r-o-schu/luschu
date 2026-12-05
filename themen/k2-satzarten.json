@@ -538,5 +538,8 @@
     "tipp": "Der Satz erzählt etwas."
    }
   ]
- }
+ },
+ "gruppe": "Sprache untersuchen",
+ "icon": "❓",
+ "reihe": 15
 }

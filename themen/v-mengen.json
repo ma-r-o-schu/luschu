@@ -1,0 +1,278 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "mathe",
+ "id": "v-mengen",
+ "titel": "Mehr, weniger, gleich viel",
+ "icon": "⚖️",
+ "passtZu": "Mengen vergleichen, Zahlenreihe",
+ "merksatz": "Wo sind mehr? Wo sind weniger? Leg die Dinge nebeneinander, dann siehst du es.",
+ "beispiele": [
+  "🐶🐶🐶 sind mehr als 🐶",
+  "1, 2, 3, 4, 5"
+ ],
+ "erzieherHinweis": "Mengen paarweise vergleichen (Eins-zu-eins-Zuordnung). Zahlenreihe vorwärts und rückwärts aufsagen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind mehr?",
+    "optionen": [
+     "🍎",
+     "🍎🍎🍎"
+    ],
+    "loesung": "🍎🍎🍎",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind weniger?",
+    "optionen": [
+     "🐟🐟🐟",
+     "🐟🐟"
+    ],
+    "loesung": "🐟🐟",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind mehr?",
+    "optionen": [
+     "⭐⭐⭐⭐⭐",
+     "⭐⭐⭐⭐"
+    ],
+    "loesung": "⭐⭐⭐⭐⭐",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind weniger?",
+    "optionen": [
+     "🚗🚗🚗",
+     "🚗🚗🚗🚗🚗🚗"
+    ],
+    "loesung": "🚗🚗🚗",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind mehr?",
+    "optionen": [
+     "🌷🌷",
+     "🌷🌷🌷🌷🌷"
+    ],
+    "loesung": "🌷🌷🌷🌷🌷",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind weniger?",
+    "optionen": [
+     "🐤🐤🐤🐤",
+     "🐤"
+    ],
+    "loesung": "🐤",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind mehr?",
+    "optionen": [
+     "🎈🎈🎈",
+     "🎈🎈🎈🎈🎈"
+    ],
+    "loesung": "🎈🎈🎈🎈🎈",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind weniger?",
+    "optionen": [
+     "🍓",
+     "🍓🍓"
+    ],
+    "loesung": "🍓",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind mehr?",
+    "optionen": [
+     "⚽⚽⚽",
+     "⚽⚽⚽⚽⚽⚽"
+    ],
+    "loesung": "⚽⚽⚽⚽⚽⚽",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo sind weniger?",
+    "optionen": [
+     "🐞🐞🐞🐞🐞🐞🐞",
+     "🐞🐞🐞🐞"
+    ],
+    "loesung": "🐞🐞🐞🐞",
+    "tipp": "Zähl in beiden Reihen und vergleiche."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 3?",
+    "optionen": [
+     "4",
+     "2",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt vor 6?",
+    "optionen": [
+     "4",
+     "7",
+     "5"
+    ],
+    "loesung": "5",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 1?",
+    "optionen": [
+     "2",
+     "1",
+     "4"
+    ],
+    "loesung": "2",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt vor 8?",
+    "optionen": [
+     "5",
+     "6",
+     "7"
+    ],
+    "loesung": "7",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 4?",
+    "optionen": [
+     "3",
+     "7",
+     "5"
+    ],
+    "loesung": "5",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt vor 9?",
+    "optionen": [
+     "8",
+     "9",
+     "10"
+    ],
+    "loesung": "8",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 2?",
+    "optionen": [
+     "1",
+     "5",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt vor 10?",
+    "optionen": [
+     "9",
+     "7",
+     "10"
+    ],
+    "loesung": "9",
+    "tipp": "Sag die Zahlenreihe laut auf: eins, zwei, drei …",
+    "bild": "🔢"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Zahlen in die richtige Reihenfolge. Fang mit der kleinsten an.",
+    "teile": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "tipp": "Welche Zahl ist die kleinste? Dann die nächste."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Zahlen in die richtige Reihenfolge. Fang mit der kleinsten an.",
+    "teile": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "tipp": "Welche Zahl ist die kleinste? Dann die nächste."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Zahlen in die richtige Reihenfolge. Fang mit der kleinsten an.",
+    "teile": [
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "tipp": "Welche Zahl ist die kleinste? Dann die nächste."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Zahlen in die richtige Reihenfolge. Fang mit der kleinsten an.",
+    "teile": [
+     "2",
+     "4",
+     "6",
+     "8",
+     "10"
+    ],
+    "tipp": "Welche Zahl ist die kleinste? Dann die nächste."
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Mengen",
+ "reihe": 9
+}

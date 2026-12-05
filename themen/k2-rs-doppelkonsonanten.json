@@ -35,7 +35,9 @@
      "Muter": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Mutta": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "👩",
+    "sprich": "Mutter"
    },
    {
     "typ": "auswahl",
@@ -50,7 +52,9 @@
      "Sone": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Sonnne": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "☀️",
+    "sprich": "Sonne"
    },
    {
     "typ": "auswahl",
@@ -65,7 +69,9 @@
      "Teler": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Tella": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "🍽️",
+    "sprich": "Teller"
    },
    {
     "typ": "auswahl",
@@ -80,7 +86,8 @@
      "Himel": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Himmmel": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "sprich": "Himmel"
    },
    {
     "typ": "auswahl",
@@ -95,7 +102,9 @@
      "Waser": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Wassa": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "💧",
+    "sprich": "Wasser"
    },
    {
     "typ": "auswahl",
@@ -110,7 +119,9 @@
      "Pupe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Pupppe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "🪆",
+    "sprich": "Puppe"
    },
    {
     "typ": "auswahl",
@@ -125,7 +136,8 @@
      "Kahm": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Kammm": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "sprich": "Kamm"
    },
    {
     "typ": "auswahl",
@@ -140,7 +152,9 @@
      "Bal": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Bahl": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "⚽",
+    "sprich": "Ball"
    },
    {
     "typ": "auswahl",
@@ -155,7 +169,9 @@
      "Tase": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Tahse": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "☕",
+    "sprich": "Tasse"
    },
    {
     "typ": "auswahl",
@@ -170,7 +186,8 @@
      "schwimen": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "schwiemen": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "sprich": "schwimmen"
    }
   ],
   "vertiefen": [
@@ -188,7 +205,8 @@
      "Muter": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Mutta": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "👩"
    },
    {
     "typ": "luecke",
@@ -204,7 +222,8 @@
      "Sone": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Sonnne": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "☀️"
    },
    {
     "typ": "luecke",
@@ -220,7 +239,8 @@
      "Teler": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Tella": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "🍽️"
    },
    {
     "typ": "luecke",
@@ -252,7 +272,8 @@
      "Waser": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Wassa": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "💧"
    },
    {
     "typ": "luecke",
@@ -268,7 +289,8 @@
      "Pupe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Pupppe": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "🪆"
    },
    {
     "typ": "luecke",
@@ -300,7 +322,8 @@
      "Bal": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Bahl": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "⚽"
    },
    {
     "typ": "luecke",
@@ -316,7 +339,8 @@
      "Tase": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
      "Tahse": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
     },
-    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "tipp": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "☕"
    },
    {
     "typ": "luecke",
@@ -343,7 +367,8 @@
     "fehlerwort": "Muter",
     "richtig": "Mutter",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "👩"
    },
    {
     "typ": "fehler_finden",
@@ -352,7 +377,8 @@
     "fehlerwort": "Sone",
     "richtig": "Sonne",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "☀️"
    },
    {
     "typ": "fehler_finden",
@@ -361,7 +387,8 @@
     "fehlerwort": "Teler",
     "richtig": "Teller",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "🍽️"
    },
    {
     "typ": "fehler_finden",
@@ -379,7 +406,8 @@
     "fehlerwort": "Waser",
     "richtig": "Wasser",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "💧"
    },
    {
     "typ": "fehler_finden",
@@ -388,7 +416,8 @@
     "fehlerwort": "Pupe",
     "richtig": "Puppe",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "🪆"
    },
    {
     "typ": "fehler_finden",
@@ -406,7 +435,8 @@
     "fehlerwort": "Bal",
     "richtig": "Ball",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "⚽"
    },
    {
     "typ": "fehler_finden",
@@ -415,7 +445,8 @@
     "fehlerwort": "Tase",
     "richtig": "Tasse",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
+    "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben.",
+    "bild": "☕"
    },
    {
     "typ": "fehler_finden",
@@ -427,5 +458,8 @@
     "erklaerung": "Hörst du einen kurzen Selbstlaut? Dann kommen danach oft zwei gleiche Mitlaute. Klatsch das Wort in Silben."
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "🐭",
+ "reihe": 18
 }

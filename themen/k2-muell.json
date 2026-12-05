@@ -35,7 +35,8 @@
      "Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
     },
     "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-    "satz": "Bananenschale"
+    "satz": "Bananenschale",
+    "bild": "🍌"
    },
    {
     "typ": "auswahl",
@@ -51,7 +52,8 @@
      "Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
     },
     "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-    "satz": "Zeitung"
+    "satz": "Zeitung",
+    "bild": "📰"
    },
    {
     "typ": "auswahl",
@@ -67,7 +69,8 @@
      "Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
     },
     "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-    "satz": "Joghurtbecher"
+    "satz": "Joghurtbecher",
+    "bild": "🥛"
    },
    {
     "typ": "auswahl",
@@ -83,7 +86,8 @@
      "Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
     },
     "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-    "satz": "Glasflasche"
+    "satz": "Glasflasche",
+    "bild": "🍾"
    },
    {
     "typ": "auswahl",
@@ -99,7 +103,8 @@
      "Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
     },
     "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-    "satz": "Apfelrest"
+    "satz": "Apfelrest",
+    "bild": "🍏"
    },
    {
     "typ": "auswahl",
@@ -115,7 +120,8 @@
      "Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
     },
     "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-    "satz": "Eierkarton aus Pappe"
+    "satz": "Eierkarton aus Pappe",
+    "bild": "🥚"
    },
    {
     "typ": "auswahl",
@@ -131,7 +137,8 @@
      "Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
     },
     "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-    "satz": "kaputtes Spielzeug aus Plastik"
+    "satz": "kaputtes Spielzeug aus Plastik",
+    "bild": "🧸"
    },
    {
     "typ": "auswahl",
@@ -147,7 +154,8 @@
      "Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
     },
     "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-    "satz": "Konservendose"
+    "satz": "Konservendose",
+    "bild": "🥫"
    }
   ],
   "vertiefen": [
@@ -167,7 +175,8 @@
      "Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
     },
     "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-    "satz": "Apfelrest"
+    "satz": "Apfelrest",
+    "bild": "🍏"
    },
    {
     "typ": "auswahl",
@@ -185,7 +194,8 @@
      "Wertstoffinsel": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
     },
     "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-    "satz": "Eierkarton aus Pappe"
+    "satz": "Eierkarton aus Pappe",
+    "bild": "🥚"
    },
    {
     "typ": "auswahl",
@@ -203,7 +213,8 @@
      "Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
     },
     "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-    "satz": "kaputtes Spielzeug aus Plastik"
+    "satz": "kaputtes Spielzeug aus Plastik",
+    "bild": "🧸"
    },
    {
     "typ": "auswahl",
@@ -221,7 +232,8 @@
      "Restmüll": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
     },
     "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-    "satz": "Konservendose"
+    "satz": "Konservendose",
+    "bild": "🥫"
    },
    {
     "typ": "auswahl",
@@ -239,7 +251,8 @@
      "Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
     },
     "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-    "satz": "Teebeutel"
+    "satz": "Teebeutel",
+    "bild": "🍵"
    },
    {
     "typ": "auswahl",
@@ -257,7 +270,8 @@
      "Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
     },
     "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-    "satz": "Taschentuch, benutzt"
+    "satz": "Taschentuch, benutzt",
+    "bild": "🤧"
    },
    {
     "typ": "auswahl",
@@ -275,7 +289,8 @@
      "Wertstoffinsel": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
     },
     "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-    "satz": "Schuhkarton"
+    "satz": "Schuhkarton",
+    "bild": "📦"
    },
    {
     "typ": "auswahl",
@@ -293,7 +308,8 @@
      "Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
     },
     "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-    "satz": "Staubsaugerbeutel"
+    "satz": "Staubsaugerbeutel",
+    "bild": "🧹"
    }
   ],
   "anwenden": [
@@ -388,5 +404,8 @@
     "tipp": "In die Biotonne kommt nur, was verrottet."
    }
   ]
- }
+ },
+ "gruppe": "Natur und Umwelt",
+ "icon": "♻️",
+ "reihe": 34
 }

@@ -34,7 +34,9 @@
      "Hunt": "Verlängere: die Hunde – jetzt hörst du d.",
      "Hundt": "Verlängere: die Hunde – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Hunde – jetzt hörst du d."
+    "tipp": "Verlängere: die Hunde – jetzt hörst du d.",
+    "bild": "🐶",
+    "sprich": "Hund"
    },
    {
     "typ": "auswahl",
@@ -49,7 +51,9 @@
      "Kint": "Verlängere: die Kinder – jetzt hörst du d.",
      "Kindt": "Verlängere: die Kinder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Kinder – jetzt hörst du d."
+    "tipp": "Verlängere: die Kinder – jetzt hörst du d.",
+    "bild": "🧒",
+    "sprich": "Kind"
    },
    {
     "typ": "auswahl",
@@ -64,7 +68,9 @@
      "Korp": "Verlängere: die Körbe – jetzt hörst du b.",
      "Korbb": "Verlängere: die Körbe – jetzt hörst du b."
     },
-    "tipp": "Verlängere: die Körbe – jetzt hörst du b."
+    "tipp": "Verlängere: die Körbe – jetzt hörst du b.",
+    "bild": "🧺",
+    "sprich": "Korb"
    },
    {
     "typ": "auswahl",
@@ -79,7 +85,9 @@
      "Berk": "Verlängere: die Berge – jetzt hörst du g.",
      "Berck": "Verlängere: die Berge – jetzt hörst du g."
     },
-    "tipp": "Verlängere: die Berge – jetzt hörst du g."
+    "tipp": "Verlängere: die Berge – jetzt hörst du g.",
+    "bild": "⛰️",
+    "sprich": "Berg"
    },
    {
     "typ": "auswahl",
@@ -94,7 +102,9 @@
      "Walt": "Verlängere: die Wälder – jetzt hörst du d.",
      "Waldt": "Verlängere: die Wälder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Wälder – jetzt hörst du d."
+    "tipp": "Verlängere: die Wälder – jetzt hörst du d.",
+    "bild": "🌲",
+    "sprich": "Wald"
    },
    {
     "typ": "auswahl",
@@ -109,7 +119,9 @@
      "Zuk": "Verlängere: die Züge – jetzt hörst du g.",
      "Zugk": "Verlängere: die Züge – jetzt hörst du g."
     },
-    "tipp": "Verlängere: die Züge – jetzt hörst du g."
+    "tipp": "Verlängere: die Züge – jetzt hörst du g.",
+    "bild": "🚂",
+    "sprich": "Zug"
    },
    {
     "typ": "auswahl",
@@ -124,7 +136,9 @@
      "Liet": "Verlängere: die Lieder – jetzt hörst du d.",
      "Liedt": "Verlängere: die Lieder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Lieder – jetzt hörst du d."
+    "tipp": "Verlängere: die Lieder – jetzt hörst du d.",
+    "bild": "🎵",
+    "sprich": "Lied"
    },
    {
     "typ": "auswahl",
@@ -139,7 +153,9 @@
      "Bilt": "Verlängere: die Bilder – jetzt hörst du d.",
      "Bildt": "Verlängere: die Bilder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Bilder – jetzt hörst du d."
+    "tipp": "Verlängere: die Bilder – jetzt hörst du d.",
+    "bild": "🖼️",
+    "sprich": "Bild"
    },
    {
     "typ": "auswahl",
@@ -154,7 +170,9 @@
      "Brod": "Verlängere: die Brote – jetzt hörst du t.",
      "Brodt": "Verlängere: die Brote – jetzt hörst du t."
     },
-    "tipp": "Verlängere: die Brote – jetzt hörst du t."
+    "tipp": "Verlängere: die Brote – jetzt hörst du t.",
+    "bild": "🍞",
+    "sprich": "Brot"
    },
    {
     "typ": "auswahl",
@@ -169,7 +187,9 @@
      "Hud": "Verlängere: die Hüte – jetzt hörst du t.",
      "Hutt": "Verlängere: die Hüte – jetzt hörst du t."
     },
-    "tipp": "Verlängere: die Hüte – jetzt hörst du t."
+    "tipp": "Verlängere: die Hüte – jetzt hörst du t.",
+    "bild": "👒",
+    "sprich": "Hut"
    }
   ],
   "vertiefen": [
@@ -187,7 +207,8 @@
      "Hunt": "Verlängere: die Hunde – jetzt hörst du d.",
      "Hundt": "Verlängere: die Hunde – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Hunde – jetzt hörst du d."
+    "tipp": "Verlängere: die Hunde – jetzt hörst du d.",
+    "bild": "🐶"
    },
    {
     "typ": "luecke",
@@ -203,7 +224,8 @@
      "Kint": "Verlängere: die Kinder – jetzt hörst du d.",
      "Kindt": "Verlängere: die Kinder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Kinder – jetzt hörst du d."
+    "tipp": "Verlängere: die Kinder – jetzt hörst du d.",
+    "bild": "🧒"
    },
    {
     "typ": "luecke",
@@ -219,7 +241,8 @@
      "Korp": "Verlängere: die Körbe – jetzt hörst du b.",
      "Korbb": "Verlängere: die Körbe – jetzt hörst du b."
     },
-    "tipp": "Verlängere: die Körbe – jetzt hörst du b."
+    "tipp": "Verlängere: die Körbe – jetzt hörst du b.",
+    "bild": "🧺"
    },
    {
     "typ": "luecke",
@@ -235,7 +258,8 @@
      "Berk": "Verlängere: die Berge – jetzt hörst du g.",
      "Berck": "Verlängere: die Berge – jetzt hörst du g."
     },
-    "tipp": "Verlängere: die Berge – jetzt hörst du g."
+    "tipp": "Verlängere: die Berge – jetzt hörst du g.",
+    "bild": "⛰️"
    },
    {
     "typ": "luecke",
@@ -251,7 +275,8 @@
      "Walt": "Verlängere: die Wälder – jetzt hörst du d.",
      "Waldt": "Verlängere: die Wälder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Wälder – jetzt hörst du d."
+    "tipp": "Verlängere: die Wälder – jetzt hörst du d.",
+    "bild": "🌲"
    },
    {
     "typ": "luecke",
@@ -267,7 +292,8 @@
      "Zuk": "Verlängere: die Züge – jetzt hörst du g.",
      "Zugk": "Verlängere: die Züge – jetzt hörst du g."
     },
-    "tipp": "Verlängere: die Züge – jetzt hörst du g."
+    "tipp": "Verlängere: die Züge – jetzt hörst du g.",
+    "bild": "🚂"
    },
    {
     "typ": "luecke",
@@ -283,7 +309,8 @@
      "Liet": "Verlängere: die Lieder – jetzt hörst du d.",
      "Liedt": "Verlängere: die Lieder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Lieder – jetzt hörst du d."
+    "tipp": "Verlängere: die Lieder – jetzt hörst du d.",
+    "bild": "🎵"
    },
    {
     "typ": "luecke",
@@ -299,7 +326,8 @@
      "Bilt": "Verlängere: die Bilder – jetzt hörst du d.",
      "Bildt": "Verlängere: die Bilder – jetzt hörst du d."
     },
-    "tipp": "Verlängere: die Bilder – jetzt hörst du d."
+    "tipp": "Verlängere: die Bilder – jetzt hörst du d.",
+    "bild": "🖼️"
    },
    {
     "typ": "luecke",
@@ -315,7 +343,8 @@
      "Brod": "Verlängere: die Brote – jetzt hörst du t.",
      "Brodt": "Verlängere: die Brote – jetzt hörst du t."
     },
-    "tipp": "Verlängere: die Brote – jetzt hörst du t."
+    "tipp": "Verlängere: die Brote – jetzt hörst du t.",
+    "bild": "🍞"
    },
    {
     "typ": "luecke",
@@ -331,7 +360,8 @@
      "Hud": "Verlängere: die Hüte – jetzt hörst du t.",
      "Hutt": "Verlängere: die Hüte – jetzt hörst du t."
     },
-    "tipp": "Verlängere: die Hüte – jetzt hörst du t."
+    "tipp": "Verlängere: die Hüte – jetzt hörst du t.",
+    "bild": "👒"
    }
   ],
   "anwenden": [
@@ -342,7 +372,8 @@
     "fehlerwort": "Hunt",
     "richtig": "Hund",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Hunde – jetzt hörst du d."
+    "erklaerung": "Verlängere: die Hunde – jetzt hörst du d.",
+    "bild": "🐶"
    },
    {
     "typ": "fehler_finden",
@@ -351,7 +382,8 @@
     "fehlerwort": "Kint",
     "richtig": "Kind",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Kinder – jetzt hörst du d."
+    "erklaerung": "Verlängere: die Kinder – jetzt hörst du d.",
+    "bild": "🧒"
    },
    {
     "typ": "fehler_finden",
@@ -360,7 +392,8 @@
     "fehlerwort": "Korp",
     "richtig": "Korb",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Körbe – jetzt hörst du b."
+    "erklaerung": "Verlängere: die Körbe – jetzt hörst du b.",
+    "bild": "🧺"
    },
    {
     "typ": "fehler_finden",
@@ -369,7 +402,8 @@
     "fehlerwort": "Berk",
     "richtig": "Berg",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Berge – jetzt hörst du g."
+    "erklaerung": "Verlängere: die Berge – jetzt hörst du g.",
+    "bild": "⛰️"
    },
    {
     "typ": "fehler_finden",
@@ -378,7 +412,8 @@
     "fehlerwort": "Walt",
     "richtig": "Wald",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Wälder – jetzt hörst du d."
+    "erklaerung": "Verlängere: die Wälder – jetzt hörst du d.",
+    "bild": "🌲"
    },
    {
     "typ": "fehler_finden",
@@ -387,7 +422,8 @@
     "fehlerwort": "Zuk",
     "richtig": "Zug",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Züge – jetzt hörst du g."
+    "erklaerung": "Verlängere: die Züge – jetzt hörst du g.",
+    "bild": "🚂"
    },
    {
     "typ": "fehler_finden",
@@ -396,7 +432,8 @@
     "fehlerwort": "Liet",
     "richtig": "Lied",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Lieder – jetzt hörst du d."
+    "erklaerung": "Verlängere: die Lieder – jetzt hörst du d.",
+    "bild": "🎵"
    },
    {
     "typ": "fehler_finden",
@@ -405,7 +442,8 @@
     "fehlerwort": "Bilt",
     "richtig": "Bild",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Bilder – jetzt hörst du d."
+    "erklaerung": "Verlängere: die Bilder – jetzt hörst du d.",
+    "bild": "🖼️"
    },
    {
     "typ": "fehler_finden",
@@ -414,7 +452,8 @@
     "fehlerwort": "Brod",
     "richtig": "Brot",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Brote – jetzt hörst du t."
+    "erklaerung": "Verlängere: die Brote – jetzt hörst du t.",
+    "bild": "🍞"
    },
    {
     "typ": "fehler_finden",
@@ -423,8 +462,12 @@
     "fehlerwort": "Hud",
     "richtig": "Hut",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Verlängere: die Hüte – jetzt hörst du t."
+    "erklaerung": "Verlängere: die Hüte – jetzt hörst du t.",
+    "bild": "👒"
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "🧸",
+ "reihe": 25
 }

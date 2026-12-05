@@ -33,7 +33,9 @@
      "Kaze": "Das a ist kurz – danach kommt tz.",
      "Kazze": "Das a ist kurz – danach kommt tz."
     },
-    "tipp": "Das a ist kurz – danach kommt tz."
+    "tipp": "Das a ist kurz – danach kommt tz.",
+    "bild": "🐱",
+    "sprich": "Katze"
    },
    {
     "typ": "auswahl",
@@ -48,7 +50,8 @@
      "Plaz": "Das a ist kurz – danach kommt tz.",
      "Plats": "Das a ist kurz – danach kommt tz."
     },
-    "tipp": "Das a ist kurz – danach kommt tz."
+    "tipp": "Das a ist kurz – danach kommt tz.",
+    "sprich": "Platz"
    },
    {
     "typ": "auswahl",
@@ -63,7 +66,9 @@
      "Müze": "Das ü ist kurz – danach kommt tz.",
      "Müzze": "Das ü ist kurz – danach kommt tz."
     },
-    "tipp": "Das ü ist kurz – danach kommt tz."
+    "tipp": "Das ü ist kurz – danach kommt tz.",
+    "bild": "🧢",
+    "sprich": "Mütze"
    },
    {
     "typ": "auswahl",
@@ -78,7 +83,8 @@
      "sizen": "Das i ist kurz – danach kommt tz.",
      "sitsen": "Das i ist kurz – danach kommt tz."
     },
-    "tipp": "Das i ist kurz – danach kommt tz."
+    "tipp": "Das i ist kurz – danach kommt tz.",
+    "sprich": "sitzen"
    },
    {
     "typ": "auswahl",
@@ -93,7 +99,9 @@
      "Spaz": "Das a ist kurz – danach kommt tz.",
      "Spats": "Das a ist kurz – danach kommt tz."
     },
-    "tipp": "Das a ist kurz – danach kommt tz."
+    "tipp": "Das a ist kurz – danach kommt tz.",
+    "bild": "🐦",
+    "sprich": "Spatz"
    },
    {
     "typ": "auswahl",
@@ -108,7 +116,9 @@
      "Fogel": "Vogel ist ein Merkwort mit V.",
      "Vohgel": "Vogel ist ein Merkwort mit V."
     },
-    "tipp": "Vogel ist ein Merkwort mit V."
+    "tipp": "Vogel ist ein Merkwort mit V.",
+    "bild": "🐦",
+    "sprich": "Vogel"
    },
    {
     "typ": "auswahl",
@@ -123,7 +133,9 @@
      "Fater": "Vater ist ein Merkwort mit V.",
      "Vahter": "Vater ist ein Merkwort mit V."
     },
-    "tipp": "Vater ist ein Merkwort mit V."
+    "tipp": "Vater ist ein Merkwort mit V.",
+    "bild": "👨",
+    "sprich": "Vater"
    },
    {
     "typ": "auswahl",
@@ -138,7 +150,8 @@
      "fier": "vier ist ein Merkwort mit v.",
      "vir": "vier ist ein Merkwort mit v."
     },
-    "tipp": "vier ist ein Merkwort mit v."
+    "tipp": "vier ist ein Merkwort mit v.",
+    "sprich": "vier"
    },
    {
     "typ": "auswahl",
@@ -153,7 +166,9 @@
      "Fase": "Vase ist ein Merkwort mit V.",
      "Wase": "Vase ist ein Merkwort mit V."
     },
-    "tipp": "Vase ist ein Merkwort mit V."
+    "tipp": "Vase ist ein Merkwort mit V.",
+    "bild": "🏺",
+    "sprich": "Vase"
    },
    {
     "typ": "auswahl",
@@ -168,7 +183,8 @@
      "forne": "vorne ist ein Merkwort mit v.",
      "worne": "vorne ist ein Merkwort mit v."
     },
-    "tipp": "vorne ist ein Merkwort mit v."
+    "tipp": "vorne ist ein Merkwort mit v.",
+    "sprich": "vorne"
    }
   ],
   "vertiefen": [
@@ -186,7 +202,8 @@
      "Kaze": "Das a ist kurz – danach kommt tz.",
      "Kazze": "Das a ist kurz – danach kommt tz."
     },
-    "tipp": "Das a ist kurz – danach kommt tz."
+    "tipp": "Das a ist kurz – danach kommt tz.",
+    "bild": "🐱"
    },
    {
     "typ": "luecke",
@@ -218,7 +235,8 @@
      "Müze": "Das ü ist kurz – danach kommt tz.",
      "Müzze": "Das ü ist kurz – danach kommt tz."
     },
-    "tipp": "Das ü ist kurz – danach kommt tz."
+    "tipp": "Das ü ist kurz – danach kommt tz.",
+    "bild": "🧢"
    },
    {
     "typ": "luecke",
@@ -250,7 +268,8 @@
      "Spaz": "Das a ist kurz – danach kommt tz.",
      "Spats": "Das a ist kurz – danach kommt tz."
     },
-    "tipp": "Das a ist kurz – danach kommt tz."
+    "tipp": "Das a ist kurz – danach kommt tz.",
+    "bild": "🐦"
    },
    {
     "typ": "luecke",
@@ -266,7 +285,8 @@
      "Fogel": "Vogel ist ein Merkwort mit V.",
      "Vohgel": "Vogel ist ein Merkwort mit V."
     },
-    "tipp": "Vogel ist ein Merkwort mit V."
+    "tipp": "Vogel ist ein Merkwort mit V.",
+    "bild": "🐦"
    },
    {
     "typ": "luecke",
@@ -282,7 +302,8 @@
      "Fater": "Vater ist ein Merkwort mit V.",
      "Vahter": "Vater ist ein Merkwort mit V."
     },
-    "tipp": "Vater ist ein Merkwort mit V."
+    "tipp": "Vater ist ein Merkwort mit V.",
+    "bild": "👨"
    },
    {
     "typ": "luecke",
@@ -314,7 +335,8 @@
      "Fase": "Vase ist ein Merkwort mit V.",
      "Wase": "Vase ist ein Merkwort mit V."
     },
-    "tipp": "Vase ist ein Merkwort mit V."
+    "tipp": "Vase ist ein Merkwort mit V.",
+    "bild": "🏺"
    },
    {
     "typ": "luecke",
@@ -341,7 +363,8 @@
     "fehlerwort": "Kaze",
     "richtig": "Katze",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das a ist kurz – danach kommt tz."
+    "erklaerung": "Das a ist kurz – danach kommt tz.",
+    "bild": "🐱"
    },
    {
     "typ": "fehler_finden",
@@ -359,7 +382,8 @@
     "fehlerwort": "Müze",
     "richtig": "Mütze",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das ü ist kurz – danach kommt tz."
+    "erklaerung": "Das ü ist kurz – danach kommt tz.",
+    "bild": "🧢"
    },
    {
     "typ": "fehler_finden",
@@ -377,7 +401,8 @@
     "fehlerwort": "Spaz",
     "richtig": "Spatz",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das a ist kurz – danach kommt tz."
+    "erklaerung": "Das a ist kurz – danach kommt tz.",
+    "bild": "🐦"
    },
    {
     "typ": "fehler_finden",
@@ -386,7 +411,8 @@
     "fehlerwort": "Fogel",
     "richtig": "Vogel",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Vogel ist ein Merkwort mit V."
+    "erklaerung": "Vogel ist ein Merkwort mit V.",
+    "bild": "🐦"
    },
    {
     "typ": "fehler_finden",
@@ -395,7 +421,8 @@
     "fehlerwort": "Fater",
     "richtig": "Vater",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Vater ist ein Merkwort mit V."
+    "erklaerung": "Vater ist ein Merkwort mit V.",
+    "bild": "👨"
    },
    {
     "typ": "fehler_finden",
@@ -413,7 +440,8 @@
     "fehlerwort": "Fase",
     "richtig": "Vase",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Vase ist ein Merkwort mit V."
+    "erklaerung": "Vase ist ein Merkwort mit V.",
+    "bild": "🏺"
    },
    {
     "typ": "fehler_finden",
@@ -425,5 +453,8 @@
     "erklaerung": "vorne ist ein Merkwort mit v."
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "🐦",
+ "reihe": 20
 }

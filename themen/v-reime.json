@@ -1,0 +1,356 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "deutsch",
+ "id": "v-reime",
+ "titel": "Reime finden",
+ "icon": "🐭",
+ "passtZu": "Reime",
+ "merksatz": "Wörter reimen sich, wenn sie am Ende gleich klingen: Maus – Haus, Fisch – Tisch.",
+ "beispiele": [
+  "Maus – Haus",
+  "Hase – Nase",
+  "Fisch – Tisch"
+ ],
+ "erzieherHinweis": "Reime laut sprechen und das Ende betonen. Kinder dürfen auch Quatsch-Reime erfinden (Maus – Laus – Paus).",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Maus?",
+    "optionen": [
+     "⚽ Ball",
+     "🐶 Hund",
+     "🏠 Haus"
+    ],
+    "loesung": "🏠 Haus",
+    "tipp": "Sprich Maus und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🐭",
+    "satz": "Maus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Hase?",
+    "optionen": [
+     "👃 Nase",
+     "🌳 Baum",
+     "🦆 Ente"
+    ],
+    "loesung": "👃 Nase",
+    "tipp": "Sprich Hase und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🐰",
+    "satz": "Hase"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Fisch?",
+    "optionen": [
+     "🪑 Tisch",
+     "🚗 Auto",
+     "🍦 Eis"
+    ],
+    "loesung": "🪑 Tisch",
+    "tipp": "Sprich Fisch und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🐟",
+    "satz": "Fisch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Schnecke?",
+    "optionen": [
+     "☀️ Sonne",
+     "👒 Hut",
+     "Decke"
+    ],
+    "loesung": "Decke",
+    "tipp": "Sprich Schnecke und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🐌",
+    "satz": "Schnecke"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Kanne?",
+    "optionen": [
+     "🌲 Tanne",
+     "🚂 Zug",
+     "🐭 Maus"
+    ],
+    "loesung": "🌲 Tanne",
+    "tipp": "Sprich Kanne und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🫖",
+    "satz": "Kanne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Hose?",
+    "optionen": [
+     "🐄 Kuh",
+     "🍎 Apfel",
+     "🌹 Rose"
+    ],
+    "loesung": "🌹 Rose",
+    "tipp": "Sprich Hose und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "👖",
+    "satz": "Hose"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Wurm?",
+    "optionen": [
+     "⚽ Ball",
+     "Turm",
+     "⭐ Stern"
+    ],
+    "loesung": "Turm",
+    "tipp": "Sprich Wurm und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🪱",
+    "satz": "Wurm"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Wal?",
+    "optionen": [
+     "🐶 Hund",
+     "💍 Ring",
+     "Schal"
+    ],
+    "loesung": "Schal",
+    "tipp": "Sprich Wal und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🐳",
+    "satz": "Wal"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Bär?",
+    "optionen": [
+     "🦁 Löwe",
+     "Meer",
+     "☕ Tasse"
+    ],
+    "loesung": "Meer",
+    "tipp": "Sprich Bär und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🐻",
+    "satz": "Bär"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Bus?",
+    "optionen": [
+     "🦉 Eule",
+     "Kuss",
+     "🌳 Baum"
+    ],
+    "loesung": "Kuss",
+    "tipp": "Sprich Bus und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🚌",
+    "satz": "Bus"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Maus, Haus, Hund",
+    "optionen": [
+     "🏠 Haus",
+     "🐶 Hund",
+     "🐭 Maus"
+    ],
+    "loesung": "🐶 Hund",
+    "tipp": "Maus und Haus klingen am Ende gleich. Hund nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Hase, Nase, Ente",
+    "optionen": [
+     "🐰 Hase",
+     "👃 Nase",
+     "🦆 Ente"
+    ],
+    "loesung": "🦆 Ente",
+    "tipp": "Hase und Nase klingen am Ende gleich. Ente nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Fisch, Tisch, Auto",
+    "optionen": [
+     "🪑 Tisch",
+     "🚗 Auto",
+     "🐟 Fisch"
+    ],
+    "loesung": "🚗 Auto",
+    "tipp": "Fisch und Tisch klingen am Ende gleich. Auto nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Schnecke, Decke, Sonne",
+    "optionen": [
+     "🐌 Schnecke",
+     "Decke",
+     "☀️ Sonne"
+    ],
+    "loesung": "☀️ Sonne",
+    "tipp": "Schnecke und Decke klingen am Ende gleich. Sonne nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Kanne, Tanne, Maus",
+    "optionen": [
+     "🫖 Kanne",
+     "🐭 Maus",
+     "🌲 Tanne"
+    ],
+    "loesung": "🐭 Maus",
+    "tipp": "Kanne und Tanne klingen am Ende gleich. Maus nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Hose, Rose, Apfel",
+    "optionen": [
+     "🍎 Apfel",
+     "🌹 Rose",
+     "👖 Hose"
+    ],
+    "loesung": "🍎 Apfel",
+    "tipp": "Hose und Rose klingen am Ende gleich. Apfel nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Wurm, Turm, Stern",
+    "optionen": [
+     "Turm",
+     "🪱 Wurm",
+     "⭐ Stern"
+    ],
+    "loesung": "⭐ Stern",
+    "tipp": "Wurm und Turm klingen am Ende gleich. Stern nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Wal, Schal, Ring",
+    "optionen": [
+     "Schal",
+     "🐳 Wal",
+     "💍 Ring"
+    ],
+    "loesung": "💍 Ring",
+    "tipp": "Wal und Schal klingen am Ende gleich. Ring nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Bär, Meer, Löwe",
+    "optionen": [
+     "Meer",
+     "🦁 Löwe",
+     "🐻 Bär"
+    ],
+    "loesung": "🦁 Löwe",
+    "tipp": "Bär und Meer klingen am Ende gleich. Löwe nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Bus, Kuss, Baum",
+    "optionen": [
+     "Kuss",
+     "🌳 Baum",
+     "🚌 Bus"
+    ],
+    "loesung": "🌳 Baum",
+    "tipp": "Bus und Kuss klingen am Ende gleich. Baum nicht.",
+    "bild": "🎵"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort reimt sich?",
+    "text": "Die Katze hat eine ___.",
+    "optionen": [
+     "Nase",
+     "Pfote",
+     "Tatze"
+    ],
+    "loesung": "Tatze",
+    "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort reimt sich?",
+    "text": "Die Maus wohnt in einem ___.",
+    "optionen": [
+     "Nest",
+     "Bau",
+     "Haus"
+    ],
+    "loesung": "Haus",
+    "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort reimt sich?",
+    "text": "Der Bär trinkt aus dem ___.",
+    "optionen": [
+     "Meer",
+     "Teich",
+     "Becher"
+    ],
+    "loesung": "Meer",
+    "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort reimt sich?",
+    "text": "Der Hase putzt sich die ___.",
+    "optionen": [
+     "Nase",
+     "Pfoten",
+     "Ohren"
+    ],
+    "loesung": "Nase",
+    "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort reimt sich?",
+    "text": "Der Fisch liegt auf dem ___.",
+    "optionen": [
+     "Tisch",
+     "Teller",
+     "Boden"
+    ],
+    "loesung": "Tisch",
+    "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort reimt sich?",
+    "text": "Die Schnecke kriecht unter die ___.",
+    "optionen": [
+     "Decke",
+     "Blätter",
+     "Wiese"
+    ],
+    "loesung": "Decke",
+    "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
+   }
+  ]
+ },
+ "gruppe": "Hören und Sprache",
+ "reihe": 2
+}

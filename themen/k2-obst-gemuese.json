@@ -33,7 +33,8 @@
      "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
-    "satz": "Apfel"
+    "satz": "Apfel",
+    "bild": "🍎"
    },
    {
     "typ": "auswahl",
@@ -47,7 +48,8 @@
      "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
-    "satz": "Karotte"
+    "satz": "Karotte",
+    "bild": "🥕"
    },
    {
     "typ": "auswahl",
@@ -61,7 +63,8 @@
      "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
-    "satz": "Birne"
+    "satz": "Birne",
+    "bild": "🍐"
    },
    {
     "typ": "auswahl",
@@ -75,7 +78,8 @@
      "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
-    "satz": "Brokkoli"
+    "satz": "Brokkoli",
+    "bild": "🥦"
    },
    {
     "typ": "auswahl",
@@ -89,7 +93,8 @@
      "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
-    "satz": "Kirsche"
+    "satz": "Kirsche",
+    "bild": "🍒"
    },
    {
     "typ": "auswahl",
@@ -103,7 +108,8 @@
      "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
-    "satz": "Gurke"
+    "satz": "Gurke",
+    "bild": "🥒"
    },
    {
     "typ": "auswahl",
@@ -117,7 +123,8 @@
      "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
-    "satz": "Erdbeere"
+    "satz": "Erdbeere",
+    "bild": "🍓"
    },
    {
     "typ": "auswahl",
@@ -131,7 +138,8 @@
      "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
-    "satz": "Kartoffel"
+    "satz": "Kartoffel",
+    "bild": "🥔"
    },
    {
     "typ": "auswahl",
@@ -145,7 +153,8 @@
      "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
-    "satz": "Pflaume"
+    "satz": "Pflaume",
+    "bild": "🫐"
    },
    {
     "typ": "auswahl",
@@ -159,7 +168,8 @@
      "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
-    "satz": "Salat"
+    "satz": "Salat",
+    "bild": "🥬"
    },
    {
     "typ": "auswahl",
@@ -173,7 +183,8 @@
      "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
-    "satz": "Banane"
+    "satz": "Banane",
+    "bild": "🍌"
    },
    {
     "typ": "auswahl",
@@ -187,7 +198,8 @@
      "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
-    "satz": "Zwiebel"
+    "satz": "Zwiebel",
+    "bild": "🧅"
    }
   ],
   "vertiefen": [
@@ -205,7 +217,8 @@
      "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Karotte"
+    "satz": "Karotte",
+    "bild": "🥕"
    },
    {
     "typ": "auswahl",
@@ -221,7 +234,8 @@
      "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Kartoffel"
+    "satz": "Kartoffel",
+    "bild": "🥔"
    },
    {
     "typ": "auswahl",
@@ -237,7 +251,8 @@
      "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Salat"
+    "satz": "Salat",
+    "bild": "🥬"
    },
    {
     "typ": "auswahl",
@@ -253,7 +268,8 @@
      "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Spargel"
+    "satz": "Spargel",
+    "bild": "🌱"
    },
    {
     "typ": "auswahl",
@@ -269,7 +285,8 @@
      "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Erbse"
+    "satz": "Erbse",
+    "bild": "🫛"
    },
    {
     "typ": "auswahl",
@@ -285,7 +302,8 @@
      "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Radieschen"
+    "satz": "Radieschen",
+    "bild": "🌱"
    },
    {
     "typ": "auswahl",
@@ -301,7 +319,8 @@
      "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Spinat"
+    "satz": "Spinat",
+    "bild": "🥬"
    },
    {
     "typ": "auswahl",
@@ -317,7 +336,8 @@
      "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
-    "satz": "Sellerie"
+    "satz": "Sellerie",
+    "bild": "🥬"
    }
   ],
   "anwenden": [
@@ -356,7 +376,8 @@
      "Schokoriegel und Limo": "Gesund ist, was wenig Zucker hat und lange satt macht.",
      "Weißbrot mit Nougatcreme": "Gesund ist, was wenig Zucker hat und lange satt macht."
     },
-    "tipp": "Gesund ist, was wenig Zucker hat und lange satt macht."
+    "tipp": "Gesund ist, was wenig Zucker hat und lange satt macht.",
+    "bild": "🥒"
    },
    {
     "typ": "auswahl",
@@ -386,7 +407,8 @@
      "Apfel": "Diese Frucht braucht es das ganze Jahr sehr warm.",
      "Kirsche": "Diese Frucht braucht es das ganze Jahr sehr warm."
     },
-    "tipp": "Diese Frucht braucht es das ganze Jahr sehr warm."
+    "tipp": "Diese Frucht braucht es das ganze Jahr sehr warm.",
+    "bild": "🍌"
    },
    {
     "typ": "auswahl",
@@ -404,5 +426,8 @@
     "tipp": "Auf der Schale kann Schmutz sein."
    }
   ]
- }
+ },
+ "gruppe": "Natur und Umwelt",
+ "icon": "🥕",
+ "reihe": 32
 }

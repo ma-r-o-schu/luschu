@@ -1,0 +1,282 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "hsu",
+ "id": "v-farben-formen",
+ "titel": "Farben, Formen, Muster",
+ "icon": "🎨",
+ "passtZu": "Farben, Formen und Reihenfolgen",
+ "merksatz": "Farben: rot, gelb, grün, blau. Formen: Kreis, Dreieck, Quadrat. Muster wiederholen sich: rot, blau, rot, blau …",
+ "beispiele": [
+  "🔴 rot",
+  "🔺 Dreieck",
+  "🔴🔵🔴🔵 …"
+ ],
+ "erzieherHinweis": "Formen im Raum suchen lassen (Uhr = Kreis, Fenster = Rechteck). Muster mit Perlen oder Bausteinen legen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Banane?",
+    "optionen": [
+     "🟡 gelb",
+     "🔵 blau",
+     "🟢 grün"
+    ],
+    "loesung": "🟡 gelb",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🍌",
+    "satz": "Banane"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Tomate?",
+    "optionen": [
+     "⚪ weiß",
+     "🔴 rot",
+     "🔵 blau"
+    ],
+    "loesung": "🔴 rot",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🍅",
+    "satz": "Tomate"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Gurke?",
+    "optionen": [
+     "🟢 grün",
+     "🔵 blau",
+     "🔴 rot"
+    ],
+    "loesung": "🟢 grün",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🥒",
+    "satz": "Gurke"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Wolke?",
+    "optionen": [
+     "🔵 blau",
+     "🟢 grün",
+     "⚪ weiß"
+    ],
+    "loesung": "⚪ weiß",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "☁️",
+    "satz": "Wolke"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Kirsche?",
+    "optionen": [
+     "🔴 rot",
+     "⚪ weiß",
+     "🟡 gelb"
+    ],
+    "loesung": "🔴 rot",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🍒",
+    "satz": "Kirsche"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat der Frosch?",
+    "optionen": [
+     "🔵 blau",
+     "🟢 grün",
+     "🟡 gelb"
+    ],
+    "loesung": "🟢 grün",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐸",
+    "satz": "Frosch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Sonne?",
+    "optionen": [
+     "🟡 gelb",
+     "🔴 rot",
+     "🔵 blau"
+    ],
+    "loesung": "🟡 gelb",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "☀️",
+    "satz": "Sonne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat der Wal?",
+    "optionen": [
+     "🟡 gelb",
+     "🔴 rot",
+     "🔵 blau"
+    ],
+    "loesung": "🔵 blau",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐳",
+    "satz": "Wal"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Kreis",
+     "Dreieck",
+     "Quadrat"
+    ],
+    "loesung": "Dreieck",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🔺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Kreis",
+     "Dreieck",
+     "Quadrat"
+    ],
+    "loesung": "Quadrat",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🟦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Quadrat",
+     "Kreis"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "⚪"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Raute",
+     "Kreis"
+    ],
+    "loesung": "Raute",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🔶"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Kreis",
+     "Dreieck",
+     "Quadrat"
+    ],
+    "loesung": "Quadrat",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "⬛"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Quadrat",
+     "Kreis",
+     "Dreieck"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🔴"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🟢",
+     "🔴",
+     "🔵"
+    ],
+    "loesung": "🔵",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🔴🔵🔴🔵🔴 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🍌",
+     "🍓",
+     "🍎"
+    ],
+    "loesung": "🍌",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🍎🍌🍎🍌🍎 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🔺",
+     "⚪",
+     "🟦"
+    ],
+    "loesung": "⚪",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🔺🔺⚪🔺🔺 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🐶",
+     "🐱",
+     "🐭"
+    ],
+    "loesung": "🐭",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🐶🐱🐭🐶🐱 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "⭐",
+     "☀️",
+     "🌙"
+    ],
+    "loesung": "🌙",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "⭐⭐🌙⭐⭐ ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🔴",
+     "🟢",
+     "🟡"
+    ],
+    "loesung": "🟡",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🟢🟡🟢🟡🟢 ❓"
+   }
+  ]
+ },
+ "gruppe": "Entdecken",
+ "reihe": 10
+}

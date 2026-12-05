@@ -1,46 +1,234 @@
 {
-  "id": "k2-einmaleins",
-  "titel": "Einmaleins: Kernaufgaben mit 2, 5 und 10",
-  "klasse": "2",
-  "fach": "mathe",
-  "lehrplan": "M 1/2 Lernbereich 1: Zahlen und Operationen – Einmaleins",
-  "passtZu": "Malreihen 2, 5, 10 und Sachaufgaben",
-  "sichtbar": true,
-  "video": { "youtubeId": "", "titel": "", "kanal": "" },
-  "merksatz": "Mal heißt: gleich viel immer wieder dazu. 3 · 2 ist 2 + 2 + 2 = 6. Tauschaufgabe: 3 · 2 ist genauso viel wie 2 · 3.",
-  "beispiele": ["2 · 4 = 8", "5 · 3 = 15", "10 · 6 = 60", "3 · 5 = 5 · 3"],
-  "erzieherHinweis": "Ziel: Kernaufgaben (mal 2, mal 5, mal 10) sicher können und als wiederholte Addition verstehen. Hilfen: 2er-Reihe = verdoppeln, 5er-Reihe = Hälfte der 10er-Reihe, 10er-Reihe = eine Null anhängen. Bei Fehlern mit Plättchen legen lassen.",
-  "bereiche": {
-    "ueben": [
-      { "typ": "zahl", "frage": "2 · 3 = ?", "loesung": 6, "tipp": "Zähle in Zweierschritten: 2, 4, 6." },
-      { "typ": "zahl", "frage": "5 · 4 = ?", "loesung": 20, "tipp": "Zähle in Fünferschritten: 5, 10, 15, 20." },
-      { "typ": "zahl", "frage": "10 · 6 = ?", "loesung": 60, "tipp": "Mal 10: Hänge an die 6 eine Null an." },
-      { "typ": "zahl", "frage": "2 · 7 = ?", "loesung": 14, "tipp": "2 mal 7 heißt: 7 verdoppeln. 7 + 7 = ?" },
-      { "typ": "zahl", "frage": "5 · 5 = ?", "loesung": 25, "tipp": "Zähle in Fünferschritten: 5, 10, 15, 20, 25." },
-      { "typ": "zahl", "frage": "10 · 3 = ?", "loesung": 30, "tipp": "Mal 10: Hänge an die 3 eine Null an." },
-      { "typ": "zahl", "frage": "2 · 9 = ?", "loesung": 18, "tipp": "9 verdoppeln: 9 + 9 = ?" },
-      { "typ": "zahl", "frage": "5 · 8 = ?", "loesung": 40, "tipp": "Tipp: 10 · 8 = 80. Die Hälfte davon ist 5 · 8." },
-      { "typ": "zahl", "frage": "10 · 10 = ?", "loesung": 100, "tipp": "Zehn Zehner sind ein Hunderter." },
-      { "typ": "zahl", "frage": "2 · 6 = ?", "loesung": 12, "tipp": "6 verdoppeln: 6 + 6 = ?" }
+ "id": "k2-einmaleins",
+ "titel": "Einmaleins: Kernaufgaben mit 2, 5 und 10",
+ "klasse": "2",
+ "fach": "mathe",
+ "lehrplan": "M 1/2 Lernbereich 1: Zahlen und Operationen – Einmaleins",
+ "passtZu": "Malreihen 2, 5, 10 und Sachaufgaben",
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "merksatz": "Mal heißt: gleich viel immer wieder dazu. 3 · 2 ist 2 + 2 + 2 = 6. Tauschaufgabe: 3 · 2 ist genauso viel wie 2 · 3.",
+ "beispiele": [
+  "2 · 4 = 8",
+  "5 · 3 = 15",
+  "10 · 6 = 60",
+  "3 · 5 = 5 · 3"
+ ],
+ "erzieherHinweis": "Ziel: Kernaufgaben (mal 2, mal 5, mal 10) sicher können und als wiederholte Addition verstehen. Hilfen: 2er-Reihe = verdoppeln, 5er-Reihe = Hälfte der 10er-Reihe, 10er-Reihe = eine Null anhängen. Bei Fehlern mit Plättchen legen lassen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "zahl",
+    "frage": "2 · 3 = ?",
+    "loesung": 6,
+    "tipp": "Zähle in Zweierschritten: 2, 4, 6."
+   },
+   {
+    "typ": "zahl",
+    "frage": "5 · 4 = ?",
+    "loesung": 20,
+    "tipp": "Zähle in Fünferschritten: 5, 10, 15, 20."
+   },
+   {
+    "typ": "zahl",
+    "frage": "10 · 6 = ?",
+    "loesung": 60,
+    "tipp": "Mal 10: Hänge an die 6 eine Null an."
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 · 7 = ?",
+    "loesung": 14,
+    "tipp": "2 mal 7 heißt: 7 verdoppeln. 7 + 7 = ?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "5 · 5 = ?",
+    "loesung": 25,
+    "tipp": "Zähle in Fünferschritten: 5, 10, 15, 20, 25."
+   },
+   {
+    "typ": "zahl",
+    "frage": "10 · 3 = ?",
+    "loesung": 30,
+    "tipp": "Mal 10: Hänge an die 3 eine Null an."
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 · 9 = ?",
+    "loesung": 18,
+    "tipp": "9 verdoppeln: 9 + 9 = ?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "5 · 8 = ?",
+    "loesung": 40,
+    "tipp": "Tipp: 10 · 8 = 80. Die Hälfte davon ist 5 · 8."
+   },
+   {
+    "typ": "zahl",
+    "frage": "10 · 10 = ?",
+    "loesung": 100,
+    "tipp": "Zehn Zehner sind ein Hunderter."
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 · 6 = ?",
+    "loesung": 12,
+    "tipp": "6 verdoppeln: 6 + 6 = ?"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links die Aufgabe, dann rechts das Ergebnis.",
+    "paare": [
+     [
+      "2 · 4",
+      "8"
+     ],
+     [
+      "5 · 3",
+      "15"
+     ],
+     [
+      "10 · 7",
+      "70"
+     ],
+     [
+      "2 · 10",
+      "20"
+     ]
     ],
-    "vertiefen": [
-      { "typ": "zuordnen", "frage": "Was gehört zusammen? Tippe links die Aufgabe, dann rechts das Ergebnis.", "paare": [["2 · 4", "8"], ["5 · 3", "15"], ["10 · 7", "70"], ["2 · 10", "20"]], "tipp": "Rechne die Aufgabe zuerst im Kopf aus." },
-      { "typ": "zuordnen", "frage": "Was gehört zusammen? Tippe links die Aufgabe, dann rechts das Ergebnis.", "paare": [["5 · 6", "30"], ["2 · 5", "10"], ["10 · 4", "40"], ["5 · 9", "45"]], "tipp": "Rechne die Aufgabe zuerst im Kopf aus." },
-      { "typ": "auswahl", "frage": "Welche Aufgabe hat dasselbe Ergebnis wie 4 · 5?", "optionen": ["5 · 4", "4 + 5", "5 · 5"], "loesung": "5 · 4", "tipps": { "4 + 5": "Das ist eine Plusaufgabe. Bei der Tauschaufgabe bleibt das Malzeichen.", "5 · 5": "Bei der Tauschaufgabe tauschen die Zahlen nur den Platz: 4 · 5 wird 5 · 4." } },
-      { "typ": "auswahl", "frage": "Welche Plusaufgabe passt zu 3 · 5?", "optionen": ["5 + 5 + 5", "3 + 5", "3 + 3 + 3"], "loesung": "5 + 5 + 5", "tipps": { "3 + 5": "3 · 5 heißt: dreimal die 5.", "3 + 3 + 3": "Das ist 3 · 3. Gesucht ist dreimal die 5." } },
-      { "typ": "zahl", "frage": "3 · ? = 15", "loesung": 5, "tipp": "Welche Zahl musst du dreimal nehmen, um 15 zu bekommen? Probiere die 5er-Reihe." },
-      { "typ": "zahl", "frage": "? · 10 = 60", "loesung": 6, "tipp": "Wie viele Zehner sind 60?" },
-      { "typ": "zahl", "frage": "2 · ? = 14", "loesung": 7, "tipp": "Welche Zahl verdoppelt ergibt 14?" },
-      { "typ": "zahl", "frage": "5 · ? = 40", "loesung": 8, "tipp": "Zähle in Fünferschritten bis 40 und zähle die Schritte." }
+    "tipp": "Rechne die Aufgabe zuerst im Kopf aus."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links die Aufgabe, dann rechts das Ergebnis.",
+    "paare": [
+     [
+      "5 · 6",
+      "30"
+     ],
+     [
+      "2 · 5",
+      "10"
+     ],
+     [
+      "10 · 4",
+      "40"
+     ],
+     [
+      "5 · 9",
+      "45"
+     ]
     ],
-    "anwenden": [
-      { "typ": "zahl", "text": "4 Pinguine stehen auf einem Stein. Jeder Pinguin hat 2 Füße. Wie viele Füße sind das?", "frage": "4 · 2 = ?", "loesung": 8, "tipp": "Viermal 2 Füße: 2, 4, 6, 8." },
-      { "typ": "zahl", "text": "Eine Kugel Eis kostet 2 Euro. Lea kauft 3 Kugeln. Wie viel Euro zahlt sie?", "frage": "3 · 2 = ?", "loesung": 6, "tipp": "Dreimal 2 Euro: 2 + 2 + 2." },
-      { "typ": "zahl", "text": "In einer Packung sind 10 Stifte. Wie viele Stifte sind in 4 Packungen?", "frage": "4 · 10 = ?", "loesung": 40, "tipp": "Viermal 10: 10, 20, 30, 40." },
-      { "typ": "zahl", "text": "Auf jedem Tisch stehen 5 Becher. Es gibt 5 Tische. Wie viele Becher sind das?", "frage": "5 · 5 = ?", "loesung": 25, "tipp": "Fünfmal 5: 5, 10, 15, 20, 25." },
-      { "typ": "zahl", "text": "Tim legt 9 Paar Socken in den Schrank. Ein Paar sind 2 Socken. Wie viele Socken sind das?", "frage": "9 · 2 = ?", "loesung": 18, "tipp": "Neunmal 2 ist das Doppelte von 9." },
-      { "typ": "zahl", "text": "Ein Bus hat 10 Fenster auf jeder Seite. Wie viele Fenster sind auf 2 Seiten?", "frage": "2 · 10 = ?", "loesung": 20, "tipp": "Zweimal 10: 10 + 10." }
-    ]
-  },
-  "stand": "2026-12-05"
+    "tipp": "Rechne die Aufgabe zuerst im Kopf aus."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Aufgabe hat dasselbe Ergebnis wie 4 · 5?",
+    "optionen": [
+     "5 · 4",
+     "4 + 5",
+     "5 · 5"
+    ],
+    "loesung": "5 · 4",
+    "tipps": {
+     "4 + 5": "Das ist eine Plusaufgabe. Bei der Tauschaufgabe bleibt das Malzeichen.",
+     "5 · 5": "Bei der Tauschaufgabe tauschen die Zahlen nur den Platz: 4 · 5 wird 5 · 4."
+    }
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Plusaufgabe passt zu 3 · 5?",
+    "optionen": [
+     "5 + 5 + 5",
+     "3 + 5",
+     "3 + 3 + 3"
+    ],
+    "loesung": "5 + 5 + 5",
+    "tipps": {
+     "3 + 5": "3 · 5 heißt: dreimal die 5.",
+     "3 + 3 + 3": "Das ist 3 · 3. Gesucht ist dreimal die 5."
+    }
+   },
+   {
+    "typ": "zahl",
+    "frage": "3 · ? = 15",
+    "loesung": 5,
+    "tipp": "Welche Zahl musst du dreimal nehmen, um 15 zu bekommen? Probiere die 5er-Reihe."
+   },
+   {
+    "typ": "zahl",
+    "frage": "? · 10 = 60",
+    "loesung": 6,
+    "tipp": "Wie viele Zehner sind 60?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "2 · ? = 14",
+    "loesung": 7,
+    "tipp": "Welche Zahl verdoppelt ergibt 14?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "5 · ? = 40",
+    "loesung": 8,
+    "tipp": "Zähle in Fünferschritten bis 40 und zähle die Schritte."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zahl",
+    "text": "4 Pinguine stehen auf einem Stein. Jeder Pinguin hat 2 Füße. Wie viele Füße sind das?",
+    "frage": "4 · 2 = ?",
+    "loesung": 8,
+    "tipp": "Viermal 2 Füße: 2, 4, 6, 8."
+   },
+   {
+    "typ": "zahl",
+    "text": "Eine Kugel Eis kostet 2 Euro. Lea kauft 3 Kugeln. Wie viel Euro zahlt sie?",
+    "frage": "3 · 2 = ?",
+    "loesung": 6,
+    "tipp": "Dreimal 2 Euro: 2 + 2 + 2."
+   },
+   {
+    "typ": "zahl",
+    "text": "In einer Packung sind 10 Stifte. Wie viele Stifte sind in 4 Packungen?",
+    "frage": "4 · 10 = ?",
+    "loesung": 40,
+    "tipp": "Viermal 10: 10, 20, 30, 40."
+   },
+   {
+    "typ": "zahl",
+    "text": "Auf jedem Tisch stehen 5 Becher. Es gibt 5 Tische. Wie viele Becher sind das?",
+    "frage": "5 · 5 = ?",
+    "loesung": 25,
+    "tipp": "Fünfmal 5: 5, 10, 15, 20, 25."
+   },
+   {
+    "typ": "zahl",
+    "text": "Tim legt 9 Paar Socken in den Schrank. Ein Paar sind 2 Socken. Wie viele Socken sind das?",
+    "frage": "9 · 2 = ?",
+    "loesung": 18,
+    "tipp": "Neunmal 2 ist das Doppelte von 9."
+   },
+   {
+    "typ": "zahl",
+    "text": "Ein Bus hat 10 Fenster auf jeder Seite. Wie viele Fenster sind auf 2 Seiten?",
+    "frage": "2 · 10 = ?",
+    "loesung": 20,
+    "tipp": "Zweimal 10: 10 + 10."
+   }
+  ]
+ },
+ "stand": "2026-12-05",
+ "gruppe": "Zahlen und Rechnen",
+ "icon": "✖️",
+ "reihe": 27
 }

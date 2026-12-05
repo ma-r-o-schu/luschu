@@ -34,7 +34,9 @@
      "Oile": "Den Laut „oi“ schreibt man eu.",
      "Euhle": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🦉",
+    "sprich": "Eule"
    },
    {
     "typ": "auswahl",
@@ -49,7 +51,9 @@
      "Foier": "Den Laut „oi“ schreibt man eu.",
      "Feuher": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🔥",
+    "sprich": "Feuer"
    },
    {
     "typ": "auswahl",
@@ -64,7 +68,8 @@
      "hoite": "Den Laut „oi“ schreibt man eu.",
      "heite": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "heute"
    },
    {
     "typ": "auswahl",
@@ -79,7 +84,8 @@
      "noi": "Den Laut „oi“ schreibt man eu.",
      "nei": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "neu"
    },
    {
     "typ": "auswahl",
@@ -94,7 +100,8 @@
      "Froind": "Den Laut „oi“ schreibt man eu.",
      "Freunt": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Freund"
    },
    {
     "typ": "auswahl",
@@ -109,7 +116,8 @@
      "Loite": "Den Laut „oi“ schreibt man eu.",
      "Leite": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Leute"
    },
    {
     "typ": "auswahl",
@@ -124,7 +132,9 @@
      "Oiro": "Den Laut „oi“ schreibt man eu.",
      "Ero": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "💶",
+    "sprich": "Euro"
    },
    {
     "typ": "auswahl",
@@ -139,7 +149,9 @@
      "Zoignis": "Den Laut „oi“ schreibt man eu.",
      "Zeuknis": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "📄",
+    "sprich": "Zeugnis"
    },
    {
     "typ": "auswahl",
@@ -154,7 +166,8 @@
      "toier": "Den Laut „oi“ schreibt man eu.",
      "teua": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "teuer"
    },
    {
     "typ": "auswahl",
@@ -169,7 +182,8 @@
      "Boile": "Den Laut „oi“ schreibt man eu.",
      "Beuhle": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Beule"
    }
   ],
   "vertiefen": [
@@ -187,7 +201,8 @@
      "Oile": "Den Laut „oi“ schreibt man eu.",
      "Euhle": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🦉"
    },
    {
     "typ": "luecke",
@@ -203,7 +218,8 @@
      "Foier": "Den Laut „oi“ schreibt man eu.",
      "Feuher": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🔥"
    },
    {
     "typ": "luecke",
@@ -283,7 +299,8 @@
      "Oiro": "Den Laut „oi“ schreibt man eu.",
      "Ero": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "💶"
    },
    {
     "typ": "luecke",
@@ -299,7 +316,8 @@
      "Zoignis": "Den Laut „oi“ schreibt man eu.",
      "Zeuknis": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "📄"
    },
    {
     "typ": "luecke",
@@ -342,7 +360,8 @@
     "fehlerwort": "Oile",
     "richtig": "Eule",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🦉"
    },
    {
     "typ": "fehler_finden",
@@ -351,7 +370,8 @@
     "fehlerwort": "Foier",
     "richtig": "Feuer",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🔥"
    },
    {
     "typ": "fehler_finden",
@@ -396,7 +416,8 @@
     "fehlerwort": "Oiro",
     "richtig": "Euro",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "💶"
    },
    {
     "typ": "fehler_finden",
@@ -405,7 +426,8 @@
     "fehlerwort": "Zoignis",
     "richtig": "Zeugnis",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "📄"
    },
    {
     "typ": "fehler_finden",
@@ -426,5 +448,8 @@
     "erklaerung": "Den Laut „oi“ schreibt man eu."
    }
   ]
- }
+ },
+ "gruppe": "Richtig schreiben",
+ "icon": "🦉",
+ "reihe": 23
 }
