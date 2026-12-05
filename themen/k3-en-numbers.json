@@ -166,7 +166,8 @@
     ],
     "loesung": "one",
     "tipp": "eins heißt auf Englisch „one“.",
-    "sprichRichtig": "one"
+    "sprichRichtig": "one",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -179,7 +180,8 @@
     ],
     "loesung": "two",
     "tipp": "zwei heißt auf Englisch „two“.",
-    "sprichRichtig": "two"
+    "sprichRichtig": "two",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -192,7 +194,8 @@
     ],
     "loesung": "three",
     "tipp": "drei heißt auf Englisch „three“.",
-    "sprichRichtig": "three"
+    "sprichRichtig": "three",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -205,7 +208,8 @@
     ],
     "loesung": "four",
     "tipp": "vier heißt auf Englisch „four“.",
-    "sprichRichtig": "four"
+    "sprichRichtig": "four",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -218,7 +222,8 @@
     ],
     "loesung": "five",
     "tipp": "fünf heißt auf Englisch „five“.",
-    "sprichRichtig": "five"
+    "sprichRichtig": "five",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -231,7 +236,8 @@
     ],
     "loesung": "six",
     "tipp": "sechs heißt auf Englisch „six“.",
-    "sprichRichtig": "six"
+    "sprichRichtig": "six",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -244,7 +250,8 @@
     ],
     "loesung": "seven",
     "tipp": "sieben heißt auf Englisch „seven“.",
-    "sprichRichtig": "seven"
+    "sprichRichtig": "seven",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -257,7 +264,8 @@
     ],
     "loesung": "eight",
     "tipp": "acht heißt auf Englisch „eight“.",
-    "sprichRichtig": "eight"
+    "sprichRichtig": "eight",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -270,7 +278,8 @@
     ],
     "loesung": "nine",
     "tipp": "neun heißt auf Englisch „nine“.",
-    "sprichRichtig": "nine"
+    "sprichRichtig": "nine",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -283,7 +292,8 @@
     ],
     "loesung": "ten",
     "tipp": "zehn heißt auf Englisch „ten“.",
-    "sprichRichtig": "ten"
+    "sprichRichtig": "ten",
+    "langRichtig": "en-GB"
    }
   ],
   "anwenden": [
@@ -298,7 +308,8 @@
     ],
     "loesung": "three",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "three"
+    "sprichRichtig": "three",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -311,7 +322,8 @@
     ],
     "loesung": "two",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "two"
+    "sprichRichtig": "two",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -324,7 +336,8 @@
     ],
     "loesung": "five",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "five"
+    "sprichRichtig": "five",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -337,7 +350,8 @@
     ],
     "loesung": "four",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "four"
+    "sprichRichtig": "four",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -350,7 +364,8 @@
     ],
     "loesung": "one",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "one"
+    "sprichRichtig": "one",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -363,7 +378,8 @@
     ],
     "loesung": "six",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "six"
+    "sprichRichtig": "six",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -376,7 +392,8 @@
     ],
     "loesung": "seven",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "seven"
+    "sprichRichtig": "seven",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -389,7 +406,8 @@
     ],
     "loesung": "eight",
     "tipp": "Zähl auf Deutsch und überleg dann das englische Wort.",
-    "sprichRichtig": "eight"
+    "sprichRichtig": "eight",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -402,7 +420,8 @@
     ],
     "loesung": "three",
     "tipp": "Zähl weiter: one, two, three …",
-    "sprichRichtig": "one, two, three, four"
+    "sprichRichtig": "one, two, three, four",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -415,7 +434,8 @@
     ],
     "loesung": "seven",
     "tipp": "Zwischen six und eight kommt seven.",
-    "sprichRichtig": "six, seven, eight"
+    "sprichRichtig": "six, seven, eight",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "ordnen",

@@ -1,9 +1,10 @@
 // LuSchu Übungsecke – Offline-Cache.
 // Seiten und Themen werden beim ersten Öffnen gespeichert und danach auch ohne WLAN angezeigt.
 // Bei Netz wird im Hintergrund aktualisiert (neue Themen erscheinen beim nächsten Öffnen).
-const CACHE = "luschu-v3";
+const CACHE = "luschu-v4";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png",
   "fonts/andika-latin-400-normal.woff2", "fonts/andika-latin-700-normal.woff2", "fonts/fredoka-latin-600-normal.woff2",
+  "icon-512.png", "einrichtung.html", "impressum.html", "datenschutz.html",
   "themen/index.json", "generatoren.js"];
 
 self.addEventListener("install", e => {

@@ -192,7 +192,8 @@
     ],
     "loesung": "apple",
     "tipp": "Apfel heißt auf Englisch „apple“.",
-    "sprichRichtig": "apple"
+    "sprichRichtig": "apple",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -205,7 +206,8 @@
     ],
     "loesung": "banana",
     "tipp": "Banane heißt auf Englisch „banana“.",
-    "sprichRichtig": "banana"
+    "sprichRichtig": "banana",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -218,7 +220,8 @@
     ],
     "loesung": "orange",
     "tipp": "Orange heißt auf Englisch „orange“.",
-    "sprichRichtig": "orange"
+    "sprichRichtig": "orange",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -231,7 +234,8 @@
     ],
     "loesung": "pear",
     "tipp": "Birne heißt auf Englisch „pear“.",
-    "sprichRichtig": "pear"
+    "sprichRichtig": "pear",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -244,7 +248,8 @@
     ],
     "loesung": "strawberry",
     "tipp": "Erdbeere heißt auf Englisch „strawberry“.",
-    "sprichRichtig": "strawberry"
+    "sprichRichtig": "strawberry",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -257,7 +262,8 @@
     ],
     "loesung": "bread",
     "tipp": "Brot heißt auf Englisch „bread“.",
-    "sprichRichtig": "bread"
+    "sprichRichtig": "bread",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -270,7 +276,8 @@
     ],
     "loesung": "cheese",
     "tipp": "Käse heißt auf Englisch „cheese“.",
-    "sprichRichtig": "cheese"
+    "sprichRichtig": "cheese",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -283,7 +290,8 @@
     ],
     "loesung": "milk",
     "tipp": "Milch heißt auf Englisch „milk“.",
-    "sprichRichtig": "milk"
+    "sprichRichtig": "milk",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -296,7 +304,8 @@
     ],
     "loesung": "egg",
     "tipp": "Ei heißt auf Englisch „egg“.",
-    "sprichRichtig": "egg"
+    "sprichRichtig": "egg",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -309,7 +318,8 @@
     ],
     "loesung": "pizza",
     "tipp": "Pizza heißt auf Englisch „pizza“.",
-    "sprichRichtig": "pizza"
+    "sprichRichtig": "pizza",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -322,7 +332,8 @@
     ],
     "loesung": "cake",
     "tipp": "Kuchen heißt auf Englisch „cake“.",
-    "sprichRichtig": "cake"
+    "sprichRichtig": "cake",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -335,7 +346,8 @@
     ],
     "loesung": "carrot",
     "tipp": "Karotte heißt auf Englisch „carrot“.",
-    "sprichRichtig": "carrot"
+    "sprichRichtig": "carrot",
+    "langRichtig": "en-GB"
    }
   ],
   "anwenden": [
@@ -350,7 +362,8 @@
     ],
     "loesung": "like",
     "tipp": "Ich mag … heißt: I like …",
-    "sprichRichtig": "I like apples. 😋"
+    "sprichRichtig": "I like apples. 😋",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -363,7 +376,8 @@
     ],
     "loesung": "like",
     "tipp": "Ich mag nicht … heißt: I don't like …",
-    "sprichRichtig": "I don't like carrots. 😖"
+    "sprichRichtig": "I don't like carrots. 😖",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -376,7 +390,8 @@
     ],
     "loesung": "do",
     "tipp": "Kurze Antwort: Yes, I do.",
-    "sprichRichtig": "Do you like pizza? – Yes, I do."
+    "sprichRichtig": "Do you like pizza? – Yes, I do.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -389,7 +404,8 @@
     ],
     "loesung": "don't",
     "tipp": "Kurze Antwort mit Nein: No, I don't.",
-    "sprichRichtig": "Do you like cake? – No, I don't."
+    "sprichRichtig": "Do you like cake? – No, I don't.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -402,7 +418,8 @@
     ],
     "loesung": "banana",
     "tipp": "Welches Obst ist gelb?",
-    "sprichRichtig": "A banana is yellow. 🍌"
+    "sprichRichtig": "A banana is yellow. 🍌",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -415,7 +432,8 @@
     ],
     "loesung": "milk",
     "tipp": "Was gibt die Kuh?",
-    "sprichRichtig": "A cow gives milk. 🥛"
+    "sprichRichtig": "A cow gives milk. 🥛",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -428,7 +446,8 @@
     ],
     "loesung": "egg",
     "tipp": "Was legt das Huhn?",
-    "sprichRichtig": "A hen lays an egg. 🥚"
+    "sprichRichtig": "A hen lays an egg. 🥚",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -441,7 +460,8 @@
     ],
     "loesung": "strawberry",
     "tipp": "Was ist klein und rot?",
-    "sprichRichtig": "A strawberry is red and small. 🍓"
+    "sprichRichtig": "A strawberry is red and small. 🍓",
+    "langRichtig": "en-GB"
    }
   ]
  },

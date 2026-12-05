@@ -166,7 +166,8 @@
     ],
     "loesung": "mum",
     "tipp": "Mama heißt auf Englisch „mum“.",
-    "sprichRichtig": "mum"
+    "sprichRichtig": "mum",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -179,7 +180,8 @@
     ],
     "loesung": "dad",
     "tipp": "Papa heißt auf Englisch „dad“.",
-    "sprichRichtig": "dad"
+    "sprichRichtig": "dad",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -192,7 +194,8 @@
     ],
     "loesung": "sister",
     "tipp": "Schwester heißt auf Englisch „sister“.",
-    "sprichRichtig": "sister"
+    "sprichRichtig": "sister",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -205,7 +208,8 @@
     ],
     "loesung": "brother",
     "tipp": "Bruder heißt auf Englisch „brother“.",
-    "sprichRichtig": "brother"
+    "sprichRichtig": "brother",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -218,7 +222,8 @@
     ],
     "loesung": "grandma",
     "tipp": "Oma heißt auf Englisch „grandma“.",
-    "sprichRichtig": "grandma"
+    "sprichRichtig": "grandma",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -231,7 +236,8 @@
     ],
     "loesung": "grandpa",
     "tipp": "Opa heißt auf Englisch „grandpa“.",
-    "sprichRichtig": "grandpa"
+    "sprichRichtig": "grandpa",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -244,7 +250,8 @@
     ],
     "loesung": "baby",
     "tipp": "Baby heißt auf Englisch „baby“.",
-    "sprichRichtig": "baby"
+    "sprichRichtig": "baby",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -257,7 +264,8 @@
     ],
     "loesung": "house",
     "tipp": "Haus heißt auf Englisch „house“.",
-    "sprichRichtig": "house"
+    "sprichRichtig": "house",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -270,7 +278,8 @@
     ],
     "loesung": "bed",
     "tipp": "Bett heißt auf Englisch „bed“.",
-    "sprichRichtig": "bed"
+    "sprichRichtig": "bed",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -283,7 +292,8 @@
     ],
     "loesung": "kitchen",
     "tipp": "Küche heißt auf Englisch „kitchen“.",
-    "sprichRichtig": "kitchen"
+    "sprichRichtig": "kitchen",
+    "langRichtig": "en-GB"
    }
   ],
   "anwenden": [
@@ -298,7 +308,8 @@
     ],
     "loesung": "grandma",
     "tipp": "Wer ist auf dem Bild?",
-    "sprichRichtig": "This is my grandma. 👵"
+    "sprichRichtig": "This is my grandma. 👵",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -311,7 +322,8 @@
     ],
     "loesung": "dad",
     "tipp": "Wer ist auf dem Bild?",
-    "sprichRichtig": "This is my dad. 👨"
+    "sprichRichtig": "This is my dad. 👨",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -324,7 +336,8 @@
     ],
     "loesung": "brother",
     "tipp": "Ein Junge – Bruder.",
-    "sprichRichtig": "I've got a brother. 👦"
+    "sprichRichtig": "I've got a brother. 👦",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -337,7 +350,8 @@
     ],
     "loesung": "sister",
     "tipp": "Ein Mädchen – Schwester.",
-    "sprichRichtig": "I've got a sister. 👧"
+    "sprichRichtig": "I've got a sister. 👧",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -350,7 +364,8 @@
     ],
     "loesung": "bed",
     "tipp": "Wo schläfst du?",
-    "sprichRichtig": "I sleep in my bed. 🛏️"
+    "sprichRichtig": "I sleep in my bed. 🛏️",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -363,7 +378,8 @@
     ],
     "loesung": "kitchen",
     "tipp": "Wo wird gekocht?",
-    "sprichRichtig": "Mum cooks in the kitchen. 🍳"
+    "sprichRichtig": "Mum cooks in the kitchen. 🍳",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -376,7 +392,8 @@
     ],
     "loesung": "live",
     "tipp": "Ich wohne heißt: I live.",
-    "sprichRichtig": "I live in a house."
+    "sprichRichtig": "I live in a house.",
+    "langRichtig": "en-GB"
    }
   ]
  },

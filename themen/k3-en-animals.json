@@ -218,7 +218,8 @@
     ],
     "loesung": "dog",
     "tipp": "Hund heißt auf Englisch „dog“.",
-    "sprichRichtig": "dog"
+    "sprichRichtig": "dog",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -231,7 +232,8 @@
     ],
     "loesung": "cat",
     "tipp": "Katze heißt auf Englisch „cat“.",
-    "sprichRichtig": "cat"
+    "sprichRichtig": "cat",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -244,7 +246,8 @@
     ],
     "loesung": "mouse",
     "tipp": "Maus heißt auf Englisch „mouse“.",
-    "sprichRichtig": "mouse"
+    "sprichRichtig": "mouse",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -257,7 +260,8 @@
     ],
     "loesung": "rabbit",
     "tipp": "Kaninchen heißt auf Englisch „rabbit“.",
-    "sprichRichtig": "rabbit"
+    "sprichRichtig": "rabbit",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -270,7 +274,8 @@
     ],
     "loesung": "bird",
     "tipp": "Vogel heißt auf Englisch „bird“.",
-    "sprichRichtig": "bird"
+    "sprichRichtig": "bird",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -283,7 +288,8 @@
     ],
     "loesung": "fish",
     "tipp": "Fisch heißt auf Englisch „fish“.",
-    "sprichRichtig": "fish"
+    "sprichRichtig": "fish",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -296,7 +302,8 @@
     ],
     "loesung": "horse",
     "tipp": "Pferd heißt auf Englisch „horse“.",
-    "sprichRichtig": "horse"
+    "sprichRichtig": "horse",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -309,7 +316,8 @@
     ],
     "loesung": "cow",
     "tipp": "Kuh heißt auf Englisch „cow“.",
-    "sprichRichtig": "cow"
+    "sprichRichtig": "cow",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -322,7 +330,8 @@
     ],
     "loesung": "pig",
     "tipp": "Schwein heißt auf Englisch „pig“.",
-    "sprichRichtig": "pig"
+    "sprichRichtig": "pig",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -335,7 +344,8 @@
     ],
     "loesung": "duck",
     "tipp": "Ente heißt auf Englisch „duck“.",
-    "sprichRichtig": "duck"
+    "sprichRichtig": "duck",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -348,7 +358,8 @@
     ],
     "loesung": "sheep",
     "tipp": "Schaf heißt auf Englisch „sheep“.",
-    "sprichRichtig": "sheep"
+    "sprichRichtig": "sheep",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -361,7 +372,8 @@
     ],
     "loesung": "elephant",
     "tipp": "Elefant heißt auf Englisch „elephant“.",
-    "sprichRichtig": "elephant"
+    "sprichRichtig": "elephant",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -374,7 +386,8 @@
     ],
     "loesung": "lion",
     "tipp": "Löwe heißt auf Englisch „lion“.",
-    "sprichRichtig": "lion"
+    "sprichRichtig": "lion",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -387,7 +400,8 @@
     ],
     "loesung": "monkey",
     "tipp": "Affe heißt auf Englisch „monkey“.",
-    "sprichRichtig": "monkey"
+    "sprichRichtig": "monkey",
+    "langRichtig": "en-GB"
    }
   ],
   "anwenden": [
@@ -402,7 +416,8 @@
     ],
     "loesung": "cow",
     "tipp": "Welches Tier macht muh?",
-    "sprichRichtig": "A cow says „moo“."
+    "sprichRichtig": "A cow says „moo“.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -415,7 +430,8 @@
     ],
     "loesung": "dog",
     "tipp": "Welches Tier bellt?",
-    "sprichRichtig": "A dog says „woof“."
+    "sprichRichtig": "A dog says „woof“.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -428,7 +444,8 @@
     ],
     "loesung": "cat",
     "tipp": "Welches Tier miaut?",
-    "sprichRichtig": "A cat says „miaow“."
+    "sprichRichtig": "A cat says „miaow“.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -441,7 +458,8 @@
     ],
     "loesung": "duck",
     "tipp": "Welches Tier quakt?",
-    "sprichRichtig": "A duck says „quack“."
+    "sprichRichtig": "A duck says „quack“.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -454,7 +472,8 @@
     ],
     "loesung": "fish",
     "tipp": "Wer lebt im Wasser?",
-    "sprichRichtig": "A fish can swim."
+    "sprichRichtig": "A fish can swim.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -467,7 +486,8 @@
     ],
     "loesung": "bird",
     "tipp": "Wer hat Flügel?",
-    "sprichRichtig": "A bird can fly."
+    "sprichRichtig": "A bird can fly.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -480,7 +500,8 @@
     ],
     "loesung": "rabbit",
     "tipp": "Was ist auf dem Bild?",
-    "sprichRichtig": "I've got a pet. It's a rabbit. 🐰"
+    "sprichRichtig": "I've got a pet. It's a rabbit. 🐰",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -493,7 +514,8 @@
     ],
     "loesung": "elephant",
     "tipp": "Welches Tier ist groß und grau?",
-    "sprichRichtig": "The elephant is big and grey. 🐘"
+    "sprichRichtig": "The elephant is big and grey. 🐘",
+    "langRichtig": "en-GB"
    }
   ]
  },

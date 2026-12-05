@@ -166,7 +166,8 @@
     ],
     "loesung": "pencil",
     "tipp": "Bleistift heißt auf Englisch „pencil“.",
-    "sprichRichtig": "pencil"
+    "sprichRichtig": "pencil",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -179,7 +180,8 @@
     ],
     "loesung": "book",
     "tipp": "Buch heißt auf Englisch „book“.",
-    "sprichRichtig": "book"
+    "sprichRichtig": "book",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -192,7 +194,8 @@
     ],
     "loesung": "ruler",
     "tipp": "Lineal heißt auf Englisch „ruler“.",
-    "sprichRichtig": "ruler"
+    "sprichRichtig": "ruler",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -205,7 +208,8 @@
     ],
     "loesung": "scissors",
     "tipp": "Schere heißt auf Englisch „scissors“.",
-    "sprichRichtig": "scissors"
+    "sprichRichtig": "scissors",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -218,7 +222,8 @@
     ],
     "loesung": "schoolbag",
     "tipp": "Schulranzen heißt auf Englisch „schoolbag“.",
-    "sprichRichtig": "schoolbag"
+    "sprichRichtig": "schoolbag",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -231,7 +236,8 @@
     ],
     "loesung": "crayon",
     "tipp": "Wachsmalstift heißt auf Englisch „crayon“.",
-    "sprichRichtig": "crayon"
+    "sprichRichtig": "crayon",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -244,7 +250,8 @@
     ],
     "loesung": "pen",
     "tipp": "Füller heißt auf Englisch „pen“.",
-    "sprichRichtig": "pen"
+    "sprichRichtig": "pen",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -257,7 +264,8 @@
     ],
     "loesung": "glue",
     "tipp": "Kleber heißt auf Englisch „glue“.",
-    "sprichRichtig": "glue"
+    "sprichRichtig": "glue",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -270,7 +278,8 @@
     ],
     "loesung": "teacher",
     "tipp": "Lehrerin heißt auf Englisch „teacher“.",
-    "sprichRichtig": "teacher"
+    "sprichRichtig": "teacher",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -283,7 +292,8 @@
     ],
     "loesung": "computer",
     "tipp": "Computer heißt auf Englisch „computer“.",
-    "sprichRichtig": "computer"
+    "sprichRichtig": "computer",
+    "langRichtig": "en-GB"
    }
   ],
   "anwenden": [
@@ -298,7 +308,8 @@
     ],
     "loesung": "pencil",
     "tipp": "Was ist auf dem Bild?",
-    "sprichRichtig": "I've got a pencil in my schoolbag. ✏️"
+    "sprichRichtig": "I've got a pencil in my schoolbag. ✏️",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -311,7 +322,8 @@
     ],
     "loesung": "book",
     "tipp": "Ein Buch öffnet man.",
-    "sprichRichtig": "Open your book! 📕"
+    "sprichRichtig": "Open your book! 📕",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -324,7 +336,8 @@
     ],
     "loesung": "up",
     "tipp": "Aufstehen heißt: Stand up!",
-    "sprichRichtig": "Stand up!"
+    "sprichRichtig": "Stand up!",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -337,7 +350,8 @@
     ],
     "loesung": "down",
     "tipp": "Hinsetzen heißt: Sit down!",
-    "sprichRichtig": "Sit down!"
+    "sprichRichtig": "Sit down!",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",

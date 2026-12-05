@@ -305,7 +305,7 @@ function drawRound(t, b, pool){
 function next(){
   if (!$("#pane") || !R) return;
   if (!R.queue.length) return finish();
-  R.task = R.queue.shift(); R.wrong = false; window.__aufgabe = R.task;
+  R.task = R.queue.shift(); R.wrong = false; R.tries = 0; window.__aufgabe = R.task;
   const p = $("#pane");
   p.innerHTML = `<div class="prog"><i style="width:${Math.round(R.done / R.total * 100)}%"></i></div><div id="ex"></div><div class="tip" id="tip" aria-live="polite"></div>`;
   (TYPES[R.task.typ] || TYPES.auswahl)(R.task, $("#ex"));
@@ -318,12 +318,16 @@ function next(){
 function sayBtn(text){ return `<button class="say" aria-label="Vorlesen" data-say="${esc(text)}">${SAY}</button>`; }
 function wireSay(root){ root.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say, b.dataset.lang || "de-DE")); }
 function tipFor(task, chosen){ return (task.tipps && chosen != null && task.tipps[chosen]) || task.tipp || "Schau noch einmal genau hin. Du schaffst das!"; }
+// Gestufte Hilfe: beim ersten Fehlversuch nur ein sanfter Denkanstoß, ab dem zweiten der konkrete Tipp
+const SANFT = "Fast! Schau noch einmal genau hin.";
+function hilfe(task, chosen){ return R.tries <= 1 ? SANFT : tipFor(task, chosen); }
 function showTip(text, good){ $("#tip").innerHTML = `<span class="ic" style="background:${good ? "var(--ok)" : "var(--sun)"}">${good ? "✓" : "!"}</span><span>${esc(text)}</span>`; }
-function wrong(task, chosen){
+function wrong(task, chosen, text){
   if (!R.wrong) { R.wrong = true; R.errors++; R.total++; R.queue.push(task); }
-  showTip(tipFor(task, chosen), false);
+  R.tries = (R.tries || 0) + 1;
+  showTip(text || hilfe(task, chosen), false);
 }
-function right(msg){ if (R.task && R.task.sprichRichtig) setTimeout(() => speak(R.task.sprichRichtig, R.task.langRichtig || "en-GB"), 150); R.done++; showTip(msg || ["Super!", "Richtig!", "Klasse gemacht!", "Genau so!"][Math.floor(Math.random() * 4)], true); setTimeout(next, 900); }
+function right(msg){ if (R.task && R.task.sprichRichtig) setTimeout(() => speak(R.task.sprichRichtig, R.task.langRichtig || R.task.lang || R.t.sprache || "de-DE"), 150); R.done++; showTip(msg || ["Super!", "Richtig!", "Klasse gemacht!", "Genau so!"][Math.floor(Math.random() * 4)], true); setTimeout(next, 900); }
 function finish(){
   const n = R.errors === 0 ? 3 : R.errors <= 2 ? 2 : 1;
   saveStars(R.t.id, R.b, n); track("runde-beendet/" + R.t.id + "/" + R.b);
@@ -370,7 +374,7 @@ const TYPES = {
     wireSay(el);
     el.querySelectorAll(".opt").forEach(b => b.onclick = () => { if (b.disabled) return;
       if (task.teile[+b.dataset.i] === task.teile[pos]) { $("#built").insertAdjacentHTML("beforeend", `<span>${esc(task.teile[pos])}</span>`); b.disabled = true; b.style.visibility = "hidden"; pos++; $("#tip").innerHTML = ""; if (pos === task.teile.length) right(); }
-      else wrong(task, null); });
+      else wrong(task, null, pos === 0 ? "Dieser Teil kommt nicht als Erstes. Welcher Teil steht am Anfang?" : "Dieser Teil passt hier noch nicht. Denk an die Reihenfolge und sprich den Satz leise mit."); });
   },
   fehler_finden(task, el){
     const words = task.text.split(/\s+/);
@@ -382,7 +386,7 @@ const TYPES = {
     el.querySelectorAll(".opt").forEach(b => b.onclick = () => { if (b.disabled) return;
       const w = clean(words[+b.dataset.i]);
       if (w === task.fehlerwort) { b.textContent = words[+b.dataset.i].replace(task.fehlerwort, task.richtig); b.classList.add("ok"); el.querySelectorAll(".opt").forEach(x => x.disabled = true); right("Gefunden! Richtig heißt es: " + task.richtig + "." + (task.erklaerung ? " " + task.erklaerung : "")); }
-      else { b.classList.add("no"); b.disabled = true; wrong(task, null); $("#tip").lastChild.textContent = "„" + w + "“ ist richtig geschrieben. " + tipFor(task, null); } });
+      else { b.classList.add("no"); b.disabled = true; wrong(task, null, "„" + w + "“ ist richtig geschrieben. " + (R.tries <= 1 ? SANFT : tipFor(task, null))); } });
   },
   zuordnen(task, el){
     let sel = null, left = task.paare.length;
@@ -395,7 +399,9 @@ const TYPES = {
       if (b.dataset.s === "l") { el.querySelectorAll("[data-s=l]").forEach(x => x.classList.remove("sel")); b.classList.add("sel"); sel = b; $("#tip").innerHTML = ""; return; }
       if (!sel) { showTip("Tippe zuerst links ein Wort an.", false); return; }
       if (sel.dataset.i === b.dataset.i) { [sel, b].forEach(x => { x.classList.remove("sel"); x.classList.add("done"); x.disabled = true; }); sel = null; left--; $("#tip").innerHTML = ""; if (!left) right(); }
-      else { b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 700); wrong(task, null); } });
+      else { b.classList.add("no"); setTimeout(() => b.classList.remove("no"), 700);
+        sel.classList.remove("sel"); sel = null;
+        wrong(task, null, "Das passt nicht zusammen. Tippe das linke Wort noch einmal an und such ein anderes rechts."); } });
   },
   spuren(task, el){
     el.innerHTML = `<div class="q">${sayBtn(task.frage || "Fahre die Linie mit dem Finger nach.")}<span>${esc(task.frage || "Fahre die Linie mit dem Finger nach. Starte beim grünen Punkt.")}</span></div>
@@ -566,7 +572,7 @@ window.addEventListener("hashchange", route);
 load().then(route).catch(e => { app.innerHTML = `<p class="empty">Die Übungen konnten nicht geladen werden. Bitte später noch einmal versuchen.</p>`; console.error(e); });
 
 /* ================= Offline ================= */
-if ("serviceWorker" in navigator && location.protocol === "https:" && /github\.io$/.test(location.hostname)) {
+if ("serviceWorker" in navigator && ((location.protocol === "https:" && location.hostname) || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
   try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch(e) {}
 }
 })();

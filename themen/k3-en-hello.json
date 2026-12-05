@@ -166,7 +166,8 @@
     ],
     "loesung": "Hello",
     "tipp": "Hallo heißt auf Englisch „Hello“.",
-    "sprichRichtig": "Hello"
+    "sprichRichtig": "Hello",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -179,7 +180,8 @@
     ],
     "loesung": "Goodbye",
     "tipp": "Auf Wiedersehen heißt auf Englisch „Goodbye“.",
-    "sprichRichtig": "Goodbye"
+    "sprichRichtig": "Goodbye",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -192,7 +194,8 @@
     ],
     "loesung": "Good morning",
     "tipp": "Guten Morgen heißt auf Englisch „Good morning“.",
-    "sprichRichtig": "Good morning"
+    "sprichRichtig": "Good morning",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -205,7 +208,8 @@
     ],
     "loesung": "Good night",
     "tipp": "Gute Nacht heißt auf Englisch „Good night“.",
-    "sprichRichtig": "Good night"
+    "sprichRichtig": "Good night",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -218,7 +222,8 @@
     ],
     "loesung": "happy",
     "tipp": "fröhlich heißt auf Englisch „happy“.",
-    "sprichRichtig": "happy"
+    "sprichRichtig": "happy",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -231,7 +236,8 @@
     ],
     "loesung": "sad",
     "tipp": "traurig heißt auf Englisch „sad“.",
-    "sprichRichtig": "sad"
+    "sprichRichtig": "sad",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -244,7 +250,8 @@
     ],
     "loesung": "angry",
     "tipp": "wütend heißt auf Englisch „angry“.",
-    "sprichRichtig": "angry"
+    "sprichRichtig": "angry",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -257,7 +264,8 @@
     ],
     "loesung": "tired",
     "tipp": "müde heißt auf Englisch „tired“.",
-    "sprichRichtig": "tired"
+    "sprichRichtig": "tired",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -270,7 +278,8 @@
     ],
     "loesung": "fine",
     "tipp": "gut heißt auf Englisch „fine“.",
-    "sprichRichtig": "fine"
+    "sprichRichtig": "fine",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -283,7 +292,8 @@
     ],
     "loesung": "thank you",
     "tipp": "danke heißt auf Englisch „thank you“.",
-    "sprichRichtig": "thank you"
+    "sprichRichtig": "thank you",
+    "langRichtig": "en-GB"
    }
   ],
   "anwenden": [
@@ -298,7 +308,8 @@
     ],
     "loesung": "name",
     "tipp": "Nach dem Namen fragst du mit „What's your name?“",
-    "sprichRichtig": "What's your name? – My name is Lena."
+    "sprichRichtig": "What's your name? – My name is Lena.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -311,7 +322,8 @@
     ],
     "loesung": "are",
     "tipp": "Es heißt: How are you?",
-    "sprichRichtig": "How are you? – I'm fine, thank you."
+    "sprichRichtig": "How are you? – I'm fine, thank you.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -324,7 +336,8 @@
     ],
     "loesung": "name",
     "tipp": "My name is … = Ich heiße …",
-    "sprichRichtig": "My name is Tom."
+    "sprichRichtig": "My name is Tom.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -337,7 +350,8 @@
     ],
     "loesung": "am",
     "tipp": "Bei „I“ steht immer „am“: I am = I'm.",
-    "sprichRichtig": "I am happy."
+    "sprichRichtig": "I am happy.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -350,7 +364,8 @@
     ],
     "loesung": "morning",
     "tipp": "Am Morgen sagst du: Good morning!",
-    "sprichRichtig": "Good morning! (am Morgen)"
+    "sprichRichtig": "Good morning! (am Morgen)",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -363,7 +378,8 @@
     ],
     "loesung": "night",
     "tipp": "Vor dem Schlafen sagst du: Good night!",
-    "sprichRichtig": "Good night! (vor dem Schlafen)"
+    "sprichRichtig": "Good night! (vor dem Schlafen)",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -376,7 +392,8 @@
     ],
     "loesung": "eight",
     "tipp": "Hier passt eine Zahl: I'm eight.",
-    "sprichRichtig": "How old are you? – I'm eight."
+    "sprichRichtig": "How old are you? – I'm eight.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -389,7 +406,8 @@
     ],
     "loesung": "you",
     "tipp": "Danke heißt: Thank you!",
-    "sprichRichtig": "Thank you!"
+    "sprichRichtig": "Thank you!",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "ordnen",

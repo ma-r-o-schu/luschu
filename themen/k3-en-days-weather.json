@@ -126,7 +126,8 @@
     ],
     "loesung": "Monday",
     "tipp": "Montag heißt „Monday“.",
-    "sprichRichtig": "Monday"
+    "sprichRichtig": "Monday",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -138,7 +139,8 @@
     ],
     "loesung": "Tuesday",
     "tipp": "Dienstag heißt „Tuesday“.",
-    "sprichRichtig": "Tuesday"
+    "sprichRichtig": "Tuesday",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -150,7 +152,8 @@
     ],
     "loesung": "Wednesday",
     "tipp": "Mittwoch heißt „Wednesday“.",
-    "sprichRichtig": "Wednesday"
+    "sprichRichtig": "Wednesday",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -162,7 +165,8 @@
     ],
     "loesung": "Thursday",
     "tipp": "Donnerstag heißt „Thursday“.",
-    "sprichRichtig": "Thursday"
+    "sprichRichtig": "Thursday",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -174,7 +178,8 @@
     ],
     "loesung": "Friday",
     "tipp": "Freitag heißt „Friday“.",
-    "sprichRichtig": "Friday"
+    "sprichRichtig": "Friday",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -186,7 +191,8 @@
     ],
     "loesung": "Saturday",
     "tipp": "Samstag heißt „Saturday“.",
-    "sprichRichtig": "Saturday"
+    "sprichRichtig": "Saturday",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "auswahl",
@@ -198,7 +204,8 @@
     ],
     "loesung": "Sunday",
     "tipp": "Sonntag heißt „Sunday“.",
-    "sprichRichtig": "Sunday"
+    "sprichRichtig": "Sunday",
+    "langRichtig": "en-GB"
    }
   ],
   "anwenden": [
@@ -235,7 +242,8 @@
     ],
     "loesung": "sunny",
     "tipp": "Die Sonne scheint.",
-    "sprichRichtig": "It's sunny. ☀️"
+    "sprichRichtig": "It's sunny. ☀️",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -248,7 +256,8 @@
     ],
     "loesung": "rainy",
     "tipp": "Es regnet.",
-    "sprichRichtig": "It's rainy. 🌧️"
+    "sprichRichtig": "It's rainy. 🌧️",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -261,7 +270,8 @@
     ],
     "loesung": "snowy",
     "tipp": "Es schneit.",
-    "sprichRichtig": "It's snowy. ❄️"
+    "sprichRichtig": "It's snowy. ❄️",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -274,7 +284,8 @@
     ],
     "loesung": "weather",
     "tipp": "Nach dem Wetter fragst du: What's the weather like?",
-    "sprichRichtig": "What's the weather like? – It's cloudy."
+    "sprichRichtig": "What's the weather like? – It's cloudy.",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -287,7 +298,8 @@
     ],
     "loesung": "Friday",
     "tipp": "Freitag heißt Friday.",
-    "sprichRichtig": "Today is Friday. (Freitag)"
+    "sprichRichtig": "Today is Friday. (Freitag)",
+    "langRichtig": "en-GB"
    },
    {
     "typ": "luecke",
@@ -300,7 +312,8 @@
     ],
     "loesung": "Sunday",
     "tipp": "Das Wochenende: Samstag und Sonntag.",
-    "sprichRichtig": "The weekend is Saturday and Sunday."
+    "sprichRichtig": "The weekend is Saturday and Sunday.",
+    "langRichtig": "en-GB"
    }
   ]
  },
