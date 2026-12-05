@@ -22,233 +22,233 @@
  "bereiche": {
   "ueben": [
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Mitlaut (Konsonant)",
-     "Selbstlaut (Vokal)"
-    ],
-    "loesung": "Mitlaut (Konsonant)",
-    "tipps": {
-     "Selbstlaut (Vokal)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "*B*anane"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Selbstlaut (Vokal)",
-     "Mitlaut (Konsonant)"
-    ],
-    "loesung": "Selbstlaut (Vokal)",
-    "tipps": {
-     "Mitlaut (Konsonant)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "H*o*se"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Selbstlaut (Vokal)",
-     "Mitlaut (Konsonant)"
-    ],
-    "loesung": "Selbstlaut (Vokal)",
-    "tipps": {
-     "Mitlaut (Konsonant)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "Ig*e*l"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Selbstlaut (Vokal)",
-     "Mitlaut (Konsonant)"
-    ],
-    "loesung": "Selbstlaut (Vokal)",
-    "tipps": {
-     "Mitlaut (Konsonant)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "Tom*a*te"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Mitlaut (Konsonant)",
-     "Selbstlaut (Vokal)"
-    ],
-    "loesung": "Mitlaut (Konsonant)",
-    "tipps": {
-     "Selbstlaut (Vokal)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "*S*ofa"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Mitlaut (Konsonant)",
-     "Selbstlaut (Vokal)"
-    ],
-    "loesung": "Mitlaut (Konsonant)",
-    "tipps": {
-     "Selbstlaut (Vokal)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "E*n*te"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Selbstlaut (Vokal)",
-     "Mitlaut (Konsonant)"
-    ],
-    "loesung": "Selbstlaut (Vokal)",
-    "tipps": {
-     "Mitlaut (Konsonant)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "*U*hu"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Mitlaut (Konsonant)",
-     "Selbstlaut (Vokal)"
-    ],
-    "loesung": "Mitlaut (Konsonant)",
-    "tipps": {
-     "Selbstlaut (Vokal)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "Mon*d*"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Mitlaut (Konsonant)",
-     "Selbstlaut (Vokal)"
-    ],
-    "loesung": "Mitlaut (Konsonant)",
-    "tipps": {
-     "Selbstlaut (Vokal)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "Fis*c*h"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Selbstlaut (Vokal)",
-     "Mitlaut (Konsonant)"
-    ],
-    "loesung": "Selbstlaut (Vokal)",
-    "tipps": {
-     "Mitlaut (Konsonant)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "Kerz*e*"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Mitlaut (Konsonant)",
-     "Selbstlaut (Vokal)"
-    ],
-    "loesung": "Mitlaut (Konsonant)",
-    "tipps": {
-     "Selbstlaut (Vokal)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "*L*ampe"
+    "typ": "gen",
+    "gen": "vokal-markiert"
    },
    {
-    "typ": "auswahl",
-    "frage": "Ist der markierte Buchstabe ein Selbstlaut (Vokal) oder ein Mitlaut (Konsonant)?",
-    "optionen": [
-     "Selbstlaut (Vokal)",
-     "Mitlaut (Konsonant)"
-    ],
-    "loesung": "Selbstlaut (Vokal)",
-    "tipps": {
-     "Mitlaut (Konsonant)": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute."
-    },
-    "tipp": "Selbstlaute sind a, e, i, o, u (und ä, ö, ü). Alle anderen Buchstaben sind Mitlaute.",
-    "satz": "N*u*del"
+    "typ": "gen",
+    "gen": "vokal-markiert"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokal-markiert"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokal-markiert"
    }
   ],
   "vertiefen": [
    {
-    "typ": "zahl",
-    "frage": "„Banane“ hat ? Selbstlaute.",
-    "loesung": 3,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    },
    {
-    "typ": "zahl",
-    "frage": "„Tomate“ hat ? Selbstlaute.",
-    "loesung": 3,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    },
    {
-    "typ": "zahl",
-    "frage": "„Sofa“ hat ? Selbstlaute.",
-    "loesung": 2,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    },
    {
-    "typ": "zahl",
-    "frage": "„Igel“ hat ? Selbstlaute.",
-    "loesung": 2,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    },
    {
-    "typ": "zahl",
-    "frage": "„Katze“ hat ? Selbstlaute.",
-    "loesung": 2,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    },
    {
-    "typ": "zahl",
-    "frage": "„Elefant“ hat ? Selbstlaute.",
-    "loesung": 3,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    },
    {
-    "typ": "zahl",
-    "frage": "„Rakete“ hat ? Selbstlaute.",
-    "loesung": 3,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    },
    {
-    "typ": "zahl",
-    "frage": "„Pinguin“ hat ? Selbstlaute.",
-    "loesung": 3,
-    "tipp": "Zeig auf jeden Buchstaben: a, e, i, o, u sind Selbstlaute. Zähle sie.",
-    "text": "Zähle die Selbstlaute."
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
+   },
+   {
+    "typ": "gen",
+    "gen": "vokale-zaehlen"
    }
   ],
   "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welcher Doppellaut fehlt?",
+    "text": "Der Tr___m war schön.",
+    "optionen": [
+     "au",
+     "ei",
+     "eu"
+    ],
+    "loesung": "au",
+    "tipps": {
+     "ei": "Sprich das Wort langsam: Traum.",
+     "eu": "Sprich das Wort langsam: Traum."
+    },
+    "tipp": "Sprich das Wort langsam: Traum."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Doppellaut fehlt?",
+    "text": "Der Br___ ist warm.",
+    "optionen": [
+     "ei",
+     "au",
+     "eu"
+    ],
+    "loesung": "ei",
+    "tipps": {
+     "au": "Sprich das Wort langsam: Brei.",
+     "eu": "Sprich das Wort langsam: Brei."
+    },
+    "tipp": "Sprich das Wort langsam: Brei."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Doppellaut fehlt?",
+    "text": "Das Pferd frisst H___.",
+    "optionen": [
+     "eu",
+     "au",
+     "ei"
+    ],
+    "loesung": "eu",
+    "tipps": {
+     "au": "Sprich das Wort langsam: Heu.",
+     "ei": "Sprich das Wort langsam: Heu."
+    },
+    "tipp": "Sprich das Wort langsam: Heu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Doppellaut fehlt?",
+    "text": "Mein B___ch ist voll.",
+    "optionen": [
+     "au",
+     "ei",
+     "eu"
+    ],
+    "loesung": "au",
+    "tipps": {
+     "ei": "Sprich das Wort langsam: Bauch.",
+     "eu": "Sprich das Wort langsam: Bauch."
+    },
+    "tipp": "Sprich das Wort langsam: Bauch."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Doppellaut fehlt?",
+    "text": "Der St___n ist hart.",
+    "optionen": [
+     "ei",
+     "au",
+     "eu"
+    ],
+    "loesung": "ei",
+    "tipps": {
+     "au": "Sprich das Wort langsam: Stein.",
+     "eu": "Sprich das Wort langsam: Stein."
+    },
+    "tipp": "Sprich das Wort langsam: Stein."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Doppellaut fehlt?",
+    "text": "Am Turm ist ein Kr___z.",
+    "optionen": [
+     "eu",
+     "au",
+     "ei"
+    ],
+    "loesung": "eu",
+    "tipps": {
+     "au": "Sprich das Wort langsam: Kreuz.",
+     "ei": "Sprich das Wort langsam: Kreuz."
+    },
+    "tipp": "Sprich das Wort langsam: Kreuz."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welcher Doppellaut fehlt?",
+    "text": "Der Z___n ist hoch.",
+    "optionen": [
+     "au",
+     "ei",
+     "eu"
+    ],
+    "loesung": "au",
+    "tipps": {
+     "ei": "Sprich das Wort langsam: Zaun.",
+     "eu": "Sprich das Wort langsam: Zaun."
+    },
+    "tipp": "Sprich das Wort langsam: Zaun."
+   },
    {
     "typ": "luecke",
     "frage": "Welcher Doppellaut fehlt?",

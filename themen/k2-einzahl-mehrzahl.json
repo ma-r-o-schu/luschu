@@ -102,7 +102,8 @@
     "tipps": {
      "die Asts": "Bei diesem Wort hängt man kein -s an. Sprich: viele Ä-ste.",
      "die Aste": "Fast! Hör genau hin: Aus a wird ä."
-    }
+    },
+    "bild": "🌿"
    },
    {
     "typ": "auswahl",
@@ -132,7 +133,8 @@
     "tipps": {
      "die Kinds": "Bei diesem Wort hängt man kein -s an. Sprich: viele Kin-der.",
      "die Kinde": "Fast! Hör auf das Ende: Kin-der."
-    }
+    },
+    "bild": "🧒"
    },
    {
     "typ": "auswahl",
@@ -147,7 +149,8 @@
     "tipps": {
      "die Häse": "Hier bleibt das a. Hör auf das Ende: Ha-sen.",
      "die Hases": "Bei diesem Wort hängt man kein -s an. Sprich: viele Ha-sen."
-    }
+    },
+    "bild": "🐰"
    },
    {
     "typ": "auswahl",
@@ -192,7 +195,98 @@
     "tipps": {
      "die Fuchse": "Hör genau hin: Aus u wird ü.",
      "die Fuchsen": "Hier bleibt es kurz: Füch-se."
-    }
+    },
+    "bild": "🦊"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "der Schuh",
+    "optionen": [
+     "die Schuhe",
+     "die Schuhs",
+     "die Schuh"
+    ],
+    "loesung": "die Schuhe",
+    "tipp": "Sprich: viele … Hör genau auf die Endung und ob ein Umlaut (ä, ö, ü) dazukommt.",
+    "bild": "👟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "das Buch",
+    "optionen": [
+     "die Bücher",
+     "die Buchs",
+     "die Buche"
+    ],
+    "loesung": "die Bücher",
+    "tipp": "Sprich: viele … Hör genau auf die Endung und ob ein Umlaut (ä, ö, ü) dazukommt.",
+    "bild": "📖"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "die Katze",
+    "optionen": [
+     "die Katzen",
+     "die Katzes",
+     "die Kätze"
+    ],
+    "loesung": "die Katzen",
+    "tipp": "Sprich: viele … Hör genau auf die Endung und ob ein Umlaut (ä, ö, ü) dazukommt.",
+    "bild": "🐱"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "der Stuhl",
+    "optionen": [
+     "die Stühle",
+     "die Stuhls",
+     "die Stuhle"
+    ],
+    "loesung": "die Stühle",
+    "tipp": "Sprich: viele … Hör genau auf die Endung und ob ein Umlaut (ä, ö, ü) dazukommt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "das Ei",
+    "optionen": [
+     "die Eier",
+     "die Eis",
+     "die Eie"
+    ],
+    "loesung": "die Eier",
+    "tipp": "Sprich: viele … Hör genau auf die Endung und ob ein Umlaut (ä, ö, ü) dazukommt.",
+    "bild": "🥚"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "der Zahn",
+    "optionen": [
+     "die Zähne",
+     "die Zahns",
+     "die Zahne"
+    ],
+    "loesung": "die Zähne",
+    "tipp": "Sprich: viele … Hör genau auf die Endung und ob ein Umlaut (ä, ö, ü) dazukommt.",
+    "bild": "🦷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt die Mehrzahl?",
+    "satz": "die Hand",
+    "optionen": [
+     "die Hände",
+     "die Hands",
+     "die Hende"
+    ],
+    "loesung": "die Hände",
+    "tipp": "Sprich: viele … Hör genau auf die Endung und ob ein Umlaut (ä, ö, ü) dazukommt.",
+    "bild": "✋"
    }
   ],
   "vertiefen": [
@@ -209,7 +303,8 @@
     "tipps": {
      "Froschs": "Kein -s! Sprich: viele Frö-sche.",
      "Frosche": "Hör genau hin: Aus o wird ö."
-    }
+    },
+    "bild": "🐸"
    },
    {
     "typ": "luecke",
@@ -224,7 +319,8 @@
     "tipps": {
      "Vogels": "Kein -s! Sprich: drei Vö-gel.",
      "Vögeln": "Fast! Hier kommt kein n ans Ende."
-    }
+    },
+    "bild": "🌳"
    },
    {
     "typ": "luecke",
@@ -269,7 +365,8 @@
     "tipps": {
      "Eis": "„Eis“ ist etwas zum Schlecken! Viele Eier.",
      "Eie": "Fast! Am Ende steht -er: Ei-er."
-    }
+    },
+    "bild": "🥚"
    },
    {
     "typ": "luecke",
@@ -284,7 +381,8 @@
     "tipps": {
      "Ameises": "Kein -s! Sprich: viele A-mei-sen.",
      "Ameiser": "Fast! Am Ende steht -n: A-mei-sen."
-    }
+    },
+    "bild": "🐜"
    },
    {
     "typ": "luecke",
@@ -299,7 +397,8 @@
     "tipps": {
      "Korbs": "Kein -s! Sprich: zwei Kör-be.",
      "Korben": "Hör genau hin: Aus o wird ö, am Ende -e."
-    }
+    },
+    "bild": "🧺"
    },
    {
     "typ": "luecke",
@@ -314,7 +413,98 @@
     "tipps": {
      "Hands": "Das ist Englisch! Auf Deutsch: zwei Hän-de.",
      "Handen": "Hör genau hin: Aus a wird ä, am Ende -e."
-    }
+    },
+    "bild": "✋"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Ich habe einen Bruder. Lena hat zwei ___.",
+    "optionen": [
+     "Brüder",
+     "Bruders",
+     "Bruder"
+    ],
+    "loesung": "Brüder",
+    "tipp": "Mehrere Dinge – du brauchst die Mehrzahl. Kein -s anhängen!",
+    "bild": "👧"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Da steht ein Baum. Dort stehen viele ___.",
+    "optionen": [
+     "Bäume",
+     "Baums",
+     "Baume"
+    ],
+    "loesung": "Bäume",
+    "tipp": "Mehrere Dinge – du brauchst die Mehrzahl. Kein -s anhängen!",
+    "bild": "🌳"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Ich sehe einen Hund. Ich sehe drei ___.",
+    "optionen": [
+     "Hunde",
+     "Hunds",
+     "Hünde"
+    ],
+    "loesung": "Hunde",
+    "tipp": "Mehrere Dinge – du brauchst die Mehrzahl. Kein -s anhängen!",
+    "bild": "🐶"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Hier liegt ein Buch. Dort liegen fünf ___.",
+    "optionen": [
+     "Bücher",
+     "Buchs",
+     "Buche"
+    ],
+    "loesung": "Bücher",
+    "tipp": "Mehrere Dinge – du brauchst die Mehrzahl. Kein -s anhängen!",
+    "bild": "📖"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Da ist eine Kuh. Da sind viele ___.",
+    "optionen": [
+     "Kühe",
+     "Kuhs",
+     "Kuhe"
+    ],
+    "loesung": "Kühe",
+    "tipp": "Mehrere Dinge – du brauchst die Mehrzahl. Kein -s anhängen!",
+    "bild": "🐄"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Ich habe ein Bein. Ich habe zwei ___.",
+    "optionen": [
+     "Beine",
+     "Beins",
+     "Beinen"
+    ],
+    "loesung": "Beine",
+    "tipp": "Mehrere Dinge – du brauchst die Mehrzahl. Kein -s anhängen!"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze die Mehrzahl ein.",
+    "text": "Da fliegt ein Vogel. Da fliegen viele ___.",
+    "optionen": [
+     "Vögel",
+     "Vogels",
+     "Vogel"
+    ],
+    "loesung": "Vögel",
+    "tipp": "Mehrere Dinge – du brauchst die Mehrzahl. Kein -s anhängen!",
+    "bild": "🐦"
    }
   ],
   "anwenden": [
@@ -324,7 +514,8 @@
     "text": "Im Garten wachsen zwei Baum.",
     "fehlerwort": "Baum",
     "richtig": "Bäume",
-    "tipp": "Zwei sind mehr als eins. Wie heißt die Mehrzahl von Baum?"
+    "tipp": "Zwei sind mehr als eins. Wie heißt die Mehrzahl von Baum?",
+    "bild": "🌳"
    },
    {
     "typ": "fehler_finden",
@@ -332,7 +523,8 @@
     "text": "Die Bienen fliegt zur Blume.",
     "fehlerwort": "fliegt",
     "richtig": "fliegen",
-    "tipp": "Viele Bienen – dann heißt es: sie fliegen."
+    "tipp": "Viele Bienen – dann heißt es: sie fliegen.",
+    "bild": "🌷"
    },
    {
     "typ": "fehler_finden",
@@ -340,7 +532,8 @@
     "text": "Drei Mäuse wohnt unter dem Stein.",
     "fehlerwort": "wohnt",
     "richtig": "wohnen",
-    "tipp": "Drei Mäuse – dann heißt es: sie wohnen."
+    "tipp": "Drei Mäuse – dann heißt es: sie wohnen.",
+    "bild": "🐭"
    },
    {
     "typ": "fehler_finden",
@@ -348,7 +541,8 @@
     "text": "Ich pflücke viele Blume.",
     "fehlerwort": "Blume",
     "richtig": "Blumen",
-    "tipp": "Viele – dann brauchst du die Mehrzahl."
+    "tipp": "Viele – dann brauchst du die Mehrzahl.",
+    "bild": "💐"
    },
    {
     "typ": "ordnen",
@@ -374,6 +568,59 @@
      "Beet."
     ],
     "tipp": "Ein Satz beginnt mit einem großen Wort. Am Ende steht der Punkt."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Auf der Wiese grasen zwei Pferd.",
+    "fehlerwort": "Pferd",
+    "richtig": "Pferde",
+    "tipp": "Zwei – du brauchst die Mehrzahl.",
+    "bild": "🌼"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Die Kinder spielt Fangen.",
+    "fehlerwort": "spielt",
+    "richtig": "spielen",
+    "tipp": "Viele Kinder – sie spielen.",
+    "bild": "🧒"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Ich habe drei Ball.",
+    "fehlerwort": "Ball",
+    "richtig": "Bälle",
+    "tipp": "Drei – die Mehrzahl von Ball ist Bälle.",
+    "bild": "⚽"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Die Hunde bellt laut.",
+    "fehlerwort": "bellt",
+    "richtig": "bellen",
+    "tipp": "Mehrere Hunde – sie bellen."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Im Nest liegen vier Ei.",
+    "fehlerwort": "Ei",
+    "richtig": "Eier",
+    "tipp": "Vier – die Mehrzahl von Ei ist Eier.",
+    "bild": "🥚"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort passt nicht zur Mehrzahl. Tippe es an.",
+    "text": "Die Vögel fliegt weg.",
+    "fehlerwort": "fliegt",
+    "richtig": "fliegen",
+    "tipp": "Mehrere Vögel – sie fliegen.",
+    "bild": "🐦"
    }
   ]
  },

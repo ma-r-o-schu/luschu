@@ -28,8 +28,8 @@
     "frage": "Welche Farbe hat die Banane?",
     "optionen": [
      "🟡 gelb",
-     "🔵 blau",
-     "🟢 grün"
+     "🔴 rot",
+     "🟤 braun"
     ],
     "loesung": "🟡 gelb",
     "tipp": "Schau dir das Bild genau an.",
@@ -40,8 +40,8 @@
     "typ": "auswahl",
     "frage": "Welche Farbe hat die Tomate?",
     "optionen": [
-     "⚪ weiß",
      "🔴 rot",
+     "🟡 gelb",
      "🔵 blau"
     ],
     "loesung": "🔴 rot",
@@ -54,8 +54,8 @@
     "frage": "Welche Farbe hat die Gurke?",
     "optionen": [
      "🟢 grün",
-     "🔵 blau",
-     "🔴 rot"
+     "🔴 rot",
+     "🔵 blau"
     ],
     "loesung": "🟢 grün",
     "tipp": "Schau dir das Bild genau an.",
@@ -66,8 +66,8 @@
     "typ": "auswahl",
     "frage": "Welche Farbe hat die Wolke?",
     "optionen": [
+     "🟡 gelb",
      "🔵 blau",
-     "🟢 grün",
      "⚪ weiß"
     ],
     "loesung": "⚪ weiß",
@@ -81,7 +81,7 @@
     "optionen": [
      "🔴 rot",
      "⚪ weiß",
-     "🟡 gelb"
+     "🔵 blau"
     ],
     "loesung": "🔴 rot",
     "tipp": "Schau dir das Bild genau an.",
@@ -92,7 +92,7 @@
     "typ": "auswahl",
     "frage": "Welche Farbe hat der Frosch?",
     "optionen": [
-     "🔵 blau",
+     "⚪ weiß",
      "🟢 grün",
      "🟡 gelb"
     ],
@@ -105,9 +105,9 @@
     "typ": "auswahl",
     "frage": "Welche Farbe hat die Sonne?",
     "optionen": [
-     "🟡 gelb",
      "🔴 rot",
-     "🔵 blau"
+     "🟡 gelb",
+     "⚪ weiß"
     ],
     "loesung": "🟡 gelb",
     "tipp": "Schau dir das Bild genau an.",
@@ -118,14 +118,79 @@
     "typ": "auswahl",
     "frage": "Welche Farbe hat der Wal?",
     "optionen": [
-     "🟡 gelb",
-     "🔴 rot",
-     "🔵 blau"
+     "🔵 blau",
+     "🟢 grün",
+     "🔴 rot"
     ],
     "loesung": "🔵 blau",
     "tipp": "Schau dir das Bild genau an.",
     "bild": "🐳",
     "satz": "Wal"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Erdbeere?",
+    "optionen": [
+     "🔴 rot",
+     "⚪ weiß",
+     "🟢 grün"
+    ],
+    "loesung": "🔴 rot",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🍓",
+    "satz": "Erdbeere"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat das Schaf?",
+    "optionen": [
+     "🟤 braun",
+     "⚪ weiß",
+     "🟢 grün"
+    ],
+    "loesung": "⚪ weiß",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🐑",
+    "satz": "Schaf"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat der Apfel?",
+    "optionen": [
+     "🔴 rot",
+     "🔵 blau",
+     "🟢 grün"
+    ],
+    "loesung": "🔴 rot",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🍎",
+    "satz": "Apfel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat die Gurke?",
+    "optionen": [
+     "🔴 rot",
+     "🟢 grün",
+     "🔵 blau"
+    ],
+    "loesung": "🟢 grün",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🥒",
+    "satz": "Gurke"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Farbe hat der Pilz?",
+    "optionen": [
+     "🟡 gelb",
+     "🔵 blau",
+     "🔴 rot"
+    ],
+    "loesung": "🔴 rot",
+    "tipp": "Schau dir das Bild genau an.",
+    "bild": "🍄",
+    "satz": "Pilz"
    }
   ],
   "vertiefen": [
@@ -133,9 +198,9 @@
     "typ": "auswahl",
     "frage": "Welche Form ist das?",
     "optionen": [
-     "Kreis",
      "Dreieck",
-     "Quadrat"
+     "Quadrat",
+     "Kreis"
     ],
     "loesung": "Dreieck",
     "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
@@ -157,9 +222,9 @@
     "typ": "auswahl",
     "frage": "Welche Form ist das?",
     "optionen": [
-     "Dreieck",
      "Quadrat",
-     "Kreis"
+     "Kreis",
+     "Dreieck"
     ],
     "loesung": "Kreis",
     "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
@@ -169,8 +234,8 @@
     "typ": "auswahl",
     "frage": "Welche Form ist das?",
     "optionen": [
-     "Dreieck",
      "Raute",
+     "Dreieck",
      "Kreis"
     ],
     "loesung": "Raute",
@@ -181,9 +246,9 @@
     "typ": "auswahl",
     "frage": "Welche Form ist das?",
     "optionen": [
+     "Quadrat",
      "Kreis",
-     "Dreieck",
-     "Quadrat"
+     "Dreieck"
     ],
     "loesung": "Quadrat",
     "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
@@ -200,6 +265,78 @@
     "loesung": "Kreis",
     "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
     "bild": "🔴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Quadrat",
+     "Kreis"
+    ],
+    "loesung": "Dreieck",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🔻"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Quadrat",
+     "Kreis"
+    ],
+    "loesung": "Quadrat",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🟩"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Dreieck",
+     "Raute",
+     "Kreis"
+    ],
+    "loesung": "Raute",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🔷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Kreis",
+     "Dreieck",
+     "Quadrat"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🟡"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Quadrat",
+     "Dreieck",
+     "Kreis"
+    ],
+    "loesung": "Quadrat",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "🟨"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form ist das?",
+    "optionen": [
+     "Quadrat",
+     "Kreis",
+     "Dreieck"
+    ],
+    "loesung": "Kreis",
+    "tipp": "Kreis: rund. Dreieck: 3 Ecken. Quadrat: 4 gleiche Seiten.",
+    "bild": "⚫"
    }
   ],
   "anwenden": [
@@ -207,9 +344,9 @@
     "typ": "auswahl",
     "frage": "Was kommt als Nächstes?",
     "optionen": [
+     "🔵",
      "🟢",
-     "🔴",
-     "🔵"
+     "🔴"
     ],
     "loesung": "🔵",
     "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
@@ -232,8 +369,8 @@
     "frage": "Was kommt als Nächstes?",
     "optionen": [
      "🔺",
-     "⚪",
-     "🟦"
+     "🟦",
+     "⚪"
     ],
     "loesung": "⚪",
     "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
@@ -268,12 +405,84 @@
     "frage": "Was kommt als Nächstes?",
     "optionen": [
      "🔴",
-     "🟢",
-     "🟡"
+     "🟡",
+     "🟢"
     ],
     "loesung": "🟡",
     "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
     "bild": "🟢🟡🟢🟡🟢 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🐸",
+     "🐟",
+     "🐢"
+    ],
+    "loesung": "🐢",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🐟🐟🐢🐟🐟 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🍇",
+     "🍓",
+     "🍌"
+    ],
+    "loesung": "🍇",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🍓🍌🍇🍓🍌 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🟢",
+     "🔵",
+     "🔺"
+    ],
+    "loesung": "🔵",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🔺🔵🔺🔵🔺 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "⭐",
+     "☀️",
+     "🌙"
+    ],
+    "loesung": "🌙",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "☀️🌙☀️🌙☀️ ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🚌",
+     "🚲",
+     "🚗"
+    ],
+    "loesung": "🚌",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🚗🚗🚌🚗🚗 ❓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was kommt als Nächstes?",
+    "optionen": [
+     "🌳",
+     "🌷",
+     "🌼"
+    ],
+    "loesung": "🌳",
+    "tipp": "Sprich das Muster laut: Welches Bild kommt immer wieder?",
+    "bild": "🌷🌷🌳🌷🌷 ❓"
    }
   ]
  },

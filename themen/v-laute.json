@@ -28,9 +28,9 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Schaf?",
     "optionen": [
+     "ch",
      "sch",
-     "s",
-     "ch"
+     "s"
     ],
     "loesung": "sch",
     "tipp": "Sprich langsam: Schaf. Achte auf den Laut am Anfang.",
@@ -42,8 +42,8 @@
     "frage": "Welchen Laut hörst du in Schuh?",
     "optionen": [
      "s",
-     "sch",
-     "ch"
+     "ch",
+     "sch"
     ],
     "loesung": "sch",
     "tipp": "Sprich langsam: Schuh. Achte auf den Laut am Anfang.",
@@ -54,9 +54,9 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Eis?",
     "optionen": [
-     "ei",
      "e",
-     "ie"
+     "ie",
+     "ei"
     ],
     "loesung": "ei",
     "tipp": "Sprich langsam: Eis. Achte auf den Laut am Anfang.",
@@ -68,8 +68,8 @@
     "frage": "Welchen Laut hörst du in Auto?",
     "optionen": [
      "eu",
-     "a",
-     "au"
+     "au",
+     "a"
     ],
     "loesung": "au",
     "tipp": "Sprich langsam: Auto. Achte auf den Laut am Anfang.",
@@ -80,9 +80,9 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Haus?",
     "optionen": [
+     "au",
      "a",
-     "eu",
-     "au"
+     "eu"
     ],
     "loesung": "au",
     "tipp": "Sprich langsam: Haus. Achte auf den Laut in der Mitte.",
@@ -93,9 +93,9 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Eule?",
     "optionen": [
+     "au",
      "eu",
-     "ei",
-     "au"
+     "ei"
     ],
     "loesung": "eu",
     "tipp": "Sprich langsam: Eule. Achte auf den Laut am Anfang.",
@@ -106,8 +106,8 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Biene?",
     "optionen": [
-     "i",
      "ei",
+     "i",
      "ie"
     ],
     "loesung": "ie",
@@ -119,8 +119,8 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Ring?",
     "optionen": [
-     "ng",
      "g",
+     "ng",
      "n"
     ],
     "loesung": "ng",
@@ -133,8 +133,8 @@
     "frage": "Welchen Laut hörst du in Schlange?",
     "optionen": [
      "n",
-     "g",
-     "ng"
+     "ng",
+     "g"
     ],
     "loesung": "ng",
     "tipp": "Sprich langsam: Schlange. Achte auf den Laut in der Mitte.",
@@ -145,9 +145,9 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Pferd?",
     "optionen": [
+     "f",
      "pf",
-     "p",
-     "f"
+     "p"
     ],
     "loesung": "pf",
     "tipp": "Sprich langsam: Pferd. Achte auf den Laut am Anfang.",
@@ -171,9 +171,9 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Stern?",
     "optionen": [
+     "st",
      "sch",
-     "s",
-     "st"
+     "s"
     ],
     "loesung": "st",
     "tipp": "Sprich langsam: Stern. Achte auf den Laut am Anfang.",
@@ -197,9 +197,9 @@
     "typ": "auswahl",
     "frage": "Welchen Laut hörst du in Bauch?",
     "optionen": [
-     "k",
+     "ch",
      "sch",
-     "ch"
+     "k"
     ],
     "loesung": "ch",
     "tipp": "Sprich langsam: Bauch. Achte auf den Laut am Ende.",
@@ -212,9 +212,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „sch“?",
     "optionen": [
-     "🐑 Schaf",
-     "🍦 Eis",
-     "⭐ Stern"
+     "⭐ Stern",
+     "🚗 Auto",
+     "🐑 Schaf"
     ],
     "loesung": "🐑 Schaf",
     "tipp": "sch wie Schaf.",
@@ -224,9 +224,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „sch“?",
     "optionen": [
-     "🐝 Biene",
      "👟 Schuh",
-     "🚗 Auto"
+     "⭐ Stern",
+     "🫃 Bauch"
     ],
     "loesung": "👟 Schuh",
     "tipp": "sch wie Schuh.",
@@ -236,9 +236,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „ei“?",
     "optionen": [
-     "🏠 Haus",
-     "🐴 Pferd",
-     "🍦 Eis"
+     "🍦 Eis",
+     "📖 Buch",
+     "🐍 Schlange"
     ],
     "loesung": "🍦 Eis",
     "tipp": "ei wie Eis.",
@@ -248,9 +248,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „au“?",
     "optionen": [
-     "🚗 Auto",
-     "🐝 Biene",
-     "🐑 Schaf"
+     "⭐ Stern",
+     "🐴 Pferd",
+     "🚗 Auto"
     ],
     "loesung": "🚗 Auto",
     "tipp": "au wie Auto.",
@@ -260,8 +260,8 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „au“?",
     "optionen": [
+     "🐝 Biene",
      "🏠 Haus",
-     "🫃 Bauch",
      "🐍 Schlange"
     ],
     "loesung": "🏠 Haus",
@@ -272,9 +272,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „eu“?",
     "optionen": [
-     "🐴 Pferd",
-     "🦉 Eule",
-     "💍 Ring"
+     "🍦 Eis",
+     "🐍 Schlange",
+     "🦉 Eule"
     ],
     "loesung": "🦉 Eule",
     "tipp": "eu wie Eule.",
@@ -284,9 +284,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „ie“?",
     "optionen": [
+     "🐑 Schaf",
      "🐝 Biene",
-     "💍 Ring",
-     "🫃 Bauch"
+     "🐴 Pferd"
     ],
     "loesung": "🐝 Biene",
     "tipp": "ie wie Biene.",
@@ -296,9 +296,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „ng“?",
     "optionen": [
-     "💍 Ring",
-     "🐴 Pferd",
-     "🐑 Schaf"
+     "🐝 Biene",
+     "⭐ Stern",
+     "💍 Ring"
     ],
     "loesung": "💍 Ring",
     "tipp": "ng wie Ring.",
@@ -308,9 +308,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „ng“?",
     "optionen": [
-     "🏠 Haus",
+     "👟 Schuh",
      "🐍 Schlange",
-     "🚗 Auto"
+     "🐝 Biene"
     ],
     "loesung": "🐍 Schlange",
     "tipp": "ng wie Schlange.",
@@ -320,9 +320,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „pf“?",
     "optionen": [
-     "🐴 Pferd",
-     "💍 Ring",
-     "📖 Buch"
+     "📖 Buch",
+     "🐝 Biene",
+     "🐴 Pferd"
     ],
     "loesung": "🐴 Pferd",
     "tipp": "pf wie Pferd.",
@@ -332,9 +332,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „sp“?",
     "optionen": [
-     "🏠 Haus",
      "🕷️ Spinne",
-     "💍 Ring"
+     "🍦 Eis",
+     "⭐ Stern"
     ],
     "loesung": "🕷️ Spinne",
     "tipp": "sp wie Spinne.",
@@ -344,8 +344,8 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „st“?",
     "optionen": [
-     "🦉 Eule",
-     "🐝 Biene",
+     "🐑 Schaf",
+     "🐍 Schlange",
      "⭐ Stern"
     ],
     "loesung": "⭐ Stern",
@@ -357,8 +357,8 @@
     "frage": "Wo hörst du „ch“?",
     "optionen": [
      "⭐ Stern",
-     "🕷️ Spinne",
-     "📖 Buch"
+     "📖 Buch",
+     "🕷️ Spinne"
     ],
     "loesung": "📖 Buch",
     "tipp": "ch wie Buch.",
@@ -368,9 +368,9 @@
     "typ": "auswahl",
     "frage": "Wo hörst du „ch“?",
     "optionen": [
-     "🫃 Bauch",
-     "🐑 Schaf",
-     "👟 Schuh"
+     "🕷️ Spinne",
+     "🍦 Eis",
+     "🫃 Bauch"
     ],
     "loesung": "🫃 Bauch",
     "tipp": "ch wie Bauch.",
@@ -382,9 +382,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „sch“ am Anfang, in der Mitte oder am Ende? Schaf",
     "optionen": [
-     "in der Mitte",
      "am Ende",
-     "am Anfang"
+     "am Anfang",
+     "in der Mitte"
     ],
     "loesung": "am Anfang",
     "tipp": "Sprich ganz langsam: Schaf.",
@@ -395,9 +395,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „sch“ am Anfang, in der Mitte oder am Ende? Schuh",
     "optionen": [
-     "am Ende",
+     "am Anfang",
      "in der Mitte",
-     "am Anfang"
+     "am Ende"
     ],
     "loesung": "am Anfang",
     "tipp": "Sprich ganz langsam: Schuh.",
@@ -422,8 +422,8 @@
     "frage": "Hörst du „au“ am Anfang, in der Mitte oder am Ende? Auto",
     "optionen": [
      "in der Mitte",
-     "am Anfang",
-     "am Ende"
+     "am Ende",
+     "am Anfang"
     ],
     "loesung": "am Anfang",
     "tipp": "Sprich ganz langsam: Auto.",
@@ -434,8 +434,8 @@
     "typ": "auswahl",
     "frage": "Hörst du „au“ am Anfang, in der Mitte oder am Ende? Haus",
     "optionen": [
-     "am Ende",
      "in der Mitte",
+     "am Ende",
      "am Anfang"
     ],
     "loesung": "in der Mitte",
@@ -460,9 +460,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „ie“ am Anfang, in der Mitte oder am Ende? Biene",
     "optionen": [
-     "am Ende",
      "am Anfang",
-     "in der Mitte"
+     "in der Mitte",
+     "am Ende"
     ],
     "loesung": "in der Mitte",
     "tipp": "Sprich ganz langsam: Biene.",
@@ -474,8 +474,8 @@
     "frage": "Hörst du „ng“ am Anfang, in der Mitte oder am Ende? Ring",
     "optionen": [
      "am Anfang",
-     "am Ende",
-     "in der Mitte"
+     "in der Mitte",
+     "am Ende"
     ],
     "loesung": "am Ende",
     "tipp": "Sprich ganz langsam: Ring.",
@@ -486,9 +486,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „ng“ am Anfang, in der Mitte oder am Ende? Schlange",
     "optionen": [
-     "am Ende",
+     "am Anfang",
      "in der Mitte",
-     "am Anfang"
+     "am Ende"
     ],
     "loesung": "in der Mitte",
     "tipp": "Sprich ganz langsam: Schlange.",
@@ -499,9 +499,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „pf“ am Anfang, in der Mitte oder am Ende? Pferd",
     "optionen": [
-     "am Anfang",
      "am Ende",
-     "in der Mitte"
+     "in der Mitte",
+     "am Anfang"
     ],
     "loesung": "am Anfang",
     "tipp": "Sprich ganz langsam: Pferd.",
@@ -512,9 +512,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „sp“ am Anfang, in der Mitte oder am Ende? Spinne",
     "optionen": [
-     "am Ende",
+     "in der Mitte",
      "am Anfang",
-     "in der Mitte"
+     "am Ende"
     ],
     "loesung": "am Anfang",
     "tipp": "Sprich ganz langsam: Spinne.",
@@ -525,9 +525,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „st“ am Anfang, in der Mitte oder am Ende? Stern",
     "optionen": [
+     "am Anfang",
      "am Ende",
-     "in der Mitte",
-     "am Anfang"
+     "in der Mitte"
     ],
     "loesung": "am Anfang",
     "tipp": "Sprich ganz langsam: Stern.",
@@ -538,9 +538,9 @@
     "typ": "auswahl",
     "frage": "Hörst du „ch“ am Anfang, in der Mitte oder am Ende? Buch",
     "optionen": [
-     "am Anfang",
      "am Ende",
-     "in der Mitte"
+     "in der Mitte",
+     "am Anfang"
     ],
     "loesung": "am Ende",
     "tipp": "Sprich ganz langsam: Buch.",
@@ -552,8 +552,8 @@
     "frage": "Hörst du „ch“ am Anfang, in der Mitte oder am Ende? Bauch",
     "optionen": [
      "am Anfang",
-     "in der Mitte",
-     "am Ende"
+     "am Ende",
+     "in der Mitte"
     ],
     "loesung": "am Ende",
     "tipp": "Sprich ganz langsam: Bauch.",

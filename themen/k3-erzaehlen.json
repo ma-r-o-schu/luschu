@@ -19,12 +19,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Der Igel lebt …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Der Igel lebt …“ passt zu: Lexikon."
    },
@@ -33,12 +33,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Man findet ihn …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Man findet ihn …“ passt zu: Lexikon."
    },
@@ -47,12 +47,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Seine Stacheln sind …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Seine Stacheln sind …“ passt zu: Lexikon."
    },
@@ -61,12 +61,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Im Herbst frisst er …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Im Herbst frisst er …“ passt zu: Lexikon."
    },
@@ -75,12 +75,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Der Fuchs gehört zu …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Der Fuchs gehört zu …“ passt zu: Lexikon."
    },
@@ -89,12 +89,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Eichhörnchen fressen …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Eichhörnchen fressen …“ passt zu: Lexikon."
    },
@@ -103,12 +103,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Ein Specht hat …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Ein Specht hat …“ passt zu: Lexikon."
    },
@@ -117,12 +117,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Die meisten Ameisen leben …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Die meisten Ameisen leben …“ passt zu: Lexikon."
    },
@@ -131,12 +131,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Das Reh ist …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Das Reh ist …“ passt zu: Lexikon."
    },
@@ -145,12 +145,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Im Winter hält der Dachs …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Lexikon",
+    "loesung": "📘 Lexikon",
     "tipps": {
-     "Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
+     "📖 Geschichte": "Eine Geschichte erzählt, was passiert ist – oft mit „ich“, Gefühlen oder Spannungswörtern wie plötzlich. Passt das hier?"
     },
     "erklaerung": "Richtig! „Im Winter hält der Dachs …“ passt zu: Lexikon."
    },
@@ -159,12 +159,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Auf einmal …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Auf einmal …“ passt zu: Geschichte."
    },
@@ -173,12 +173,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Ich habe gesehen, wie …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Ich habe gesehen, wie …“ passt zu: Geschichte."
    },
@@ -187,12 +187,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Zum Glück …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Zum Glück …“ passt zu: Geschichte."
    },
@@ -201,12 +201,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Hallo, ich bin …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Hallo, ich bin …“ passt zu: Geschichte."
    },
@@ -215,12 +215,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Es war einmal …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Es war einmal …“ passt zu: Geschichte."
    },
@@ -229,12 +229,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Eines Morgens …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Eines Morgens …“ passt zu: Geschichte."
    },
@@ -243,12 +243,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Plötzlich hörte ich …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Plötzlich hörte ich …“ passt zu: Geschichte."
    },
@@ -257,12 +257,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Da bekam ich einen Schreck …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Da bekam ich einen Schreck …“ passt zu: Geschichte."
    },
@@ -271,12 +271,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Am Ende waren alle …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Am Ende waren alle …“ passt zu: Geschichte."
    },
@@ -285,12 +285,12 @@
     "frage": "Passt der Satzanfang in ein Lexikon oder in eine Geschichte?",
     "satz": "Ich traute meinen Augen nicht …",
     "optionen": [
-     "Lexikon",
-     "Geschichte"
+     "📘 Lexikon",
+     "📖 Geschichte"
     ],
-    "loesung": "Geschichte",
+    "loesung": "📖 Geschichte",
     "tipps": {
-     "Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
+     "📘 Lexikon": "Ein Lexikon erklärt sachlich, wie etwas ist – ohne „ich“ und ohne Spannung. Passt das hier?"
     },
     "erklaerung": "Richtig! „Ich traute meinen Augen nicht …“ passt zu: Geschichte."
    }
@@ -301,18 +301,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Sein Fell ist …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Aussehen",
+    "loesung": "👀 Aussehen",
     "tipps": {
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Sein Fell ist …“ passt zu: Aussehen."
    },
@@ -321,18 +321,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Seine Ohren sind …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Aussehen",
+    "loesung": "👀 Aussehen",
     "tipps": {
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Seine Ohren sind …“ passt zu: Aussehen."
    },
@@ -341,18 +341,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Das Reh ist ungefähr so groß wie …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Aussehen",
+    "loesung": "👀 Aussehen",
     "tipps": {
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Das Reh ist ungefähr so groß wie …“ passt zu: Aussehen."
    },
@@ -361,18 +361,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Auf dem Rücken trägt der Igel …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Aussehen",
+    "loesung": "👀 Aussehen",
     "tipps": {
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Auf dem Rücken trägt der Igel …“ passt zu: Aussehen."
    },
@@ -381,18 +381,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Das Eichhörnchen wohnt …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Lebensraum",
+    "loesung": "🏡 Lebensraum",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Das Eichhörnchen wohnt …“ passt zu: Lebensraum."
    },
@@ -401,18 +401,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Der Dachs baut seinen Bau …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Lebensraum",
+    "loesung": "🏡 Lebensraum",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Der Dachs baut seinen Bau …“ passt zu: Lebensraum."
    },
@@ -421,18 +421,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Man findet den Specht …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Lebensraum",
+    "loesung": "🏡 Lebensraum",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Man findet den Specht …“ passt zu: Lebensraum."
    },
@@ -441,18 +441,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Der Fuchs lebt am liebsten …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Lebensraum",
+    "loesung": "🏡 Lebensraum",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Der Fuchs lebt am liebsten …“ passt zu: Lebensraum."
    },
@@ -461,18 +461,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Am liebsten frisst es …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nahrung",
+    "loesung": "🍽️ Nahrung",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Am liebsten frisst es …“ passt zu: Nahrung."
    },
@@ -481,18 +481,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Der Igel jagt …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nahrung",
+    "loesung": "🍽️ Nahrung",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Der Igel jagt …“ passt zu: Nahrung."
    },
@@ -501,18 +501,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Im Herbst sammelt das Eichhörnchen …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nahrung",
+    "loesung": "🍽️ Nahrung",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Im Herbst sammelt das Eichhörnchen …“ passt zu: Nahrung."
    },
@@ -521,18 +521,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Der Specht pickt …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nahrung",
+    "loesung": "🍽️ Nahrung",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Der Specht pickt …“ passt zu: Nahrung."
    },
@@ -541,18 +541,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Im Frühling bekommt es …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nachwuchs",
+    "loesung": "🐣 Nachwuchs",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Im Frühling bekommt es …“ passt zu: Nachwuchs."
    },
@@ -561,18 +561,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Die Jungen heißen …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nachwuchs",
+    "loesung": "🐣 Nachwuchs",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Die Jungen heißen …“ passt zu: Nachwuchs."
    },
@@ -581,18 +581,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Das Rehkitz bleibt bei …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nachwuchs",
+    "loesung": "🐣 Nachwuchs",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Das Rehkitz bleibt bei …“ passt zu: Nachwuchs."
    },
@@ -601,18 +601,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Ein Fuchs bekommt meistens …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Nachwuchs",
+    "loesung": "🐣 Nachwuchs",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "⭐ Besonderheiten": "Bei „Besonderheiten“ geht es um: Um etwas Erstaunliches, das nur dieses Tier kann oder hat. Passt das?"
     },
     "erklaerung": "Richtig! „Ein Fuchs bekommt meistens …“ passt zu: Nachwuchs."
    },
@@ -621,18 +621,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Eine Besonderheit ist, dass …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Besonderheiten",
+    "loesung": "⭐ Besonderheiten",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?"
     },
     "erklaerung": "Richtig! „Eine Besonderheit ist, dass …“ passt zu: Besonderheiten."
    },
@@ -641,18 +641,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Erstaunlich ist, dass …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Besonderheiten",
+    "loesung": "⭐ Besonderheiten",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?"
     },
     "erklaerung": "Richtig! „Erstaunlich ist, dass …“ passt zu: Besonderheiten."
    },
@@ -661,18 +661,18 @@
     "frage": "Zu welchem Thema im Steckbrief passt der Satzanfang?",
     "satz": "Das Besondere am Specht ist …",
     "optionen": [
-     "Aussehen",
-     "Lebensraum",
-     "Nahrung",
-     "Nachwuchs",
-     "Besonderheiten"
+     "👀 Aussehen",
+     "🏡 Lebensraum",
+     "🍽️ Nahrung",
+     "🐣 Nachwuchs",
+     "⭐ Besonderheiten"
     ],
-    "loesung": "Besonderheiten",
+    "loesung": "⭐ Besonderheiten",
     "tipps": {
-     "Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
-     "Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
-     "Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
-     "Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?"
+     "👀 Aussehen": "Bei „Aussehen“ geht es um: Wie sieht das Tier aus? Fell, Farbe, Größe, Körper. Passt das?",
+     "🏡 Lebensraum": "Bei „Lebensraum“ geht es um: Wo lebt oder wohnt das Tier? Passt das?",
+     "🍽️ Nahrung": "Bei „Nahrung“ geht es um: Was frisst das Tier? Passt das?",
+     "🐣 Nachwuchs": "Bei „Nachwuchs“ geht es um: Um die Jungtiere, die Babys. Passt das?"
     },
     "erklaerung": "Richtig! „Das Besondere am Specht ist …“ passt zu: Besonderheiten."
    }
@@ -683,14 +683,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Es war einmal …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Anfang",
+    "loesung": "🚩 Anfang",
     "tipps": {
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Es war einmal …“ passt zu: Anfang."
    },
@@ -699,14 +699,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Eines Tages …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Anfang",
+    "loesung": "🚩 Anfang",
     "tipps": {
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Eines Tages …“ passt zu: Anfang."
    },
@@ -715,14 +715,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Letzten Sommer …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Anfang",
+    "loesung": "🚩 Anfang",
     "tipps": {
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Letzten Sommer …“ passt zu: Anfang."
    },
@@ -731,14 +731,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Am Montagmorgen …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Anfang",
+    "loesung": "🚩 Anfang",
     "tipps": {
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Am Montagmorgen …“ passt zu: Anfang."
    },
@@ -747,14 +747,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Neulich …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Anfang",
+    "loesung": "🚩 Anfang",
     "tipps": {
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Neulich …“ passt zu: Anfang."
    },
@@ -763,14 +763,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Plötzlich …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Hauptteil",
+    "loesung": "⚡ Hauptteil",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Plötzlich …“ passt zu: Hauptteil."
    },
@@ -779,14 +779,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Auf einmal …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Hauptteil",
+    "loesung": "⚡ Hauptteil",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Auf einmal …“ passt zu: Hauptteil."
    },
@@ -795,14 +795,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Da hörte ich …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Hauptteil",
+    "loesung": "⚡ Hauptteil",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Da hörte ich …“ passt zu: Hauptteil."
    },
@@ -811,14 +811,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Kurz darauf …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Hauptteil",
+    "loesung": "⚡ Hauptteil",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Kurz darauf …“ passt zu: Hauptteil."
    },
@@ -827,14 +827,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Vor Schreck …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Hauptteil",
+    "loesung": "⚡ Hauptteil",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "🏁 Schluss": "Im Schluss erfährt man, wie alles ausgeht. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Vor Schreck …“ passt zu: Hauptteil."
    },
@@ -843,14 +843,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Am Ende …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Schluss",
+    "loesung": "🏁 Schluss",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Am Ende …“ passt zu: Schluss."
    },
@@ -859,14 +859,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Zum Schluss …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Schluss",
+    "loesung": "🏁 Schluss",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Zum Schluss …“ passt zu: Schluss."
    },
@@ -875,14 +875,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Seitdem …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Schluss",
+    "loesung": "🏁 Schluss",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Seitdem …“ passt zu: Schluss."
    },
@@ -891,14 +891,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Endlich waren wir wieder …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Schluss",
+    "loesung": "🏁 Schluss",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Endlich waren wir wieder …“ passt zu: Schluss."
    },
@@ -907,14 +907,14 @@
     "frage": "Wo in der Geschichte passt der Satzanfang?",
     "satz": "Von diesem Tag an …",
     "optionen": [
-     "Anfang",
-     "Hauptteil",
-     "Schluss"
+     "🚩 Anfang",
+     "⚡ Hauptteil",
+     "🏁 Schluss"
     ],
-    "loesung": "Schluss",
+    "loesung": "🏁 Schluss",
     "tipps": {
-     "Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
-     "Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
+     "🚩 Anfang": "Im Anfang erfährt man, wer dabei ist, wo und wann es passiert. Passt der Satzanfang dazu?",
+     "⚡ Hauptteil": "Im Hauptteil passiert das Spannende – oft plötzlich und überraschend. Passt der Satzanfang dazu?"
     },
     "erklaerung": "Richtig! „Von diesem Tag an …“ passt zu: Schluss."
    }

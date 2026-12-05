@@ -22,64 +22,60 @@
  "bereiche": {
   "ueben": [
    {
-    "typ": "zahl",
-    "frage": "2 · 3 = ?",
-    "loesung": 6,
-    "tipp": "Zähle in Zweierschritten: 2, 4, 6."
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "5 · 4 = ?",
-    "loesung": 20,
-    "tipp": "Zähle in Fünferschritten: 5, 10, 15, 20."
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "10 · 6 = ?",
-    "loesung": 60,
-    "tipp": "Mal 10: Hänge an die 6 eine Null an."
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "2 · 7 = ?",
-    "loesung": 14,
-    "tipp": "2 mal 7 heißt: 7 verdoppeln. 7 + 7 = ?"
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "5 · 5 = ?",
-    "loesung": 25,
-    "tipp": "Zähle in Fünferschritten: 5, 10, 15, 20, 25."
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "10 · 3 = ?",
-    "loesung": 30,
-    "tipp": "Mal 10: Hänge an die 3 eine Null an."
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "2 · 9 = ?",
-    "loesung": 18,
-    "tipp": "9 verdoppeln: 9 + 9 = ?"
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "5 · 8 = ?",
-    "loesung": 40,
-    "tipp": "Tipp: 10 · 8 = 80. Die Hälfte davon ist 5 · 8."
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "10 · 10 = ?",
-    "loesung": 100,
-    "tipp": "Zehn Zehner sind ein Hunderter."
+    "typ": "gen",
+    "gen": "mal-kern"
    },
    {
-    "typ": "zahl",
-    "frage": "2 · 6 = ?",
-    "loesung": 12,
-    "tipp": "6 verdoppeln: 6 + 6 = ?"
+    "typ": "gen",
+    "gen": "mal-kern"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-kern"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-kern"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-kern"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-kern"
    }
   ],
   "vertiefen": [
@@ -180,6 +176,38 @@
     "frage": "5 · ? = 40",
     "loesung": 8,
     "tipp": "Zähle in Fünferschritten bis 40 und zähle die Schritte."
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
+   },
+   {
+    "typ": "gen",
+    "gen": "mal-luecke"
    }
   ],
   "anwenden": [
@@ -224,6 +252,38 @@
     "frage": "2 · 10 = ?",
     "loesung": 20,
     "tipp": "Zweimal 10: 10 + 10."
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-mal"
    }
   ]
  },

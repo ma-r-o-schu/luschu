@@ -24,14 +24,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "sicher",
-     "möglich",
-     "unmöglich"
+     "✅ sicher",
+     "🤔 möglich",
+     "❌ unmöglich"
     ],
-    "loesung": "sicher",
+    "loesung": "✅ sicher",
     "tipps": {
-     "möglich": "Sicher heißt: Es passiert auf jeden Fall.",
-     "unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+     "🤔 möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "❌ unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
     },
     "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
     "satz": "Morgen geht die Sonne auf."
@@ -40,14 +40,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "unmöglich",
-     "sicher",
-     "möglich"
+     "❌ unmöglich",
+     "✅ sicher",
+     "🤔 möglich"
     ],
-    "loesung": "unmöglich",
+    "loesung": "❌ unmöglich",
     "tipps": {
-     "sicher": "Unmöglich heißt: Es kann nie passieren.",
-     "möglich": "Unmöglich heißt: Es kann nie passieren."
+     "✅ sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "🤔 möglich": "Unmöglich heißt: Es kann nie passieren."
     },
     "tipp": "Unmöglich heißt: Es kann nie passieren.",
     "satz": "Ein Würfel zeigt eine 7."
@@ -56,14 +56,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "möglich",
-     "sicher",
-     "unmöglich"
+     "🤔 möglich",
+     "✅ sicher",
+     "❌ unmöglich"
     ],
-    "loesung": "möglich",
+    "loesung": "🤔 möglich",
     "tipps": {
-     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
-     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+     "✅ sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "❌ unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
     },
     "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
     "satz": "Beim Würfeln kommt eine 6."
@@ -72,14 +72,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "sicher",
-     "möglich",
-     "unmöglich"
+     "✅ sicher",
+     "🤔 möglich",
+     "❌ unmöglich"
     ],
-    "loesung": "sicher",
+    "loesung": "✅ sicher",
     "tipps": {
-     "möglich": "Sicher heißt: Es passiert auf jeden Fall.",
-     "unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+     "🤔 möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "❌ unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
     },
     "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
     "satz": "Nach Montag kommt Dienstag."
@@ -88,14 +88,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "unmöglich",
-     "sicher",
-     "möglich"
+     "❌ unmöglich",
+     "✅ sicher",
+     "🤔 möglich"
     ],
-    "loesung": "unmöglich",
+    "loesung": "❌ unmöglich",
     "tipps": {
-     "sicher": "Unmöglich heißt: Es kann nie passieren.",
-     "möglich": "Unmöglich heißt: Es kann nie passieren."
+     "✅ sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "🤔 möglich": "Unmöglich heißt: Es kann nie passieren."
     },
     "tipp": "Unmöglich heißt: Es kann nie passieren.",
     "satz": "Aus einem Beutel mit nur roten Kugeln ziehe ich eine blaue Kugel."
@@ -104,14 +104,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "möglich",
-     "sicher",
-     "unmöglich"
+     "🤔 möglich",
+     "✅ sicher",
+     "❌ unmöglich"
     ],
-    "loesung": "möglich",
+    "loesung": "🤔 möglich",
     "tipps": {
-     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
-     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+     "✅ sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "❌ unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
     },
     "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
     "satz": "Aus einem Beutel mit roten und blauen Kugeln ziehe ich eine rote."
@@ -120,14 +120,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "möglich",
-     "sicher",
-     "unmöglich"
+     "🤔 möglich",
+     "✅ sicher",
+     "❌ unmöglich"
     ],
-    "loesung": "möglich",
+    "loesung": "🤔 möglich",
     "tipps": {
-     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
-     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+     "✅ sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "❌ unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
     },
     "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
     "satz": "Eine Münze zeigt Kopf."
@@ -136,14 +136,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "unmöglich",
-     "sicher",
-     "möglich"
+     "❌ unmöglich",
+     "✅ sicher",
+     "🤔 möglich"
     ],
-    "loesung": "unmöglich",
+    "loesung": "❌ unmöglich",
     "tipps": {
-     "sicher": "Unmöglich heißt: Es kann nie passieren.",
-     "möglich": "Unmöglich heißt: Es kann nie passieren."
+     "✅ sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "🤔 möglich": "Unmöglich heißt: Es kann nie passieren."
     },
     "tipp": "Unmöglich heißt: Es kann nie passieren.",
     "satz": "Ein Hund lernt fliegen."
@@ -152,14 +152,14 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "sicher",
-     "möglich",
-     "unmöglich"
+     "✅ sicher",
+     "🤔 möglich",
+     "❌ unmöglich"
     ],
-    "loesung": "sicher",
+    "loesung": "✅ sicher",
     "tipps": {
-     "möglich": "Sicher heißt: Es passiert auf jeden Fall.",
-     "unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+     "🤔 möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "❌ unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
     },
     "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
     "satz": "Aus einem Beutel mit nur grünen Kugeln ziehe ich eine grüne."
@@ -168,17 +168,113 @@
     "typ": "auswahl",
     "frage": "Ist das sicher, möglich oder unmöglich?",
     "optionen": [
-     "möglich",
-     "sicher",
-     "unmöglich"
+     "🤔 möglich",
+     "✅ sicher",
+     "❌ unmöglich"
     ],
-    "loesung": "möglich",
+    "loesung": "🤔 möglich",
     "tipps": {
-     "sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
-     "unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+     "✅ sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "❌ unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
     },
     "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
     "satz": "Morgen regnet es."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "✅ sicher",
+     "🤔 möglich",
+     "❌ unmöglich"
+    ],
+    "loesung": "✅ sicher",
+    "tipps": {
+     "🤔 möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "❌ unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+    },
+    "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
+    "satz": "Im Dezember ist Weihnachten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "❌ unmöglich",
+     "✅ sicher",
+     "🤔 möglich"
+    ],
+    "loesung": "❌ unmöglich",
+    "tipps": {
+     "✅ sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "🤔 möglich": "Unmöglich heißt: Es kann nie passieren."
+    },
+    "tipp": "Unmöglich heißt: Es kann nie passieren.",
+    "satz": "Ein Fisch klettert auf einen Baum."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "🤔 möglich",
+     "✅ sicher",
+     "❌ unmöglich"
+    ],
+    "loesung": "🤔 möglich",
+    "tipps": {
+     "✅ sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "❌ unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+    },
+    "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
+    "satz": "Beim Würfeln kommt eine gerade Zahl."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "❌ unmöglich",
+     "✅ sicher",
+     "🤔 möglich"
+    ],
+    "loesung": "❌ unmöglich",
+    "tipps": {
+     "✅ sicher": "Unmöglich heißt: Es kann nie passieren.",
+     "🤔 möglich": "Unmöglich heißt: Es kann nie passieren."
+    },
+    "tipp": "Unmöglich heißt: Es kann nie passieren.",
+    "satz": "Ein Tag hat 30 Stunden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "✅ sicher",
+     "🤔 möglich",
+     "❌ unmöglich"
+    ],
+    "loesung": "✅ sicher",
+    "tipps": {
+     "🤔 möglich": "Sicher heißt: Es passiert auf jeden Fall.",
+     "❌ unmöglich": "Sicher heißt: Es passiert auf jeden Fall."
+    },
+    "tipp": "Sicher heißt: Es passiert auf jeden Fall.",
+    "satz": "Nach dem Winter kommt der Frühling."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das sicher, möglich oder unmöglich?",
+    "optionen": [
+     "🤔 möglich",
+     "✅ sicher",
+     "❌ unmöglich"
+    ],
+    "loesung": "🤔 möglich",
+    "tipps": {
+     "✅ sicher": "Möglich heißt: Es kann passieren, muss aber nicht.",
+     "❌ unmöglich": "Möglich heißt: Es kann passieren, muss aber nicht."
+    },
+    "tipp": "Möglich heißt: Es kann passieren, muss aber nicht.",
+    "satz": "Ich ziehe aus einem Kartenstapel eine rote Karte."
    }
   ],
   "vertiefen": [
@@ -258,6 +354,69 @@
     "loesung": 2,
     "tipp": "Kopf oder Zahl.",
     "text": "Wie viele Seiten kann eine Münze nach dem Werfen zeigen?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist wahrscheinlicher?",
+    "optionen": [
+     "Ich ziehe eine grüne Kugel.",
+     "Ich ziehe eine rote Kugel.",
+     "Beides ist gleich wahrscheinlich."
+    ],
+    "loesung": "Ich ziehe eine grüne Kugel.",
+    "tipps": {
+     "Ich ziehe eine rote Kugel.": "Von welcher Farbe sind mehr Kugeln im Beutel?",
+     "Beides ist gleich wahrscheinlich.": "Von welcher Farbe sind mehr Kugeln im Beutel?"
+    },
+    "tipp": "Von welcher Farbe sind mehr Kugeln im Beutel?",
+    "satz": "Im Beutel sind 1 rote und 9 grüne Kugeln."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist unmöglich?",
+    "optionen": [
+     "Ich ziehe eine rote Kugel.",
+     "Ich ziehe eine blaue Kugel.",
+     "Ich ziehe eine gelbe Kugel."
+    ],
+    "loesung": "Ich ziehe eine rote Kugel.",
+    "tipps": {
+     "Ich ziehe eine blaue Kugel.": "Welche Farbe ist gar nicht im Beutel?",
+     "Ich ziehe eine gelbe Kugel.": "Welche Farbe ist gar nicht im Beutel?"
+    },
+    "tipp": "Welche Farbe ist gar nicht im Beutel?",
+    "satz": "Im Beutel sind nur blaue und gelbe Kugeln."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist sicher?",
+    "optionen": [
+     "Ich ziehe eine rote Kugel.",
+     "Ich ziehe eine blaue Kugel.",
+     "Ich ziehe gar nichts."
+    ],
+    "loesung": "Ich ziehe eine rote Kugel.",
+    "tipps": {
+     "Ich ziehe eine blaue Kugel.": "Es gibt nur eine Farbe im Beutel.",
+     "Ich ziehe gar nichts.": "Es gibt nur eine Farbe im Beutel."
+    },
+    "tipp": "Es gibt nur eine Farbe im Beutel.",
+    "satz": "Im Beutel sind 5 rote Kugeln."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist wahrscheinlicher beim Münzwurf?",
+    "optionen": [
+     "Kopf und Zahl sind gleich wahrscheinlich.",
+     "Kopf ist wahrscheinlicher.",
+     "Zahl ist wahrscheinlicher."
+    ],
+    "loesung": "Kopf und Zahl sind gleich wahrscheinlich.",
+    "tipps": {
+     "Kopf ist wahrscheinlicher.": "Eine Münze hat zwei gleich große Seiten.",
+     "Zahl ist wahrscheinlicher.": "Eine Münze hat zwei gleich große Seiten."
+    },
+    "tipp": "Eine Münze hat zwei gleich große Seiten."
    }
   ],
   "anwenden": [
@@ -288,6 +447,38 @@
     "loesung": 9,
     "tipp": "3 Möglichkeiten für die erste Kugel, 3 für die zweite.",
     "text": "Eine Eiswaffel mit 2 Kugeln aus 3 Sorten (gleiche Sorte zweimal erlaubt, Reihenfolge zählt). Wie viele Möglichkeiten gibt es?"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
    }
   ]
  },

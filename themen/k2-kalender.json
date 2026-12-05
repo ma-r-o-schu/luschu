@@ -220,6 +220,54 @@
      "Dienstag": "Morgen ist Sonntag, übermorgen der Tag danach."
     },
     "tipp": "Morgen ist Sonntag, übermorgen der Tag danach."
+   },
+   {
+    "typ": "gen",
+    "gen": "tag-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "tag-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "tag-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "tag-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "tag-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "tag-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "monat-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "monat-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "monat-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "monat-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "monat-nach"
+   },
+   {
+    "typ": "gen",
+    "gen": "monat-nach"
    }
   ],
   "anwenden": [
@@ -227,14 +275,14 @@
     "typ": "auswahl",
     "frage": "In welcher Jahreszeit fallen die Blätter von den Bäumen?",
     "optionen": [
-     "Herbst",
-     "Frühling",
-     "Sommer"
+     "🍂 Herbst",
+     "🌷 Frühling",
+     "☀️ Sommer"
     ],
-    "loesung": "Herbst",
+    "loesung": "🍂 Herbst",
     "tipps": {
-     "Frühling": "Die Blätter werden bunt und fallen ab.",
-     "Sommer": "Die Blätter werden bunt und fallen ab."
+     "🌷 Frühling": "Die Blätter werden bunt und fallen ab.",
+     "☀️ Sommer": "Die Blätter werden bunt und fallen ab."
     },
     "tipp": "Die Blätter werden bunt und fallen ab."
    },
@@ -242,14 +290,14 @@
     "typ": "auswahl",
     "frage": "In welcher Jahreszeit ist Weihnachten?",
     "optionen": [
-     "Winter",
-     "Herbst",
-     "Frühling"
+     "❄️ Winter",
+     "🍂 Herbst",
+     "🌷 Frühling"
     ],
-    "loesung": "Winter",
+    "loesung": "❄️ Winter",
     "tipps": {
-     "Herbst": "Weihnachten ist im Dezember.",
-     "Frühling": "Weihnachten ist im Dezember."
+     "🍂 Herbst": "Weihnachten ist im Dezember.",
+     "🌷 Frühling": "Weihnachten ist im Dezember."
     },
     "tipp": "Weihnachten ist im Dezember."
    },
@@ -257,14 +305,14 @@
     "typ": "auswahl",
     "frage": "In welcher Jahreszeit sind die großen Ferien?",
     "optionen": [
-     "Sommer",
-     "Winter",
-     "Frühling"
+     "☀️ Sommer",
+     "❄️ Winter",
+     "🌷 Frühling"
     ],
-    "loesung": "Sommer",
+    "loesung": "☀️ Sommer",
     "tipps": {
-     "Winter": "Dann ist es warm und man geht ins Freibad.",
-     "Frühling": "Dann ist es warm und man geht ins Freibad."
+     "❄️ Winter": "Dann ist es warm und man geht ins Freibad.",
+     "🌷 Frühling": "Dann ist es warm und man geht ins Freibad."
     },
     "tipp": "Dann ist es warm und man geht ins Freibad."
    },
@@ -272,14 +320,14 @@
     "typ": "auswahl",
     "frage": "In welcher Jahreszeit blühen die ersten Blumen?",
     "optionen": [
-     "Frühling",
-     "Herbst",
-     "Winter"
+     "🌷 Frühling",
+     "🍂 Herbst",
+     "❄️ Winter"
     ],
-    "loesung": "Frühling",
+    "loesung": "🌷 Frühling",
     "tipps": {
-     "Herbst": "Nach dem Winter wird es wärmer.",
-     "Winter": "Nach dem Winter wird es wärmer."
+     "🍂 Herbst": "Nach dem Winter wird es wärmer.",
+     "❄️ Winter": "Nach dem Winter wird es wärmer."
     },
     "tipp": "Nach dem Winter wird es wärmer."
    },
@@ -300,6 +348,99 @@
     "frage": "Ein Jahr hat ? Jahreszeiten.",
     "loesung": 4,
     "tipp": "Frühling, Sommer, Herbst, Winter."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist Ostern?",
+    "optionen": [
+     "🌷 Frühling",
+     "🍂 Herbst",
+     "❄️ Winter"
+    ],
+    "loesung": "🌷 Frühling",
+    "tipps": {
+     "🍂 Herbst": "Ostern ist im März oder April.",
+     "❄️ Winter": "Ostern ist im März oder April."
+    },
+    "tipp": "Ostern ist im März oder April."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit baut man Schneemänner?",
+    "optionen": [
+     "❄️ Winter",
+     "☀️ Sommer",
+     "🍂 Herbst"
+    ],
+    "loesung": "❄️ Winter",
+    "tipps": {
+     "☀️ Sommer": "Dafür braucht man Schnee.",
+     "🍂 Herbst": "Dafür braucht man Schnee."
+    },
+    "tipp": "Dafür braucht man Schnee."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit sammelt man Kastanien?",
+    "optionen": [
+     "🍂 Herbst",
+     "🌷 Frühling",
+     "☀️ Sommer"
+    ],
+    "loesung": "🍂 Herbst",
+    "tipps": {
+     "🌷 Frühling": "Kastanien fallen, wenn die Blätter bunt werden.",
+     "☀️ Sommer": "Kastanien fallen, wenn die Blätter bunt werden."
+    },
+    "tipp": "Kastanien fallen, wenn die Blätter bunt werden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welchem Monat ist Silvester?",
+    "optionen": [
+     "Dezember",
+     "Januar",
+     "November"
+    ],
+    "loesung": "Dezember",
+    "tipps": {
+     "Januar": "Silvester ist der letzte Tag im Jahr.",
+     "November": "Silvester ist der letzte Tag im Jahr."
+    },
+    "tipp": "Silvester ist der letzte Tag im Jahr."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der Dezember hat ? Tage.",
+    "loesung": 31,
+    "tipp": "Knöchelregel: Dezember ist ein Knöchel."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Der April hat ? Tage.",
+    "loesung": 30,
+    "tipp": "Knöchelregel: April ist eine Lücke – 30 Tage."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Jahr hat ? Tage.",
+    "loesung": 365,
+    "tipp": "Meistens 365 Tage, im Schaltjahr 366."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Monat kommt zwischen Mai und Juli?",
+    "optionen": [
+     "Juni",
+     "August",
+     "April"
+    ],
+    "loesung": "Juni",
+    "tipps": {
+     "August": "Mai, Juni, Juli.",
+     "April": "Mai, Juni, Juli."
+    },
+    "tipp": "Mai, Juni, Juli."
    }
   ]
  },

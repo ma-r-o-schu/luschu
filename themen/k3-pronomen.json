@@ -35,7 +35,8 @@
      "Sie": "Schau auf den Begleiter: der Hund → er.",
      "Es": "Schau auf den Begleiter: der Hund → er."
     },
-    "tipp": "Schau auf den Begleiter: der Hund → er."
+    "tipp": "Schau auf den Begleiter: der Hund → er.",
+    "bild": "🐶"
    },
    {
     "typ": "luecke",
@@ -51,7 +52,8 @@
      "Er": "Schau auf den Begleiter: die Katze → sie.",
      "Es": "Schau auf den Begleiter: die Katze → sie."
     },
-    "tipp": "Schau auf den Begleiter: die Katze → sie."
+    "tipp": "Schau auf den Begleiter: die Katze → sie.",
+    "bild": "🐱"
    },
    {
     "typ": "luecke",
@@ -67,7 +69,8 @@
      "Er": "Schau auf den Begleiter: das Pferd → es.",
      "Sie": "Schau auf den Begleiter: das Pferd → es."
     },
-    "tipp": "Schau auf den Begleiter: das Pferd → es."
+    "tipp": "Schau auf den Begleiter: das Pferd → es.",
+    "bild": "🐴"
    },
    {
     "typ": "luecke",
@@ -83,7 +86,8 @@
      "Er": "Schau auf den Begleiter: die Kinder (mehrere) → sie.",
      "Es": "Schau auf den Begleiter: die Kinder (mehrere) → sie."
     },
-    "tipp": "Schau auf den Begleiter: die Kinder (mehrere) → sie."
+    "tipp": "Schau auf den Begleiter: die Kinder (mehrere) → sie.",
+    "bild": "🧒"
    },
    {
     "typ": "luecke",
@@ -99,7 +103,8 @@
      "Ihr": "Schau auf den Begleiter: Tom und ich → wir.",
      "Sie": "Schau auf den Begleiter: Tom und ich → wir."
     },
-    "tipp": "Schau auf den Begleiter: Tom und ich → wir."
+    "tipp": "Schau auf den Begleiter: Tom und ich → wir.",
+    "bild": "👦"
    },
    {
     "typ": "luecke",
@@ -115,7 +120,8 @@
      "Wir": "Schau auf den Begleiter: Lena und du → ihr.",
      "Du": "Schau auf den Begleiter: Lena und du → ihr."
     },
-    "tipp": "Schau auf den Begleiter: Lena und du → ihr."
+    "tipp": "Schau auf den Begleiter: Lena und du → ihr.",
+    "bild": "👧"
    },
    {
     "typ": "luecke",
@@ -131,7 +137,8 @@
      "Sie": "Schau auf den Begleiter: der Opa → er.",
      "Es": "Schau auf den Begleiter: der Opa → er."
     },
-    "tipp": "Schau auf den Begleiter: der Opa → er."
+    "tipp": "Schau auf den Begleiter: der Opa → er.",
+    "bild": "👴"
    },
    {
     "typ": "luecke",
@@ -147,7 +154,8 @@
      "Er": "Schau auf den Begleiter: die Oma → sie.",
      "Es": "Schau auf den Begleiter: die Oma → sie."
     },
-    "tipp": "Schau auf den Begleiter: die Oma → sie."
+    "tipp": "Schau auf den Begleiter: die Oma → sie.",
+    "bild": "👵"
    },
    {
     "typ": "luecke",
@@ -163,7 +171,8 @@
      "Er": "Schau auf den Begleiter: das Baby → es.",
      "Sie": "Schau auf den Begleiter: das Baby → es."
     },
-    "tipp": "Schau auf den Begleiter: das Baby → es."
+    "tipp": "Schau auf den Begleiter: das Baby → es.",
+    "bild": "👶"
    },
    {
     "typ": "luecke",
@@ -179,7 +188,92 @@
      "Sie": "Schau auf den Begleiter: der Ball → er.",
      "Es": "Schau auf den Begleiter: der Ball → er."
     },
-    "tipp": "Schau auf den Begleiter: der Ball → er."
+    "tipp": "Schau auf den Begleiter: der Ball → er.",
+    "bild": "⚽"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Die Sonne scheint. ___ ist warm.",
+    "optionen": [
+     "Sie",
+     "Er",
+     "Es"
+    ],
+    "loesung": "Sie",
+    "tipps": {
+     "Er": "Schau auf den Begleiter: die Sonne → sie.",
+     "Es": "Schau auf den Begleiter: die Sonne → sie."
+    },
+    "tipp": "Schau auf den Begleiter: die Sonne → sie.",
+    "bild": "☀️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Das Haus ist alt. ___ hat ein rotes Dach.",
+    "optionen": [
+     "Es",
+     "Er",
+     "Sie"
+    ],
+    "loesung": "Es",
+    "tipps": {
+     "Er": "Schau auf den Begleiter: das Haus → es.",
+     "Sie": "Schau auf den Begleiter: das Haus → es."
+    },
+    "tipp": "Schau auf den Begleiter: das Haus → es."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Der Igel schläft. ___ liegt im Laub.",
+    "optionen": [
+     "Er",
+     "Sie",
+     "Es"
+    ],
+    "loesung": "Er",
+    "tipps": {
+     "Sie": "Schau auf den Begleiter: der Igel → er.",
+     "Es": "Schau auf den Begleiter: der Igel → er."
+    },
+    "tipp": "Schau auf den Begleiter: der Igel → er.",
+    "bild": "🦔"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Die Blumen blühen. ___ sind bunt.",
+    "optionen": [
+     "Sie",
+     "Es",
+     "Er"
+    ],
+    "loesung": "Sie",
+    "tipps": {
+     "Es": "Schau auf den Begleiter: die Blumen (mehrere) → sie.",
+     "Er": "Schau auf den Begleiter: die Blumen (mehrere) → sie."
+    },
+    "tipp": "Schau auf den Begleiter: die Blumen (mehrere) → sie.",
+    "bild": "💐"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Pronomen passt?",
+    "text": "Ben und ich spielen. ___ bauen eine Burg.",
+    "optionen": [
+     "Wir",
+     "Ihr",
+     "Sie"
+    ],
+    "loesung": "Wir",
+    "tipps": {
+     "Ihr": "Schau auf den Begleiter: Ben und ich → wir.",
+     "Sie": "Schau auf den Begleiter: Ben und ich → wir."
+    },
+    "tipp": "Schau auf den Begleiter: Ben und ich → wir.",
+    "bild": "👦"
    }
   ],
   "vertiefen": [
@@ -447,7 +541,8 @@
     "text": "Die Blume ist schön. Er blüht rot.",
     "fehlerwort": "Er",
     "richtig": "Sie",
-    "tipp": "Die Blume → sie."
+    "tipp": "Die Blume → sie.",
+    "bild": "🌷"
    },
    {
     "typ": "fehler_finden",
@@ -455,7 +550,8 @@
     "text": "Das Auto ist neu. Sie fährt schnell.",
     "fehlerwort": "Sie",
     "richtig": "Es",
-    "tipp": "Das Auto → es."
+    "tipp": "Das Auto → es.",
+    "bild": "🚗"
    },
    {
     "typ": "fehler_finden",
@@ -463,7 +559,8 @@
     "text": "Der Mond ist rund. Es leuchtet hell.",
     "fehlerwort": "Es",
     "richtig": "Er",
-    "tipp": "Der Mond → er."
+    "tipp": "Der Mond → er.",
+    "bild": "🌙"
    },
    {
     "typ": "fehler_finden",
@@ -471,7 +568,8 @@
     "text": "Die Vögel singen. Er sitzen im Baum.",
     "fehlerwort": "Er",
     "richtig": "Sie",
-    "tipp": "Die Vögel (mehrere) → sie."
+    "tipp": "Die Vögel (mehrere) → sie.",
+    "bild": "🐦"
    },
    {
     "typ": "fehler_finden",
@@ -479,7 +577,8 @@
     "text": "Mama und ich backen. Ihr backen Kekse.",
     "fehlerwort": "Ihr",
     "richtig": "Wir",
-    "tipp": "Mama und ich → wir."
+    "tipp": "Mama und ich → wir.",
+    "bild": "👩"
    },
    {
     "typ": "fehler_finden",
@@ -487,7 +586,53 @@
     "text": "Das Kind lacht. Er freut sich.",
     "fehlerwort": "Er",
     "richtig": "Es",
-    "tipp": "Das Kind → es."
+    "tipp": "Das Kind → es.",
+    "bild": "🧒"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Der Apfel ist rot. Sie schmeckt süß.",
+    "fehlerwort": "Sie",
+    "richtig": "Er",
+    "tipp": "Der Apfel → er.",
+    "bild": "🍎"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Die Uhr tickt. Er ist laut.",
+    "fehlerwort": "Er",
+    "richtig": "Sie",
+    "tipp": "Die Uhr → sie.",
+    "bild": "⌚"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Das Schaf blökt. Sie hat Hunger.",
+    "fehlerwort": "Sie",
+    "richtig": "Es",
+    "tipp": "Das Schaf → es.",
+    "bild": "🍽️"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Die Kinder rennen. Es spielen Fangen.",
+    "fehlerwort": "Es",
+    "richtig": "Sie",
+    "tipp": "Die Kinder (mehrere) → sie.",
+    "bild": "🧒"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Pronomen passt nicht. Tippe es an.",
+    "text": "Opa und Oma kommen. Ihr bringen Kuchen.",
+    "fehlerwort": "Ihr",
+    "richtig": "Sie",
+    "tipp": "Opa und Oma → sie.",
+    "bild": "👴"
    }
   ]
  },

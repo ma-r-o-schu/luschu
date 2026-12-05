@@ -35,8 +35,8 @@
      "Euhle": "Den Laut „oi“ schreibt man eu."
     },
     "tipp": "Den Laut „oi“ schreibt man eu.",
-    "bild": "🦉",
-    "sprich": "Eule"
+    "sprich": "Eule",
+    "bild": "🦉"
    },
    {
     "typ": "auswahl",
@@ -52,8 +52,8 @@
      "Feuher": "Den Laut „oi“ schreibt man eu."
     },
     "tipp": "Den Laut „oi“ schreibt man eu.",
-    "bild": "🔥",
-    "sprich": "Feuer"
+    "sprich": "Feuer",
+    "bild": "🔥"
    },
    {
     "typ": "auswahl",
@@ -133,8 +133,8 @@
      "Ero": "Den Laut „oi“ schreibt man eu."
     },
     "tipp": "Den Laut „oi“ schreibt man eu.",
-    "bild": "💶",
-    "sprich": "Euro"
+    "sprich": "Euro",
+    "bild": "💶"
    },
    {
     "typ": "auswahl",
@@ -150,8 +150,8 @@
      "Zeuknis": "Den Laut „oi“ schreibt man eu."
     },
     "tipp": "Den Laut „oi“ schreibt man eu.",
-    "bild": "📄",
-    "sprich": "Zeugnis"
+    "sprich": "Zeugnis",
+    "bild": "📄"
    },
    {
     "typ": "auswahl",
@@ -184,6 +184,105 @@
     },
     "tipp": "Den Laut „oi“ schreibt man eu.",
     "sprich": "Beule"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kreuz",
+     "Kroiz",
+     "Kreuts"
+    ],
+    "loesung": "Kreuz",
+    "tipps": {
+     "Kroiz": "Den Laut „oi“ schreibt man eu.",
+     "Kreuts": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Kreuz",
+    "bild": "✝️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Scheune",
+     "Schoine",
+     "Scheuhne"
+    ],
+    "loesung": "Scheune",
+    "tipps": {
+     "Schoine": "Den Laut „oi“ schreibt man eu.",
+     "Scheuhne": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Scheune",
+    "bild": "🛖"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Steuer",
+     "Stoier",
+     "Steua"
+    ],
+    "loesung": "Steuer",
+    "tipps": {
+     "Stoier": "Den Laut „oi“ schreibt man eu.",
+     "Steua": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Steuer"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Heu",
+     "Hoi",
+     "Hei"
+    ],
+    "loesung": "Heu",
+    "tipps": {
+     "Hoi": "Den Laut „oi“ schreibt man eu.",
+     "Hei": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Heu",
+    "bild": "🌾"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Deutsch",
+     "Doitsch",
+     "Deitsch"
+    ],
+    "loesung": "Deutsch",
+    "tipps": {
+     "Doitsch": "Den Laut „oi“ schreibt man eu.",
+     "Deitsch": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Deutsch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Keule",
+     "Koile",
+     "Keuhle"
+    ],
+    "loesung": "Keule",
+    "tipps": {
+     "Koile": "Den Laut „oi“ schreibt man eu.",
+     "Keuhle": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "sprich": "Keule"
    }
   ],
   "vertiefen": [
@@ -235,7 +334,8 @@
      "hoite": "Den Laut „oi“ schreibt man eu.",
      "heite": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🏞️"
    },
    {
     "typ": "luecke",
@@ -251,7 +351,8 @@
      "noi": "Den Laut „oi“ schreibt man eu.",
      "nei": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🚲"
    },
    {
     "typ": "luecke",
@@ -267,7 +368,8 @@
      "Froind": "Den Laut „oi“ schreibt man eu.",
      "Freunt": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🧒"
    },
    {
     "typ": "luecke",
@@ -333,7 +435,8 @@
      "toier": "Den Laut „oi“ schreibt man eu.",
      "teua": "Den Laut „oi“ schreibt man eu."
     },
-    "tipp": "Den Laut „oi“ schreibt man eu."
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🚗"
    },
    {
     "typ": "luecke",
@@ -348,6 +451,106 @@
     "tipps": {
      "Boile": "Den Laut „oi“ schreibt man eu.",
      "Beuhle": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Am Turm ist ein ___.",
+    "optionen": [
+     "Kreuz",
+     "Kroiz",
+     "Kreuts"
+    ],
+    "loesung": "Kreuz",
+    "tipps": {
+     "Kroiz": "Den Laut „oi“ schreibt man eu.",
+     "Kreuts": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "✝️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die Kühe stehen in der ___.",
+    "optionen": [
+     "Scheune",
+     "Schoine",
+     "Scheuhne"
+    ],
+    "loesung": "Scheune",
+    "tipps": {
+     "Schoine": "Den Laut „oi“ schreibt man eu.",
+     "Scheuhne": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🛖"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Papa hält das ___.",
+    "optionen": [
+     "Steuer",
+     "Stoier",
+     "Steua"
+    ],
+    "loesung": "Steuer",
+    "tipps": {
+     "Stoier": "Den Laut „oi“ schreibt man eu.",
+     "Steua": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "👨"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das Pferd frisst ___.",
+    "optionen": [
+     "Heu",
+     "Hoi",
+     "Hei"
+    ],
+    "loesung": "Heu",
+    "tipps": {
+     "Hoi": "Den Laut „oi“ schreibt man eu.",
+     "Hei": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🌾"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich spreche ___.",
+    "optionen": [
+     "Deutsch",
+     "Doitsch",
+     "Deitsch"
+    ],
+    "loesung": "Deutsch",
+    "tipps": {
+     "Doitsch": "Den Laut „oi“ schreibt man eu.",
+     "Deitsch": "Den Laut „oi“ schreibt man eu."
+    },
+    "tipp": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Riese hat eine ___.",
+    "optionen": [
+     "Keule",
+     "Koile",
+     "Keuhle"
+    ],
+    "loesung": "Keule",
+    "tipps": {
+     "Koile": "Den Laut „oi“ schreibt man eu.",
+     "Keuhle": "Den Laut „oi“ schreibt man eu."
     },
     "tipp": "Den Laut „oi“ schreibt man eu."
    }
@@ -380,7 +583,8 @@
     "fehlerwort": "hoite",
     "richtig": "heute",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🏞️"
    },
    {
     "typ": "fehler_finden",
@@ -389,7 +593,8 @@
     "fehlerwort": "noi",
     "richtig": "neu",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🚲"
    },
    {
     "typ": "fehler_finden",
@@ -398,7 +603,8 @@
     "fehlerwort": "Froind",
     "richtig": "Freund",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🧒"
    },
    {
     "typ": "fehler_finden",
@@ -436,7 +642,8 @@
     "fehlerwort": "toier",
     "richtig": "teuer",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Den Laut „oi“ schreibt man eu."
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🚗"
    },
    {
     "typ": "fehler_finden",
@@ -444,6 +651,64 @@
     "text": "Ich habe eine Boile.",
     "fehlerwort": "Boile",
     "richtig": "Beule",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Am Turm ist ein Kroiz.",
+    "fehlerwort": "Kroiz",
+    "richtig": "Kreuz",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "✝️"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Kühe stehen in der Schoine.",
+    "fehlerwort": "Schoine",
+    "richtig": "Scheune",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🛖"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Papa hält das Stoier.",
+    "fehlerwort": "Stoier",
+    "richtig": "Steuer",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "👨"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Pferd frisst Hoi.",
+    "fehlerwort": "Hoi",
+    "richtig": "Heu",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu.",
+    "bild": "🌾"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich spreche Doitsch.",
+    "fehlerwort": "Doitsch",
+    "richtig": "Deutsch",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Den Laut „oi“ schreibt man eu."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Riese hat eine Koile.",
+    "fehlerwort": "Koile",
+    "richtig": "Keule",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
     "erklaerung": "Den Laut „oi“ schreibt man eu."
    }

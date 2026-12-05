@@ -101,6 +101,96 @@
      "die Größe des Feuers": "Ein Streichholz braucht Reibung, damit es heiß genug wird."
     },
     "tipp": "Ein Streichholz braucht Reibung, damit es heiß genug wird."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was brennt NICHT?",
+    "optionen": [
+     "Stein",
+     "Papier",
+     "Holz"
+    ],
+    "loesung": "Stein",
+    "tipps": {
+     "Papier": "Brennstoff ist, was brennen kann.",
+     "Holz": "Brennstoff ist, was brennen kann."
+    },
+    "tipp": "Brennstoff ist, was brennen kann."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was brennt leichter?",
+    "optionen": [
+     "trockenes Papier",
+     "nasses Holz",
+     "ein Stein"
+    ],
+    "loesung": "trockenes Papier",
+    "tipps": {
+     "nasses Holz": "Trockene, dünne Dinge brennen schneller.",
+     "ein Stein": "Trockene, dünne Dinge brennen schneller."
+    },
+    "tipp": "Trockene, dünne Dinge brennen schneller."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Dinge braucht ein Feuer?",
+    "optionen": [
+     "drei: Brennstoff, Sauerstoff, Wärme",
+     "eins: Holz",
+     "zwei: Wasser und Holz"
+    ],
+    "loesung": "drei: Brennstoff, Sauerstoff, Wärme",
+    "tipps": {
+     "eins: Holz": "Denk an das Verbrennungsdreieck.",
+     "zwei: Wasser und Holz": "Denk an das Verbrennungsdreieck."
+    },
+    "tipp": "Denk an das Verbrennungsdreieck."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was entsteht bei einem Feuer?",
+    "optionen": [
+     "Wärme, Licht und Rauch",
+     "Eis und Schnee",
+     "nur Wasser"
+    ],
+    "loesung": "Wärme, Licht und Rauch",
+    "tipps": {
+     "Eis und Schnee": "Ein Lagerfeuer wärmt und leuchtet.",
+     "nur Wasser": "Ein Lagerfeuer wärmt und leuchtet."
+    },
+    "tipp": "Ein Lagerfeuer wärmt und leuchtet."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Nummer wählst du, wenn es brennt?",
+    "optionen": [
+     "112",
+     "110",
+     "116"
+    ],
+    "loesung": "112",
+    "tipps": {
+     "110": "112 ist Feuerwehr und Rettungsdienst.",
+     "116": "112 ist Feuerwehr und Rettungsdienst."
+    },
+    "tipp": "112 ist Feuerwehr und Rettungsdienst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist eine Brandschutzübung?",
+    "optionen": [
+     "Alle üben, das Haus schnell und ruhig zu verlassen.",
+     "Man zündet ein Feuer an.",
+     "Man versteckt sich."
+    ],
+    "loesung": "Alle üben, das Haus schnell und ruhig zu verlassen.",
+    "tipps": {
+     "Man zündet ein Feuer an.": "In der Schule übt man das regelmäßig.",
+     "Man versteckt sich.": "In der Schule übt man das regelmäßig."
+    },
+    "tipp": "In der Schule übt man das regelmäßig."
    }
   ],
   "vertiefen": [
@@ -190,6 +280,66 @@
      "Spielzeug retten": "Dein Leben ist das Wichtigste. Die Tür hält Rauch zurück."
     },
     "tipp": "Dein Leben ist das Wichtigste. Die Tür hält Rauch zurück."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie löscht man eine Kerze ohne Pusten?",
+    "optionen": [
+     "Kerzenlöscher oder Glas darüber",
+     "Wasser aus dem Eimer",
+     "mit dem Finger reinfassen"
+    ],
+    "loesung": "Kerzenlöscher oder Glas darüber",
+    "tipps": {
+     "Wasser aus dem Eimer": "Ohne Sauerstoff geht die Flamme aus.",
+     "mit dem Finger reinfassen": "Ohne Sauerstoff geht die Flamme aus."
+    },
+    "tipp": "Ohne Sauerstoff geht die Flamme aus."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was macht ein Feuerlöscher mit Schaum?",
+    "optionen": [
+     "Er deckt das Feuer ab, sodass keine Luft hinkommt.",
+     "Er facht das Feuer an.",
+     "Er kühlt nur die Luft."
+    ],
+    "loesung": "Er deckt das Feuer ab, sodass keine Luft hinkommt.",
+    "tipps": {
+     "Er facht das Feuer an.": "Der Schaum ist wie eine Decke.",
+     "Er kühlt nur die Luft.": "Der Schaum ist wie eine Decke."
+    },
+    "tipp": "Der Schaum ist wie eine Decke."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo treffen sich alle nach dem Feueralarm in der Schule?",
+    "optionen": [
+     "am Sammelplatz",
+     "im Klassenzimmer",
+     "auf der Toilette"
+    ],
+    "loesung": "am Sammelplatz",
+    "tipps": {
+     "im Klassenzimmer": "Dort wird gezählt, ob alle draußen sind.",
+     "auf der Toilette": "Dort wird gezählt, ob alle draußen sind."
+    },
+    "tipp": "Dort wird gezählt, ob alle draußen sind."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was sagst du beim Notruf zuerst?",
+    "optionen": [
+     "Wo es brennt",
+     "Wie alt du bist",
+     "Was du gegessen hast"
+    ],
+    "loesung": "Wo es brennt",
+    "tipps": {
+     "Wie alt du bist": "Die Feuerwehr muss wissen, wohin sie fahren soll.",
+     "Was du gegessen hast": "Die Feuerwehr muss wissen, wohin sie fahren soll."
+    },
+    "tipp": "Die Feuerwehr muss wissen, wohin sie fahren soll."
    }
   ],
   "anwenden": [
@@ -267,6 +417,66 @@
      "niemand, nie": "Feuer ist schön, aber gefährlich."
     },
     "tipp": "Feuer ist schön, aber gefährlich."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Deine Kleidung brennt. Was tust du?",
+    "optionen": [
+     "Stehen bleiben, auf den Boden legen, rollen",
+     "Wegrennen",
+     "Mit den Armen wedeln"
+    ],
+    "loesung": "Stehen bleiben, auf den Boden legen, rollen",
+    "tipps": {
+     "Wegrennen": "Rennen facht das Feuer an. Rollen erstickt die Flammen.",
+     "Mit den Armen wedeln": "Rennen facht das Feuer an. Rollen erstickt die Flammen."
+    },
+    "tipp": "Rennen facht das Feuer an. Rollen erstickt die Flammen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo dürfen Streichhölzer liegen?",
+    "optionen": [
+     "außer Reichweite von kleinen Kindern",
+     "auf dem Spielteppich",
+     "im Kinderbett"
+    ],
+    "loesung": "außer Reichweite von kleinen Kindern",
+    "tipps": {
+     "auf dem Spielteppich": "Kleine Kinder kennen die Gefahr nicht.",
+     "im Kinderbett": "Kleine Kinder kennen die Gefahr nicht."
+    },
+    "tipp": "Kleine Kinder kennen die Gefahr nicht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist im Wald im Sommer verboten?",
+    "optionen": [
+     "Feuer machen und rauchen",
+     "Wandern",
+     "Vögel beobachten"
+    ],
+    "loesung": "Feuer machen und rauchen",
+    "tipps": {
+     "Wandern": "Der trockene Wald kann leicht brennen.",
+     "Vögel beobachten": "Der trockene Wald kann leicht brennen."
+    },
+    "tipp": "Der trockene Wald kann leicht brennen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum soll man bei Rauch am Boden kriechen?",
+    "optionen": [
+     "Unten ist weniger Rauch.",
+     "Weil es schneller geht.",
+     "Damit man nicht gesehen wird."
+    ],
+    "loesung": "Unten ist weniger Rauch.",
+    "tipps": {
+     "Weil es schneller geht.": "Rauch steigt nach oben.",
+     "Damit man nicht gesehen wird.": "Rauch steigt nach oben."
+    },
+    "tipp": "Rauch steigt nach oben."
    }
   ]
  },

@@ -154,6 +154,7 @@ footer a{color:var(--soft)}
  · Inhalte: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" rel="license">CC BY-NC-SA 4.0</a>
 </footer>
 <div id="print"></div>
+<script src="generatoren.js"></script>
 <script>
 (() => {
 /* ================= Einstellungen ================= */
@@ -269,9 +270,23 @@ function paneErklaeren(t){
 let R = null;
 function startRound(t, b){
   const pool = t.bereiche[b] || [];
-  R = { t, b, queue: shuffle(pool).slice(0, CONFIG.rundenLaenge), total: 0, done: 0, errors: 0 };
+  R = { t, b, queue: drawRound(t, b, pool), total: 0, done: 0, errors: 0 };
   R.total = R.queue.length;
   next();
+}
+const inst = a => a && a.typ === "gen" && window.LUSCHU_GEN ? window.LUSCHU_GEN(a) : a;
+/* Rotation: alle Aufgaben kommen dran, bevor sich eine wiederholt (pro Tablet gespeichert) */
+function drawRound(t, b, pool){
+  const key = t.id + "/" + b, s = store.get(); s.rot = s.rot || {};
+  let q = (s.rot[key] || []).filter(i => i < pool.length);
+  const out = [], n = Math.min(CONFIG.rundenLaenge, pool.length);
+  while (out.length < n) {
+    if (!q.length) q = shuffle(pool.map((_, i) => i).filter(i => !out.includes(i)));
+    if (!q.length) break;
+    const i = q.shift(); if (!out.includes(i)) out.push(i);
+  }
+  s.rot[key] = q; store.set(s);
+  return out.map(i => inst(pool[i]));
 }
 function next(){
   if (!$("#pane") || !R) return;
@@ -438,7 +453,7 @@ function solution(task){
 function printSheet(t){
   track("gedruckt/" + t.id);
   const f = FACH[t.fach] || FACH.deutsch, secs = ["ueben","vertiefen","anwenden"].filter(k => (t.bereiche[k] || []).length);
-  const pick = k => t.bereiche[k].slice(0, CONFIG.druckProBereich);
+  const cache = {}, pick = k => cache[k] || (cache[k] = shuffle(t.bereiche[k]).slice(0, CONFIG.druckProBereich).map(inst));
   let n = 0, m = 0;
   $("#print").innerHTML = `<div class="ws"><h1>${esc(t.titel)}</h1><div class="meta">LuSchu Übungsecke · ${esc(f.name)}${t.klasse ? " · " + klName(t.klasse) : ""}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</div>
     <div class="nd"><span>Name</span><span>Datum</span></div><div class="merk">${esc(t.merksatz)}</div>
@@ -500,7 +515,8 @@ function lwTopic(){
   }
   const anwenden = [];
   W.forEach(w => {
-    anwenden.push({ typ: "auswahl", frage: "Welche Wortart ist das?", satz: (w.art ? w.art + " " : "") + w.wort, optionen: ["Nomen", "Verb", "anderes Wort"], loesung: w.wa, tipp: "Nomen: der/die/das passt davor. Verb: Was kann man tun? Alles andere: anderes Wort." });
+    const WL = { Nomen: "🔵 Nomen", Verb: "🔴 Verb", "anderes Wort": "⚪ anderes Wort" };
+    anwenden.push({ typ: "auswahl", frage: "Welche Wortart ist das?", satz: (w.art ? w.art + " " : "") + w.wort, optionen: Object.values(WL), loesung: WL[w.wa], tipp: "Nomen: der/die/das passt davor. Verb: Was kann man tun? Alles andere: anderes Wort." });
     if (w.art) anwenden.push({ typ: "luecke", frage: "Welcher Begleiter passt?", text: "___ " + w.wort, optionen: ["der", "die", "das"], loesung: w.art, tipp: "Sprich laut: der …, die …, das … – was klingt richtig?" });
     if (w.silben.length > 1) anwenden.push({ typ: "zahl", frage: `„${w.wort}“ hat ? Silben.`, loesung: w.silben.length, tipp: `Klatsch das Wort: ${w.silben.join(" – ")}.` });
   });

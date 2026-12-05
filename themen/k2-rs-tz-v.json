@@ -34,8 +34,8 @@
      "Kazze": "Das a ist kurz – danach kommt tz."
     },
     "tipp": "Das a ist kurz – danach kommt tz.",
-    "bild": "🐱",
-    "sprich": "Katze"
+    "sprich": "Katze",
+    "bild": "🐱"
    },
    {
     "typ": "auswahl",
@@ -67,8 +67,8 @@
      "Müzze": "Das ü ist kurz – danach kommt tz."
     },
     "tipp": "Das ü ist kurz – danach kommt tz.",
-    "bild": "🧢",
-    "sprich": "Mütze"
+    "sprich": "Mütze",
+    "bild": "🧢"
    },
    {
     "typ": "auswahl",
@@ -100,8 +100,8 @@
      "Spats": "Das a ist kurz – danach kommt tz."
     },
     "tipp": "Das a ist kurz – danach kommt tz.",
-    "bild": "🐦",
-    "sprich": "Spatz"
+    "sprich": "Spatz",
+    "bild": "🐦"
    },
    {
     "typ": "auswahl",
@@ -117,8 +117,8 @@
      "Vohgel": "Vogel ist ein Merkwort mit V."
     },
     "tipp": "Vogel ist ein Merkwort mit V.",
-    "bild": "🐦",
-    "sprich": "Vogel"
+    "sprich": "Vogel",
+    "bild": "🐦"
    },
    {
     "typ": "auswahl",
@@ -134,8 +134,8 @@
      "Vahter": "Vater ist ein Merkwort mit V."
     },
     "tipp": "Vater ist ein Merkwort mit V.",
-    "bild": "👨",
-    "sprich": "Vater"
+    "sprich": "Vater",
+    "bild": "👨"
    },
    {
     "typ": "auswahl",
@@ -167,8 +167,8 @@
      "Wase": "Vase ist ein Merkwort mit V."
     },
     "tipp": "Vase ist ein Merkwort mit V.",
-    "bild": "🏺",
-    "sprich": "Vase"
+    "sprich": "Vase",
+    "bild": "🏺"
    },
    {
     "typ": "auswahl",
@@ -185,6 +185,108 @@
     },
     "tipp": "vorne ist ein Merkwort mit v.",
     "sprich": "vorne"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Pfütze",
+     "Pfüze",
+     "Pfütse"
+    ],
+    "loesung": "Pfütze",
+    "tipps": {
+     "Pfüze": "Das ü ist kurz – danach kommt tz.",
+     "Pfütse": "Das ü ist kurz – danach kommt tz."
+    },
+    "tipp": "Das ü ist kurz – danach kommt tz.",
+    "sprich": "Pfütze",
+    "bild": "💧"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Netz",
+     "Nez",
+     "Nets"
+    ],
+    "loesung": "Netz",
+    "tipps": {
+     "Nez": "Das e ist kurz – danach kommt tz.",
+     "Nets": "Das e ist kurz – danach kommt tz."
+    },
+    "tipp": "Das e ist kurz – danach kommt tz.",
+    "sprich": "Netz",
+    "bild": "🕸️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Hitze",
+     "Hize",
+     "Hitse"
+    ],
+    "loesung": "Hitze",
+    "tipps": {
+     "Hize": "Das i ist kurz – danach kommt tz.",
+     "Hitse": "Das i ist kurz – danach kommt tz."
+    },
+    "tipp": "Das i ist kurz – danach kommt tz.",
+    "sprich": "Hitze",
+    "bild": "🥵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Klotz",
+     "Kloz",
+     "Klots"
+    ],
+    "loesung": "Klotz",
+    "tipps": {
+     "Kloz": "Das o ist kurz – danach kommt tz.",
+     "Klots": "Das o ist kurz – danach kommt tz."
+    },
+    "tipp": "Das o ist kurz – danach kommt tz.",
+    "sprich": "Klotz",
+    "bild": "🧱"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Vulkan",
+     "Fulkan",
+     "Wulkan"
+    ],
+    "loesung": "Vulkan",
+    "tipps": {
+     "Fulkan": "Vulkan ist ein Merkwort mit V.",
+     "Wulkan": "Vulkan ist ein Merkwort mit V."
+    },
+    "tipp": "Vulkan ist ein Merkwort mit V.",
+    "sprich": "Vulkan",
+    "bild": "🌋"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Veilchen",
+     "Feilchen",
+     "Weilchen"
+    ],
+    "loesung": "Veilchen",
+    "tipps": {
+     "Feilchen": "Veilchen ist ein Merkwort mit V.",
+     "Weilchen": "Veilchen ist ein Merkwort mit V."
+    },
+    "tipp": "Veilchen ist ein Merkwort mit V.",
+    "sprich": "Veilchen",
+    "bild": "💜"
    }
   ],
   "vertiefen": [
@@ -353,6 +455,108 @@
      "worne": "vorne ist ein Merkwort mit v."
     },
     "tipp": "vorne ist ein Merkwort mit v."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich springe in die ___.",
+    "optionen": [
+     "Pfütze",
+     "Pfüze",
+     "Pfütse"
+    ],
+    "loesung": "Pfütze",
+    "tipps": {
+     "Pfüze": "Das ü ist kurz – danach kommt tz.",
+     "Pfütse": "Das ü ist kurz – danach kommt tz."
+    },
+    "tipp": "Das ü ist kurz – danach kommt tz.",
+    "bild": "💧"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die Spinne baut ein ___.",
+    "optionen": [
+     "Netz",
+     "Nez",
+     "Nets"
+    ],
+    "loesung": "Netz",
+    "tipps": {
+     "Nez": "Das e ist kurz – danach kommt tz.",
+     "Nets": "Das e ist kurz – danach kommt tz."
+    },
+    "tipp": "Das e ist kurz – danach kommt tz.",
+    "bild": "🕸️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Sommer ist große ___.",
+    "optionen": [
+     "Hitze",
+     "Hize",
+     "Hitse"
+    ],
+    "loesung": "Hitze",
+    "tipps": {
+     "Hize": "Das i ist kurz – danach kommt tz.",
+     "Hitse": "Das i ist kurz – danach kommt tz."
+    },
+    "tipp": "Das i ist kurz – danach kommt tz.",
+    "bild": "🥵"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist schwer.",
+    "optionen": [
+     "Klotz",
+     "Kloz",
+     "Klots"
+    ],
+    "loesung": "Klotz",
+    "tipps": {
+     "Kloz": "Das o ist kurz – danach kommt tz.",
+     "Klots": "Das o ist kurz – danach kommt tz."
+    },
+    "tipp": "Das o ist kurz – danach kommt tz.",
+    "bild": "🧱"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ raucht.",
+    "optionen": [
+     "Vulkan",
+     "Fulkan",
+     "Wulkan"
+    ],
+    "loesung": "Vulkan",
+    "tipps": {
+     "Fulkan": "Vulkan ist ein Merkwort mit V.",
+     "Wulkan": "Vulkan ist ein Merkwort mit V."
+    },
+    "tipp": "Vulkan ist ein Merkwort mit V.",
+    "bild": "🌋"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ blüht lila.",
+    "optionen": [
+     "Veilchen",
+     "Feilchen",
+     "Weilchen"
+    ],
+    "loesung": "Veilchen",
+    "tipps": {
+     "Feilchen": "Veilchen ist ein Merkwort mit V.",
+     "Weilchen": "Veilchen ist ein Merkwort mit V."
+    },
+    "tipp": "Veilchen ist ein Merkwort mit V.",
+    "bild": "💜"
    }
   ],
   "anwenden": [
@@ -451,6 +655,66 @@
     "richtig": "vorne",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
     "erklaerung": "vorne ist ein Merkwort mit v."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich springe in die Pfüze.",
+    "fehlerwort": "Pfüze",
+    "richtig": "Pfütze",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das ü ist kurz – danach kommt tz.",
+    "bild": "💧"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Spinne baut ein Nez.",
+    "fehlerwort": "Nez",
+    "richtig": "Netz",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das e ist kurz – danach kommt tz.",
+    "bild": "🕸️"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Sommer ist große Hize.",
+    "fehlerwort": "Hize",
+    "richtig": "Hitze",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist kurz – danach kommt tz.",
+    "bild": "🥵"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Kloz ist schwer.",
+    "fehlerwort": "Kloz",
+    "richtig": "Klotz",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das o ist kurz – danach kommt tz.",
+    "bild": "🧱"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Fulkan raucht.",
+    "fehlerwort": "Fulkan",
+    "richtig": "Vulkan",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Vulkan ist ein Merkwort mit V.",
+    "bild": "🌋"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Feilchen blüht lila.",
+    "fehlerwort": "Feilchen",
+    "richtig": "Veilchen",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Veilchen ist ein Merkwort mit V.",
+    "bild": "💜"
    }
   ]
  },

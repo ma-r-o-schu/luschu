@@ -25,250 +25,263 @@
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Subjekt",
-     "Prädikat",
-     "Objekt",
-     "Ortsangabe"
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Subjekt",
+    "loesung": "🙋 Subjekt",
     "tipps": {
-     "Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
+     "🏃 Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "🎁 Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
     },
     "tipp": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt.",
-    "satz": "*Der Hund* bellt im Garten."
+    "satz": "*Der Hund* bellt im Garten.",
+    "bild": "🐶"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Prädikat",
-     "Subjekt",
-     "Objekt",
-     "Ortsangabe"
+     "🏃 Prädikat",
+     "🙋 Subjekt",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Prädikat",
+    "loesung": "🏃 Prädikat",
     "tipps": {
-     "Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
+     "🙋 Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "🎁 Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
     },
     "tipp": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle.",
-    "satz": "Der Hund *bellt* im Garten."
+    "satz": "Der Hund *bellt* im Garten.",
+    "bild": "🐶"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Ortsangabe",
-     "Subjekt",
-     "Prädikat",
-     "Objekt"
+     "📍 Ortsangabe",
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "🎁 Objekt"
     ],
-    "loesung": "Ortsangabe",
+    "loesung": "📍 Ortsangabe",
     "tipps": {
-     "Subjekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
-     "Prädikat": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
-     "Objekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage."
+     "🙋 Subjekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
+     "🏃 Prädikat": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
+     "🎁 Objekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage."
     },
     "tipp": "Ortsangabe: Frag „Wo …?“ – im Garten.",
-    "satz": "Der Hund bellt *im Garten*."
+    "satz": "Der Hund bellt *im Garten*.",
+    "bild": "🐶"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Subjekt",
-     "Prädikat",
-     "Objekt",
-     "Ortsangabe"
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Subjekt",
+    "loesung": "🙋 Subjekt",
     "tipps": {
-     "Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
+     "🏃 Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "🎁 Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
     },
     "tipp": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt.",
-    "satz": "*Mia* liest ein Buch."
+    "satz": "*Mia* liest ein Buch.",
+    "bild": "👧"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Objekt",
-     "Subjekt",
-     "Prädikat",
-     "Ortsangabe"
+     "🎁 Objekt",
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Objekt",
+    "loesung": "🎁 Objekt",
     "tipps": {
-     "Subjekt": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
-     "Prädikat": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
-     "Ortsangabe": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage."
+     "🙋 Subjekt": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
+     "🏃 Prädikat": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage."
     },
     "tipp": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch.",
-    "satz": "Mia liest *ein Buch*."
+    "satz": "Mia liest *ein Buch*.",
+    "bild": "👧"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Prädikat",
-     "Subjekt",
-     "Objekt",
-     "Ortsangabe"
+     "🏃 Prädikat",
+     "🙋 Subjekt",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Prädikat",
+    "loesung": "🏃 Prädikat",
     "tipps": {
-     "Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
+     "🙋 Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "🎁 Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
     },
     "tipp": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle.",
-    "satz": "Mia *liest* ein Buch."
+    "satz": "Mia *liest* ein Buch.",
+    "bild": "👧"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Subjekt",
-     "Prädikat",
-     "Objekt",
-     "Ortsangabe"
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Subjekt",
+    "loesung": "🙋 Subjekt",
     "tipps": {
-     "Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
+     "🏃 Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "🎁 Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
     },
     "tipp": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt.",
-    "satz": "*Die Kinder* spielen auf dem Hof."
+    "satz": "*Die Kinder* spielen auf dem Hof.",
+    "bild": "🧒"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Ortsangabe",
-     "Subjekt",
-     "Prädikat",
-     "Objekt"
+     "📍 Ortsangabe",
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "🎁 Objekt"
     ],
-    "loesung": "Ortsangabe",
+    "loesung": "📍 Ortsangabe",
     "tipps": {
-     "Subjekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
-     "Prädikat": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
-     "Objekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage."
+     "🙋 Subjekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
+     "🏃 Prädikat": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
+     "🎁 Objekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage."
     },
     "tipp": "Ortsangabe: Frag „Wo …?“ – im Garten.",
-    "satz": "Die Kinder spielen *auf dem Hof*."
+    "satz": "Die Kinder spielen *auf dem Hof*.",
+    "bild": "🧒"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Prädikat",
-     "Subjekt",
-     "Objekt",
-     "Ortsangabe"
+     "🏃 Prädikat",
+     "🙋 Subjekt",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Prädikat",
+    "loesung": "🏃 Prädikat",
     "tipps": {
-     "Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
+     "🙋 Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "🎁 Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
     },
     "tipp": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle.",
-    "satz": "Opa *repariert* das Fahrrad."
+    "satz": "Opa *repariert* das Fahrrad.",
+    "bild": "👴"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Objekt",
-     "Subjekt",
-     "Prädikat",
-     "Ortsangabe"
+     "🎁 Objekt",
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Objekt",
+    "loesung": "🎁 Objekt",
     "tipps": {
-     "Subjekt": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
-     "Prädikat": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
-     "Ortsangabe": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage."
+     "🙋 Subjekt": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
+     "🏃 Prädikat": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage."
     },
     "tipp": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch.",
-    "satz": "Opa repariert *das Fahrrad*."
+    "satz": "Opa repariert *das Fahrrad*.",
+    "bild": "👴"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Subjekt",
-     "Prädikat",
-     "Objekt",
-     "Ortsangabe"
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Subjekt",
+    "loesung": "🙋 Subjekt",
     "tipps": {
-     "Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
-     "Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
+     "🏃 Prädikat": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "🎁 Objekt": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt. Prüfe mit der Frage."
     },
     "tipp": "Subjekt: Frag „Wer oder was …?“ – Der Hund bellt.",
-    "satz": "*Der Fuchs* schläft im Bau."
+    "satz": "*Der Fuchs* schläft im Bau.",
+    "bild": "🦊"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Ortsangabe",
-     "Subjekt",
-     "Prädikat",
-     "Objekt"
+     "📍 Ortsangabe",
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "🎁 Objekt"
     ],
-    "loesung": "Ortsangabe",
+    "loesung": "📍 Ortsangabe",
     "tipps": {
-     "Subjekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
-     "Prädikat": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
-     "Objekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage."
+     "🙋 Subjekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
+     "🏃 Prädikat": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage.",
+     "🎁 Objekt": "Ortsangabe: Frag „Wo …?“ – im Garten. Prüfe mit der Frage."
     },
     "tipp": "Ortsangabe: Frag „Wo …?“ – im Garten.",
-    "satz": "Der Fuchs schläft *im Bau*."
+    "satz": "Der Fuchs schläft *im Bau*.",
+    "bild": "🦊"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Objekt",
-     "Subjekt",
-     "Prädikat",
-     "Ortsangabe"
+     "🎁 Objekt",
+     "🙋 Subjekt",
+     "🏃 Prädikat",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Objekt",
+    "loesung": "🎁 Objekt",
     "tipps": {
-     "Subjekt": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
-     "Prädikat": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
-     "Ortsangabe": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage."
+     "🙋 Subjekt": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
+     "🏃 Prädikat": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch. Prüfe mit der Frage."
     },
     "tipp": "Objekt: Frag „Wen oder was …?“ – Mia liest ein Buch.",
-    "satz": "Lena füttert *die Katze*."
+    "satz": "Lena füttert *die Katze*.",
+    "bild": "👧"
    },
    {
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Prädikat",
-     "Subjekt",
-     "Objekt",
-     "Ortsangabe"
+     "🏃 Prädikat",
+     "🙋 Subjekt",
+     "🎁 Objekt",
+     "📍 Ortsangabe"
     ],
-    "loesung": "Prädikat",
+    "loesung": "🏃 Prädikat",
     "tipps": {
-     "Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
-     "Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
+     "🙋 Subjekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "🎁 Objekt": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage.",
+     "📍 Ortsangabe": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle. Prüfe mit der Frage."
     },
     "tipp": "Prädikat: Das Verb. Frag „Was tut …?“ – Es steht im Aussagesatz an zweiter Stelle.",
     "satz": "Wir *essen* in der Küche."
@@ -289,7 +302,8 @@
      "im Garten": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Der Hund bellt im Garten."
+    "satz": "Der Hund bellt im Garten.",
+    "bild": "🐶"
    },
    {
     "typ": "auswahl",
@@ -305,7 +319,8 @@
      "bellt": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Der Hund bellt im Garten."
+    "satz": "Der Hund bellt im Garten.",
+    "bild": "🐶"
    },
    {
     "typ": "auswahl",
@@ -321,7 +336,8 @@
      "füttert": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Lena füttert die Katze."
+    "satz": "Lena füttert die Katze.",
+    "bild": "👧"
    },
    {
     "typ": "auswahl",
@@ -337,7 +353,8 @@
      "das Fahrrad": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Opa repariert das Fahrrad."
+    "satz": "Opa repariert das Fahrrad.",
+    "bild": "👴"
    },
    {
     "typ": "auswahl",
@@ -353,7 +370,8 @@
      "ein Buch": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Mia liest ein Buch."
+    "satz": "Mia liest ein Buch.",
+    "bild": "👧"
    },
    {
     "typ": "auswahl",
@@ -369,7 +387,8 @@
      "schläft": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Der Fuchs schläft im Bau."
+    "satz": "Der Fuchs schläft im Bau.",
+    "bild": "🦊"
    },
    {
     "typ": "auswahl",
@@ -385,7 +404,8 @@
      "isst": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Ben isst einen Apfel."
+    "satz": "Ben isst einen Apfel.",
+    "bild": "👦"
    },
    {
     "typ": "auswahl",
@@ -401,7 +421,127 @@
      "spielen": "Stelle die Frage an den Satz und suche die Antwort."
     },
     "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
-    "satz": "Die Kinder spielen auf dem Hof."
+    "satz": "Die Kinder spielen auf dem Hof.",
+    "bild": "🧒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer singt ein Lied?",
+    "optionen": [
+     "Oma",
+     "singt",
+     "ein Lied"
+    ],
+    "loesung": "Oma",
+    "tipps": {
+     "singt": "Stelle die Frage an den Satz und suche die Antwort.",
+     "ein Lied": "Stelle die Frage an den Satz und suche die Antwort."
+    },
+    "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
+    "satz": "Oma singt ein Lied.",
+    "bild": "👵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was singt Oma?",
+    "optionen": [
+     "ein Lied",
+     "Oma",
+     "singt"
+    ],
+    "loesung": "ein Lied",
+    "tipps": {
+     "Oma": "Stelle die Frage an den Satz und suche die Antwort.",
+     "singt": "Stelle die Frage an den Satz und suche die Antwort."
+    },
+    "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
+    "satz": "Oma singt ein Lied.",
+    "bild": "👵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt der Igel?",
+    "optionen": [
+     "in der Hecke",
+     "Der Igel",
+     "wohnt"
+    ],
+    "loesung": "in der Hecke",
+    "tipps": {
+     "Der Igel": "Stelle die Frage an den Satz und suche die Antwort.",
+     "wohnt": "Stelle die Frage an den Satz und suche die Antwort."
+    },
+    "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
+    "satz": "Der Igel wohnt in der Hecke.",
+    "bild": "🦔"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was tut der Vogel?",
+    "optionen": [
+     "baut",
+     "Der Vogel",
+     "ein Nest"
+    ],
+    "loesung": "baut",
+    "tipps": {
+     "Der Vogel": "Stelle die Frage an den Satz und suche die Antwort.",
+     "ein Nest": "Stelle die Frage an den Satz und suche die Antwort."
+    },
+    "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
+    "satz": "Der Vogel baut ein Nest.",
+    "bild": "🐦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wen ruft Mama?",
+    "optionen": [
+     "den Hund",
+     "Mama",
+     "ruft"
+    ],
+    "loesung": "den Hund",
+    "tipps": {
+     "Mama": "Stelle die Frage an den Satz und suche die Antwort.",
+     "ruft": "Stelle die Frage an den Satz und suche die Antwort."
+    },
+    "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
+    "satz": "Mama ruft den Hund.",
+    "bild": "👩"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer fährt nach München?",
+    "optionen": [
+     "Papa",
+     "fährt",
+     "nach München"
+    ],
+    "loesung": "Papa",
+    "tipps": {
+     "fährt": "Stelle die Frage an den Satz und suche die Antwort.",
+     "nach München": "Stelle die Frage an den Satz und suche die Antwort."
+    },
+    "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
+    "satz": "Papa fährt nach München.",
+    "bild": "👨"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was trinkt Ben?",
+    "optionen": [
+     "einen Kakao",
+     "Ben",
+     "trinkt"
+    ],
+    "loesung": "einen Kakao",
+    "tipps": {
+     "Ben": "Stelle die Frage an den Satz und suche die Antwort.",
+     "trinkt": "Stelle die Frage an den Satz und suche die Antwort."
+    },
+    "tipp": "Stelle die Frage an den Satz und suche die Antwort.",
+    "satz": "Ben trinkt einen Kakao.",
+    "bild": "👦"
    }
   ],
   "anwenden": [
@@ -466,6 +606,69 @@
      "schläft",
      "der Fuchs",
      "im Bau."
+    ],
+    "tipp": "Beginne mit dem genannten Satzglied. Das Prädikat (Verb) steht immer an zweiter Stelle, danach das Subjekt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle um und beginne mit „im Garten“: Opa pflanzt im Garten Tomaten.",
+    "teile": [
+     "Im Garten",
+     "pflanzt",
+     "Opa",
+     "Tomaten."
+    ],
+    "tipp": "Beginne mit dem genannten Satzglied. Das Prädikat (Verb) steht immer an zweiter Stelle, danach das Subjekt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle um und beginne mit „am Morgen“: Der Hahn kräht am Morgen.",
+    "teile": [
+     "Am Morgen",
+     "kräht",
+     "der Hahn."
+    ],
+    "tipp": "Beginne mit dem genannten Satzglied. Das Prädikat (Verb) steht immer an zweiter Stelle, danach das Subjekt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle um und beginne mit „in der Pause“: Wir essen in der Pause einen Apfel.",
+    "teile": [
+     "In der Pause",
+     "essen",
+     "wir",
+     "einen Apfel."
+    ],
+    "tipp": "Beginne mit dem genannten Satzglied. Das Prädikat (Verb) steht immer an zweiter Stelle, danach das Subjekt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle um und beginne mit „im Winter“: Der Igel schläft im Winter.",
+    "teile": [
+     "Im Winter",
+     "schläft",
+     "der Igel."
+    ],
+    "tipp": "Beginne mit dem genannten Satzglied. Das Prädikat (Verb) steht immer an zweiter Stelle, danach das Subjekt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle um und beginne mit „auf dem Ast“: Die Eule sitzt auf dem Ast.",
+    "teile": [
+     "Auf dem Ast",
+     "sitzt",
+     "die Eule."
+    ],
+    "tipp": "Beginne mit dem genannten Satzglied. Das Prädikat (Verb) steht immer an zweiter Stelle, danach das Subjekt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Stelle um und beginne mit „heute“: Lena besucht heute ihre Oma.",
+    "teile": [
+     "Heute",
+     "besucht",
+     "Lena",
+     "ihre Oma."
     ],
     "tipp": "Beginne mit dem genannten Satzglied. Das Prädikat (Verb) steht immer an zweiter Stelle, danach das Subjekt."
    }

@@ -22,126 +22,102 @@
  "bereiche": {
   "ueben": [
    {
-    "typ": "zahl",
-    "frage": "385 + 614 = ?",
-    "loesung": 999,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "462 + 535 = ?",
-    "loesung": 997,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "379 + 600 = ?",
-    "loesung": 979,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "615 + 242 = ?",
-    "loesung": 857,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "306 + 481 = ?",
-    "loesung": 787,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "157 + 632 = ?",
-    "loesung": 789,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "608 + 210 = ?",
-    "loesung": 818,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "414 + 484 = ?",
-    "loesung": 898,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "672 + 301 = ?",
-    "loesung": 973,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "322 + 623 = ?",
-    "loesung": 945,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "add-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "add-ohne"
    }
   ],
   "vertiefen": [
    {
-    "typ": "zahl",
-    "frage": "383 + 441 = ?",
-    "loesung": 824,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "185 + 724 = ?",
-    "loesung": 909,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "694 + 242 = ?",
-    "loesung": 936,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "661 + 286 = ?",
-    "loesung": 947,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "103 + 107 = ?",
-    "loesung": 210,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "254 + 229 = ?",
-    "loesung": 483,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "578 + 137 = ?",
-    "loesung": 715,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "124 + 797 = ?",
-    "loesung": 921,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "635 + 173 = ?",
-    "loesung": 808,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "384 + 318 = ?",
-    "loesung": 702,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte."
+    "typ": "gen",
+    "gen": "add-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "add-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "add-mit"
    }
   ],
   "anwenden": [
@@ -186,6 +162,42 @@
     "loesung": 398,
     "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Ist ein Ergebnis 10 oder mehr, schreib den Übertrag klein in die nächste Spalte.",
     "text": "Ein Spiel kostet 199 Euro. Wie viel kosten zwei Spiele?"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-add"
    }
   ]
  },

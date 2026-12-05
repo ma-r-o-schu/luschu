@@ -140,6 +140,66 @@
      "Zucker": "Schnee fällt, wenn es sehr kalt ist."
     },
     "tipp": "Schnee fällt, wenn es sehr kalt ist."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist Hagel?",
+    "optionen": [
+     "Eiskörner, die vom Himmel fallen",
+     "warmer Regen",
+     "Nebel"
+    ],
+    "loesung": "Eiskörner, die vom Himmel fallen",
+    "tipps": {
+     "warmer Regen": "Im Gewitter kann es hageln.",
+     "Nebel": "Im Gewitter kann es hageln."
+    },
+    "tipp": "Im Gewitter kann es hageln."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist Nebel?",
+    "optionen": [
+     "eine Wolke ganz unten am Boden",
+     "Rauch vom Feuer",
+     "Schnee"
+    ],
+    "loesung": "eine Wolke ganz unten am Boden",
+    "tipps": {
+     "Rauch vom Feuer": "Im Herbst sieht man morgens oft Nebel.",
+     "Schnee": "Im Herbst sieht man morgens oft Nebel."
+    },
+    "tipp": "Im Herbst sieht man morgens oft Nebel."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert mit Wasser in einer Flasche im Gefrierfach?",
+    "optionen": [
+     "Es dehnt sich aus und kann die Flasche sprengen.",
+     "Es wird weniger.",
+     "Es wird warm."
+    ],
+    "loesung": "Es dehnt sich aus und kann die Flasche sprengen.",
+    "tipps": {
+     "Es wird weniger.": "Eis braucht mehr Platz als Wasser.",
+     "Es wird warm.": "Eis braucht mehr Platz als Wasser."
+    },
+    "tipp": "Eis braucht mehr Platz als Wasser."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kommt bei uns das Trinkwasser her?",
+    "optionen": [
+     "aus dem Wasserhahn, gereinigt aus Quellen und Grundwasser",
+     "direkt aus der Pfütze",
+     "aus dem Meer"
+    ],
+    "loesung": "aus dem Wasserhahn, gereinigt aus Quellen und Grundwasser",
+    "tipps": {
+     "direkt aus der Pfütze": "In München kommt es aus den Bergen.",
+     "aus dem Meer": "In München kommt es aus den Bergen."
+    },
+    "tipp": "In München kommt es aus den Bergen."
    }
   ],
   "vertiefen": [
@@ -211,6 +271,108 @@
     "frage": "Gestern waren es 12 °C, heute ist es 5 Grad wärmer. Es sind ? °C.",
     "loesung": 17,
     "tipp": "12 + 5."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Bei welcher Temperatur kann man im See baden?",
+    "optionen": [
+     "24 °C",
+     "2 °C",
+     "−10 °C"
+    ],
+    "loesung": "24 °C",
+    "tipps": {
+     "2 °C": "Zum Baden muss das Wasser warm sein.",
+     "−10 °C": "Zum Baden muss das Wasser warm sein."
+    },
+    "tipp": "Zum Baden muss das Wasser warm sein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was zeigt das Thermometer im Winter oft an?",
+    "optionen": [
+     "−5 °C",
+     "30 °C",
+     "100 °C"
+    ],
+    "loesung": "−5 °C",
+    "tipps": {
+     "30 °C": "Im Winter friert es oft.",
+     "100 °C": "Im Winter friert es oft."
+    },
+    "tipp": "Im Winter friert es oft."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Heute sind es 20 °C, nachts 8 Grad weniger. Nachts sind es ? °C.",
+    "loesung": 12,
+    "tipp": "20 − 8."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo ist es am kältesten?",
+    "optionen": [
+     "im Gefrierfach",
+     "im Backofen",
+     "in der Badewanne"
+    ],
+    "loesung": "im Gefrierfach",
+    "tipps": {
+     "im Backofen": "Dort wird Wasser zu Eis.",
+     "in der Badewanne": "Dort wird Wasser zu Eis."
+    },
+    "tipp": "Dort wird Wasser zu Eis."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo ist es am heißesten?",
+    "optionen": [
+     "im Backofen beim Backen",
+     "im Kühlschrank",
+     "im Schnee"
+    ],
+    "loesung": "im Backofen beim Backen",
+    "tipps": {
+     "im Kühlschrank": "Dort werden Kuchen gebacken.",
+     "im Schnee": "Dort werden Kuchen gebacken."
+    },
+    "tipp": "Dort werden Kuchen gebacken."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Wasser kocht bei ? °C, also viel heißer als Badewasser.",
+    "loesung": 100,
+    "tipp": "Hundert Grad."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was wird beim Erhitzen zu Wasserdampf?",
+    "optionen": [
+     "Wasser",
+     "Sand",
+     "Holz"
+    ],
+    "loesung": "Wasser",
+    "tipps": {
+     "Sand": "Der Topf mit kochendem Wasser dampft.",
+     "Holz": "Der Topf mit kochendem Wasser dampft."
+    },
+    "tipp": "Der Topf mit kochendem Wasser dampft."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Thermometer misst Fieber?",
+    "optionen": [
+     "Fieberthermometer",
+     "Zimmerthermometer",
+     "Kühlschrankthermometer"
+    ],
+    "loesung": "Fieberthermometer",
+    "tipps": {
+     "Zimmerthermometer": "Man misst damit die Körpertemperatur.",
+     "Kühlschrankthermometer": "Man misst damit die Körpertemperatur."
+    },
+    "tipp": "Man misst damit die Körpertemperatur."
    }
   ],
   "anwenden": [
@@ -288,6 +450,47 @@
      "aus den Bäumen": "Das ist der Wasserkreislauf."
     },
     "tipp": "Das ist der Wasserkreislauf."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring den Wasserkreislauf in die richtige Reihenfolge.",
+    "teile": [
+     "Wasser verdunstet",
+     "Wolken entstehen",
+     "Es regnet",
+     "Wasser fließt in Flüsse und Meer"
+    ],
+    "tipp": "Die Sonne wärmt das Wasser – dann steigt es auf."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viel Wasser sollte ein Kind am Tag trinken?",
+    "optionen": [
+     "etwa 1 Liter",
+     "einen Schluck",
+     "10 Liter"
+    ],
+    "loesung": "etwa 1 Liter",
+    "tipps": {
+     "einen Schluck": "Ungefähr 5 bis 6 Gläser.",
+     "10 Liter": "Ungefähr 5 bis 6 Gläser."
+    },
+    "tipp": "Ungefähr 5 bis 6 Gläser."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was schwimmt im Wasser?",
+    "optionen": [
+     "ein Korken",
+     "ein Stein",
+     "ein Schlüssel"
+    ],
+    "loesung": "ein Korken",
+    "tipps": {
+     "ein Stein": "Leichte Dinge aus Holz oder Kork schwimmen.",
+     "ein Schlüssel": "Leichte Dinge aus Holz oder Kork schwimmen."
+    },
+    "tipp": "Leichte Dinge aus Holz oder Kork schwimmen."
    }
   ]
  },

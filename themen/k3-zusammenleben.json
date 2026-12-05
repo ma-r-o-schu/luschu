@@ -110,6 +110,96 @@
      "der Schulleiter": "In München heißt das Amt Oberbürgermeister."
     },
     "tipp": "In München heißt das Amt Oberbürgermeister."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist eine geheime Wahl?",
+    "optionen": [
+     "Niemand sieht, wen ich wähle.",
+     "Alle zeigen auf ihren Favoriten.",
+     "Die Lehrerin wählt für alle."
+    ],
+    "loesung": "Niemand sieht, wen ich wähle.",
+    "tipps": {
+     "Alle zeigen auf ihren Favoriten.": "Man schreibt den Namen auf einen Zettel und faltet ihn.",
+     "Die Lehrerin wählt für alle.": "Man schreibt den Namen auf einen Zettel und faltet ihn."
+    },
+    "tipp": "Man schreibt den Namen auf einen Zettel und faltet ihn."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was macht ein Klassensprecher?",
+    "optionen": [
+     "Er vertritt die Wünsche der Klasse.",
+     "Er gibt Noten.",
+     "Er bestimmt alles allein."
+    ],
+    "loesung": "Er vertritt die Wünsche der Klasse.",
+    "tipps": {
+     "Er gibt Noten.": "Er spricht für die ganze Klasse.",
+     "Er bestimmt alles allein.": "Er spricht für die ganze Klasse."
+    },
+    "tipp": "Er spricht für die ganze Klasse."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Kompromiss?",
+    "optionen": [
+     "Beide geben ein bisschen nach.",
+     "Einer bekommt alles.",
+     "Keiner redet mehr."
+    ],
+    "loesung": "Beide geben ein bisschen nach.",
+    "tipps": {
+     "Einer bekommt alles.": "So sind am Ende beide zufrieden.",
+     "Keiner redet mehr.": "So sind am Ende beide zufrieden."
+    },
+    "tipp": "So sind am Ende beide zufrieden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer gehört zur Schulfamilie?",
+    "optionen": [
+     "Kinder, Lehrkräfte, Eltern und Betreuer",
+     "nur die Kinder",
+     "nur die Lehrer"
+    ],
+    "loesung": "Kinder, Lehrkräfte, Eltern und Betreuer",
+    "tipps": {
+     "nur die Kinder": "Alle, die mit der Schule zu tun haben.",
+     "nur die Lehrer": "Alle, die mit der Schule zu tun haben."
+    },
+    "tipp": "Alle, die mit der Schule zu tun haben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet Demokratie?",
+    "optionen": [
+     "Das Volk bestimmt mit.",
+     "Einer bestimmt alles.",
+     "Niemand darf etwas sagen."
+    ],
+    "loesung": "Das Volk bestimmt mit.",
+    "tipps": {
+     "Einer bestimmt alles.": "Demos heißt Volk.",
+     "Niemand darf etwas sagen.": "Demos heißt Volk."
+    },
+    "tipp": "Demos heißt Volk."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Stimmen hat jedes Kind bei der Klassensprecherwahl?",
+    "optionen": [
+     "eine Stimme",
+     "zehn Stimmen",
+     "keine Stimme"
+    ],
+    "loesung": "eine Stimme",
+    "tipps": {
+     "zehn Stimmen": "Jede Stimme zählt gleich viel.",
+     "keine Stimme": "Jede Stimme zählt gleich viel."
+    },
+    "tipp": "Jede Stimme zählt gleich viel."
    }
   ],
   "vertiefen": [
@@ -187,6 +277,96 @@
      "das Recht, immer zu bestimmen": "Kinder müssen geschützt werden."
     },
     "tipp": "Kinder müssen geschützt werden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Kinderrecht?",
+    "optionen": [
+     "das Recht auf Spiel und Freizeit",
+     "das Recht auf ein eigenes Auto",
+     "das Recht, nie zu schlafen"
+    ],
+    "loesung": "das Recht auf Spiel und Freizeit",
+    "tipps": {
+     "das Recht auf ein eigenes Auto": "Kinder brauchen Zeit zum Spielen und Erholen.",
+     "das Recht, nie zu schlafen": "Kinder brauchen Zeit zum Spielen und Erholen."
+    },
+    "tipp": "Kinder brauchen Zeit zum Spielen und Erholen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Kinderrecht?",
+    "optionen": [
+     "das Recht, seine Meinung zu sagen",
+     "das Recht, andere auszulachen",
+     "das Recht, immer recht zu haben"
+    ],
+    "loesung": "das Recht, seine Meinung zu sagen",
+    "tipps": {
+     "das Recht, andere auszulachen": "Kinder dürfen mitreden, wenn es um sie geht.",
+     "das Recht, immer recht zu haben": "Kinder dürfen mitreden, wenn es um sie geht."
+    },
+    "tipp": "Kinder dürfen mitreden, wenn es um sie geht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du hast einen Streit. Was hilft zuerst?",
+    "optionen": [
+     "kurz durchatmen und ruhig werden",
+     "sofort schubsen",
+     "laut schreien"
+    ],
+    "loesung": "kurz durchatmen und ruhig werden",
+    "tipps": {
+     "sofort schubsen": "Mit Wut im Bauch findet man schlecht eine Lösung.",
+     "laut schreien": "Mit Wut im Bauch findet man schlecht eine Lösung."
+    },
+    "tipp": "Mit Wut im Bauch findet man schlecht eine Lösung."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was sagt eine gute Entschuldigung?",
+    "optionen": [
+     "Es tut mir leid, dass ich dich geschubst habe.",
+     "Selbst schuld!",
+     "Das war doch nur Spaß."
+    ],
+    "loesung": "Es tut mir leid, dass ich dich geschubst habe.",
+    "tipps": {
+     "Selbst schuld!": "Sag, was dir leid tut.",
+     "Das war doch nur Spaß.": "Sag, was dir leid tut."
+    },
+    "tipp": "Sag, was dir leid tut."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer kann bei einem Streit helfen?",
+    "optionen": [
+     "Streitschlichter oder eine Betreuerin",
+     "niemand",
+     "der Stärkste in der Klasse"
+    ],
+    "loesung": "Streitschlichter oder eine Betreuerin",
+    "tipps": {
+     "niemand": "Andere können helfen, fair zu bleiben.",
+     "der Stärkste in der Klasse": "Andere können helfen, fair zu bleiben."
+    },
+    "tipp": "Andere können helfen, fair zu bleiben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie kann man einem neuen Kind helfen?",
+    "optionen": [
+     "Es zeigen, wo alles ist, und mitspielen lassen",
+     "Es nicht beachten",
+     "Es auslachen"
+    ],
+    "loesung": "Es zeigen, wo alles ist, und mitspielen lassen",
+    "tipps": {
+     "Es nicht beachten": "Wie würdest du dich als neues Kind fühlen?",
+     "Es auslachen": "Wie würdest du dich als neues Kind fühlen?"
+    },
+    "tipp": "Wie würdest du dich als neues Kind fühlen?"
    }
   ],
   "anwenden": [
@@ -210,7 +390,8 @@
     "frage": "14 − 9 = ?",
     "loesung": 5,
     "tipp": "Ziehe die kleinere von der größeren Zahl ab.",
-    "text": "14 Kinder stimmen für den Zoo, 9 für das Museum. Wie viele Stimmen hat der Zoo mehr?"
+    "text": "14 Kinder stimmen für den Zoo, 9 für das Museum. Wie viele Stimmen hat der Zoo mehr?",
+    "bild": "🧒"
    },
    {
     "typ": "auswahl",
@@ -241,6 +422,59 @@
      "Leise Kinder dürfen nichts sagen.": "Eine gute Regel ist fair für alle."
     },
     "tipp": "Eine gute Regel ist fair für alle."
+   },
+   {
+    "typ": "zahl",
+    "frage": "? Stimmen",
+    "loesung": 13,
+    "tipp": "Mehr als die Hälfte von 24 sind mindestens 13.",
+    "text": "In der Klasse sind 24 Kinder. Wie viele Stimmen braucht man mindestens für die Mehrheit?",
+    "bild": "🧒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Die Klasse will einen Ausflug machen. Wie entscheidet ihr fair?",
+    "optionen": [
+     "Alle Vorschläge sammeln und abstimmen",
+     "Die Lauteste entscheidet",
+     "Gar nicht entscheiden"
+    ],
+    "loesung": "Alle Vorschläge sammeln und abstimmen",
+    "tipps": {
+     "Die Lauteste entscheidet": "Jeder darf einen Vorschlag machen.",
+     "Gar nicht entscheiden": "Jeder darf einen Vorschlag machen."
+    },
+    "tipp": "Jeder darf einen Vorschlag machen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Zwei Kinder streiten um den letzten Ball. Was ist fair?",
+    "optionen": [
+     "Sie spielen zusammen oder wechseln sich ab.",
+     "Wer schneller rennt, darf ihn haben.",
+     "Einer nimmt ihn heimlich weg."
+    ],
+    "loesung": "Sie spielen zusammen oder wechseln sich ab.",
+    "tipps": {
+     "Wer schneller rennt, darf ihn haben.": "Fair heißt: beide kommen dran.",
+     "Einer nimmt ihn heimlich weg.": "Fair heißt: beide kommen dran."
+    },
+    "tipp": "Fair heißt: beide kommen dran."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört in eine gute Klassenregel?",
+    "optionen": [
+     "Wir sind freundlich zueinander.",
+     "Wir lachen andere aus.",
+     "Wir nehmen uns, was wir wollen."
+    ],
+    "loesung": "Wir sind freundlich zueinander.",
+    "tipps": {
+     "Wir lachen andere aus.": "Regeln sollen allen helfen.",
+     "Wir nehmen uns, was wir wollen.": "Regeln sollen allen helfen."
+    },
+    "tipp": "Regeln sollen allen helfen."
    }
   ]
  },

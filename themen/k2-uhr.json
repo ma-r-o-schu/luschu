@@ -22,6 +22,46 @@
  "bereiche": {
   "ueben": [
    {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-lesen"
+   },
+   {
     "typ": "auswahl",
     "frage": "Wie spät ist es?",
     "optionen": [
@@ -278,6 +318,46 @@
     "loesung": 2,
     "tipp": "Von 14 Uhr bis 16 Uhr.",
     "text": "Das Fußballtraining geht von 14 Uhr bis 16 Uhr. Wie viele Stunden sind das?"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
+   },
+   {
+    "typ": "gen",
+    "gen": "uhr-dauer"
    }
   ]
  },

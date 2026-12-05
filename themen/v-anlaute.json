@@ -41,8 +41,8 @@
     "frage": "Was fängt genauso an wie Sonne?",
     "optionen": [
      "🍦 Eis",
-     "🐍 Schlange",
-     "⚽ Ball"
+     "⚽ Ball",
+     "🐍 Schlange"
     ],
     "loesung": "🐍 Schlange",
     "tipp": "Sprich den Anfang lang: SSS…onne.",
@@ -53,8 +53,8 @@
     "typ": "auswahl",
     "frage": "Was fängt genauso an wie Fisch?",
     "optionen": [
-     "🐶 Hund",
      "🐸 Frosch",
+     "🐶 Hund",
      "☕ Tasse"
     ],
     "loesung": "🐸 Frosch",
@@ -66,9 +66,9 @@
     "typ": "auswahl",
     "frage": "Was fängt genauso an wie Banane?",
     "optionen": [
-     "🐄 Kuh",
+     "🐭 Maus",
      "⚽ Ball",
-     "🐭 Maus"
+     "🐄 Kuh"
     ],
     "loesung": "⚽ Ball",
     "tipp": "Sprich den Anfang lang: BBB…anane.",
@@ -79,8 +79,8 @@
     "typ": "auswahl",
     "frage": "Was fängt genauso an wie Hase?",
     "optionen": [
-     "🦁 Löwe",
      "🏠 Haus",
+     "🦁 Löwe",
      "🚗 Auto"
     ],
     "loesung": "🏠 Haus",
@@ -92,9 +92,9 @@
     "typ": "auswahl",
     "frage": "Was fängt genauso an wie Auto?",
     "optionen": [
-     "🦔 Igel",
      "🐒 Affe",
-     "💍 Ring"
+     "💍 Ring",
+     "🦔 Igel"
     ],
     "loesung": "🐒 Affe",
     "tipp": "Sprich den Anfang lang: AAA…uto.",
@@ -105,9 +105,9 @@
     "typ": "auswahl",
     "frage": "Was fängt genauso an wie Löwe?",
     "optionen": [
+     "🚂 Zug",
      "💡 Lampe",
-     "🌙 Mond",
-     "🚂 Zug"
+     "🌙 Mond"
     ],
     "loesung": "💡 Lampe",
     "tipp": "Sprich den Anfang lang: LLL…öwe.",
@@ -119,8 +119,8 @@
     "frage": "Was fängt genauso an wie Tomate?",
     "optionen": [
      "🐯 Tiger",
-     "🐴 Pferd",
-     "🦆 Ente"
+     "🦆 Ente",
+     "🐴 Pferd"
     ],
     "loesung": "🐯 Tiger",
     "tipp": "Sprich den Anfang lang: TTT…omate.",
@@ -131,9 +131,9 @@
     "typ": "auswahl",
     "frage": "Was fängt genauso an wie Kuh?",
     "optionen": [
+     "🐱 Katze",
      "🐳 Wal",
-     "🐝 Biene",
-     "🐱 Katze"
+     "🐝 Biene"
     ],
     "loesung": "🐱 Katze",
     "tipp": "Sprich den Anfang lang: KKK…uh.",
@@ -144,14 +144,79 @@
     "typ": "auswahl",
     "frage": "Was fängt genauso an wie Rakete?",
     "optionen": [
-     "👃 Nase",
+     "💍 Ring",
      "👂 Ohr",
-     "💍 Ring"
+     "👃 Nase"
     ],
     "loesung": "💍 Ring",
     "tipp": "Sprich den Anfang lang: RRR…akete.",
     "bild": "🚀",
     "satz": "Rakete"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was fängt genauso an wie Nase?",
+    "optionen": [
+     "🐶 Hund",
+     "undefined Nudel",
+     "🍦 Eis"
+    ],
+    "loesung": "undefined Nudel",
+    "tipp": "Sprich den Anfang lang: NNN…ase.",
+    "bild": "👃",
+    "satz": "Nase"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was fängt genauso an wie Igel?",
+    "optionen": [
+     "undefined Insel",
+     "⌚ Uhr",
+     "🚗 Auto"
+    ],
+    "loesung": "undefined Insel",
+    "tipp": "Sprich den Anfang lang: III…gel.",
+    "bild": "🦔",
+    "satz": "Igel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was fängt genauso an wie Wal?",
+    "optionen": [
+     "☀️ Sonne",
+     "🌳 Baum",
+     "☁️ Wolke"
+    ],
+    "loesung": "☁️ Wolke",
+    "tipp": "Sprich den Anfang lang: WWW…al.",
+    "bild": "🐳",
+    "satz": "Wal"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was fängt genauso an wie Pinguin?",
+    "optionen": [
+     "🍄 Pilz",
+     "🐯 Tiger",
+     "🐭 Maus"
+    ],
+    "loesung": "🍄 Pilz",
+    "tipp": "Sprich den Anfang lang: PPP…inguin.",
+    "bild": "🐧",
+    "satz": "Pinguin"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was fängt genauso an wie Giraffe?",
+    "optionen": [
+     "🥒 Gurke",
+     "🐰 Hase",
+     "🐄 Kuh"
+    ],
+    "loesung": "🥒 Gurke",
+    "tipp": "Sprich den Anfang lang: GGG…iraffe.",
+    "bild": "🦒",
+    "satz": "Giraffe"
    }
   ],
   "vertiefen": [
@@ -159,9 +224,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Maus, Mond, Fisch",
     "optionen": [
+     "🌙 Mond",
      "🐟 Fisch",
-     "🐭 Maus",
-     "🌙 Mond"
+     "🐭 Maus"
     ],
     "loesung": "🐟 Fisch",
     "tipp": "Maus und Mond fangen gleich an.",
@@ -171,8 +236,8 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Sonne, Schlange, Ball",
     "optionen": [
-     "⚽ Ball",
      "☀️ Sonne",
+     "⚽ Ball",
      "🐍 Schlange"
     ],
     "loesung": "⚽ Ball",
@@ -183,9 +248,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Fisch, Frosch, Hund",
     "optionen": [
+     "🐟 Fisch",
      "🐸 Frosch",
-     "🐶 Hund",
-     "🐟 Fisch"
+     "🐶 Hund"
     ],
     "loesung": "🐶 Hund",
     "tipp": "Fisch und Frosch fangen gleich an.",
@@ -195,9 +260,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Banane, Ball, Kuh",
     "optionen": [
-     "🍌 Banane",
      "🐄 Kuh",
-     "⚽ Ball"
+     "⚽ Ball",
+     "🍌 Banane"
     ],
     "loesung": "🐄 Kuh",
     "tipp": "Banane und Ball fangen gleich an.",
@@ -207,9 +272,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Hase, Haus, Auto",
     "optionen": [
+     "🏠 Haus",
      "🚗 Auto",
-     "🐰 Hase",
-     "🏠 Haus"
+     "🐰 Hase"
     ],
     "loesung": "🚗 Auto",
     "tipp": "Hase und Haus fangen gleich an.",
@@ -219,9 +284,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Auto, Affe, Igel",
     "optionen": [
+     "🦔 Igel",
      "🚗 Auto",
-     "🐒 Affe",
-     "🦔 Igel"
+     "🐒 Affe"
     ],
     "loesung": "🦔 Igel",
     "tipp": "Auto und Affe fangen gleich an.",
@@ -231,9 +296,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Löwe, Lampe, Mond",
     "optionen": [
-     "💡 Lampe",
      "🦁 Löwe",
-     "🌙 Mond"
+     "🌙 Mond",
+     "💡 Lampe"
     ],
     "loesung": "🌙 Mond",
     "tipp": "Löwe und Lampe fangen gleich an.",
@@ -243,9 +308,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Tomate, Tiger, Pferd",
     "optionen": [
-     "🐴 Pferd",
+     "🐯 Tiger",
      "🍅 Tomate",
-     "🐯 Tiger"
+     "🐴 Pferd"
     ],
     "loesung": "🐴 Pferd",
     "tipp": "Tomate und Tiger fangen gleich an.",
@@ -255,9 +320,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Kuh, Katze, Biene",
     "optionen": [
-     "🐝 Biene",
+     "🐄 Kuh",
      "🐱 Katze",
-     "🐄 Kuh"
+     "🐝 Biene"
     ],
     "loesung": "🐝 Biene",
     "tipp": "Kuh und Katze fangen gleich an.",
@@ -267,12 +332,72 @@
     "typ": "auswahl",
     "frage": "Welches Wort fängt anders an? Rakete, Ring, Nase",
     "optionen": [
+     "💍 Ring",
      "🚀 Rakete",
-     "👃 Nase",
-     "💍 Ring"
+     "👃 Nase"
     ],
     "loesung": "👃 Nase",
     "tipp": "Rakete und Ring fangen gleich an.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort fängt anders an? Nase, Nudel, Hund",
+    "optionen": [
+     "undefined Nudel",
+     "👃 Nase",
+     "🐶 Hund"
+    ],
+    "loesung": "🐶 Hund",
+    "tipp": "Nase und Nudel fangen gleich an.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort fängt anders an? Igel, Insel, Auto",
+    "optionen": [
+     "undefined Insel",
+     "🚗 Auto",
+     "🦔 Igel"
+    ],
+    "loesung": "🚗 Auto",
+    "tipp": "Igel und Insel fangen gleich an.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort fängt anders an? Wal, Wolke, Sonne",
+    "optionen": [
+     "☁️ Wolke",
+     "☀️ Sonne",
+     "🐳 Wal"
+    ],
+    "loesung": "☀️ Sonne",
+    "tipp": "Wal und Wolke fangen gleich an.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort fängt anders an? Pinguin, Pilz, Maus",
+    "optionen": [
+     "🐧 Pinguin",
+     "🐭 Maus",
+     "🍄 Pilz"
+    ],
+    "loesung": "🐭 Maus",
+    "tipp": "Pinguin und Pilz fangen gleich an.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort fängt anders an? Giraffe, Gurke, Kuh",
+    "optionen": [
+     "🦒 Giraffe",
+     "🥒 Gurke",
+     "🐄 Kuh"
+    ],
+    "loesung": "🐄 Kuh",
+    "tipp": "Giraffe und Gurke fangen gleich an.",
     "bild": "🔤"
    }
   ],
@@ -282,8 +407,8 @@
     "frage": "Was hört genauso auf wie Fisch?",
     "optionen": [
      "🐭 Maus",
-     "⚽ Ball",
-     "🪑 Tisch"
+     "🪑 Tisch",
+     "⚽ Ball"
     ],
     "loesung": "🪑 Tisch",
     "tipp": "Hör auf das Ende: Fisch – was hörst du zuletzt?",
@@ -320,8 +445,8 @@
     "typ": "auswahl",
     "frage": "Was hört genauso auf wie Hut?",
     "optionen": [
-     "⚽ Ball",
      "🍞 Brot",
+     "⚽ Ball",
      "🦔 Igel"
     ],
     "loesung": "🍞 Brot",
@@ -333,9 +458,9 @@
     "typ": "auswahl",
     "frage": "Was hört genauso auf wie Baum?",
     "optionen": [
-     "👒 Hut",
      "🪱 Wurm",
-     "🪑 Tisch"
+     "🪑 Tisch",
+     "👒 Hut"
     ],
     "loesung": "🪱 Wurm",
     "tipp": "Hör auf das Ende: Baum – was hörst du zuletzt?",
@@ -346,9 +471,9 @@
     "typ": "auswahl",
     "frage": "Was hört genauso auf wie Ring?",
     "optionen": [
-     "⚽ Ball",
+     "🚂 Zug",
      "🏠 Haus",
-     "🚂 Zug"
+     "⚽ Ball"
     ],
     "loesung": "🚂 Zug",
     "tipp": "Hör auf das Ende: Ring – was hörst du zuletzt?",

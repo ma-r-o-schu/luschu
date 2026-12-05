@@ -26,52 +26,54 @@
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Aussagesatz",
-     "Fragesatz",
-     "Ausrufesatz",
-     "Aufforderungssatz"
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "❗ Ausrufesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Aussagesatz",
+    "loesung": "💬 Aussagesatz",
     "tipps": {
-     "Fragesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-     "Ausrufesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-     "Aufforderungssatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt."
+     "❓ Fragesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
+     "❗ Ausrufesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
+     "👉 Aufforderungssatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt."
     },
     "tipp": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-    "satz": "Ich gehe heute ins Kino."
+    "satz": "Ich gehe heute ins Kino.",
+    "bild": "🎬"
    },
    {
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Fragesatz",
-     "Aussagesatz",
-     "Ausrufesatz",
-     "Aufforderungssatz"
+     "❓ Fragesatz",
+     "💬 Aussagesatz",
+     "❗ Ausrufesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Fragesatz",
+    "loesung": "❓ Fragesatz",
     "tipps": {
-     "Aussagesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-     "Ausrufesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-     "Aufforderungssatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen."
+     "💬 Aussagesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
+     "❗ Ausrufesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
+     "👉 Aufforderungssatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen."
     },
     "tipp": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-    "satz": "Gehst du mit ins Kino?"
+    "satz": "Gehst du mit ins Kino?",
+    "bild": "🎬"
    },
    {
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Ausrufesatz",
-     "Aussagesatz",
-     "Fragesatz",
-     "Aufforderungssatz"
+     "❗ Ausrufesatz",
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Ausrufesatz",
+    "loesung": "❗ Ausrufesatz",
     "tipps": {
-     "Aussagesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
-     "Fragesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
-     "Aufforderungssatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen."
+     "💬 Aussagesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
+     "❓ Fragesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
+     "👉 Aufforderungssatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen."
     },
     "tipp": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
     "satz": "Das ist ja super!"
@@ -80,16 +82,16 @@
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Aufforderungssatz",
-     "Aussagesatz",
-     "Fragesatz",
-     "Ausrufesatz"
+     "👉 Aufforderungssatz",
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "❗ Ausrufesatz"
     ],
-    "loesung": "Aufforderungssatz",
+    "loesung": "👉 Aufforderungssatz",
     "tipps": {
-     "Aussagesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
-     "Fragesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
-     "Ausrufesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen."
+     "💬 Aussagesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
+     "❓ Fragesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
+     "❗ Ausrufesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen."
     },
     "tipp": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
     "satz": "Räum bitte dein Zimmer auf!"
@@ -98,52 +100,54 @@
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Aussagesatz",
-     "Fragesatz",
-     "Ausrufesatz",
-     "Aufforderungssatz"
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "❗ Ausrufesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Aussagesatz",
+    "loesung": "💬 Aussagesatz",
     "tipps": {
-     "Fragesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-     "Ausrufesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-     "Aufforderungssatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt."
+     "❓ Fragesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
+     "❗ Ausrufesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
+     "👉 Aufforderungssatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt."
     },
     "tipp": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-    "satz": "Der Igel schläft im Winter."
+    "satz": "Der Igel schläft im Winter.",
+    "bild": "🦔"
    },
    {
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Fragesatz",
-     "Aussagesatz",
-     "Ausrufesatz",
-     "Aufforderungssatz"
+     "❓ Fragesatz",
+     "💬 Aussagesatz",
+     "❗ Ausrufesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Fragesatz",
+    "loesung": "❓ Fragesatz",
     "tipps": {
-     "Aussagesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-     "Ausrufesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-     "Aufforderungssatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen."
+     "💬 Aussagesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
+     "❗ Ausrufesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
+     "👉 Aufforderungssatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen."
     },
     "tipp": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-    "satz": "Wann beginnt der Film?"
+    "satz": "Wann beginnt der Film?",
+    "bild": "🎬"
    },
    {
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Ausrufesatz",
-     "Aussagesatz",
-     "Fragesatz",
-     "Aufforderungssatz"
+     "❗ Ausrufesatz",
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Ausrufesatz",
+    "loesung": "❗ Ausrufesatz",
     "tipps": {
-     "Aussagesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
-     "Fragesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
-     "Aufforderungssatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen."
+     "💬 Aussagesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
+     "❓ Fragesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
+     "👉 Aufforderungssatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen."
     },
     "tipp": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
     "satz": "Hurra, wir haben gewonnen!"
@@ -152,52 +156,54 @@
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Aufforderungssatz",
-     "Aussagesatz",
-     "Fragesatz",
-     "Ausrufesatz"
+     "👉 Aufforderungssatz",
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "❗ Ausrufesatz"
     ],
-    "loesung": "Aufforderungssatz",
+    "loesung": "👉 Aufforderungssatz",
     "tipps": {
-     "Aussagesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
-     "Fragesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
-     "Ausrufesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen."
+     "💬 Aussagesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
+     "❓ Fragesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
+     "❗ Ausrufesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen."
     },
     "tipp": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
-    "satz": "Mach die Tür zu!"
+    "satz": "Mach die Tür zu!",
+    "bild": "🚪"
    },
    {
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Fragesatz",
-     "Aussagesatz",
-     "Ausrufesatz",
-     "Aufforderungssatz"
+     "❓ Fragesatz",
+     "💬 Aussagesatz",
+     "❗ Ausrufesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Fragesatz",
+    "loesung": "❓ Fragesatz",
     "tipps": {
-     "Aussagesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-     "Ausrufesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-     "Aufforderungssatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen."
+     "💬 Aussagesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
+     "❗ Ausrufesatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
+     "👉 Aufforderungssatz": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen."
     },
     "tipp": "Fragesatz: Er fragt etwas. Am Ende steht ein Fragezeichen.",
-    "satz": "Wo wohnt der Fuchs?"
+    "satz": "Wo wohnt der Fuchs?",
+    "bild": "🦊"
    },
    {
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Aufforderungssatz",
-     "Aussagesatz",
-     "Fragesatz",
-     "Ausrufesatz"
+     "👉 Aufforderungssatz",
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "❗ Ausrufesatz"
     ],
-    "loesung": "Aufforderungssatz",
+    "loesung": "👉 Aufforderungssatz",
     "tipps": {
-     "Aussagesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
-     "Fragesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
-     "Ausrufesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen."
+     "💬 Aussagesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
+     "❓ Fragesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
+     "❗ Ausrufesatz": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen."
     },
     "tipp": "Aufforderungssatz: Jemand soll etwas tun. Das Verb steht oft vorne. Ausrufezeichen.",
     "satz": "Komm sofort her!"
@@ -206,16 +212,16 @@
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Ausrufesatz",
-     "Aussagesatz",
-     "Fragesatz",
-     "Aufforderungssatz"
+     "❗ Ausrufesatz",
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Ausrufesatz",
+    "loesung": "❗ Ausrufesatz",
     "tipps": {
-     "Aussagesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
-     "Fragesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
-     "Aufforderungssatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen."
+     "💬 Aussagesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
+     "❓ Fragesatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
+     "👉 Aufforderungssatz": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen."
     },
     "tipp": "Ausrufesatz: Er drückt ein Gefühl aus (Freude, Schreck). Ausrufezeichen.",
     "satz": "Oh, wie schön!"
@@ -224,19 +230,20 @@
     "typ": "auswahl",
     "frage": "Welche Satzart ist das?",
     "optionen": [
-     "Aussagesatz",
-     "Fragesatz",
-     "Ausrufesatz",
-     "Aufforderungssatz"
+     "💬 Aussagesatz",
+     "❓ Fragesatz",
+     "❗ Ausrufesatz",
+     "👉 Aufforderungssatz"
     ],
-    "loesung": "Aussagesatz",
+    "loesung": "💬 Aussagesatz",
     "tipps": {
-     "Fragesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-     "Ausrufesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-     "Aufforderungssatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt."
+     "❓ Fragesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
+     "❗ Ausrufesatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
+     "👉 Aufforderungssatz": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt."
     },
     "tipp": "Aussagesatz: Er teilt etwas mit. Am Ende steht ein Punkt.",
-    "satz": "Morgen schreiben wir eine Probe."
+    "satz": "Morgen schreiben wir eine Probe.",
+    "bild": "📝"
    }
   ],
   "vertiefen": [
@@ -334,7 +341,8 @@
      "?": "Der Satz teilt etwas mit.",
      "!": "Der Satz teilt etwas mit."
     },
-    "tipp": "Der Satz teilt etwas mit."
+    "tipp": "Der Satz teilt etwas mit.",
+    "bild": "🚌"
    },
    {
     "typ": "luecke",
@@ -367,6 +375,119 @@
      "!": "Der Satz fragt etwas."
     },
     "tipp": "Der Satz fragt etwas."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Oh, ist das schön___",
+    "optionen": [
+     "!",
+     ".",
+     "?"
+    ],
+    "loesung": "!",
+    "tipps": {
+     ".": "Jemand ruft oder soll etwas tun.",
+     "?": "Jemand ruft oder soll etwas tun."
+    },
+    "tipp": "Jemand ruft oder soll etwas tun."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Wir fahren morgen weg___",
+    "optionen": [
+     ".",
+     "?",
+     "!"
+    ],
+    "loesung": ".",
+    "tipps": {
+     "?": "Der Satz teilt etwas mit.",
+     "!": "Der Satz teilt etwas mit."
+    },
+    "tipp": "Der Satz teilt etwas mit."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Warum lachst du___",
+    "optionen": [
+     "?",
+     ".",
+     "!"
+    ],
+    "loesung": "?",
+    "tipps": {
+     ".": "Der Satz fragt etwas.",
+     "!": "Der Satz fragt etwas."
+    },
+    "tipp": "Der Satz fragt etwas."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Setz dich bitte hin___",
+    "optionen": [
+     "!",
+     ".",
+     "?"
+    ],
+    "loesung": "!",
+    "tipps": {
+     ".": "Jemand ruft oder soll etwas tun.",
+     "?": "Jemand ruft oder soll etwas tun."
+    },
+    "tipp": "Jemand ruft oder soll etwas tun."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Der Igel hat Stacheln___",
+    "optionen": [
+     ".",
+     "?",
+     "!"
+    ],
+    "loesung": ".",
+    "tipps": {
+     "?": "Der Satz teilt etwas mit.",
+     "!": "Der Satz teilt etwas mit."
+    },
+    "tipp": "Der Satz teilt etwas mit.",
+    "bild": "🦔"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Wie spät ist es___",
+    "optionen": [
+     "?",
+     ".",
+     "!"
+    ],
+    "loesung": "?",
+    "tipps": {
+     ".": "Der Satz fragt etwas.",
+     "!": "Der Satz fragt etwas."
+    },
+    "tipp": "Der Satz fragt etwas."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Satzzeichen passt?",
+    "text": "Bleib stehen___",
+    "optionen": [
+     "!",
+     ".",
+     "?"
+    ],
+    "loesung": "!",
+    "tipps": {
+     ".": "Jemand ruft oder soll etwas tun.",
+     "?": "Jemand ruft oder soll etwas tun."
+    },
+    "tipp": "Jemand ruft oder soll etwas tun."
    }
   ],
   "anwenden": [
@@ -400,7 +521,8 @@
      "Das Fenster ist zu.": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen."
     },
     "tipp": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen.",
-    "satz": "Du machst das Fenster zu."
+    "satz": "Du machst das Fenster zu.",
+    "bild": "🪟"
    },
    {
     "typ": "auswahl",
@@ -416,7 +538,8 @@
      "Igel, schlaf im Winter!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen."
     },
     "tipp": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
-    "satz": "Der Igel schläft im Winter."
+    "satz": "Der Igel schläft im Winter.",
+    "bild": "🦔"
    },
    {
     "typ": "auswahl",
@@ -432,7 +555,108 @@
      "Wohn in München, Lena!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen."
     },
     "tipp": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
-    "satz": "Lena wohnt in München."
+    "satz": "Lena wohnt in München.",
+    "bild": "👧"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Satz als Aufforderung?",
+    "optionen": [
+     "Gib mir den Stift!",
+     "Gibst du mir den Stift?",
+     "Du gibst mir den Stift."
+    ],
+    "loesung": "Gib mir den Stift!",
+    "tipps": {
+     "Gibst du mir den Stift?": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen.",
+     "Du gibst mir den Stift.": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen."
+    },
+    "tipp": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen.",
+    "satz": "Du gibst mir den Stift.",
+    "bild": "✏️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Satz als Aufforderung?",
+    "optionen": [
+     "Sei leise!",
+     "Bist du leise?",
+     "Du bist leise."
+    ],
+    "loesung": "Sei leise!",
+    "tipps": {
+     "Bist du leise?": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen.",
+     "Du bist leise.": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen."
+    },
+    "tipp": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen.",
+    "satz": "Du bist leise."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Satz als Aufforderung?",
+    "optionen": [
+     "Kommt mit!",
+     "Kommt ihr mit?",
+     "Ihr kommt mit."
+    ],
+    "loesung": "Kommt mit!",
+    "tipps": {
+     "Kommt ihr mit?": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen.",
+     "Ihr kommt mit.": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen."
+    },
+    "tipp": "Bei der Aufforderung steht das Verb vorne und am Ende ein Ausrufezeichen.",
+    "satz": "Ihr kommt mit."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Satz als Frage?",
+    "optionen": [
+     "Kommt der Bus gleich?",
+     "Der Bus kommt gleich!",
+     "Bus, komm gleich!"
+    ],
+    "loesung": "Kommt der Bus gleich?",
+    "tipps": {
+     "Der Bus kommt gleich!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
+     "Bus, komm gleich!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen."
+    },
+    "tipp": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
+    "satz": "Der Bus kommt gleich.",
+    "bild": "🚌"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Satz als Frage?",
+    "optionen": [
+     "Spielt Tim Gitarre?",
+     "Tim spielt Gitarre!",
+     "Spiel Gitarre, Tim!"
+    ],
+    "loesung": "Spielt Tim Gitarre?",
+    "tipps": {
+     "Tim spielt Gitarre!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
+     "Spiel Gitarre, Tim!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen."
+    },
+    "tipp": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
+    "satz": "Tim spielt Gitarre.",
+    "bild": "👦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißt der Satz als Frage?",
+    "optionen": [
+     "Hat die Katze Hunger?",
+     "Die Katze hat Hunger!",
+     "Katze, hab Hunger!"
+    ],
+    "loesung": "Hat die Katze Hunger?",
+    "tipps": {
+     "Die Katze hat Hunger!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
+     "Katze, hab Hunger!": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen."
+    },
+    "tipp": "Bei der Frage ohne Fragewort steht das Verb vorne, am Ende ein Fragezeichen.",
+    "satz": "Die Katze hat Hunger.",
+    "bild": "🐱"
    }
   ]
  },

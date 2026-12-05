@@ -41,8 +41,8 @@
     "frage": "Was reimt sich auf Hase?",
     "optionen": [
      "👃 Nase",
-     "🌳 Baum",
-     "🦆 Ente"
+     "🦆 Ente",
+     "🌳 Baum"
     ],
     "loesung": "👃 Nase",
     "tipp": "Sprich Hase und dann jedes Wort. Welches klingt am Ende genauso?",
@@ -54,8 +54,8 @@
     "frage": "Was reimt sich auf Fisch?",
     "optionen": [
      "🪑 Tisch",
-     "🚗 Auto",
-     "🍦 Eis"
+     "🍦 Eis",
+     "🚗 Auto"
     ],
     "loesung": "🪑 Tisch",
     "tipp": "Sprich Fisch und dann jedes Wort. Welches klingt am Ende genauso?",
@@ -66,9 +66,9 @@
     "typ": "auswahl",
     "frage": "Was reimt sich auf Schnecke?",
     "optionen": [
-     "☀️ Sonne",
+     "Decke",
      "👒 Hut",
-     "Decke"
+     "☀️ Sonne"
     ],
     "loesung": "Decke",
     "tipp": "Sprich Schnecke und dann jedes Wort. Welches klingt am Ende genauso?",
@@ -79,9 +79,9 @@
     "typ": "auswahl",
     "frage": "Was reimt sich auf Kanne?",
     "optionen": [
-     "🌲 Tanne",
      "🚂 Zug",
-     "🐭 Maus"
+     "🐭 Maus",
+     "🌲 Tanne"
     ],
     "loesung": "🌲 Tanne",
     "tipp": "Sprich Kanne und dann jedes Wort. Welches klingt am Ende genauso?",
@@ -92,9 +92,9 @@
     "typ": "auswahl",
     "frage": "Was reimt sich auf Hose?",
     "optionen": [
-     "🐄 Kuh",
      "🍎 Apfel",
-     "🌹 Rose"
+     "🌹 Rose",
+     "🐄 Kuh"
     ],
     "loesung": "🌹 Rose",
     "tipp": "Sprich Hose und dann jedes Wort. Welches klingt am Ende genauso?",
@@ -105,9 +105,9 @@
     "typ": "auswahl",
     "frage": "Was reimt sich auf Wurm?",
     "optionen": [
-     "⚽ Ball",
+     "⭐ Stern",
      "Turm",
-     "⭐ Stern"
+     "⚽ Ball"
     ],
     "loesung": "Turm",
     "tipp": "Sprich Wurm und dann jedes Wort. Welches klingt am Ende genauso?",
@@ -119,8 +119,8 @@
     "frage": "Was reimt sich auf Wal?",
     "optionen": [
      "🐶 Hund",
-     "💍 Ring",
-     "Schal"
+     "Schal",
+     "💍 Ring"
     ],
     "loesung": "Schal",
     "tipp": "Sprich Wal und dann jedes Wort. Welches klingt am Ende genauso?",
@@ -131,8 +131,8 @@
     "typ": "auswahl",
     "frage": "Was reimt sich auf Bär?",
     "optionen": [
-     "🦁 Löwe",
      "Meer",
+     "🦁 Löwe",
      "☕ Tasse"
     ],
     "loesung": "Meer",
@@ -144,14 +144,79 @@
     "typ": "auswahl",
     "frage": "Was reimt sich auf Bus?",
     "optionen": [
-     "🦉 Eule",
+     "🌳 Baum",
      "Kuss",
-     "🌳 Baum"
+     "🦉 Eule"
     ],
     "loesung": "Kuss",
     "tipp": "Sprich Bus und dann jedes Wort. Welches klingt am Ende genauso?",
     "bild": "🚌",
     "satz": "Bus"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Hund?",
+    "optionen": [
+     "🐱 Katze",
+     "⚽ Ball",
+     "Mund"
+    ],
+    "loesung": "Mund",
+    "tipp": "Sprich Hund und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🐶",
+    "satz": "Hund"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Ball?",
+    "optionen": [
+     "Stall",
+     "🐟 Fisch",
+     "🐭 Maus"
+    ],
+    "loesung": "Stall",
+    "tipp": "Sprich Ball und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "⚽",
+    "satz": "Ball"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Torte?",
+    "optionen": [
+     "🐰 Hase",
+     "Pforte",
+     "🚂 Zug"
+    ],
+    "loesung": "Pforte",
+    "tipp": "Sprich Torte und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "🎂",
+    "satz": "Torte"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Stern?",
+    "optionen": [
+     "👒 Hut",
+     "☀️ Sonne",
+     "Kern"
+    ],
+    "loesung": "Kern",
+    "tipp": "Sprich Stern und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "⭐",
+    "satz": "Stern"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was reimt sich auf Hut?",
+    "optionen": [
+     "Glut",
+     "🐻 Bär",
+     "🐭 Maus"
+    ],
+    "loesung": "Glut",
+    "tipp": "Sprich Hut und dann jedes Wort. Welches klingt am Ende genauso?",
+    "bild": "👒",
+    "satz": "Hut"
    }
   ],
   "vertiefen": [
@@ -159,9 +224,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Maus, Haus, Hund",
     "optionen": [
+     "🐭 Maus",
      "🏠 Haus",
-     "🐶 Hund",
-     "🐭 Maus"
+     "🐶 Hund"
     ],
     "loesung": "🐶 Hund",
     "tipp": "Maus und Haus klingen am Ende gleich. Hund nicht.",
@@ -171,9 +236,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Hase, Nase, Ente",
     "optionen": [
-     "🐰 Hase",
+     "🦆 Ente",
      "👃 Nase",
-     "🦆 Ente"
+     "🐰 Hase"
     ],
     "loesung": "🦆 Ente",
     "tipp": "Hase und Nase klingen am Ende gleich. Ente nicht.",
@@ -183,9 +248,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Fisch, Tisch, Auto",
     "optionen": [
-     "🪑 Tisch",
+     "🐟 Fisch",
      "🚗 Auto",
-     "🐟 Fisch"
+     "🪑 Tisch"
     ],
     "loesung": "🚗 Auto",
     "tipp": "Fisch und Tisch klingen am Ende gleich. Auto nicht.",
@@ -195,9 +260,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Schnecke, Decke, Sonne",
     "optionen": [
-     "🐌 Schnecke",
+     "☀️ Sonne",
      "Decke",
-     "☀️ Sonne"
+     "🐌 Schnecke"
     ],
     "loesung": "☀️ Sonne",
     "tipp": "Schnecke und Decke klingen am Ende gleich. Sonne nicht.",
@@ -219,8 +284,8 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Hose, Rose, Apfel",
     "optionen": [
-     "🍎 Apfel",
      "🌹 Rose",
+     "🍎 Apfel",
      "👖 Hose"
     ],
     "loesung": "🍎 Apfel",
@@ -231,9 +296,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Wurm, Turm, Stern",
     "optionen": [
-     "Turm",
+     "⭐ Stern",
      "🪱 Wurm",
-     "⭐ Stern"
+     "Turm"
     ],
     "loesung": "⭐ Stern",
     "tipp": "Wurm und Turm klingen am Ende gleich. Stern nicht.",
@@ -255,8 +320,8 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Bär, Meer, Löwe",
     "optionen": [
-     "Meer",
      "🦁 Löwe",
+     "Meer",
      "🐻 Bär"
     ],
     "loesung": "🦁 Löwe",
@@ -267,12 +332,72 @@
     "typ": "auswahl",
     "frage": "Welches Wort reimt sich NICHT? Bus, Kuss, Baum",
     "optionen": [
-     "Kuss",
+     "🚌 Bus",
      "🌳 Baum",
-     "🚌 Bus"
+     "Kuss"
     ],
     "loesung": "🌳 Baum",
     "tipp": "Bus und Kuss klingen am Ende gleich. Baum nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Hund, Mund, Katze",
+    "optionen": [
+     "🐱 Katze",
+     "Mund",
+     "🐶 Hund"
+    ],
+    "loesung": "🐱 Katze",
+    "tipp": "Hund und Mund klingen am Ende gleich. Katze nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Ball, Stall, Maus",
+    "optionen": [
+     "🐭 Maus",
+     "⚽ Ball",
+     "Stall"
+    ],
+    "loesung": "🐭 Maus",
+    "tipp": "Ball und Stall klingen am Ende gleich. Maus nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Torte, Pforte, Hase",
+    "optionen": [
+     "🎂 Torte",
+     "Pforte",
+     "🐰 Hase"
+    ],
+    "loesung": "🐰 Hase",
+    "tipp": "Torte und Pforte klingen am Ende gleich. Hase nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Stern, Kern, Sonne",
+    "optionen": [
+     "☀️ Sonne",
+     "⭐ Stern",
+     "Kern"
+    ],
+    "loesung": "☀️ Sonne",
+    "tipp": "Stern und Kern klingen am Ende gleich. Sonne nicht.",
+    "bild": "🎵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort reimt sich NICHT? Hut, Glut, Maus",
+    "optionen": [
+     "Glut",
+     "👒 Hut",
+     "🐭 Maus"
+    ],
+    "loesung": "🐭 Maus",
+    "tipp": "Hut und Glut klingen am Ende gleich. Maus nicht.",
     "bild": "🎵"
    }
   ],
@@ -282,9 +407,9 @@
     "frage": "Welches Wort reimt sich?",
     "text": "Die Katze hat eine ___.",
     "optionen": [
-     "Nase",
      "Pfote",
-     "Tatze"
+     "Tatze",
+     "Nase"
     ],
     "loesung": "Tatze",
     "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
@@ -294,9 +419,9 @@
     "frage": "Welches Wort reimt sich?",
     "text": "Die Maus wohnt in einem ___.",
     "optionen": [
-     "Nest",
+     "Haus",
      "Bau",
-     "Haus"
+     "Nest"
     ],
     "loesung": "Haus",
     "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
@@ -306,9 +431,9 @@
     "frage": "Welches Wort reimt sich?",
     "text": "Der Bär trinkt aus dem ___.",
     "optionen": [
-     "Meer",
+     "Becher",
      "Teich",
-     "Becher"
+     "Meer"
     ],
     "loesung": "Meer",
     "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."
@@ -343,8 +468,8 @@
     "text": "Die Schnecke kriecht unter die ___.",
     "optionen": [
      "Decke",
-     "Blätter",
-     "Wiese"
+     "Wiese",
+     "Blätter"
     ],
     "loesung": "Decke",
     "tipp": "Das fehlende Wort reimt sich auf das Tier im Satz."

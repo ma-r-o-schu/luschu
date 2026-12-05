@@ -21,219 +21,150 @@
  "bereiche": {
   "ueben": [
    {
-    "typ": "zahl",
-    "frage": "3 H + 8 Z + 3 E = ?",
-    "loesung": 383,
-    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+    "typ": "gen",
+    "gen": "hze"
    },
    {
-    "typ": "zahl",
-    "frage": "6 H + 9 Z + 4 E = ?",
-    "loesung": 694,
-    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+    "typ": "gen",
+    "gen": "hze"
    },
    {
-    "typ": "zahl",
-    "frage": "7 H + 1 Z + 6 E = ?",
-    "loesung": 716,
-    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+    "typ": "gen",
+    "gen": "hze"
    },
    {
-    "typ": "zahl",
-    "frage": "5 H + 2 Z + 2 E = ?",
-    "loesung": 522,
-    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+    "typ": "gen",
+    "gen": "hze"
    },
    {
-    "typ": "zahl",
-    "frage": "5 H + 6 Z + 4 E = ?",
-    "loesung": 564,
-    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+    "typ": "gen",
+    "gen": "hze"
    },
    {
-    "typ": "zahl",
-    "frage": "3 H + 4 Z + 5 E = ?",
-    "loesung": 345,
-    "tipp": "Schreibe die Ziffern in die Stellenwerttafel: Hunderter, Zehner, Einer."
+    "typ": "gen",
+    "gen": "hze"
    },
    {
-    "typ": "zahl",
-    "frage": "205: Die Zehnerziffer ist ?",
-    "loesung": 0,
-    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+    "typ": "gen",
+    "gen": "stelle"
    },
    {
-    "typ": "zahl",
-    "frage": "660: Die Zehnerziffer ist ?",
-    "loesung": 6,
-    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+    "typ": "gen",
+    "gen": "stelle"
    },
    {
-    "typ": "zahl",
-    "frage": "826: Die Zehnerziffer ist ?",
-    "loesung": 2,
-    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+    "typ": "gen",
+    "gen": "stelle"
    },
    {
-    "typ": "zahl",
-    "frage": "542: Die Zehnerziffer ist ?",
-    "loesung": 4,
-    "tipp": "Hunderter – Zehner – Einer: Die Zehnerziffer steht in der Mitte."
+    "typ": "gen",
+    "gen": "stelle"
    },
    {
-    "typ": "zahl",
-    "frage": "500 + 100 = ?",
-    "loesung": 600,
-    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+    "typ": "gen",
+    "gen": "stelle"
    },
    {
-    "typ": "zahl",
-    "frage": "700 + 100 = ?",
-    "loesung": 800,
-    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+    "typ": "gen",
+    "gen": "stelle"
    },
    {
-    "typ": "zahl",
-    "frage": "100 + 500 = ?",
-    "loesung": 600,
-    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+    "typ": "gen",
+    "gen": "hunderter-plus"
    },
    {
-    "typ": "zahl",
-    "frage": "400 + 100 = ?",
-    "loesung": 500,
-    "tipp": "Rechne mit den Hundertern wie mit Einern: 3 H + 4 H = 7 H."
+    "typ": "gen",
+    "gen": "hunderter-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "hunderter-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "hunderter-plus"
    }
   ],
   "vertiefen": [
    {
-    "typ": "zahl",
-    "frage": "Der nächste Hunderter nach 592 ist ?",
-    "loesung": 600,
-    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+    "typ": "gen",
+    "gen": "hunderter-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "Der nächste Hunderter nach 417 ist ?",
-    "loesung": 500,
-    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+    "typ": "gen",
+    "gen": "hunderter-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "Der nächste Hunderter nach 883 ist ?",
-    "loesung": 900,
-    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+    "typ": "gen",
+    "gen": "hunderter-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "Der nächste Hunderter nach 724 ist ?",
-    "loesung": 800,
-    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+    "typ": "gen",
+    "gen": "hunderter-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "Der nächste Hunderter nach 324 ist ?",
-    "loesung": 400,
-    "tipp": "Welche Hunderterzahl kommt als Nächstes? 100, 200, 300 …"
+    "typ": "gen",
+    "gen": "hunderter-nach"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 380 ☐ 381",
-    "optionen": [
-     "<",
-     ">",
-     "="
-    ],
-    "loesung": "<",
-    "tipps": {
-     ">": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
-     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
-    },
-    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    "typ": "gen",
+    "gen": "vgl-1000"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 722 ☐ 822",
-    "optionen": [
-     "<",
-     ">",
-     "="
-    ],
-    "loesung": "<",
-    "tipps": {
-     ">": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
-     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
-    },
-    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    "typ": "gen",
+    "gen": "vgl-1000"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 480 ☐ 580",
-    "optionen": [
-     "<",
-     ">",
-     "="
-    ],
-    "loesung": "<",
-    "tipps": {
-     ">": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
-     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
-    },
-    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    "typ": "gen",
+    "gen": "vgl-1000"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 498 ☐ 497",
-    "optionen": [
-     ">",
-     "<",
-     "="
-    ],
-    "loesung": ">",
-    "tipps": {
-     "<": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
-     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
-    },
-    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    "typ": "gen",
+    "gen": "vgl-1000"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 112 ☐ 111",
-    "optionen": [
-     ">",
-     "<",
-     "="
-    ],
-    "loesung": ">",
-    "tipps": {
-     "<": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.",
-     "=": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
-    },
-    "tipp": "Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer."
+    "typ": "gen",
+    "gen": "vgl-1000"
    },
    {
-    "typ": "zahl",
-    "frage": "810 − 40 = ?",
-    "loesung": 770,
-    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+    "typ": "gen",
+    "gen": "minus-zehner"
    },
    {
-    "typ": "zahl",
-    "frage": "560 − 10 = ?",
-    "loesung": 550,
-    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+    "typ": "gen",
+    "gen": "minus-zehner"
    },
    {
-    "typ": "zahl",
-    "frage": "890 − 40 = ?",
-    "loesung": 850,
-    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+    "typ": "gen",
+    "gen": "minus-zehner"
    },
    {
-    "typ": "zahl",
-    "frage": "320 − 20 = ?",
-    "loesung": 300,
-    "tipp": "Rechne nur mit den Zehnern, der Hunderter bleibt."
+    "typ": "gen",
+    "gen": "minus-zehner"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-zehner"
+   },
+   {
+    "typ": "gen",
+    "gen": "nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "nachbar"
+   },
+   {
+    "typ": "gen",
+    "gen": "nachbar"
    }
   ],
   "anwenden": [
@@ -278,6 +209,41 @@
     "loesung": 742,
     "tipp": "Die größte Ziffer kommt nach vorne zu den Hundertern.",
     "text": "Bilde aus den Ziffern 2, 4 und 7 die größte dreistellige Zahl."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die kleinste Zahl ist ?",
+    "loesung": 358,
+    "tipp": "Die kleinste Ziffer kommt nach vorne.",
+    "text": "Bilde aus den Ziffern 8, 3 und 5 die kleinste dreistellige Zahl."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die Zahl ist ?",
+    "loesung": 700,
+    "tipp": "7 Hunderter.",
+    "text": "Ich bin 7 Hunderter und sonst nichts. Welche Zahl bin ich?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die Zahl ist ?",
+    "loesung": 1000,
+    "tipp": "10 Hunderter sind 1000.",
+    "text": "Ich komme direkt nach 999. Welche Zahl bin ich?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die Zahl ist ?",
+    "loesung": 250,
+    "tipp": "Die Hälfte von 500.",
+    "text": "Ich bin die Hälfte von 500. Welche Zahl bin ich?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "Die Zahl ist ?",
+    "loesung": 909,
+    "tipp": "9 Hunderter, 0 Zehner, 9 Einer.",
+    "text": "Ich habe 9 Hunderter, keine Zehner und 9 Einer. Welche Zahl bin ich?"
    }
   ]
  },

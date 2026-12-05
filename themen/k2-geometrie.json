@@ -56,6 +56,78 @@
     "frage": "Ein Sechseck hat ? Ecken.",
     "loesung": 6,
     "tipp": "Zeichne ein Sechseck und zähle die Ecken."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Dreieck hat ? Seiten.",
+    "loesung": 3,
+    "tipp": "Fahre mit dem Finger alle Seiten entlang und zähle."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Viereck hat ? Seiten.",
+    "loesung": 4,
+    "tipp": "Fahre mit dem Finger alle Seiten entlang und zähle."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Quadrat hat ? Seiten.",
+    "loesung": 4,
+    "tipp": "Fahre mit dem Finger alle Seiten entlang und zähle."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Rechteck hat ? Seiten.",
+    "loesung": 4,
+    "tipp": "Fahre mit dem Finger alle Seiten entlang und zähle."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Fünfeck hat ? Seiten.",
+    "loesung": 5,
+    "tipp": "Fahre mit dem Finger alle Seiten entlang und zähle."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Sechseck hat ? Seiten.",
+    "loesung": 6,
+    "tipp": "Fahre mit dem Finger alle Seiten entlang und zähle."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Kreis hat ? Ecken.",
+    "loesung": 0,
+    "tipp": "Ein Kreis ist ganz rund."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form hat 3 Ecken?",
+    "optionen": [
+     "Dreieck",
+     "Viereck",
+     "Kreis"
+    ],
+    "loesung": "Dreieck",
+    "tipps": {
+     "Viereck": "Drei-eck: drei Ecken.",
+     "Kreis": "Drei-eck: drei Ecken."
+    },
+    "tipp": "Drei-eck: drei Ecken."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Form hat 4 gleich lange Seiten?",
+    "optionen": [
+     "Quadrat",
+     "Rechteck",
+     "Dreieck"
+    ],
+    "loesung": "Quadrat",
+    "tipps": {
+     "Rechteck": "Beim Quadrat sind alle Seiten gleich lang.",
+     "Dreieck": "Beim Quadrat sind alle Seiten gleich lang."
+    },
+    "tipp": "Beim Quadrat sind alle Seiten gleich lang."
    }
   ],
   "vertiefen": [
@@ -64,13 +136,13 @@
     "frage": "Welcher Körper bin ich?",
     "optionen": [
      "Würfel",
-     "Zylinder",
-     "Quader"
+     "Kegel",
+     "Zylinder"
     ],
     "loesung": "Würfel",
     "tipps": {
-     "Zylinder": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
-     "Quader": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+     "Kegel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Zylinder": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
     },
     "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
     "satz": "Ich habe 6 gleich große quadratische Flächen."
@@ -80,12 +152,12 @@
     "frage": "Welcher Körper bin ich?",
     "optionen": [
      "Kugel",
-     "Pyramide",
+     "Zylinder",
      "Würfel"
     ],
     "loesung": "Kugel",
     "tipps": {
-     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Zylinder": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
      "Würfel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
     },
     "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
@@ -96,13 +168,13 @@
     "frage": "Welcher Körper bin ich?",
     "optionen": [
      "Quader",
-     "Zylinder",
-     "Würfel"
+     "Pyramide",
+     "Kegel"
     ],
     "loesung": "Quader",
     "tipps": {
-     "Zylinder": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
-     "Würfel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Kegel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
     },
     "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
     "satz": "Ich sehe aus wie eine Schachtel und habe 6 rechteckige Flächen."
@@ -112,13 +184,13 @@
     "frage": "Welcher Körper bin ich?",
     "optionen": [
      "Zylinder",
-     "Kugel",
-     "Pyramide"
+     "Pyramide",
+     "Quader"
     ],
     "loesung": "Zylinder",
     "tipps": {
-     "Kugel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
-     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Quader": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
     },
     "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
     "satz": "Ich sehe aus wie eine Dose: oben und unten ein Kreis."
@@ -128,13 +200,13 @@
     "frage": "Welcher Körper bin ich?",
     "optionen": [
      "Kegel",
-     "Pyramide",
-     "Würfel"
+     "Quader",
+     "Pyramide"
     ],
     "loesung": "Kegel",
     "tipps": {
-     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
-     "Würfel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+     "Quader": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Pyramide": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
     },
     "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
     "satz": "Ich sehe aus wie eine Eistüte: unten ein Kreis, oben eine Spitze."
@@ -144,13 +216,13 @@
     "frage": "Welcher Körper bin ich?",
     "optionen": [
      "Pyramide",
-     "Quader",
-     "Kugel"
+     "Zylinder",
+     "Würfel"
     ],
     "loesung": "Pyramide",
     "tipps": {
-     "Quader": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
-     "Kugel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
+     "Zylinder": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
+     "Würfel": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?"
     },
     "tipp": "Lies genau: Welche Flächen hat der Körper? Hat er Ecken oder eine Spitze?",
     "satz": "Unten habe ich ein Viereck, an den Seiten Dreiecke, oben eine Spitze."
@@ -258,6 +330,69 @@
      "Quadrat": "Diese Form ist ganz rund."
     },
     "tipp": "Diese Form ist ganz rund."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Quader hat ? Ecken.",
+    "loesung": 8,
+    "tipp": "Oben 4, unten 4."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Würfel hat ? Kanten.",
+    "loesung": 12,
+    "tipp": "Oben 4, unten 4 und 4 an den Seiten."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Eine Pyramide mit viereckigem Boden hat ? Ecken.",
+    "loesung": 5,
+    "tipp": "Unten 4 Ecken und oben die Spitze."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper kann rollen?",
+    "optionen": [
+     "Kugel",
+     "Würfel",
+     "Quader"
+    ],
+    "loesung": "Kugel",
+    "tipps": {
+     "Würfel": "Er hat keine Ecken und Kanten.",
+     "Quader": "Er hat keine Ecken und Kanten."
+    },
+    "tipp": "Er hat keine Ecken und Kanten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper ist ein Baumstamm?",
+    "optionen": [
+     "Zylinder",
+     "Kugel",
+     "Würfel"
+    ],
+    "loesung": "Zylinder",
+    "tipps": {
+     "Kugel": "Ein Stamm ist rund und lang, mit zwei runden Enden.",
+     "Würfel": "Ein Stamm ist rund und lang, mit zwei runden Enden."
+    },
+    "tipp": "Ein Stamm ist rund und lang, mit zwei runden Enden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Körper ist ein Ziegelstein?",
+    "optionen": [
+     "Quader",
+     "Kegel",
+     "Kugel"
+    ],
+    "loesung": "Quader",
+    "tipps": {
+     "Kegel": "Er hat rechteckige Flächen.",
+     "Kugel": "Er hat rechteckige Flächen."
+    },
+    "tipp": "Er hat rechteckige Flächen."
    }
   ]
  },

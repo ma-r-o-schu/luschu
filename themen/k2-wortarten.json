@@ -26,11 +26,11 @@
     "satz": "Die Kuh frisst Gras.",
     "markiert": "Kuh",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Nomen",
+    "loesung": "🔵 Nomen",
     "tipp": "Passt „die“ davor? Die Kuh – dann ist es ein Nomen."
    },
    {
@@ -39,11 +39,11 @@
     "satz": "Das Pferd rennt über die Wiese.",
     "markiert": "rennt",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Verb",
+    "loesung": "🔴 Verb",
     "tipp": "Was tut das Pferd? Es rennt. Wörter, die sagen, was jemand tut, sind Verben."
    },
    {
@@ -52,11 +52,11 @@
     "satz": "Der Hahn ist laut.",
     "markiert": "laut",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Adjektiv",
+    "loesung": "🟢 Adjektiv",
     "tipp": "Wie ist der Hahn? Laut. Wörter, die sagen, wie etwas ist, sind Adjektive."
    },
    {
@@ -65,11 +65,11 @@
     "satz": "Die Katze schläft im Stall.",
     "markiert": "schläft",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Verb",
+    "loesung": "🔴 Verb",
     "tipp": "Was tut die Katze? Sie schläft. Das ist ein Verb."
    },
    {
@@ -78,11 +78,11 @@
     "satz": "Das kleine Schwein quiekt.",
     "markiert": "kleine",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Adjektiv",
+    "loesung": "🟢 Adjektiv",
     "tipp": "Wie ist das Schwein? Klein. Das ist ein Adjektiv."
    },
    {
@@ -91,11 +91,11 @@
     "satz": "Der Bauer fährt Traktor.",
     "markiert": "Bauer",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Nomen",
+    "loesung": "🔵 Nomen",
     "tipp": "Passt „der“ davor? Der Bauer – dann ist es ein Nomen."
    },
    {
@@ -104,11 +104,11 @@
     "satz": "Die Ente schwimmt im Teich.",
     "markiert": "Teich",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Nomen",
+    "loesung": "🔵 Nomen",
     "tipp": "Der Teich – man kann „der“ davorsetzen. Also ein Nomen."
    },
    {
@@ -117,11 +117,11 @@
     "satz": "Das Lamm ist weich.",
     "markiert": "weich",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Adjektiv",
+    "loesung": "🟢 Adjektiv",
     "tipp": "Wie ist das Lamm? Weich. Das ist ein Adjektiv."
    },
    {
@@ -130,11 +130,11 @@
     "satz": "Die Hühner picken Körner.",
     "markiert": "picken",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Verb",
+    "loesung": "🔴 Verb",
     "tipp": "Was tun die Hühner? Sie picken. Das ist ein Verb."
    },
    {
@@ -143,12 +143,124 @@
     "satz": "Der Hund bellt am Tor.",
     "markiert": "Hund",
     "optionen": [
-     "Nomen",
-     "Verb",
-     "Adjektiv"
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv"
     ],
-    "loesung": "Nomen",
+    "loesung": "🔵 Nomen",
     "tipp": "Der Hund – „der“ passt davor. Also ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Die Ziege meckert laut.",
+    "markiert": "meckert",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🔴 Verb",
+    "tipp": "Was tut jemand? Wörter, die sagen, was jemand tut, sind Verben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Der Esel ist grau.",
+    "markiert": "grau",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🟢 Adjektiv",
+    "tipp": "Wie ist etwas? Das ist ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Der Traktor fährt aufs Feld.",
+    "markiert": "Traktor",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🔵 Nomen",
+    "tipp": "Passt der, die oder das davor? Dann ist es ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Die Gans watschelt zum Teich.",
+    "markiert": "watschelt",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🔴 Verb",
+    "tipp": "Was tut jemand? Wörter, die sagen, was jemand tut, sind Verben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Das Küken ist gelb.",
+    "markiert": "gelb",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🟢 Adjektiv",
+    "tipp": "Wie ist etwas? Das ist ein Adjektiv."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Der Hahn weckt alle.",
+    "markiert": "Hahn",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🔵 Nomen",
+    "tipp": "Passt der, die oder das davor? Dann ist es ein Nomen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Die Katze fängt eine Maus.",
+    "markiert": "fängt",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🔴 Verb",
+    "tipp": "Was tut jemand? Wörter, die sagen, was jemand tut, sind Verben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Wortart ist das unterstrichene Wort?",
+    "satz": "Das Heu ist trocken.",
+    "markiert": "trocken",
+    "optionen": [
+     "🔵 Nomen",
+     "🔴 Verb",
+     "🟢 Adjektiv",
+     "🟡 Artikel"
+    ],
+    "loesung": "🟢 Adjektiv",
+    "tipp": "Wie ist etwas? Das ist ein Adjektiv."
    }
   ],
   "vertiefen": [
@@ -207,6 +319,55 @@
     "fehlerwort": "Klein",
     "richtig": "klein",
     "tipp": "Wie ist das Ferkel? Adjektive schreibt man klein."
+   },
+   {
+    "typ": "fehler_finden",
+    "text": "Die kuh steht auf der Weide.",
+    "fehlerwort": "kuh",
+    "richtig": "Kuh",
+    "tipp": "Kuh ist ein Nomen. Nomen schreibt man groß."
+   },
+   {
+    "typ": "fehler_finden",
+    "text": "Das Schaf Frisst Gras.",
+    "fehlerwort": "Frisst",
+    "richtig": "frisst",
+    "tipp": "fressen ist ein Verb – Verben schreibt man klein."
+   },
+   {
+    "typ": "fehler_finden",
+    "text": "Der hund wedelt mit dem Schwanz.",
+    "fehlerwort": "hund",
+    "richtig": "Hund",
+    "tipp": "Hund ist ein Nomen – groß schreiben!"
+   },
+   {
+    "typ": "fehler_finden",
+    "text": "Die Ente ist Nass.",
+    "fehlerwort": "Nass",
+    "richtig": "nass",
+    "tipp": "Wie ist die Ente? Adjektive schreibt man klein."
+   },
+   {
+    "typ": "fehler_finden",
+    "text": "Im garten wächst Salat.",
+    "fehlerwort": "garten",
+    "richtig": "Garten",
+    "tipp": "Garten ist ein Nomen – groß schreiben!"
+   },
+   {
+    "typ": "fehler_finden",
+    "text": "Die Pferde Laufen schnell.",
+    "fehlerwort": "Laufen",
+    "richtig": "laufen",
+    "tipp": "laufen ist ein Verb – klein schreiben."
+   },
+   {
+    "typ": "fehler_finden",
+    "text": "Das Lamm ist Süß.",
+    "fehlerwort": "Süß",
+    "richtig": "süß",
+    "tipp": "Wie ist das Lamm? Adjektive schreibt man klein."
    }
   ],
   "anwenden": [
@@ -299,6 +460,78 @@
      "schnell": "„schnell“ ist ein Adjektiv. Wer bellt?",
      "springt": "„springt“ ist ein Verb. Wer bellt?"
     }
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze ein Adjektiv ein.",
+    "text": "Der Esel ist ___.",
+    "optionen": [
+     "müde",
+     "schläft",
+     "Stall"
+    ],
+    "loesung": "müde",
+    "tipp": "Nomen: der/die/das passt davor. Verb: Was tut jemand? Adjektiv: Wie ist etwas?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze ein Verb ein.",
+    "text": "Die Kuh ___ Gras.",
+    "optionen": [
+     "frisst",
+     "grün",
+     "Wiese"
+    ],
+    "loesung": "frisst",
+    "tipp": "Nomen: der/die/das passt davor. Verb: Was tut jemand? Adjektiv: Wie ist etwas?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze ein Nomen ein.",
+    "text": "Der ___ kräht laut.",
+    "optionen": [
+     "Hahn",
+     "laut",
+     "pickt"
+    ],
+    "loesung": "Hahn",
+    "tipp": "Nomen: der/die/das passt davor. Verb: Was tut jemand? Adjektiv: Wie ist etwas?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze ein Adjektiv ein.",
+    "text": "Das Fell ist ___.",
+    "optionen": [
+     "weich",
+     "streicheln",
+     "Katze"
+    ],
+    "loesung": "weich",
+    "tipp": "Nomen: der/die/das passt davor. Verb: Was tut jemand? Adjektiv: Wie ist etwas?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze ein Verb ein.",
+    "text": "Die Enten ___ im Teich.",
+    "optionen": [
+     "schwimmen",
+     "nass",
+     "Wasser"
+    ],
+    "loesung": "schwimmen",
+    "tipp": "Nomen: der/die/das passt davor. Verb: Was tut jemand? Adjektiv: Wie ist etwas?"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Setze ein Nomen ein.",
+    "text": "Das ___ wiehert.",
+    "optionen": [
+     "Pferd",
+     "schnell",
+     "rennt"
+    ],
+    "loesung": "Pferd",
+    "tipp": "Nomen: der/die/das passt davor. Verb: Was tut jemand? Adjektiv: Wie ist etwas?"
    }
   ]
  },

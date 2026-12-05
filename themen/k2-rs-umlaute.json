@@ -35,8 +35,8 @@
      "Baume": "Denk an die Einzahl: der Baum – die Bäume."
     },
     "tipp": "Denk an die Einzahl: der Baum – die Bäume.",
-    "bild": "🌳",
-    "sprich": "Bäume"
+    "sprich": "Bäume",
+    "bild": "🌳"
    },
    {
     "typ": "auswahl",
@@ -52,8 +52,8 @@
      "Hande": "Denk an die Einzahl: die Hand – die Hände."
     },
     "tipp": "Denk an die Einzahl: die Hand – die Hände.",
-    "bild": "🙌",
-    "sprich": "Hände"
+    "sprich": "Hände",
+    "bild": "🙌"
    },
    {
     "typ": "auswahl",
@@ -69,8 +69,8 @@
      "Äppfel": "Denk an die Einzahl: der Apfel – die Äpfel."
     },
     "tipp": "Denk an die Einzahl: der Apfel – die Äpfel.",
-    "bild": "🍎",
-    "sprich": "Äpfel"
+    "sprich": "Äpfel",
+    "bild": "🍎"
    },
    {
     "typ": "auswahl",
@@ -86,8 +86,8 @@
      "Mause": "Denk an die Einzahl: die Maus – die Mäuse."
     },
     "tipp": "Denk an die Einzahl: die Maus – die Mäuse.",
-    "bild": "🐭",
-    "sprich": "Mäuse"
+    "sprich": "Mäuse",
+    "bild": "🐭"
    },
    {
     "typ": "auswahl",
@@ -103,8 +103,8 @@
      "Fuße": "Denk an die Einzahl: der Fuß – die Füße."
     },
     "tipp": "Denk an die Einzahl: der Fuß – die Füße.",
-    "bild": "🦶",
-    "sprich": "Füße"
+    "sprich": "Füße",
+    "bild": "🦶"
    },
    {
     "typ": "auswahl",
@@ -120,8 +120,8 @@
      "Huhner": "Denk an die Einzahl: das Huhn – die Hühner."
     },
     "tipp": "Denk an die Einzahl: das Huhn – die Hühner.",
-    "bild": "🐔",
-    "sprich": "Hühner"
+    "sprich": "Hühner",
+    "bild": "🐔"
    },
    {
     "typ": "auswahl",
@@ -137,8 +137,8 @@
      "Topfe": "Denk an die Einzahl: der Topf – die Töpfe."
     },
     "tipp": "Denk an die Einzahl: der Topf – die Töpfe.",
-    "bild": "🍲",
-    "sprich": "Töpfe"
+    "sprich": "Töpfe",
+    "bild": "🍲"
    },
    {
     "typ": "auswahl",
@@ -170,8 +170,8 @@
      "Hauser": "Denk an die Einzahl: das Haus – die Häuser."
     },
     "tipp": "Denk an die Einzahl: das Haus – die Häuser.",
-    "bild": "🏘️",
-    "sprich": "Häuser"
+    "sprich": "Häuser",
+    "bild": "🏘️"
    },
    {
     "typ": "auswahl",
@@ -187,8 +187,110 @@
      "Walder": "Denk an die Einzahl: der Wald – die Wälder."
     },
     "tipp": "Denk an die Einzahl: der Wald – die Wälder.",
-    "bild": "🌲",
-    "sprich": "Wälder"
+    "sprich": "Wälder",
+    "bild": "🌲"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Zähne",
+     "Zehne",
+     "Zahne"
+    ],
+    "loesung": "Zähne",
+    "tipps": {
+     "Zehne": "Denk an die Einzahl: der Zahn – die Zähne.",
+     "Zahne": "Denk an die Einzahl: der Zahn – die Zähne."
+    },
+    "tipp": "Denk an die Einzahl: der Zahn – die Zähne.",
+    "sprich": "Zähne",
+    "bild": "🦷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Bälle",
+     "Belle",
+     "Balle"
+    ],
+    "loesung": "Bälle",
+    "tipps": {
+     "Belle": "Denk an die Einzahl: der Ball – die Bälle.",
+     "Balle": "Denk an die Einzahl: der Ball – die Bälle."
+    },
+    "tipp": "Denk an die Einzahl: der Ball – die Bälle.",
+    "sprich": "Bälle",
+    "bild": "⚽"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Würste",
+     "Wirste",
+     "Wurste"
+    ],
+    "loesung": "Würste",
+    "tipps": {
+     "Wirste": "Denk an die Einzahl: die Wurst – die Würste.",
+     "Wurste": "Denk an die Einzahl: die Wurst – die Würste."
+    },
+    "tipp": "Denk an die Einzahl: die Wurst – die Würste.",
+    "sprich": "Würste",
+    "bild": "🌭"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Gläser",
+     "Gleser",
+     "Glaser"
+    ],
+    "loesung": "Gläser",
+    "tipps": {
+     "Gleser": "Denk an die Einzahl: das Glas – die Gläser.",
+     "Glaser": "Denk an die Einzahl: das Glas – die Gläser."
+    },
+    "tipp": "Denk an die Einzahl: das Glas – die Gläser.",
+    "sprich": "Gläser",
+    "bild": "🥛"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Stühle",
+     "Stüle",
+     "Stuhle"
+    ],
+    "loesung": "Stühle",
+    "tipps": {
+     "Stüle": "Denk an die Einzahl: der Stuhl – die Stühle.",
+     "Stuhle": "Denk an die Einzahl: der Stuhl – die Stühle."
+    },
+    "tipp": "Denk an die Einzahl: der Stuhl – die Stühle.",
+    "sprich": "Stühle",
+    "bild": "🪑"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Vögel",
+     "Vegel",
+     "Vöhgel"
+    ],
+    "loesung": "Vögel",
+    "tipps": {
+     "Vegel": "Denk an die Einzahl: der Vogel – die Vögel.",
+     "Vöhgel": "Denk an die Einzahl: der Vogel – die Vögel."
+    },
+    "tipp": "Denk an die Einzahl: der Vogel – die Vögel.",
+    "sprich": "Vögel",
+    "bild": "🐦"
    }
   ],
   "vertiefen": [
@@ -325,7 +427,8 @@
      "Reder": "Denk an die Einzahl: das Rad – die Räder.",
      "Rader": "Denk an die Einzahl: das Rad – die Räder."
     },
-    "tipp": "Denk an die Einzahl: das Rad – die Räder."
+    "tipp": "Denk an die Einzahl: das Rad – die Räder.",
+    "bild": "🚗"
    },
    {
     "typ": "luecke",
@@ -360,6 +463,108 @@
     },
     "tipp": "Denk an die Einzahl: der Wald – die Wälder.",
     "bild": "🌲"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich putze meine ___.",
+    "optionen": [
+     "Zähne",
+     "Zehne",
+     "Zahne"
+    ],
+    "loesung": "Zähne",
+    "tipps": {
+     "Zehne": "Denk an die Einzahl: der Zahn – die Zähne.",
+     "Zahne": "Denk an die Einzahl: der Zahn – die Zähne."
+    },
+    "tipp": "Denk an die Einzahl: der Zahn – die Zähne.",
+    "bild": "🦷"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Im Korb liegen viele ___.",
+    "optionen": [
+     "Bälle",
+     "Belle",
+     "Balle"
+    ],
+    "loesung": "Bälle",
+    "tipps": {
+     "Belle": "Denk an die Einzahl: der Ball – die Bälle.",
+     "Balle": "Denk an die Einzahl: der Ball – die Bälle."
+    },
+    "tipp": "Denk an die Einzahl: der Ball – die Bälle.",
+    "bild": "⚽"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Auf dem Grill liegen ___.",
+    "optionen": [
+     "Würste",
+     "Wirste",
+     "Wurste"
+    ],
+    "loesung": "Würste",
+    "tipps": {
+     "Wirste": "Denk an die Einzahl: die Wurst – die Würste.",
+     "Wurste": "Denk an die Einzahl: die Wurst – die Würste."
+    },
+    "tipp": "Denk an die Einzahl: die Wurst – die Würste.",
+    "bild": "🌭"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ sind leer.",
+    "optionen": [
+     "Gläser",
+     "Gleser",
+     "Glaser"
+    ],
+    "loesung": "Gläser",
+    "tipps": {
+     "Gleser": "Denk an die Einzahl: das Glas – die Gläser.",
+     "Glaser": "Denk an die Einzahl: das Glas – die Gläser."
+    },
+    "tipp": "Denk an die Einzahl: das Glas – die Gläser.",
+    "bild": "🥛"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ stehen im Kreis.",
+    "optionen": [
+     "Stühle",
+     "Stüle",
+     "Stuhle"
+    ],
+    "loesung": "Stühle",
+    "tipps": {
+     "Stüle": "Denk an die Einzahl: der Stuhl – die Stühle.",
+     "Stuhle": "Denk an die Einzahl: der Stuhl – die Stühle."
+    },
+    "tipp": "Denk an die Einzahl: der Stuhl – die Stühle.",
+    "bild": "🪑"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ singen.",
+    "optionen": [
+     "Vögel",
+     "Vegel",
+     "Vöhgel"
+    ],
+    "loesung": "Vögel",
+    "tipps": {
+     "Vegel": "Denk an die Einzahl: der Vogel – die Vögel.",
+     "Vöhgel": "Denk an die Einzahl: der Vogel – die Vögel."
+    },
+    "tipp": "Denk an die Einzahl: der Vogel – die Vögel.",
+    "bild": "🐦"
    }
   ],
   "anwenden": [
@@ -440,7 +645,8 @@
     "fehlerwort": "Reder",
     "richtig": "Räder",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Denk an die Einzahl: das Rad – die Räder."
+    "erklaerung": "Denk an die Einzahl: das Rad – die Räder.",
+    "bild": "🚗"
    },
    {
     "typ": "fehler_finden",
@@ -461,6 +667,66 @@
     "tipp": "Lies Wort für Wort und denk an die Regel.",
     "erklaerung": "Denk an die Einzahl: der Wald – die Wälder.",
     "bild": "🌲"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich putze meine Zehne.",
+    "fehlerwort": "Zehne",
+    "richtig": "Zähne",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Zahn – die Zähne.",
+    "bild": "🦷"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Im Korb liegen viele Belle.",
+    "fehlerwort": "Belle",
+    "richtig": "Bälle",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Ball – die Bälle.",
+    "bild": "⚽"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Auf dem Grill liegen Wirste.",
+    "fehlerwort": "Wirste",
+    "richtig": "Würste",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: die Wurst – die Würste.",
+    "bild": "🌭"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Gleser sind leer.",
+    "fehlerwort": "Gleser",
+    "richtig": "Gläser",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: das Glas – die Gläser.",
+    "bild": "🥛"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Stüle stehen im Kreis.",
+    "fehlerwort": "Stüle",
+    "richtig": "Stühle",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Stuhl – die Stühle.",
+    "bild": "🪑"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Vegel singen.",
+    "fehlerwort": "Vegel",
+    "richtig": "Vögel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Denk an die Einzahl: der Vogel – die Vögel.",
+    "bild": "🐦"
    }
   ]
  },

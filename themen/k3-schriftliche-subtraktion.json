@@ -22,126 +22,102 @@
  "bereiche": {
   "ueben": [
    {
-    "typ": "zahl",
-    "frage": "681 − 431 = ?",
-    "loesung": 250,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "393 − 130 = ?",
-    "loesung": 263,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "779 − 110 = ?",
-    "loesung": 669,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "378 − 268 = ?",
-    "loesung": 110,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "698 − 164 = ?",
-    "loesung": 534,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "589 − 532 = ?",
-    "loesung": 57,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "759 − 552 = ?",
-    "loesung": 207,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "788 − 286 = ?",
-    "loesung": 502,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "365 − 201 = ?",
-    "loesung": 164,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "738 − 531 = ?",
-    "loesung": 207,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "sub-ohne"
+   },
+   {
+    "typ": "gen",
+    "gen": "sub-ohne"
    }
   ],
   "vertiefen": [
    {
-    "typ": "zahl",
-    "frage": "701 − 529 = ?",
-    "loesung": 172,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "537 − 279 = ?",
-    "loesung": 258,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "390 − 214 = ?",
-    "loesung": 176,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "592 − 307 = ?",
-    "loesung": 285,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "526 − 445 = ?",
-    "loesung": 81,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "464 − 183 = ?",
-    "loesung": 281,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "350 − 273 = ?",
-    "loesung": 77,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "347 − 257 = ?",
-    "loesung": 90,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "572 − 285 = ?",
-    "loesung": 287,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "757 − 108 = ?",
-    "loesung": 649,
-    "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht."
+    "typ": "gen",
+    "gen": "sub-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "sub-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "sub-mit"
    }
   ],
   "anwenden": [
@@ -186,6 +162,42 @@
     "loesung": 278,
     "tipp": "Rechne stellengerecht von rechts: erst die Einer, dann die Zehner, dann die Hunderter. Reicht es nicht, hilft der Übertrag – genau wie im Unterricht.",
     "text": "Ein Baum ist 405 cm hoch, ein Busch 127 cm. Wie viel ist der Baum höher?"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-sub"
    }
   ]
  },

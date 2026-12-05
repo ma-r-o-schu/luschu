@@ -22,263 +22,208 @@
  "bereiche": {
   "ueben": [
    {
-    "typ": "zahl",
-    "frage": "13 + 2 = ?",
-    "loesung": 15,
-    "tipp": "Rechne nur die Einer zusammen, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "plus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "15 + 2 = ?",
-    "loesung": 17,
-    "tipp": "Rechne nur die Einer zusammen, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "plus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "53 + 3 = ?",
-    "loesung": 56,
-    "tipp": "Rechne nur die Einer zusammen, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "plus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "32 + 5 = ?",
-    "loesung": 37,
-    "tipp": "Rechne nur die Einer zusammen, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "plus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "22 + 5 = ?",
-    "loesung": 27,
-    "tipp": "Rechne nur die Einer zusammen, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "plus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "86 − 1 = ?",
-    "loesung": 85,
-    "tipp": "Nimm nur bei den Einern weg, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "minus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "38 − 5 = ?",
-    "loesung": 33,
-    "tipp": "Nimm nur bei den Einern weg, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "minus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "66 − 2 = ?",
-    "loesung": 64,
-    "tipp": "Nimm nur bei den Einern weg, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "minus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "48 − 1 = ?",
-    "loesung": 47,
-    "tipp": "Nimm nur bei den Einern weg, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "minus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "37 − 5 = ?",
-    "loesung": 32,
-    "tipp": "Nimm nur bei den Einern weg, der Zehner bleibt gleich."
+    "typ": "gen",
+    "gen": "minus-ohne"
    },
    {
-    "typ": "zahl",
-    "frage": "12 + 43 = ?",
-    "loesung": 55,
-    "tipp": "Zehner plus Zehner, Einer plus Einer."
+    "typ": "gen",
+    "gen": "ze-plus"
    },
    {
-    "typ": "zahl",
-    "frage": "13 + 42 = ?",
-    "loesung": 55,
-    "tipp": "Zehner plus Zehner, Einer plus Einer."
+    "typ": "gen",
+    "gen": "ze-plus"
    },
    {
-    "typ": "zahl",
-    "frage": "41 + 34 = ?",
-    "loesung": 75,
-    "tipp": "Zehner plus Zehner, Einer plus Einer."
+    "typ": "gen",
+    "gen": "ze-plus"
    },
    {
-    "typ": "zahl",
-    "frage": "42 + 14 = ?",
-    "loesung": 56,
-    "tipp": "Zehner plus Zehner, Einer plus Einer."
+    "typ": "gen",
+    "gen": "ze-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "ze-plus"
    }
   ],
   "vertiefen": [
    {
-    "typ": "zahl",
-    "frage": "88 + 9 = ?",
-    "loesung": 97,
-    "tipp": "Rechne erst bis zum Zehner: 88 + 2 = 90, dann den Rest dazu."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "77 + 5 = ?",
-    "loesung": 82,
-    "tipp": "Rechne erst bis zum Zehner: 77 + 3 = 80, dann den Rest dazu."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "55 + 9 = ?",
-    "loesung": 64,
-    "tipp": "Rechne erst bis zum Zehner: 55 + 5 = 60, dann den Rest dazu."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "76 + 9 = ?",
-    "loesung": 85,
-    "tipp": "Rechne erst bis zum Zehner: 76 + 4 = 80, dann den Rest dazu."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "18 + 9 = ?",
-    "loesung": 27,
-    "tipp": "Rechne erst bis zum Zehner: 18 + 2 = 20, dann den Rest dazu."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "58 + 6 = ?",
-    "loesung": 64,
-    "tipp": "Rechne erst bis zum Zehner: 58 + 2 = 60, dann den Rest dazu."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "82 − 9 = ?",
-    "loesung": 73,
-    "tipp": "Rechne erst bis zum Zehner zurück: 82 − 2 = 80, dann den Rest weg."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "92 − 8 = ?",
-    "loesung": 84,
-    "tipp": "Rechne erst bis zum Zehner zurück: 92 − 2 = 90, dann den Rest weg."
+    "typ": "gen",
+    "gen": "plus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "61 − 2 = ?",
-    "loesung": 59,
-    "tipp": "Rechne erst bis zum Zehner zurück: 61 − 1 = 60, dann den Rest weg."
+    "typ": "gen",
+    "gen": "minus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "24 − 5 = ?",
-    "loesung": 19,
-    "tipp": "Rechne erst bis zum Zehner zurück: 24 − 4 = 20, dann den Rest weg."
+    "typ": "gen",
+    "gen": "minus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "43 − 6 = ?",
-    "loesung": 37,
-    "tipp": "Rechne erst bis zum Zehner zurück: 43 − 3 = 40, dann den Rest weg."
+    "typ": "gen",
+    "gen": "minus-mit"
    },
    {
-    "typ": "zahl",
-    "frage": "51 − 5 = ?",
-    "loesung": 46,
-    "tipp": "Rechne erst bis zum Zehner zurück: 51 − 1 = 50, dann den Rest weg."
+    "typ": "gen",
+    "gen": "minus-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-mit"
+   },
+   {
+    "typ": "gen",
+    "gen": "minus-mit"
    }
   ],
   "anwenden": [
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 26 ☐ 61",
-    "optionen": [
-     "<",
-     ">",
-     "="
-    ],
-    "loesung": "<",
-    "tipps": {
-     ">": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl.",
-     "=": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
-    },
-    "tipp": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
+    "typ": "gen",
+    "gen": "vgl-100"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 93 ☐ 19",
-    "optionen": [
-     ">",
-     "<",
-     "="
-    ],
-    "loesung": ">",
-    "tipps": {
-     "<": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl.",
-     "=": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
-    },
-    "tipp": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
+    "typ": "gen",
+    "gen": "vgl-100"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 99 ☐ 79",
-    "optionen": [
-     ">",
-     "<",
-     "="
-    ],
-    "loesung": ">",
-    "tipps": {
-     "<": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl.",
-     "=": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
-    },
-    "tipp": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
+    "typ": "gen",
+    "gen": "vgl-100"
    },
    {
-    "typ": "auswahl",
-    "frage": "Welches Zeichen passt? 43 ☐ 87",
-    "optionen": [
-     "<",
-     ">",
-     "="
-    ],
-    "loesung": "<",
-    "tipps": {
-     ">": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl.",
-     "=": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
-    },
-    "tipp": "Vergleiche zuerst die Zehner, dann die Einer. Das Maul des Krokodils frisst die größere Zahl."
+    "typ": "gen",
+    "gen": "vgl-100"
    },
    {
-    "typ": "zahl",
-    "frage": "Der nächste Zehner nach 53 ist ?",
-    "loesung": 60,
-    "tipp": "Welche Zehnerzahl kommt als Nächstes? 10, 20, 30 …"
+    "typ": "gen",
+    "gen": "vgl-100"
    },
    {
-    "typ": "zahl",
-    "frage": "Der nächste Zehner nach 53 ist ?",
-    "loesung": 60,
-    "tipp": "Welche Zehnerzahl kommt als Nächstes? 10, 20, 30 …"
+    "typ": "gen",
+    "gen": "zehner-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "Der nächste Zehner nach 96 ist ?",
-    "loesung": 100,
-    "tipp": "Welche Zehnerzahl kommt als Nächstes? 10, 20, 30 …"
+    "typ": "gen",
+    "gen": "zehner-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "Lena hat 35 Murmeln. Sie bekommt 8 dazu. Wie viele hat sie jetzt?",
-    "loesung": 43,
-    "tipp": "35 + 5 = 40, dann noch 3 dazu.",
-    "text": "Lena hat 35 Murmeln. Sie bekommt 8 dazu. Wie viele Murmeln hat sie jetzt?"
+    "typ": "gen",
+    "gen": "zehner-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "52 − 6 = ?",
-    "loesung": 46,
-    "tipp": "52 − 2 = 50, dann noch 4 weg.",
-    "text": "Im Bus sitzen 52 Kinder. 6 Kinder steigen aus. Wie viele sitzen noch im Bus?"
+    "typ": "gen",
+    "gen": "zehner-nach"
    },
    {
-    "typ": "zahl",
-    "frage": "24 + 30 = ?",
-    "loesung": 54,
-    "tipp": "Rechne die Zehner: 20 + 30, dann die 4 dazu.",
-    "text": "Tom hat 24 Sticker, Mia hat 30 Sticker. Wie viele haben sie zusammen?"
+    "typ": "gen",
+    "gen": "sach-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-plus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-minus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-minus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-minus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-minus"
+   },
+   {
+    "typ": "gen",
+    "gen": "sach-minus"
    }
   ]
  },

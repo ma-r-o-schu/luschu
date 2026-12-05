@@ -35,8 +35,8 @@
      "Hundt": "Verlängere: die Hunde – jetzt hörst du d."
     },
     "tipp": "Verlängere: die Hunde – jetzt hörst du d.",
-    "bild": "🐶",
-    "sprich": "Hund"
+    "sprich": "Hund",
+    "bild": "🐶"
    },
    {
     "typ": "auswahl",
@@ -52,8 +52,8 @@
      "Kindt": "Verlängere: die Kinder – jetzt hörst du d."
     },
     "tipp": "Verlängere: die Kinder – jetzt hörst du d.",
-    "bild": "🧒",
-    "sprich": "Kind"
+    "sprich": "Kind",
+    "bild": "🧒"
    },
    {
     "typ": "auswahl",
@@ -69,8 +69,8 @@
      "Korbb": "Verlängere: die Körbe – jetzt hörst du b."
     },
     "tipp": "Verlängere: die Körbe – jetzt hörst du b.",
-    "bild": "🧺",
-    "sprich": "Korb"
+    "sprich": "Korb",
+    "bild": "🧺"
    },
    {
     "typ": "auswahl",
@@ -86,8 +86,8 @@
      "Berck": "Verlängere: die Berge – jetzt hörst du g."
     },
     "tipp": "Verlängere: die Berge – jetzt hörst du g.",
-    "bild": "⛰️",
-    "sprich": "Berg"
+    "sprich": "Berg",
+    "bild": "⛰️"
    },
    {
     "typ": "auswahl",
@@ -103,8 +103,8 @@
      "Waldt": "Verlängere: die Wälder – jetzt hörst du d."
     },
     "tipp": "Verlängere: die Wälder – jetzt hörst du d.",
-    "bild": "🌲",
-    "sprich": "Wald"
+    "sprich": "Wald",
+    "bild": "🌲"
    },
    {
     "typ": "auswahl",
@@ -120,8 +120,8 @@
      "Zugk": "Verlängere: die Züge – jetzt hörst du g."
     },
     "tipp": "Verlängere: die Züge – jetzt hörst du g.",
-    "bild": "🚂",
-    "sprich": "Zug"
+    "sprich": "Zug",
+    "bild": "🚂"
    },
    {
     "typ": "auswahl",
@@ -137,8 +137,8 @@
      "Liedt": "Verlängere: die Lieder – jetzt hörst du d."
     },
     "tipp": "Verlängere: die Lieder – jetzt hörst du d.",
-    "bild": "🎵",
-    "sprich": "Lied"
+    "sprich": "Lied",
+    "bild": "🎵"
    },
    {
     "typ": "auswahl",
@@ -154,8 +154,8 @@
      "Bildt": "Verlängere: die Bilder – jetzt hörst du d."
     },
     "tipp": "Verlängere: die Bilder – jetzt hörst du d.",
-    "bild": "🖼️",
-    "sprich": "Bild"
+    "sprich": "Bild",
+    "bild": "🖼️"
    },
    {
     "typ": "auswahl",
@@ -171,8 +171,8 @@
      "Brodt": "Verlängere: die Brote – jetzt hörst du t."
     },
     "tipp": "Verlängere: die Brote – jetzt hörst du t.",
-    "bild": "🍞",
-    "sprich": "Brot"
+    "sprich": "Brot",
+    "bild": "🍞"
    },
    {
     "typ": "auswahl",
@@ -188,8 +188,110 @@
      "Hutt": "Verlängere: die Hüte – jetzt hörst du t."
     },
     "tipp": "Verlängere: die Hüte – jetzt hörst du t.",
-    "bild": "👒",
-    "sprich": "Hut"
+    "sprich": "Hut",
+    "bild": "👒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kleid",
+     "Kleit",
+     "Kleidt"
+    ],
+    "loesung": "Kleid",
+    "tipps": {
+     "Kleit": "Verlängere: die Kleider – jetzt hörst du d.",
+     "Kleidt": "Verlängere: die Kleider – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Kleider – jetzt hörst du d.",
+    "sprich": "Kleid",
+    "bild": "👗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Zwerg",
+     "Zwerk",
+     "Zwergk"
+    ],
+    "loesung": "Zwerg",
+    "tipps": {
+     "Zwerk": "Verlängere: die Zwerge – jetzt hörst du g.",
+     "Zwergk": "Verlängere: die Zwerge – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Zwerge – jetzt hörst du g.",
+    "sprich": "Zwerg",
+    "bild": "🧙"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Sieb",
+     "Siep",
+     "Siebb"
+    ],
+    "loesung": "Sieb",
+    "tipps": {
+     "Siep": "Verlängere: die Siebe – jetzt hörst du b.",
+     "Siebb": "Verlängere: die Siebe – jetzt hörst du b."
+    },
+    "tipp": "Verlängere: die Siebe – jetzt hörst du b.",
+    "sprich": "Sieb",
+    "bild": "🥣"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Pferd",
+     "Pfert",
+     "Pferdt"
+    ],
+    "loesung": "Pferd",
+    "tipps": {
+     "Pfert": "Verlängere: die Pferde – jetzt hörst du d.",
+     "Pferdt": "Verlängere: die Pferde – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Pferde – jetzt hörst du d.",
+    "sprich": "Pferd",
+    "bild": "🐴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Tag",
+     "Tak",
+     "Tagk"
+    ],
+    "loesung": "Tag",
+    "tipps": {
+     "Tak": "Verlängere: die Tage – jetzt hörst du g.",
+     "Tagk": "Verlängere: die Tage – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Tage – jetzt hörst du g.",
+    "sprich": "Tag",
+    "bild": "🌞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Bart",
+     "Bard",
+     "Bartt"
+    ],
+    "loesung": "Bart",
+    "tipps": {
+     "Bard": "Verlängere: die Bärte – jetzt hörst du t.",
+     "Bartt": "Verlängere: die Bärte – jetzt hörst du t."
+    },
+    "tipp": "Verlängere: die Bärte – jetzt hörst du t.",
+    "sprich": "Bart",
+    "bild": "🧔"
    }
   ],
   "vertiefen": [
@@ -362,6 +464,108 @@
     },
     "tipp": "Verlängere: die Hüte – jetzt hörst du t.",
     "bild": "👒"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ ist rot.",
+    "optionen": [
+     "Kleid",
+     "Kleit",
+     "Kleidt"
+    ],
+    "loesung": "Kleid",
+    "tipps": {
+     "Kleit": "Verlängere: die Kleider – jetzt hörst du d.",
+     "Kleidt": "Verlängere: die Kleider – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Kleider – jetzt hörst du d.",
+    "bild": "👗"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist klein.",
+    "optionen": [
+     "Zwerg",
+     "Zwerk",
+     "Zwergk"
+    ],
+    "loesung": "Zwerg",
+    "tipps": {
+     "Zwerk": "Verlängere: die Zwerge – jetzt hörst du g.",
+     "Zwergk": "Verlängere: die Zwerge – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Zwerge – jetzt hörst du g.",
+    "bild": "🧙"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ hat Löcher.",
+    "optionen": [
+     "Sieb",
+     "Siep",
+     "Siebb"
+    ],
+    "loesung": "Sieb",
+    "tipps": {
+     "Siep": "Verlängere: die Siebe – jetzt hörst du b.",
+     "Siebb": "Verlängere: die Siebe – jetzt hörst du b."
+    },
+    "tipp": "Verlängere: die Siebe – jetzt hörst du b.",
+    "bild": "🥣"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ frisst Heu.",
+    "optionen": [
+     "Pferd",
+     "Pfert",
+     "Pferdt"
+    ],
+    "loesung": "Pferd",
+    "tipps": {
+     "Pfert": "Verlängere: die Pferde – jetzt hörst du d.",
+     "Pferdt": "Verlängere: die Pferde – jetzt hörst du d."
+    },
+    "tipp": "Verlängere: die Pferde – jetzt hörst du d.",
+    "bild": "🐴"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Heute ist ein schöner ___.",
+    "optionen": [
+     "Tag",
+     "Tak",
+     "Tagk"
+    ],
+    "loesung": "Tag",
+    "tipps": {
+     "Tak": "Verlängere: die Tage – jetzt hörst du g.",
+     "Tagk": "Verlängere: die Tage – jetzt hörst du g."
+    },
+    "tipp": "Verlängere: die Tage – jetzt hörst du g.",
+    "bild": "🌞"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Opa hat einen ___.",
+    "optionen": [
+     "Bart",
+     "Bard",
+     "Bartt"
+    ],
+    "loesung": "Bart",
+    "tipps": {
+     "Bard": "Verlängere: die Bärte – jetzt hörst du t.",
+     "Bartt": "Verlängere: die Bärte – jetzt hörst du t."
+    },
+    "tipp": "Verlängere: die Bärte – jetzt hörst du t.",
+    "bild": "🧔"
    }
   ],
   "anwenden": [
@@ -464,6 +668,66 @@
     "tipp": "Lies Wort für Wort und denk an die Regel.",
     "erklaerung": "Verlängere: die Hüte – jetzt hörst du t.",
     "bild": "👒"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Kleit ist rot.",
+    "fehlerwort": "Kleit",
+    "richtig": "Kleid",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Kleider – jetzt hörst du d.",
+    "bild": "👗"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Zwerk ist klein.",
+    "fehlerwort": "Zwerk",
+    "richtig": "Zwerg",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Zwerge – jetzt hörst du g.",
+    "bild": "🧙"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Siep hat Löcher.",
+    "fehlerwort": "Siep",
+    "richtig": "Sieb",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Siebe – jetzt hörst du b.",
+    "bild": "🥣"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Pfert frisst Heu.",
+    "fehlerwort": "Pfert",
+    "richtig": "Pferd",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Pferde – jetzt hörst du d.",
+    "bild": "🐴"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Heute ist ein schöner Tak.",
+    "fehlerwort": "Tak",
+    "richtig": "Tag",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Tage – jetzt hörst du g.",
+    "bild": "🌞"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Opa hat einen Bard.",
+    "fehlerwort": "Bard",
+    "richtig": "Bart",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Verlängere: die Bärte – jetzt hörst du t.",
+    "bild": "🧔"
    }
   ]
  },

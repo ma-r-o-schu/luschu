@@ -34,8 +34,8 @@
      "Fus": "Das u in Fuß ist lang – danach kommt ß."
     },
     "tipp": "Das u in Fuß ist lang – danach kommt ß.",
-    "bild": "🦶",
-    "sprich": "Fuß"
+    "sprich": "Fuß",
+    "bild": "🦶"
    },
    {
     "typ": "auswahl",
@@ -51,8 +51,8 @@
      "Strase": "Das a in Straße ist lang – danach kommt ß."
     },
     "tipp": "Das a in Straße ist lang – danach kommt ß.",
-    "bild": "🛣️",
-    "sprich": "Straße"
+    "sprich": "Straße",
+    "bild": "🛣️"
    },
    {
     "typ": "auswahl",
@@ -116,8 +116,8 @@
      "Jakke": "Das a in Jacke ist kurz – danach kommt ck."
     },
     "tipp": "Das a in Jacke ist kurz – danach kommt ck.",
-    "bild": "🧥",
-    "sprich": "Jacke"
+    "sprich": "Jacke",
+    "bild": "🧥"
    },
    {
     "typ": "auswahl",
@@ -133,8 +133,8 @@
      "Zukker": "Das u in Zucker ist kurz – danach kommt ck."
     },
     "tipp": "Das u in Zucker ist kurz – danach kommt ck.",
-    "bild": "🍬",
-    "sprich": "Zucker"
+    "sprich": "Zucker",
+    "bild": "🍬"
    },
    {
     "typ": "auswahl",
@@ -166,8 +166,8 @@
      "Glokke": "Das o in Glocke ist kurz – danach kommt ck."
     },
     "tipp": "Das o in Glocke ist kurz – danach kommt ck.",
-    "bild": "🔔",
-    "sprich": "Glocke"
+    "sprich": "Glocke",
+    "bild": "🔔"
    },
    {
     "typ": "auswahl",
@@ -184,6 +184,107 @@
     },
     "tipp": "Das a in backen ist kurz – danach kommt ck.",
     "sprich": "backen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Gruß",
+     "Gruss",
+     "Grus"
+    ],
+    "loesung": "Gruß",
+    "tipps": {
+     "Gruss": "Das u in Gruß ist lang – danach kommt ß.",
+     "Grus": "Das u in Gruß ist lang – danach kommt ß."
+    },
+    "tipp": "Das u in Gruß ist lang – danach kommt ß.",
+    "sprich": "Gruß",
+    "bild": "👋"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Kloß",
+     "Kloss",
+     "Klos"
+    ],
+    "loesung": "Kloß",
+    "tipps": {
+     "Kloss": "Das o in Kloß ist lang – danach kommt ß.",
+     "Klos": "Das o in Kloß ist lang – danach kommt ß."
+    },
+    "tipp": "Das o in Kloß ist lang – danach kommt ß.",
+    "sprich": "Kloß",
+    "bild": "🥟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "süß",
+     "süss",
+     "süs"
+    ],
+    "loesung": "süß",
+    "tipps": {
+     "süss": "Das ü in süß ist lang – danach kommt ß.",
+     "süs": "Das ü in süß ist lang – danach kommt ß."
+    },
+    "tipp": "Das ü in süß ist lang – danach kommt ß.",
+    "sprich": "süß"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Rock",
+     "Rok",
+     "Rokk"
+    ],
+    "loesung": "Rock",
+    "tipps": {
+     "Rok": "Das o in Rock ist kurz – danach kommt ck.",
+     "Rokk": "Das o in Rock ist kurz – danach kommt ck."
+    },
+    "tipp": "Das o in Rock ist kurz – danach kommt ck.",
+    "sprich": "Rock",
+    "bild": "👗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Socke",
+     "Soke",
+     "Sokke"
+    ],
+    "loesung": "Socke",
+    "tipps": {
+     "Soke": "Das o in Socke ist kurz – danach kommt ck.",
+     "Sokke": "Das o in Socke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das o in Socke ist kurz – danach kommt ck.",
+    "sprich": "Socke",
+    "bild": "🧦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Schnecke",
+     "Schneke",
+     "Schnekke"
+    ],
+    "loesung": "Schnecke",
+    "tipps": {
+     "Schneke": "Das e in Schnecke ist kurz – danach kommt ck.",
+     "Schnekke": "Das e in Schnecke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das e in Schnecke ist kurz – danach kommt ck.",
+    "sprich": "Schnecke",
+    "bild": "🐌"
    }
   ],
   "vertiefen": [
@@ -235,7 +336,8 @@
      "gross": "Das o in groß ist lang – danach kommt ß.",
      "gros": "Das o in groß ist lang – danach kommt ß."
     },
-    "tipp": "Das o in groß ist lang – danach kommt ß."
+    "tipp": "Das o in groß ist lang – danach kommt ß.",
+    "bild": "🐘"
    },
    {
     "typ": "luecke",
@@ -267,7 +369,8 @@
      "heis": "Nach dem Doppellaut ei kommt ß.",
      "heiss": "Nach dem Doppellaut ei kommt ß."
     },
-    "tipp": "Nach dem Doppellaut ei kommt ß."
+    "tipp": "Nach dem Doppellaut ei kommt ß.",
+    "bild": "🍵"
    },
    {
     "typ": "luecke",
@@ -350,7 +453,110 @@
      "baken": "Das a in backen ist kurz – danach kommt ck.",
      "bakken": "Das a in backen ist kurz – danach kommt ck."
     },
-    "tipp": "Das a in backen ist kurz – danach kommt ck."
+    "tipp": "Das a in backen ist kurz – danach kommt ck.",
+    "bild": "🍪"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich sende dir einen ___.",
+    "optionen": [
+     "Gruß",
+     "Gruss",
+     "Grus"
+    ],
+    "loesung": "Gruß",
+    "tipps": {
+     "Gruss": "Das u in Gruß ist lang – danach kommt ß.",
+     "Grus": "Das u in Gruß ist lang – danach kommt ß."
+    },
+    "tipp": "Das u in Gruß ist lang – danach kommt ß.",
+    "bild": "👋"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist rund.",
+    "optionen": [
+     "Kloß",
+     "Kloss",
+     "Klos"
+    ],
+    "loesung": "Kloß",
+    "tipps": {
+     "Kloss": "Das o in Kloß ist lang – danach kommt ß.",
+     "Klos": "Das o in Kloß ist lang – danach kommt ß."
+    },
+    "tipp": "Das o in Kloß ist lang – danach kommt ß.",
+    "bild": "🥟"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der Kuchen ist ___.",
+    "optionen": [
+     "süß",
+     "süss",
+     "süs"
+    ],
+    "loesung": "süß",
+    "tipps": {
+     "süss": "Das ü in süß ist lang – danach kommt ß.",
+     "süs": "Das ü in süß ist lang – danach kommt ß."
+    },
+    "tipp": "Das ü in süß ist lang – danach kommt ß.",
+    "bild": "🍰"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Mama trägt einen ___.",
+    "optionen": [
+     "Rock",
+     "Rok",
+     "Rokk"
+    ],
+    "loesung": "Rock",
+    "tipps": {
+     "Rok": "Das o in Rock ist kurz – danach kommt ck.",
+     "Rokk": "Das o in Rock ist kurz – danach kommt ck."
+    },
+    "tipp": "Das o in Rock ist kurz – danach kommt ck.",
+    "bild": "👗"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ist nass.",
+    "optionen": [
+     "Socke",
+     "Soke",
+     "Sokke"
+    ],
+    "loesung": "Socke",
+    "tipps": {
+     "Soke": "Das o in Socke ist kurz – danach kommt ck.",
+     "Sokke": "Das o in Socke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das o in Socke ist kurz – danach kommt ck.",
+    "bild": "🧦"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ kriecht.",
+    "optionen": [
+     "Schnecke",
+     "Schneke",
+     "Schnekke"
+    ],
+    "loesung": "Schnecke",
+    "tipps": {
+     "Schneke": "Das e in Schnecke ist kurz – danach kommt ck.",
+     "Schnekke": "Das e in Schnecke ist kurz – danach kommt ck."
+    },
+    "tipp": "Das e in Schnecke ist kurz – danach kommt ck.",
+    "bild": "🐌"
    }
   ],
   "anwenden": [
@@ -381,7 +587,8 @@
     "fehlerwort": "gross",
     "richtig": "groß",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das o in groß ist lang – danach kommt ß."
+    "erklaerung": "Das o in groß ist lang – danach kommt ß.",
+    "bild": "🐘"
    },
    {
     "typ": "fehler_finden",
@@ -399,7 +606,8 @@
     "fehlerwort": "heis",
     "richtig": "heiß",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Nach dem Doppellaut ei kommt ß."
+    "erklaerung": "Nach dem Doppellaut ei kommt ß.",
+    "bild": "🍵"
    },
    {
     "typ": "fehler_finden",
@@ -447,7 +655,68 @@
     "fehlerwort": "baken",
     "richtig": "backen",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Das a in backen ist kurz – danach kommt ck."
+    "erklaerung": "Das a in backen ist kurz – danach kommt ck.",
+    "bild": "🍪"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich sende dir einen Gruss.",
+    "fehlerwort": "Gruss",
+    "richtig": "Gruß",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das u in Gruß ist lang – danach kommt ß.",
+    "bild": "👋"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Kloss ist rund.",
+    "fehlerwort": "Kloss",
+    "richtig": "Kloß",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das o in Kloß ist lang – danach kommt ß.",
+    "bild": "🥟"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Kuchen ist süss.",
+    "fehlerwort": "süss",
+    "richtig": "süß",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das ü in süß ist lang – danach kommt ß.",
+    "bild": "🍰"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Mama trägt einen Rok.",
+    "fehlerwort": "Rok",
+    "richtig": "Rock",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das o in Rock ist kurz – danach kommt ck.",
+    "bild": "👗"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Soke ist nass.",
+    "fehlerwort": "Soke",
+    "richtig": "Socke",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das o in Socke ist kurz – danach kommt ck.",
+    "bild": "🧦"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Schneke kriecht.",
+    "fehlerwort": "Schneke",
+    "richtig": "Schnecke",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das e in Schnecke ist kurz – danach kommt ck.",
+    "bild": "🐌"
    }
   ]
  },

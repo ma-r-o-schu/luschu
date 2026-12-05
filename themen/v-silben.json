@@ -28,8 +28,8 @@
     "frage": "Wie oft klatschst du bei Ball?",
     "optionen": [
      "1",
-     "2",
-     "3"
+     "3",
+     "2"
     ],
     "loesung": "1",
     "tipp": "Klatsch mit: Ball.",
@@ -40,9 +40,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Maus?",
     "optionen": [
+     "1",
      "3",
-     "2",
-     "1"
+     "2"
     ],
     "loesung": "1",
     "tipp": "Klatsch mit: Maus.",
@@ -53,8 +53,8 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Hund?",
     "optionen": [
-     "2",
      "1",
+     "2",
      "3"
     ],
     "loesung": "1",
@@ -93,8 +93,8 @@
     "frage": "Wie oft klatschst du bei Tasse?",
     "optionen": [
      "2",
-     "3",
-     "1"
+     "1",
+     "3"
     ],
     "loesung": "2",
     "tipp": "Klatsch mit: Tas-se.",
@@ -105,8 +105,8 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Katze?",
     "optionen": [
-     "1",
      "2",
+     "1",
      "3"
     ],
     "loesung": "2",
@@ -118,9 +118,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Banane?",
     "optionen": [
-     "3",
      "1",
-     "2"
+     "2",
+     "3"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: Ba-na-ne.",
@@ -131,9 +131,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Tomate?",
     "optionen": [
-     "1",
+     "2",
      "3",
-     "2"
+     "1"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: To-ma-te.",
@@ -144,9 +144,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Giraffe?",
     "optionen": [
-     "1",
+     "3",
      "2",
-     "3"
+     "1"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: Gi-raf-fe.",
@@ -159,8 +159,8 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Katze?",
     "optionen": [
-     "2",
      "3",
+     "2",
      "1"
     ],
     "loesung": "2",
@@ -173,8 +173,8 @@
     "frage": "Wie oft klatschst du bei Banane?",
     "optionen": [
      "1",
-     "3",
-     "2"
+     "2",
+     "3"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: Ba-na-ne.",
@@ -185,9 +185,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Tomate?",
     "optionen": [
-     "2",
+     "1",
      "3",
-     "1"
+     "2"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: To-ma-te.",
@@ -211,9 +211,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Rakete?",
     "optionen": [
-     "1",
+     "3",
      "2",
-     "3"
+     "1"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: Ra-ke-te.",
@@ -224,8 +224,8 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Krokodil?",
     "optionen": [
-     "3",
      "2",
+     "3",
      "1"
     ],
     "loesung": "3",
@@ -250,8 +250,8 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Schmetterling?",
     "optionen": [
-     "3",
      "2",
+     "3",
      "1"
     ],
     "loesung": "3",
@@ -263,9 +263,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Regenschirm?",
     "optionen": [
-     "3",
+     "2",
      "1",
-     "2"
+     "3"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: Re-gen-schirm.",
@@ -276,9 +276,9 @@
     "typ": "auswahl",
     "frage": "Wie oft klatschst du bei Erdbeere?",
     "optionen": [
-     "1",
      "2",
-     "3"
+     "3",
+     "1"
     ],
     "loesung": "3",
     "tipp": "Klatsch mit: Erd-bee-re.",
@@ -291,9 +291,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort hat 3 Silben?",
     "optionen": [
-     "⚽ Ball",
+     "🍌 Banane",
      "🐶 Hund",
-     "🍌 Banane"
+     "⚽ Ball"
     ],
     "loesung": "🍌 Banane",
     "tipp": "Klatsch jedes Wort und zähle mit.",
@@ -303,9 +303,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort hat 2 Silben?",
     "optionen": [
+     "🐊 Krokodil",
      "☀️ Sonne",
-     "🐭 Maus",
-     "🐊 Krokodil"
+     "🐭 Maus"
     ],
     "loesung": "☀️ Sonne",
     "tipp": "Klatsch jedes Wort und zähle mit.",
@@ -315,9 +315,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort hat 1 Silbe?",
     "optionen": [
-     "⚽ Ball",
+     "🍅 Tomate",
      "🐰 Hase",
-     "🍅 Tomate"
+     "⚽ Ball"
     ],
     "loesung": "⚽ Ball",
     "tipp": "Klatsch jedes Wort und zähle mit.",
@@ -327,9 +327,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort hat 3 Silben?",
     "optionen": [
-     "🐘 Elefant",
+     "🐶 Hund",
      "🐱 Katze",
-     "🐶 Hund"
+     "🐘 Elefant"
     ],
     "loesung": "🐘 Elefant",
     "tipp": "Klatsch jedes Wort und zähle mit.",
@@ -351,9 +351,9 @@
     "typ": "auswahl",
     "frage": "Welches Wort hat 1 Silbe?",
     "optionen": [
-     "🦒 Giraffe",
+     "☀️ Sonne",
      "🐶 Hund",
-     "☀️ Sonne"
+     "🦒 Giraffe"
     ],
     "loesung": "🐶 Hund",
     "tipp": "Klatsch jedes Wort und zähle mit.",

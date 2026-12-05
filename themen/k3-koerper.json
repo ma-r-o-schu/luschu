@@ -25,14 +25,14 @@
     "typ": "auswahl",
     "frage": "Mit welchem Sinnesorgan kann man sehen?",
     "optionen": [
-     "Augen",
-     "Ohren",
-     "Nase"
+     "👀 Augen",
+     "👂 Ohren",
+     "👃 Nase"
     ],
-    "loesung": "Augen",
+    "loesung": "👀 Augen",
     "tipps": {
-     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?",
-     "Nase": "Welcher Körperteil gehört zu diesem Sinn?"
+     "👂 Ohren": "Welcher Körperteil gehört zu diesem Sinn?",
+     "👃 Nase": "Welcher Körperteil gehört zu diesem Sinn?"
     },
     "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
    },
@@ -40,14 +40,14 @@
     "typ": "auswahl",
     "frage": "Mit welchem Sinnesorgan kann man hören?",
     "optionen": [
-     "Ohren",
-     "Augen",
-     "Nase"
+     "👂 Ohren",
+     "👀 Augen",
+     "👃 Nase"
     ],
-    "loesung": "Ohren",
+    "loesung": "👂 Ohren",
     "tipps": {
-     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
-     "Nase": "Welcher Körperteil gehört zu diesem Sinn?"
+     "👀 Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "👃 Nase": "Welcher Körperteil gehört zu diesem Sinn?"
     },
     "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
    },
@@ -55,14 +55,14 @@
     "typ": "auswahl",
     "frage": "Mit welchem Sinnesorgan kann man riechen?",
     "optionen": [
-     "Nase",
-     "Augen",
-     "Ohren"
+     "👃 Nase",
+     "👀 Augen",
+     "👂 Ohren"
     ],
-    "loesung": "Nase",
+    "loesung": "👃 Nase",
     "tipps": {
-     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
-     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
+     "👀 Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "👂 Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
     },
     "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
    },
@@ -70,14 +70,14 @@
     "typ": "auswahl",
     "frage": "Mit welchem Sinnesorgan kann man schmecken?",
     "optionen": [
-     "Zunge",
-     "Augen",
-     "Ohren"
+     "👅 Zunge",
+     "👀 Augen",
+     "👂 Ohren"
     ],
-    "loesung": "Zunge",
+    "loesung": "👅 Zunge",
     "tipps": {
-     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
-     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
+     "👀 Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "👂 Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
     },
     "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
    },
@@ -85,14 +85,14 @@
     "typ": "auswahl",
     "frage": "Mit welchem Sinnesorgan kann man tasten?",
     "optionen": [
-     "Haut",
-     "Augen",
-     "Ohren"
+     "✋ Haut",
+     "👀 Augen",
+     "👂 Ohren"
     ],
-    "loesung": "Haut",
+    "loesung": "✋ Haut",
     "tipps": {
-     "Augen": "Welcher Körperteil gehört zu diesem Sinn?",
-     "Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
+     "👀 Augen": "Welcher Körperteil gehört zu diesem Sinn?",
+     "👂 Ohren": "Welcher Körperteil gehört zu diesem Sinn?"
     },
     "tipp": "Welcher Körperteil gehört zu diesem Sinn?"
    },
@@ -116,6 +116,96 @@
      "Sehen": "Die Haut spürt Wärme und Kälte."
     },
     "tipp": "Die Haut spürt Wärme und Kälte."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit schmeckst du, ob etwas süß oder sauer ist?",
+    "optionen": [
+     "👅 Zunge",
+     "👂 Ohren",
+     "✋ Haut"
+    ],
+    "loesung": "👅 Zunge",
+    "tipps": {
+     "👂 Ohren": "Auf der Zunge sitzen die Geschmacksknospen.",
+     "✋ Haut": "Auf der Zunge sitzen die Geschmacksknospen."
+    },
+    "tipp": "Auf der Zunge sitzen die Geschmacksknospen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit riechst du eine Blume?",
+    "optionen": [
+     "👃 Nase",
+     "👀 Augen",
+     "👅 Zunge"
+    ],
+    "loesung": "👃 Nase",
+    "tipps": {
+     "👀 Augen": "Schnupper mal!",
+     "👅 Zunge": "Schnupper mal!"
+    },
+    "tipp": "Schnupper mal!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Sinnesorgan ist am größten?",
+    "optionen": [
+     "✋ Haut",
+     "👀 Augen",
+     "👃 Nase"
+    ],
+    "loesung": "✋ Haut",
+    "tipps": {
+     "👀 Augen": "Sie bedeckt den ganzen Körper.",
+     "👃 Nase": "Sie bedeckt den ganzen Körper."
+    },
+    "tipp": "Sie bedeckt den ganzen Körper."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was hilft dir, im Dunkeln den Weg zu finden?",
+    "optionen": [
+     "Tasten mit den Händen",
+     "Schmecken",
+     "Riechen"
+    ],
+    "loesung": "Tasten mit den Händen",
+    "tipps": {
+     "Schmecken": "Ohne Licht helfen die Hände.",
+     "Riechen": "Ohne Licht helfen die Hände."
+    },
+    "tipp": "Ohne Licht helfen die Hände."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit hörst du die Schulglocke?",
+    "optionen": [
+     "👂 Ohren",
+     "👃 Nase",
+     "👅 Zunge"
+    ],
+    "loesung": "👂 Ohren",
+    "tipps": {
+     "👃 Nase": "Ding-dong!",
+     "👅 Zunge": "Ding-dong!"
+    },
+    "tipp": "Ding-dong!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was schützt die Augen vor Staub?",
+    "optionen": [
+     "Wimpern und Lider",
+     "Haare auf dem Kopf",
+     "die Nase"
+    ],
+    "loesung": "Wimpern und Lider",
+    "tipps": {
+     "Haare auf dem Kopf": "Blinzeln hilft!",
+     "die Nase": "Blinzeln hilft!"
+    },
+    "tipp": "Blinzeln hilft!"
    }
   ],
   "vertiefen": [
@@ -208,6 +298,87 @@
      "im Kopf": "Das Essen wandert durch die Speiseröhre in den Bauch."
     },
     "tipp": "Das Essen wandert durch die Speiseröhre in den Bauch."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Ein Erwachsener hat etwa ? Knochen.",
+    "loesung": 206,
+    "tipp": "Es sind über 200 Knochen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Skelett?",
+    "optionen": [
+     "alle Knochen zusammen",
+     "alle Muskeln zusammen",
+     "die Haut"
+    ],
+    "loesung": "alle Knochen zusammen",
+    "tipps": {
+     "alle Muskeln zusammen": "Das Skelett gibt dem Körper Halt.",
+     "die Haut": "Das Skelett gibt dem Körper Halt."
+    },
+    "tipp": "Das Skelett gibt dem Körper Halt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert beim Sport mit dem Herzschlag?",
+    "optionen": [
+     "Er wird schneller.",
+     "Er bleibt stehen.",
+     "Er wird langsamer."
+    ],
+    "loesung": "Er wird schneller.",
+    "tipps": {
+     "Er bleibt stehen.": "Fühl nach dem Rennen deinen Puls.",
+     "Er wird langsamer.": "Fühl nach dem Rennen deinen Puls."
+    },
+    "tipp": "Fühl nach dem Rennen deinen Puls."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wird das Blut sauber gemacht und Sauerstoff aufgenommen?",
+    "optionen": [
+     "in der Lunge",
+     "im Magen",
+     "in den Zähnen"
+    ],
+    "loesung": "in der Lunge",
+    "tipps": {
+     "im Magen": "Beim Atmen kommt Sauerstoff ins Blut.",
+     "in den Zähnen": "Beim Atmen kommt Sauerstoff ins Blut."
+    },
+    "tipp": "Beim Atmen kommt Sauerstoff ins Blut."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Milchzähne hat ein Kind?",
+    "optionen": [
+     "20",
+     "32",
+     "10"
+    ],
+    "loesung": "20",
+    "tipps": {
+     "10": "Erwachsene haben später 32 Zähne.",
+     "32": "Erwachsene haben später 32 Zähne."
+    },
+    "tipp": "Erwachsene haben später 32 Zähne."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Knie?",
+    "optionen": [
+     "ein Gelenk",
+     "ein Muskel",
+     "ein Sinnesorgan"
+    ],
+    "loesung": "ein Gelenk",
+    "tipps": {
+     "ein Muskel": "Damit kannst du das Bein beugen.",
+     "ein Sinnesorgan": "Damit kannst du das Bein beugen."
+    },
+    "tipp": "Damit kannst du das Bein beugen."
    }
   ],
   "anwenden": [
@@ -276,6 +447,72 @@
      "Cola": "Wasser löscht den Durst ohne Zucker."
     },
     "tipp": "Wasser löscht den Durst ohne Zucker."
+   },
+   {
+    "typ": "zahl",
+    "frage": "Man soll ? Minuten Zähne putzen.",
+    "loesung": 3,
+    "tipp": "Mindestens zwei bis drei Minuten."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann solltest du dir die Hände waschen?",
+    "optionen": [
+     "vor dem Essen und nach der Toilette",
+     "nur am Sonntag",
+     "nie"
+    ],
+    "loesung": "vor dem Essen und nach der Toilette",
+    "tipps": {
+     "nur am Sonntag": "So kommen keine Keime in den Mund.",
+     "nie": "So kommen keine Keime in den Mund."
+    },
+    "tipp": "So kommen keine Keime in den Mund."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein gesundes Frühstück?",
+    "optionen": [
+     "Müsli mit Obst",
+     "Gummibärchen",
+     "Chips"
+    ],
+    "loesung": "Müsli mit Obst",
+    "tipps": {
+     "Gummibärchen": "Es soll lange satt machen.",
+     "Chips": "Es soll lange satt machen."
+    },
+    "tipp": "Es soll lange satt machen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was schützt den Kopf beim Fahrradfahren?",
+    "optionen": [
+     "ein Helm",
+     "eine Mütze",
+     "eine Sonnenbrille"
+    ],
+    "loesung": "ein Helm",
+    "tipps": {
+     "eine Mütze": "Er schützt das Gehirn bei einem Sturz.",
+     "eine Sonnenbrille": "Er schützt das Gehirn bei einem Sturz."
+    },
+    "tipp": "Er schützt das Gehirn bei einem Sturz."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was schützt die Haut im Sommer?",
+    "optionen": [
+     "Sonnencreme und Kappe",
+     "kein Schatten",
+     "lange in der Mittagssonne liegen"
+    ],
+    "loesung": "Sonnencreme und Kappe",
+    "tipps": {
+     "kein Schatten": "Zu viel Sonne macht Sonnenbrand.",
+     "lange in der Mittagssonne liegen": "Zu viel Sonne macht Sonnenbrand."
+    },
+    "tipp": "Zu viel Sonne macht Sonnenbrand."
    }
   ]
  },

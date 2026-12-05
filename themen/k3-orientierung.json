@@ -121,6 +121,81 @@
      "nach Osten": "Die Nadel ist ein Magnet."
     },
     "tipp": "Die Nadel ist ein Magnet."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo ist auf einer Karte Süden?",
+    "optionen": [
+     "unten",
+     "oben",
+     "rechts"
+    ],
+    "loesung": "unten",
+    "tipps": {
+     "oben": "Süden liegt gegenüber von Norden.",
+     "rechts": "Süden liegt gegenüber von Norden."
+    },
+    "tipp": "Süden liegt gegenüber von Norden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist eine Karte?",
+    "optionen": [
+     "ein Bild von oben, verkleinert",
+     "ein Foto von der Seite",
+     "ein Bild in echter Größe"
+    ],
+    "loesung": "ein Bild von oben, verkleinert",
+    "tipps": {
+     "ein Foto von der Seite": "Wie ein Vogel von oben auf die Welt schaut.",
+     "ein Bild in echter Größe": "Wie ein Vogel von oben auf die Welt schaut."
+    },
+    "tipp": "Wie ein Vogel von oben auf die Welt schaut."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie heißen die vier Himmelsrichtungen?",
+    "optionen": [
+     "Norden, Osten, Süden, Westen",
+     "Oben, unten, links, rechts",
+     "Sommer, Herbst, Winter, Frühling"
+    ],
+    "loesung": "Norden, Osten, Süden, Westen",
+    "tipps": {
+     "Oben, unten, links, rechts": "Merksatz: Nie Ohne Seife Waschen.",
+     "Sommer, Herbst, Winter, Frühling": "Merksatz: Nie Ohne Seife Waschen."
+    },
+    "tipp": "Merksatz: Nie Ohne Seife Waschen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Grundriss?",
+    "optionen": [
+     "ein Plan eines Zimmers von oben",
+     "ein Bild von der Seite",
+     "ein Foto vom Garten"
+    ],
+    "loesung": "ein Plan eines Zimmers von oben",
+    "tipps": {
+     "ein Bild von der Seite": "Man zeichnet nur, was man von oben sieht.",
+     "ein Foto vom Garten": "Man zeichnet nur, was man von oben sieht."
+    },
+    "tipp": "Man zeichnet nur, was man von oben sieht."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Womit findet man ohne Kompass grob Norden?",
+    "optionen": [
+     "Mittags steht die Sonne im Süden, Norden ist gegenüber.",
+     "Der Mond zeigt immer nach Norden.",
+     "Wolken ziehen immer nach Norden."
+    ],
+    "loesung": "Mittags steht die Sonne im Süden, Norden ist gegenüber.",
+    "tipps": {
+     "Der Mond zeigt immer nach Norden.": "Mittags im Süden …",
+     "Wolken ziehen immer nach Norden.": "Mittags im Süden …"
+    },
+    "tipp": "Mittags im Süden …"
    }
   ],
   "vertiefen": [
@@ -213,6 +288,66 @@
      "wer die Karte gemalt hat": "In der Legende stehen die Kartenzeichen."
     },
     "tipp": "In der Legende stehen die Kartenzeichen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du schaust nach Osten. Was ist links von dir?",
+    "optionen": [
+     "Norden",
+     "Süden",
+     "Westen"
+    ],
+    "loesung": "Norden",
+    "tipps": {
+     "Süden": "Dreh dich in Gedanken: N – O – S – W.",
+     "Westen": "Dreh dich in Gedanken: N – O – S – W."
+    },
+    "tipp": "Dreh dich in Gedanken: N – O – S – W."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du schaust nach Westen. Was ist rechts von dir?",
+    "optionen": [
+     "Norden",
+     "Süden",
+     "Osten"
+    ],
+    "loesung": "Norden",
+    "tipps": {
+     "Süden": "Dreh dich in Gedanken: N – O – S – W.",
+     "Osten": "Dreh dich in Gedanken: N – O – S – W."
+    },
+    "tipp": "Dreh dich in Gedanken: N – O – S – W."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet der Maßstab 1 : 100?",
+    "optionen": [
+     "1 cm auf der Karte sind 100 cm in echt.",
+     "Die Karte ist 100 cm groß.",
+     "Es gibt 100 Häuser."
+    ],
+    "loesung": "1 cm auf der Karte sind 100 cm in echt.",
+    "tipps": {
+     "Die Karte ist 100 cm groß.": "Der Maßstab sagt, wie stark verkleinert wurde.",
+     "Es gibt 100 Häuser.": "Der Maßstab sagt, wie stark verkleinert wurde."
+    },
+    "tipp": "Der Maßstab sagt, wie stark verkleinert wurde."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was zeigt ein Stadtplan?",
+    "optionen": [
+     "Straßen, Plätze und Gebäude einer Stadt",
+     "nur Berge",
+     "nur das Wetter"
+    ],
+    "loesung": "Straßen, Plätze und Gebäude einer Stadt",
+    "tipps": {
+     "nur Berge": "Damit findet man den Weg in der Stadt.",
+     "nur das Wetter": "Damit findet man den Weg in der Stadt."
+    },
+    "tipp": "Damit findet man den Weg in der Stadt."
    }
   ],
   "anwenden": [
@@ -290,6 +425,66 @@
      "Häuser": "Grün wie Pflanzen."
     },
     "tipp": "Grün wie Pflanzen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Durch welche Stadt fließt die Isar?",
+    "optionen": [
+     "München",
+     "Hamburg",
+     "Köln"
+    ],
+    "loesung": "München",
+    "tipps": {
+     "Hamburg": "Die Isar kommt aus den Alpen.",
+     "Köln": "Die Isar kommt aus den Alpen."
+    },
+    "tipp": "Die Isar kommt aus den Alpen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Meer liegt im Norden Deutschlands?",
+    "optionen": [
+     "die Nordsee",
+     "das Mittelmeer",
+     "der Bodensee"
+    ],
+    "loesung": "die Nordsee",
+    "tipps": {
+     "das Mittelmeer": "Der Name verrät die Himmelsrichtung.",
+     "der Bodensee": "Der Name verrät die Himmelsrichtung."
+    },
+    "tipp": "Der Name verrät die Himmelsrichtung."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was bedeutet auf einer Karte meistens Braun?",
+    "optionen": [
+     "Berge und Gebirge",
+     "Seen",
+     "Wiesen"
+    ],
+    "loesung": "Berge und Gebirge",
+    "tipps": {
+     "Seen": "Je höher, desto dunkler das Braun.",
+     "Wiesen": "Je höher, desto dunkler das Braun."
+    },
+    "tipp": "Je höher, desto dunkler das Braun."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Bundesland ist ganz im Süden Deutschlands?",
+    "optionen": [
+     "Bayern",
+     "Hamburg",
+     "Niedersachsen"
+    ],
+    "loesung": "Bayern",
+    "tipps": {
+     "Hamburg": "München ist seine Hauptstadt.",
+     "Niedersachsen": "München ist seine Hauptstadt."
+    },
+    "tipp": "München ist seine Hauptstadt."
    }
   ]
  },

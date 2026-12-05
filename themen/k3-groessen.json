@@ -80,6 +80,38 @@
     "frage": "1 min = ? s",
     "loesung": 60,
     "tipp": "1 Minute hat 60 Sekunden."
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen"
    }
   ],
   "vertiefen": [
@@ -214,6 +246,30 @@
     "frage": "2 kg 500 g = ? g",
     "loesung": 2500,
     "tipp": "2 kg = 2000 g, dazu 500 g."
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-gemischt"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-gemischt"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-gemischt"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-gemischt"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-gemischt"
+   },
+   {
+    "typ": "gen",
+    "gen": "umrechnen-gemischt"
    }
   ],
   "anwenden": [
@@ -258,6 +314,69 @@
     "loesung": 12,
     "tipp": "Dreimal 4 kg.",
     "text": "Ein Sack Kartoffeln wiegt 4 kg. Wie viel wiegen 3 Säcke?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? cm",
+    "loesung": 150,
+    "tipp": "1 m = 100 cm, dazu 50 cm.",
+    "text": "Lena ist 1 m 50 cm groß. Wie viele Zentimeter sind das?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? min",
+    "loesung": 45,
+    "tipp": "Von 8:00 bis 8:45.",
+    "text": "Die Schulstunde beginnt um 8:00 Uhr und endet um 8:45 Uhr. Wie lange dauert sie?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? g",
+    "loesung": 500,
+    "tipp": "Die Hälfte von 1000 g.",
+    "text": "Mama kauft ein halbes Kilo Käse. Wie viel Gramm sind das?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? m",
+    "loesung": 300,
+    "tipp": "1 km = 1000 m. 1000 − 700.",
+    "text": "Der Schulweg ist 1 km lang. Ben ist schon 700 m gegangen. Wie weit ist es noch?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? min",
+    "loesung": 120,
+    "tipp": "2 Stunden = 2 · 60 min.",
+    "text": "Der Ausflug dauert 2 Stunden. Wie viele Minuten sind das?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? kg",
+    "loesung": 50,
+    "tipp": "10 · 5 kg.",
+    "text": "10 Kinder tragen je eine 5-kg-Kiste. Wie viel wiegen alle Kisten zusammen?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? cm",
+    "loesung": 80,
+    "tipp": "4 · 20 cm.",
+    "text": "Ein Lineal ist 20 cm lang. Wie lang sind 4 Lineale hintereinander?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? s",
+    "loesung": 120,
+    "tipp": "1 min = 60 s.",
+    "text": "Ein Lied dauert 2 Minuten. Wie viele Sekunden sind das?"
+   },
+   {
+    "typ": "zahl",
+    "frage": "? g",
+    "loesung": 300,
+    "tipp": "3 · 100 g.",
+    "text": "Eine Tafel Schokolade wiegt 100 g. Wie viel wiegen 3 Tafeln?"
    }
   ]
  },

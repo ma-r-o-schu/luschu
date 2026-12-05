@@ -25,14 +25,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Biotonne",
-     "Papiertonne",
-     "Restmüll"
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
     ],
-    "loesung": "Biotonne",
+    "loesung": "🟤 Biotonne",
     "tipps": {
-     "Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-     "Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
     },
     "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
     "satz": "Bananenschale",
@@ -42,14 +42,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Papiertonne",
-     "Biotonne",
-     "Restmüll"
+     "🔵 Papiertonne",
+     "🟤 Biotonne",
+     "⚫ Restmüll"
     ],
-    "loesung": "Papiertonne",
+    "loesung": "🔵 Papiertonne",
     "tipps": {
-     "Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-     "Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
+     "🟤 Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "⚫ Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
     },
     "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
     "satz": "Zeitung",
@@ -59,14 +59,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Wertstoffinsel",
-     "Biotonne",
-     "Papiertonne"
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne"
     ],
-    "loesung": "Wertstoffinsel",
+    "loesung": "♻️ Wertstoffinsel",
     "tipps": {
-     "Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-     "Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
     },
     "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
     "satz": "Joghurtbecher",
@@ -76,14 +76,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Wertstoffinsel",
-     "Biotonne",
-     "Papiertonne"
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne"
     ],
-    "loesung": "Wertstoffinsel",
+    "loesung": "♻️ Wertstoffinsel",
     "tipps": {
-     "Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-     "Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
     },
     "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
     "satz": "Glasflasche",
@@ -93,14 +93,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Biotonne",
-     "Papiertonne",
-     "Restmüll"
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
     ],
-    "loesung": "Biotonne",
+    "loesung": "🟤 Biotonne",
     "tipps": {
-     "Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-     "Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
     },
     "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
     "satz": "Apfelrest",
@@ -110,14 +110,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Papiertonne",
-     "Biotonne",
-     "Restmüll"
+     "🔵 Papiertonne",
+     "🟤 Biotonne",
+     "⚫ Restmüll"
     ],
-    "loesung": "Papiertonne",
+    "loesung": "🔵 Papiertonne",
     "tipps": {
-     "Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-     "Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
+     "🟤 Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "⚫ Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
     },
     "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
     "satz": "Eierkarton aus Pappe",
@@ -127,14 +127,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Restmüll",
-     "Biotonne",
-     "Papiertonne"
+     "⚫ Restmüll",
+     "🟤 Biotonne",
+     "🔵 Papiertonne"
     ],
-    "loesung": "Restmüll",
+    "loesung": "⚫ Restmüll",
     "tipps": {
-     "Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-     "Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
+     "🟤 Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "🔵 Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
     },
     "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
     "satz": "kaputtes Spielzeug aus Plastik",
@@ -144,92 +144,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Wertstoffinsel",
-     "Biotonne",
-     "Papiertonne"
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne"
     ],
-    "loesung": "Wertstoffinsel",
+    "loesung": "♻️ Wertstoffinsel",
     "tipps": {
-     "Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-     "Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
-    },
-    "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-    "satz": "Konservendose",
-    "bild": "🥫"
-   }
-  ],
-  "vertiefen": [
-   {
-    "typ": "auswahl",
-    "frage": "Wohin gehört das?",
-    "optionen": [
-     "Biotonne",
-     "Papiertonne",
-     "Restmüll",
-     "Wertstoffinsel"
-    ],
-    "loesung": "Biotonne",
-    "tipps": {
-     "Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-     "Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-     "Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
-    },
-    "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-    "satz": "Apfelrest",
-    "bild": "🍏"
-   },
-   {
-    "typ": "auswahl",
-    "frage": "Wohin gehört das?",
-    "optionen": [
-     "Papiertonne",
-     "Biotonne",
-     "Restmüll",
-     "Wertstoffinsel"
-    ],
-    "loesung": "Papiertonne",
-    "tipps": {
-     "Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-     "Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-     "Wertstoffinsel": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
-    },
-    "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-    "satz": "Eierkarton aus Pappe",
-    "bild": "🥚"
-   },
-   {
-    "typ": "auswahl",
-    "frage": "Wohin gehört das?",
-    "optionen": [
-     "Restmüll",
-     "Biotonne",
-     "Papiertonne",
-     "Wertstoffinsel"
-    ],
-    "loesung": "Restmüll",
-    "tipps": {
-     "Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-     "Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-     "Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
-    },
-    "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-    "satz": "kaputtes Spielzeug aus Plastik",
-    "bild": "🧸"
-   },
-   {
-    "typ": "auswahl",
-    "frage": "Wohin gehört das?",
-    "optionen": [
-     "Wertstoffinsel",
-     "Biotonne",
-     "Papiertonne",
-     "Restmüll"
-    ],
-    "loesung": "Wertstoffinsel",
-    "tipps": {
-     "Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-     "Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
-     "Restmüll": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
     },
     "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
     "satz": "Konservendose",
@@ -239,16 +161,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Biotonne",
-     "Papiertonne",
-     "Restmüll",
-     "Wertstoffinsel"
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
     ],
-    "loesung": "Biotonne",
+    "loesung": "🟤 Biotonne",
     "tipps": {
-     "Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-     "Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
-     "Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
     },
     "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
     "satz": "Teebeutel",
@@ -258,16 +178,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Restmüll",
-     "Biotonne",
-     "Papiertonne",
-     "Wertstoffinsel"
+     "⚫ Restmüll",
+     "🟤 Biotonne",
+     "🔵 Papiertonne"
     ],
-    "loesung": "Restmüll",
+    "loesung": "⚫ Restmüll",
     "tipps": {
-     "Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-     "Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-     "Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
+     "🟤 Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "🔵 Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
     },
     "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
     "satz": "Taschentuch, benutzt",
@@ -277,16 +195,14 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Papiertonne",
-     "Biotonne",
-     "Restmüll",
-     "Wertstoffinsel"
+     "🔵 Papiertonne",
+     "🟤 Biotonne",
+     "⚫ Restmüll"
     ],
-    "loesung": "Papiertonne",
+    "loesung": "🔵 Papiertonne",
     "tipps": {
-     "Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-     "Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
-     "Wertstoffinsel": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
+     "🟤 Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "⚫ Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
     },
     "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
     "satz": "Schuhkarton",
@@ -296,20 +212,343 @@
     "typ": "auswahl",
     "frage": "Wohin gehört das?",
     "optionen": [
-     "Restmüll",
-     "Biotonne",
-     "Papiertonne",
-     "Wertstoffinsel"
+     "⚫ Restmüll",
+     "🟤 Biotonne",
+     "🔵 Papiertonne"
     ],
-    "loesung": "Restmüll",
+    "loesung": "⚫ Restmüll",
     "tipps": {
-     "Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-     "Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
-     "Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
+     "🟤 Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "🔵 Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
     },
     "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
     "satz": "Staubsaugerbeutel",
     "bild": "🧹"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
+    ],
+    "loesung": "🟤 Biotonne",
+    "tipps": {
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+    },
+    "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+    "satz": "Kartoffelschalen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🔵 Papiertonne",
+     "🟤 Biotonne",
+     "⚫ Restmüll"
+    ],
+    "loesung": "🔵 Papiertonne",
+    "tipps": {
+     "🟤 Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "⚫ Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
+    },
+    "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+    "satz": "altes Heft"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne"
+    ],
+    "loesung": "♻️ Wertstoffinsel",
+    "tipps": {
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+    },
+    "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+    "satz": "leere Saftflasche aus Plastik"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
+    ],
+    "loesung": "♻️ Wertstoffinsel",
+    "tipps": {
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "⚫ Restmüll": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+    },
+    "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+    "satz": "Konservendose",
+    "bild": "🥫"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "🟤 Biotonne",
+    "tipps": {
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "♻️ Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+    },
+    "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+    "satz": "Teebeutel",
+    "bild": "🍵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "⚫ Restmüll",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "⚫ Restmüll",
+    "tipps": {
+     "🟤 Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "🔵 Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "♻️ Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
+    },
+    "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+    "satz": "Taschentuch, benutzt",
+    "bild": "🤧"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🔵 Papiertonne",
+     "🟤 Biotonne",
+     "⚫ Restmüll",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "🔵 Papiertonne",
+    "tipps": {
+     "🟤 Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "⚫ Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "♻️ Wertstoffinsel": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
+    },
+    "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+    "satz": "Schuhkarton",
+    "bild": "📦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "⚫ Restmüll",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "⚫ Restmüll",
+    "tipps": {
+     "🟤 Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "🔵 Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "♻️ Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
+    },
+    "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+    "satz": "Staubsaugerbeutel",
+    "bild": "🧹"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "🟤 Biotonne",
+    "tipps": {
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "♻️ Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+    },
+    "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+    "satz": "Kartoffelschalen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🔵 Papiertonne",
+     "🟤 Biotonne",
+     "⚫ Restmüll",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "🔵 Papiertonne",
+    "tipps": {
+     "🟤 Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "⚫ Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "♻️ Wertstoffinsel": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
+    },
+    "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+    "satz": "altes Heft"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
+    ],
+    "loesung": "♻️ Wertstoffinsel",
+    "tipps": {
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "⚫ Restmüll": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+    },
+    "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+    "satz": "leere Saftflasche aus Plastik"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "🟤 Biotonne",
+    "tipps": {
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "♻️ Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+    },
+    "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+    "satz": "Kaffeesatz"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🔵 Papiertonne",
+     "🟤 Biotonne",
+     "⚫ Restmüll",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "🔵 Papiertonne",
+    "tipps": {
+     "🟤 Biotonne": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "⚫ Restmüll": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+     "♻️ Wertstoffinsel": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons."
+    },
+    "tipp": "Papiertonne (blau): Papier, Zeitungen, Pappe, Kartons.",
+    "satz": "Prospekt"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "⚫ Restmüll",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "⚫ Restmüll",
+    "tipps": {
+     "🟤 Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "🔵 Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "♻️ Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
+    },
+    "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+    "satz": "Windel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
+    ],
+    "loesung": "♻️ Wertstoffinsel",
+    "tipps": {
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "⚫ Restmüll": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+    },
+    "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+    "satz": "Alufolie"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "🟤 Biotonne",
+    "tipps": {
+     "🔵 Papiertonne": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "⚫ Restmüll": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+     "♻️ Wertstoffinsel": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel."
+    },
+    "tipp": "Biotonne (braun): Essensreste, Obst- und Gemüseschalen, Teebeutel.",
+    "satz": "Eierschalen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "⚫ Restmüll",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "♻️ Wertstoffinsel"
+    ],
+    "loesung": "⚫ Restmüll",
+    "tipps": {
+     "🟤 Biotonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "🔵 Papiertonne": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+     "♻️ Wertstoffinsel": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher."
+    },
+    "tipp": "Restmüll (schwarz/grau): was man nicht wiederverwerten kann, z. B. benutzte Taschentücher.",
+    "satz": "Kassenzettel"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wohin gehört das?",
+    "optionen": [
+     "♻️ Wertstoffinsel",
+     "🟤 Biotonne",
+     "🔵 Papiertonne",
+     "⚫ Restmüll"
+    ],
+    "loesung": "♻️ Wertstoffinsel",
+    "tipps": {
+     "🟤 Biotonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "🔵 Papiertonne": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+     "⚫ Restmüll": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben."
+    },
+    "tipp": "Wertstoffinsel: Plastik- und Metallverpackungen (Becher, Dosen) und Glas nach Farben.",
+    "satz": "Marmeladenglas, leer"
    }
   ],
   "anwenden": [
@@ -379,12 +618,12 @@
     "optionen": [
      "Braunglas-Container",
      "Weißglas-Container",
-     "Papiertonne"
+     "🔵 Papiertonne"
     ],
     "loesung": "Braunglas-Container",
     "tipps": {
      "Weißglas-Container": "Glas wird nach Farben getrennt: weiß, grün, braun.",
-     "Papiertonne": "Glas wird nach Farben getrennt: weiß, grün, braun."
+     "🔵 Papiertonne": "Glas wird nach Farben getrennt: weiß, grün, braun."
     },
     "tipp": "Glas wird nach Farben getrennt: weiß, grün, braun."
    },

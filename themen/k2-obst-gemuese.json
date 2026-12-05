@@ -25,12 +25,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Obst",
-     "Gemüse"
+     "🍎 Obst",
+     "🥕 Gemüse"
     ],
-    "loesung": "Obst",
+    "loesung": "🍎 Obst",
     "tipps": {
-     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
     "satz": "Apfel",
@@ -40,12 +40,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Gemüse",
-     "Obst"
+     "🥕 Gemüse",
+     "🍎 Obst"
     ],
-    "loesung": "Gemüse",
+    "loesung": "🥕 Gemüse",
     "tipps": {
-     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
     "satz": "Karotte",
@@ -55,12 +55,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Obst",
-     "Gemüse"
+     "🍎 Obst",
+     "🥕 Gemüse"
     ],
-    "loesung": "Obst",
+    "loesung": "🍎 Obst",
     "tipps": {
-     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
     "satz": "Birne",
@@ -70,12 +70,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Gemüse",
-     "Obst"
+     "🥕 Gemüse",
+     "🍎 Obst"
     ],
-    "loesung": "Gemüse",
+    "loesung": "🥕 Gemüse",
     "tipps": {
-     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
     "satz": "Brokkoli",
@@ -85,12 +85,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Obst",
-     "Gemüse"
+     "🍎 Obst",
+     "🥕 Gemüse"
     ],
-    "loesung": "Obst",
+    "loesung": "🍎 Obst",
     "tipps": {
-     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
     "satz": "Kirsche",
@@ -100,12 +100,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Gemüse",
-     "Obst"
+     "🥕 Gemüse",
+     "🍎 Obst"
     ],
-    "loesung": "Gemüse",
+    "loesung": "🥕 Gemüse",
     "tipps": {
-     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
     "satz": "Gurke",
@@ -115,12 +115,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Obst",
-     "Gemüse"
+     "🍎 Obst",
+     "🥕 Gemüse"
     ],
-    "loesung": "Obst",
+    "loesung": "🍎 Obst",
     "tipps": {
-     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
     "satz": "Erdbeere",
@@ -130,12 +130,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Gemüse",
-     "Obst"
+     "🥕 Gemüse",
+     "🍎 Obst"
     ],
-    "loesung": "Gemüse",
+    "loesung": "🥕 Gemüse",
     "tipps": {
-     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
     "satz": "Kartoffel",
@@ -145,12 +145,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Obst",
-     "Gemüse"
+     "🍎 Obst",
+     "🥕 Gemüse"
     ],
-    "loesung": "Obst",
+    "loesung": "🍎 Obst",
     "tipps": {
-     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
     "satz": "Pflaume",
@@ -160,12 +160,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Gemüse",
-     "Obst"
+     "🥕 Gemüse",
+     "🍎 Obst"
     ],
-    "loesung": "Gemüse",
+    "loesung": "🥕 Gemüse",
     "tipps": {
-     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
     "satz": "Salat",
@@ -175,12 +175,12 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Obst",
-     "Gemüse"
+     "🍎 Obst",
+     "🥕 Gemüse"
     ],
-    "loesung": "Obst",
+    "loesung": "🍎 Obst",
     "tipps": {
-     "Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
     },
     "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
     "satz": "Banane",
@@ -190,16 +190,106 @@
     "typ": "auswahl",
     "frage": "Ist das Obst oder Gemüse?",
     "optionen": [
-     "Gemüse",
-     "Obst"
+     "🥕 Gemüse",
+     "🍎 Obst"
     ],
-    "loesung": "Gemüse",
+    "loesung": "🥕 Gemüse",
     "tipps": {
-     "Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
     },
     "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
     "satz": "Zwiebel",
     "bild": "🧅"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "🥕 Gemüse",
+     "🍎 Obst"
+    ],
+    "loesung": "🥕 Gemüse",
+    "tipps": {
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Paprika",
+    "bild": "🫑"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "🍎 Obst",
+     "🥕 Gemüse"
+    ],
+    "loesung": "🍎 Obst",
+    "tipps": {
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Weintraube",
+    "bild": "🍇"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "🥕 Gemüse",
+     "🍎 Obst"
+    ],
+    "loesung": "🥕 Gemüse",
+    "tipps": {
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Zucchini",
+    "bild": "🥒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "🍎 Obst",
+     "🥕 Gemüse"
+    ],
+    "loesung": "🍎 Obst",
+    "tipps": {
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Pfirsich",
+    "bild": "🍑"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "🥕 Gemüse",
+     "🍎 Obst"
+    ],
+    "loesung": "🥕 Gemüse",
+    "tipps": {
+     "🍎 Obst": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß."
+    },
+    "tipp": "Gemüse sind Pflanzenteile wie Wurzeln, Knollen, Blätter oder Stängel – oft nicht süß.",
+    "satz": "Mais",
+    "bild": "🌽"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ist das Obst oder Gemüse?",
+    "optionen": [
+     "🍎 Obst",
+     "🥕 Gemüse"
+    ],
+    "loesung": "🍎 Obst",
+    "tipps": {
+     "🥕 Gemüse": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß."
+    },
+    "tipp": "Obst wächst meist an Bäumen oder Sträuchern und schmeckt oft süß.",
+    "satz": "Melone",
+    "bild": "🍉"
    }
   ],
   "vertiefen": [
@@ -252,7 +342,7 @@
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
     "satz": "Salat",
-    "bild": "🥬"
+    "bild": "🍂"
    },
    {
     "typ": "auswahl",
@@ -320,7 +410,7 @@
     },
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
     "satz": "Spinat",
-    "bild": "🥬"
+    "bild": "🍂"
    },
    {
     "typ": "auswahl",
@@ -338,6 +428,71 @@
     "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
     "satz": "Sellerie",
     "bild": "🥬"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Knolle",
+     "Wurzel",
+     "Blätter"
+    ],
+    "loesung": "Knolle",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Kohlrabi"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Stängel",
+     "Wurzel",
+     "Knolle"
+    ],
+    "loesung": "Stängel",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Lauch"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Samen",
+     "Wurzel",
+     "Knolle"
+    ],
+    "loesung": "Samen",
+    "tipps": {
+     "Wurzel": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Bohne",
+    "bild": "🫘"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welchen Teil der Pflanze essen wir?",
+    "optionen": [
+     "Wurzel",
+     "Knolle",
+     "Blätter"
+    ],
+    "loesung": "Wurzel",
+    "tipps": {
+     "Knolle": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+     "Blätter": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?"
+    },
+    "tipp": "Wächst er unter der Erde (Wurzel, Knolle) oder darüber (Blätter, Stängel, Samen)?",
+    "satz": "Rote Bete"
    }
   ],
   "anwenden": [
@@ -346,7 +501,8 @@
     "frage": "? Portionen",
     "loesung": 5,
     "tipp": "Merkregel: 5 am Tag.",
-    "text": "Wie viele Portionen Obst und Gemüse sollte man am Tag essen?"
+    "text": "Wie viele Portionen Obst und Gemüse sollte man am Tag essen?",
+    "bild": "🌞"
    },
    {
     "typ": "auswahl",
@@ -409,6 +565,53 @@
     },
     "tipp": "Diese Frucht braucht es das ganze Jahr sehr warm.",
     "bild": "🍌"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Woraus wird Apfelsaft gemacht?",
+    "optionen": [
+     "aus gepressten Äpfeln",
+     "aus Kartoffeln",
+     "aus Milch"
+    ],
+    "loesung": "aus gepressten Äpfeln",
+    "tipps": {
+     "aus Kartoffeln": "Der Name verrät es.",
+     "aus Milch": "Der Name verrät es."
+    },
+    "tipp": "Der Name verrät es."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann werden Äpfel bei uns geerntet?",
+    "optionen": [
+     "im Spätsommer und Herbst",
+     "im Winter",
+     "im Frühling"
+    ],
+    "loesung": "im Spätsommer und Herbst",
+    "tipps": {
+     "im Winter": "Dann sind sie reif.",
+     "im Frühling": "Dann sind sie reif."
+    },
+    "tipp": "Dann sind sie reif.",
+    "bild": "🍂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was hat besonders viele Vitamine?",
+    "optionen": [
+     "eine Paprika",
+     "ein Lolli",
+     "eine Brezel"
+    ],
+    "loesung": "eine Paprika",
+    "tipps": {
+     "ein Lolli": "Obst und Gemüse haben viele Vitamine.",
+     "eine Brezel": "Obst und Gemüse haben viele Vitamine."
+    },
+    "tipp": "Obst und Gemüse haben viele Vitamine.",
+    "bild": "🫑"
    },
    {
     "typ": "auswahl",

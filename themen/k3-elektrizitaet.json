@@ -25,12 +25,12 @@
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Leiter",
-     "Nichtleiter"
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
     ],
-    "loesung": "Leiter",
+    "loesung": "⚡ Leiter",
     "tipps": {
-     "Nichtleiter": "Metalle leiten den Strom."
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
     },
     "tipp": "Metalle leiten den Strom.",
     "satz": "Büroklammer aus Metall"
@@ -39,12 +39,12 @@
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Nichtleiter",
-     "Leiter"
+     "🚫 Nichtleiter",
+     "⚡ Leiter"
     ],
-    "loesung": "Nichtleiter",
+    "loesung": "🚫 Nichtleiter",
     "tipps": {
-     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+     "⚡ Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
     },
     "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
     "satz": "Holzstab"
@@ -53,26 +53,27 @@
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Leiter",
-     "Nichtleiter"
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
     ],
-    "loesung": "Leiter",
+    "loesung": "⚡ Leiter",
     "tipps": {
-     "Nichtleiter": "Metalle leiten den Strom."
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
     },
     "tipp": "Metalle leiten den Strom.",
-    "satz": "Alufolie"
+    "satz": "Alufolie",
+    "bild": "🥡"
    },
    {
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Nichtleiter",
-     "Leiter"
+     "🚫 Nichtleiter",
+     "⚡ Leiter"
     ],
-    "loesung": "Nichtleiter",
+    "loesung": "🚫 Nichtleiter",
     "tipps": {
-     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+     "⚡ Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
     },
     "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
     "satz": "Radiergummi"
@@ -81,12 +82,12 @@
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Leiter",
-     "Nichtleiter"
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
     ],
-    "loesung": "Leiter",
+    "loesung": "⚡ Leiter",
     "tipps": {
-     "Nichtleiter": "Metalle leiten den Strom."
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
     },
     "tipp": "Metalle leiten den Strom.",
     "satz": "Schlüssel aus Metall"
@@ -95,12 +96,12 @@
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Nichtleiter",
-     "Leiter"
+     "🚫 Nichtleiter",
+     "⚡ Leiter"
     ],
-    "loesung": "Nichtleiter",
+    "loesung": "🚫 Nichtleiter",
     "tipps": {
-     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+     "⚡ Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
     },
     "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
     "satz": "Plastiklineal"
@@ -109,29 +110,129 @@
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Leiter",
-     "Nichtleiter"
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
     ],
-    "loesung": "Leiter",
+    "loesung": "⚡ Leiter",
     "tipps": {
-     "Nichtleiter": "Metalle leiten den Strom."
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
     },
     "tipp": "Metalle leiten den Strom.",
-    "satz": "Münze"
+    "satz": "Münze",
+    "bild": "🪙"
    },
    {
     "typ": "auswahl",
     "frage": "Leitet das den Strom?",
     "optionen": [
-     "Nichtleiter",
-     "Leiter"
+     "🚫 Nichtleiter",
+     "⚡ Leiter"
     ],
-    "loesung": "Nichtleiter",
+    "loesung": "🚫 Nichtleiter",
     "tipps": {
-     "Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+     "⚡ Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
     },
     "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
     "satz": "Glas"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
+    ],
+    "loesung": "⚡ Leiter",
+    "tipps": {
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Nagel aus Eisen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "🚫 Nichtleiter",
+     "⚡ Leiter"
+    ],
+    "loesung": "🚫 Nichtleiter",
+    "tipps": {
+     "⚡ Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+    },
+    "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
+    "satz": "Gummiband"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
+    ],
+    "loesung": "⚡ Leiter",
+    "tipps": {
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Kupferdraht"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "🚫 Nichtleiter",
+     "⚡ Leiter"
+    ],
+    "loesung": "🚫 Nichtleiter",
+    "tipps": {
+     "⚡ Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+    },
+    "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
+    "satz": "Papier"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
+    ],
+    "loesung": "⚡ Leiter",
+    "tipps": {
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Löffel aus Metall",
+    "bild": "🥄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "🚫 Nichtleiter",
+     "⚡ Leiter"
+    ],
+    "loesung": "🚫 Nichtleiter",
+    "tipps": {
+     "⚡ Leiter": "Holz, Plastik, Glas und Gummi leiten den Strom nicht."
+    },
+    "tipp": "Holz, Plastik, Glas und Gummi leiten den Strom nicht.",
+    "satz": "Wollfaden"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Leitet das den Strom?",
+    "optionen": [
+     "⚡ Leiter",
+     "🚫 Nichtleiter"
+    ],
+    "loesung": "⚡ Leiter",
+    "tipps": {
+     "🚫 Nichtleiter": "Metalle leiten den Strom."
+    },
+    "tipp": "Metalle leiten den Strom.",
+    "satz": "Bleistiftmine"
    }
   ],
   "vertiefen": [
@@ -221,6 +322,96 @@
      "Die Lampe ist zu hell.": "Prüfe, ob der Kreis überall geschlossen ist."
     },
     "tipp": "Prüfe, ob der Kreis überall geschlossen ist."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Die Lampe leuchtet nicht. Was kann noch der Grund sein?",
+    "optionen": [
+     "Die Batterie ist leer.",
+     "Das Kabel ist zu bunt.",
+     "Der Tisch ist aus Holz."
+    ],
+    "loesung": "Die Batterie ist leer.",
+    "tipps": {
+     "Das Kabel ist zu bunt.": "Ohne Energie aus der Batterie fließt kein Strom.",
+     "Der Tisch ist aus Holz.": "Ohne Energie aus der Batterie fließt kein Strom."
+    },
+    "tipp": "Ohne Energie aus der Batterie fließt kein Strom."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist eine Batterie?",
+    "optionen": [
+     "ein Energiespeicher",
+     "ein Kabel",
+     "ein Schalter"
+    ],
+    "loesung": "ein Energiespeicher",
+    "tipps": {
+     "ein Kabel": "Sie liefert den Strom für den Stromkreis.",
+     "ein Schalter": "Sie liefert den Strom für den Stromkreis."
+    },
+    "tipp": "Sie liefert den Strom für den Stromkreis."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Woher kommt der Strom aus der Steckdose?",
+    "optionen": [
+     "aus Kraftwerken, z. B. Wind- oder Solarkraftwerken",
+     "aus dem Wasserhahn",
+     "aus der Luft im Zimmer"
+    ],
+    "loesung": "aus Kraftwerken, z. B. Wind- oder Solarkraftwerken",
+    "tipps": {
+     "aus dem Wasserhahn": "Er fließt durch lange Leitungen zu uns.",
+     "aus der Luft im Zimmer": "Er fließt durch lange Leitungen zu uns."
+    },
+    "tipp": "Er fließt durch lange Leitungen zu uns."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was zeigt ein Glühlämpchen im Stromkreis?",
+    "optionen": [
+     "ob Strom fließt",
+     "wie spät es ist",
+     "wie warm es ist"
+    ],
+    "loesung": "ob Strom fließt",
+    "tipps": {
+     "wie spät es ist": "Leuchtet es, fließt Strom.",
+     "wie warm es ist": "Leuchtet es, fließt Strom."
+    },
+    "tipp": "Leuchtet es, fließt Strom."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Kurzschluss?",
+    "optionen": [
+     "Der Strom nimmt eine Abkürzung ohne Lampe.",
+     "Ein sehr kurzes Kabel",
+     "Eine kaputte Batterie"
+    ],
+    "loesung": "Der Strom nimmt eine Abkürzung ohne Lampe.",
+    "tipps": {
+     "Ein sehr kurzes Kabel": "Dabei kann es heiß werden – gefährlich!",
+     "Eine kaputte Batterie": "Dabei kann es heiß werden – gefährlich!"
+    },
+    "tipp": "Dabei kann es heiß werden – gefährlich!"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Energie ist umweltfreundlich?",
+    "optionen": [
+     "Sonnenenergie",
+     "Kohle",
+     "Öl"
+    ],
+    "loesung": "Sonnenenergie",
+    "tipps": {
+     "Kohle": "Die Sonne scheint, ohne dass etwas verbrannt wird.",
+     "Öl": "Die Sonne scheint, ohne dass etwas verbrannt wird."
+    },
+    "tipp": "Die Sonne scheint, ohne dass etwas verbrannt wird."
    }
   ],
   "anwenden": [
@@ -298,6 +489,66 @@
      "Schere": "Welches Gerät hat ein Kabel oder eine Batterie?"
     },
     "tipp": "Welches Gerät hat ein Kabel oder eine Batterie?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Gerät braucht Strom?",
+    "optionen": [
+     "Tablet",
+     "Buch",
+     "Löffel"
+    ],
+    "loesung": "Tablet",
+    "tipps": {
+     "Buch": "Es muss aufgeladen werden.",
+     "Löffel": "Es muss aufgeladen werden."
+    },
+    "tipp": "Es muss aufgeladen werden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was tust du mit alten Batterien?",
+    "optionen": [
+     "in die Batterie-Sammelbox im Geschäft geben",
+     "in den Restmüll werfen",
+     "in den Garten werfen"
+    ],
+    "loesung": "in die Batterie-Sammelbox im Geschäft geben",
+    "tipps": {
+     "in den Restmüll werfen": "Batterien enthalten Stoffe, die der Umwelt schaden.",
+     "in den Garten werfen": "Batterien enthalten Stoffe, die der Umwelt schaden."
+    },
+    "tipp": "Batterien enthalten Stoffe, die der Umwelt schaden."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Kabel ist kaputt und man sieht die Drähte. Was tust du?",
+    "optionen": [
+     "Nicht anfassen und Erwachsenen Bescheid sagen",
+     "Mit Klebeband selbst reparieren",
+     "Daran ziehen"
+    ],
+    "loesung": "Nicht anfassen und Erwachsenen Bescheid sagen",
+    "tipps": {
+     "Mit Klebeband selbst reparieren": "Offene Drähte sind gefährlich.",
+     "Daran ziehen": "Offene Drähte sind gefährlich."
+    },
+    "tipp": "Offene Drähte sind gefährlich."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was spart Strom?",
+    "optionen": [
+     "Geräte ganz ausschalten statt Stand-by",
+     "Licht tagsüber anlassen",
+     "Tür vom Kühlschrank offen lassen"
+    ],
+    "loesung": "Geräte ganz ausschalten statt Stand-by",
+    "tipps": {
+     "Licht tagsüber anlassen": "Auch im Stand-by verbrauchen Geräte Strom.",
+     "Tür vom Kühlschrank offen lassen": "Auch im Stand-by verbrauchen Geräte Strom."
+    },
+    "tipp": "Auch im Stand-by verbrauchen Geräte Strom."
    }
   ]
  },

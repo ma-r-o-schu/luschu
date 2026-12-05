@@ -34,8 +34,8 @@
      "Spine": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
     "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
-    "bild": "🕷️",
-    "sprich": "Spinne"
+    "sprich": "Spinne",
+    "bild": "🕷️"
    },
    {
     "typ": "auswahl",
@@ -51,8 +51,8 @@
      "Sdern": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
     "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
-    "bild": "⭐",
-    "sprich": "Stern"
+    "sprich": "Stern",
+    "bild": "⭐"
    },
    {
     "typ": "auswahl",
@@ -100,8 +100,8 @@
      "Spigel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
     "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
-    "bild": "🪞",
-    "sprich": "Spiegel"
+    "sprich": "Spiegel",
+    "bild": "🪞"
    },
    {
     "typ": "auswahl",
@@ -133,8 +133,8 @@
      "Stain": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
     "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
-    "bild": "🪨",
-    "sprich": "Stein"
+    "sprich": "Stein",
+    "bild": "🪨"
    },
    {
     "typ": "auswahl",
@@ -166,8 +166,8 @@
      "Stieft": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
     "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
-    "bild": "✏️",
-    "sprich": "Stift"
+    "sprich": "Stift",
+    "bild": "✏️"
    },
    {
     "typ": "auswahl",
@@ -184,6 +184,108 @@
     },
     "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
     "sprich": "springen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Sport",
+     "Schport",
+     "Spoat"
+    ],
+    "loesung": "Sport",
+    "tipps": {
+     "Schport": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spoat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "Sport",
+    "bild": "🏃"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Stiefel",
+     "Schtiefel",
+     "Stifel"
+    ],
+    "loesung": "Stiefel",
+    "tipps": {
+     "Schtiefel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stifel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "Stiefel",
+    "bild": "🥾"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Spaß",
+     "Schpaß",
+     "Spas"
+    ],
+    "loesung": "Spaß",
+    "tipps": {
+     "Schpaß": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spas": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "Spaß",
+    "bild": "😄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Stadt",
+     "Schtadt",
+     "Stat"
+    ],
+    "loesung": "Stadt",
+    "tipps": {
+     "Schtadt": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "Stadt",
+    "bild": "🏙️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Spinat",
+     "Schpinat",
+     "Spienat"
+    ],
+    "loesung": "Spinat",
+    "tipps": {
+     "Schpinat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spienat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "Spinat",
+    "bild": "🥬"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Storch",
+     "Schtorch",
+     "Stoch"
+    ],
+    "loesung": "Storch",
+    "tipps": {
+     "Schtorch": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stoch": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "sprich": "Storch",
+    "bild": "🦢"
    }
   ],
   "vertiefen": [
@@ -235,7 +337,8 @@
      "schpielen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "spilen": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🏡"
    },
    {
     "typ": "luecke",
@@ -284,7 +387,8 @@
      "schtark": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
      "stak": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
     },
-    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🦁"
    },
    {
     "typ": "luecke",
@@ -352,6 +456,108 @@
     },
     "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
     "bild": "🧒"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir haben heute ___.",
+    "optionen": [
+     "Sport",
+     "Schport",
+     "Spoat"
+    ],
+    "loesung": "Sport",
+    "tipps": {
+     "Schport": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spoat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🏃"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ ist nass.",
+    "optionen": [
+     "Stiefel",
+     "Schtiefel",
+     "Stifel"
+    ],
+    "loesung": "Stiefel",
+    "tipps": {
+     "Schtiefel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stifel": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🥾"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das macht ___.",
+    "optionen": [
+     "Spaß",
+     "Schpaß",
+     "Spas"
+    ],
+    "loesung": "Spaß",
+    "tipps": {
+     "Schpaß": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spas": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "😄"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ist groß.",
+    "optionen": [
+     "Stadt",
+     "Schtadt",
+     "Stat"
+    ],
+    "loesung": "Stadt",
+    "tipps": {
+     "Schtadt": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🏙️"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich esse ___.",
+    "optionen": [
+     "Spinat",
+     "Schpinat",
+     "Spienat"
+    ],
+    "loesung": "Spinat",
+    "tipps": {
+     "Schpinat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Spienat": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🥬"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Der ___ klappert.",
+    "optionen": [
+     "Storch",
+     "Schtorch",
+     "Stoch"
+    ],
+    "loesung": "Storch",
+    "tipps": {
+     "Schtorch": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+     "Stoch": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    },
+    "tipp": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🦢"
    }
   ],
   "anwenden": [
@@ -382,7 +588,8 @@
     "fehlerwort": "schpielen",
     "richtig": "spielen",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🏡"
    },
    {
     "typ": "fehler_finden",
@@ -410,7 +617,8 @@
     "fehlerwort": "schtark",
     "richtig": "stark",
     "tipp": "Lies Wort für Wort und denk an die Regel.",
-    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st."
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🦁"
    },
    {
     "typ": "fehler_finden",
@@ -450,6 +658,66 @@
     "tipp": "Lies Wort für Wort und denk an die Regel.",
     "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
     "bild": "🧒"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir haben heute Schport.",
+    "fehlerwort": "Schport",
+    "richtig": "Sport",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🏃"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Schtiefel ist nass.",
+    "fehlerwort": "Schtiefel",
+    "richtig": "Stiefel",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🥾"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das macht Schpaß.",
+    "fehlerwort": "Schpaß",
+    "richtig": "Spaß",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "😄"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Schtadt ist groß.",
+    "fehlerwort": "Schtadt",
+    "richtig": "Stadt",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🏙️"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich esse Schpinat.",
+    "fehlerwort": "Schpinat",
+    "richtig": "Spinat",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🥬"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Der Schtorch klappert.",
+    "fehlerwort": "Schtorch",
+    "richtig": "Storch",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Am Anfang hörst du „schp“ oder „scht“, schreibst aber nur sp oder st.",
+    "bild": "🦢"
    }
   ]
  },

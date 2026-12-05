@@ -25,12 +25,12 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Laubbaum",
-     "Nadelbaum"
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
     ],
-    "loesung": "Laubbaum",
+    "loesung": "🍂 Laubbaum",
     "tipps": {
-     "Nadelbaum": "Dieser Baum hat Blätter."
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
     },
     "tipp": "Dieser Baum hat Blätter.",
     "satz": "Buche"
@@ -39,12 +39,12 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Nadelbaum",
-     "Laubbaum"
+     "🌲 Nadelbaum",
+     "🍂 Laubbaum"
     ],
-    "loesung": "Nadelbaum",
+    "loesung": "🌲 Nadelbaum",
     "tipps": {
-     "Laubbaum": "Dieser Baum hat Nadeln."
+     "🍂 Laubbaum": "Dieser Baum hat Nadeln."
     },
     "tipp": "Dieser Baum hat Nadeln.",
     "satz": "Fichte"
@@ -53,12 +53,12 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Laubbaum",
-     "Nadelbaum"
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
     ],
-    "loesung": "Laubbaum",
+    "loesung": "🍂 Laubbaum",
     "tipps": {
-     "Nadelbaum": "Dieser Baum hat Blätter."
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
     },
     "tipp": "Dieser Baum hat Blätter.",
     "satz": "Eiche"
@@ -67,12 +67,12 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Nadelbaum",
-     "Laubbaum"
+     "🌲 Nadelbaum",
+     "🍂 Laubbaum"
     ],
-    "loesung": "Nadelbaum",
+    "loesung": "🌲 Nadelbaum",
     "tipps": {
-     "Laubbaum": "Dieser Baum hat Nadeln."
+     "🍂 Laubbaum": "Dieser Baum hat Nadeln."
     },
     "tipp": "Dieser Baum hat Nadeln.",
     "satz": "Kiefer"
@@ -81,12 +81,12 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Laubbaum",
-     "Nadelbaum"
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
     ],
-    "loesung": "Laubbaum",
+    "loesung": "🍂 Laubbaum",
     "tipps": {
-     "Nadelbaum": "Dieser Baum hat Blätter."
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
     },
     "tipp": "Dieser Baum hat Blätter.",
     "satz": "Ahorn"
@@ -95,12 +95,12 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Nadelbaum",
-     "Laubbaum"
+     "🌲 Nadelbaum",
+     "🍂 Laubbaum"
     ],
-    "loesung": "Nadelbaum",
+    "loesung": "🌲 Nadelbaum",
     "tipps": {
-     "Laubbaum": "Dieser Baum hat Nadeln."
+     "🍂 Laubbaum": "Dieser Baum hat Nadeln."
     },
     "tipp": "Dieser Baum hat Nadeln.",
     "satz": "Tanne"
@@ -109,12 +109,12 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Laubbaum",
-     "Nadelbaum"
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
     ],
-    "loesung": "Laubbaum",
+    "loesung": "🍂 Laubbaum",
     "tipps": {
-     "Nadelbaum": "Dieser Baum hat Blätter."
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
     },
     "tipp": "Dieser Baum hat Blätter.",
     "satz": "Birke"
@@ -123,15 +123,113 @@
     "typ": "auswahl",
     "frage": "Laubbaum oder Nadelbaum?",
     "optionen": [
-     "Nadelbaum",
-     "Laubbaum"
+     "🌲 Nadelbaum",
+     "🍂 Laubbaum"
     ],
-    "loesung": "Nadelbaum",
+    "loesung": "🌲 Nadelbaum",
     "tipps": {
-     "Laubbaum": "Dieser Baum hat Nadeln."
+     "🍂 Laubbaum": "Dieser Baum hat Nadeln."
     },
     "tipp": "Dieser Baum hat Nadeln.",
     "satz": "Lärche"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
+    ],
+    "loesung": "🍂 Laubbaum",
+    "tipps": {
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Linde"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
+    ],
+    "loesung": "🍂 Laubbaum",
+    "tipps": {
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Kastanie"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "🌲 Nadelbaum",
+     "🍂 Laubbaum"
+    ],
+    "loesung": "🌲 Nadelbaum",
+    "tipps": {
+     "🍂 Laubbaum": "Dieser Baum hat Nadeln."
+    },
+    "tipp": "Dieser Baum hat Nadeln.",
+    "satz": "Eibe"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
+    ],
+    "loesung": "🍂 Laubbaum",
+    "tipps": {
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Esche"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "🌲 Nadelbaum",
+     "🍂 Laubbaum"
+    ],
+    "loesung": "🌲 Nadelbaum",
+    "tipps": {
+     "🍂 Laubbaum": "Dieser Baum hat Nadeln."
+    },
+    "tipp": "Dieser Baum hat Nadeln.",
+    "satz": "Douglasie"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
+    ],
+    "loesung": "🍂 Laubbaum",
+    "tipps": {
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Erle"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Laubbaum oder Nadelbaum?",
+    "optionen": [
+     "🍂 Laubbaum",
+     "🌲 Nadelbaum"
+    ],
+    "loesung": "🍂 Laubbaum",
+    "tipps": {
+     "🌲 Nadelbaum": "Dieser Baum hat Blätter."
+    },
+    "tipp": "Dieser Baum hat Blätter.",
+    "satz": "Weide"
    }
   ],
   "vertiefen": [
@@ -242,6 +340,81 @@
      "ein Pilz": "Pflanzen machen ihre Nahrung mit Sonnenlicht selbst."
     },
     "tipp": "Pflanzen machen ihre Nahrung mit Sonnenlicht selbst."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde die Nahrungskette.",
+    "teile": [
+     "Gras",
+     "Hase",
+     "Fuchs"
+    ],
+    "tipp": "Am Anfang steht die Pflanze."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde die Nahrungskette.",
+    "teile": [
+     "Blatt",
+     "Schnecke",
+     "Igel"
+    ],
+    "tipp": "Am Anfang steht die Pflanze."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bilde die Nahrungskette.",
+    "teile": [
+     "Samen",
+     "Maus",
+     "Eule"
+    ],
+    "tipp": "Am Anfang steht die Pflanze."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Baum trägt Eicheln?",
+    "optionen": [
+     "Eiche",
+     "Fichte",
+     "Birke"
+    ],
+    "loesung": "Eiche",
+    "tipps": {
+     "Fichte": "Der Name steckt schon im Wort.",
+     "Birke": "Der Name steckt schon im Wort."
+    },
+    "tipp": "Der Name steckt schon im Wort."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Baum hat Zapfen und Nadeln?",
+    "optionen": [
+     "Fichte",
+     "Buche",
+     "Linde"
+    ],
+    "loesung": "Fichte",
+    "tipps": {
+     "Buche": "Das ist ein Nadelbaum.",
+     "Linde": "Das ist ein Nadelbaum."
+    },
+    "tipp": "Das ist ein Nadelbaum."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was frisst der Specht?",
+    "optionen": [
+     "Insekten und Larven unter der Rinde",
+     "Gras",
+     "Fische"
+    ],
+    "loesung": "Insekten und Larven unter der Rinde",
+    "tipps": {
+     "Gras": "Er hämmert Löcher in die Rinde.",
+     "Fische": "Er hämmert Löcher in die Rinde."
+    },
+    "tipp": "Er hämmert Löcher in die Rinde."
    }
   ],
   "anwenden": [
@@ -334,6 +507,66 @@
      "Blätter anschauen": "Müll schadet Tieren und Pflanzen."
     },
     "tipp": "Müll schadet Tieren und Pflanzen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer arbeitet im Wald und kümmert sich um die Bäume?",
+    "optionen": [
+     "der Förster oder die Försterin",
+     "der Bäcker",
+     "der Pilot"
+    ],
+    "loesung": "der Förster oder die Försterin",
+    "tipps": {
+     "der Bäcker": "Er pflanzt Bäume und schützt den Wald.",
+     "der Pilot": "Er pflanzt Bäume und schützt den Wald."
+    },
+    "tipp": "Er pflanzt Bäume und schützt den Wald."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Warum soll man im Wald keine Pilze essen, die man nicht kennt?",
+    "optionen": [
+     "Viele Pilze sind giftig.",
+     "Pilze schmecken immer schlecht.",
+     "Pilze sind zu klein."
+    ],
+    "loesung": "Viele Pilze sind giftig.",
+    "tipps": {
+     "Pilze schmecken immer schlecht.": "Nur Fachleute erkennen giftige Pilze sicher.",
+     "Pilze sind zu klein.": "Nur Fachleute erkennen giftige Pilze sicher."
+    },
+    "tipp": "Nur Fachleute erkennen giftige Pilze sicher."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist ein Mischwald?",
+    "optionen": [
+     "ein Wald mit Laub- und Nadelbäumen",
+     "ein Wald nur mit Fichten",
+     "ein Park in der Stadt"
+    ],
+    "loesung": "ein Wald mit Laub- und Nadelbäumen",
+    "tipps": {
+     "ein Wald nur mit Fichten": "Gemischt heißt: beides.",
+     "ein Park in der Stadt": "Gemischt heißt: beides."
+    },
+    "tipp": "Gemischt heißt: beides."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert mit Laubbäumen im Herbst?",
+    "optionen": [
+     "Sie verlieren ihre Blätter.",
+     "Sie bekommen Nadeln.",
+     "Sie wachsen nicht mehr."
+    ],
+    "loesung": "Sie verlieren ihre Blätter.",
+    "tipps": {
+     "Sie bekommen Nadeln.": "Die Blätter werden bunt und fallen ab.",
+     "Sie wachsen nicht mehr.": "Die Blätter werden bunt und fallen ab."
+    },
+    "tipp": "Die Blätter werden bunt und fallen ab."
    }
   ]
  },

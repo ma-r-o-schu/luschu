@@ -21,46 +21,52 @@
  "bereiche": {
   "ueben": [
    {
-    "typ": "zahl",
-    "frage": "2 · 2 = ?",
-    "loesung": 4,
-    "tipp": "Nimm das erste Teil und kombiniere es mit allen 2 T-Shirts. Das machst du für alle 2 Hosen.",
-    "text": "Du hast 2 Hosen und 2 T-Shirts. Wie viele verschiedene Kombinationen gibt es?"
+    "typ": "gen",
+    "gen": "kombi"
    },
    {
-    "typ": "zahl",
-    "frage": "2 · 3 = ?",
-    "loesung": 6,
-    "tipp": "Nimm das erste Teil und kombiniere es mit allen 3 T-Shirts. Das machst du für alle 2 Hosen.",
-    "text": "Du hast 2 Hosen und 3 T-Shirts. Wie viele verschiedene Kombinationen gibt es?"
+    "typ": "gen",
+    "gen": "kombi"
    },
    {
-    "typ": "zahl",
-    "frage": "3 · 2 = ?",
-    "loesung": 6,
-    "tipp": "Nimm das erste Teil und kombiniere es mit allen 2 Waffeln. Das machst du für alle 3 Eissorten.",
-    "text": "Du hast 3 Eissorten und 2 Waffeln. Wie viele verschiedene Kombinationen gibt es?"
+    "typ": "gen",
+    "gen": "kombi"
    },
    {
-    "typ": "zahl",
-    "frage": "3 · 3 = ?",
-    "loesung": 9,
-    "tipp": "Nimm das erste Teil und kombiniere es mit allen 3 Beläge. Das machst du für alle 3 Brote.",
-    "text": "Du hast 3 Brote und 3 Beläge. Wie viele verschiedene Kombinationen gibt es?"
+    "typ": "gen",
+    "gen": "kombi"
    },
    {
-    "typ": "zahl",
-    "frage": "2 · 4 = ?",
-    "loesung": 8,
-    "tipp": "Nimm das erste Teil und kombiniere es mit allen 4 Schals. Das machst du für alle 2 Mützen.",
-    "text": "Du hast 2 Mützen und 4 Schals. Wie viele verschiedene Kombinationen gibt es?"
+    "typ": "gen",
+    "gen": "kombi"
    },
    {
-    "typ": "zahl",
-    "frage": "4 · 2 = ?",
-    "loesung": 8,
-    "tipp": "Nimm das erste Teil und kombiniere es mit allen 2 Becher. Das machst du für alle 4 Säfte.",
-    "text": "Du hast 4 Säfte und 2 Becher. Wie viele verschiedene Kombinationen gibt es?"
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
    }
   ],
   "vertiefen": [
@@ -135,6 +141,38 @@
     "loesung": 10,
     "tipp": "Zeichne 5 Punkte und verbinde jeden mit jedem.",
     "text": "5 Freunde geben sich alle einmal die Hand. Wie oft werden Hände geschüttelt?"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
+   },
+   {
+    "typ": "gen",
+    "gen": "kombi"
    }
   ]
  },

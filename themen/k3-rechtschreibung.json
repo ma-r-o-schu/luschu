@@ -25,110 +25,116 @@
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Mitsprechwort",
-     "Nachdenkwort",
-     "Merkwort"
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Mitsprechwort",
+    "loesung": "🗣️ Mitsprechwort",
     "tipps": {
-     "Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-     "Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
+     "🤔 Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
+     "🧠 Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
     },
     "tipp": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-    "satz": "Ameise"
+    "satz": "Ameise",
+    "bild": "🐜"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Mitsprechwort",
-     "Nachdenkwort",
-     "Merkwort"
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Mitsprechwort",
+    "loesung": "🗣️ Mitsprechwort",
     "tipps": {
-     "Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-     "Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
+     "🤔 Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
+     "🧠 Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
     },
     "tipp": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-    "satz": "Tomate"
+    "satz": "Tomate",
+    "bild": "🍅"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Mitsprechwort",
-     "Nachdenkwort",
-     "Merkwort"
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Mitsprechwort",
+    "loesung": "🗣️ Mitsprechwort",
     "tipps": {
-     "Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-     "Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
+     "🤔 Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
+     "🧠 Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
     },
     "tipp": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-    "satz": "Sofa"
+    "satz": "Sofa",
+    "bild": "🛋️"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Nachdenkwort",
-     "Mitsprechwort",
-     "Merkwort"
+     "🤔 Nachdenkwort",
+     "🗣️ Mitsprechwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Nachdenkwort",
+    "loesung": "🤔 Nachdenkwort",
     "tipps": {
-     "Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
-     "Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
+     "🗣️ Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
+     "🧠 Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
     },
     "tipp": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
-    "satz": "Hund"
+    "satz": "Hund",
+    "bild": "🐶"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Nachdenkwort",
-     "Mitsprechwort",
-     "Merkwort"
+     "🤔 Nachdenkwort",
+     "🗣️ Mitsprechwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Nachdenkwort",
+    "loesung": "🤔 Nachdenkwort",
     "tipps": {
-     "Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
-     "Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
+     "🗣️ Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
+     "🧠 Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
     },
     "tipp": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
-    "satz": "Bäume"
+    "satz": "Bäume",
+    "bild": "🌳"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Nachdenkwort",
-     "Mitsprechwort",
-     "Merkwort"
+     "🤔 Nachdenkwort",
+     "🗣️ Mitsprechwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Nachdenkwort",
+    "loesung": "🤔 Nachdenkwort",
     "tipps": {
-     "Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
-     "Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
+     "🗣️ Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
+     "🧠 Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
     },
     "tipp": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
-    "satz": "Wald"
+    "satz": "Wald",
+    "bild": "🌲"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Nachdenkwort",
-     "Mitsprechwort",
-     "Merkwort"
+     "🤔 Nachdenkwort",
+     "🗣️ Mitsprechwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Nachdenkwort",
+    "loesung": "🤔 Nachdenkwort",
     "tipps": {
-     "Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
-     "Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
+     "🗣️ Mitsprechwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
+     "🧠 Merkwort": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum)."
     },
     "tipp": "Nachdenkwort: Du musst nachdenken – verlängern (Hund – Hunde) oder ableiten (Bäume – Baum).",
     "satz": "Kälte"
@@ -137,81 +143,86 @@
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Merkwort",
-     "Mitsprechwort",
-     "Nachdenkwort"
+     "🧠 Merkwort",
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort"
     ],
-    "loesung": "Merkwort",
+    "loesung": "🧠 Merkwort",
     "tipps": {
-     "Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-     "Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
+     "🗣️ Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
+     "🤔 Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
     },
     "tipp": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-    "satz": "Vogel"
+    "satz": "Vogel",
+    "bild": "🐦"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Merkwort",
-     "Mitsprechwort",
-     "Nachdenkwort"
+     "🧠 Merkwort",
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort"
     ],
-    "loesung": "Merkwort",
+    "loesung": "🧠 Merkwort",
     "tipps": {
-     "Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-     "Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
+     "🗣️ Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
+     "🤔 Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
     },
     "tipp": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-    "satz": "Uhr"
+    "satz": "Uhr",
+    "bild": "⌚"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Merkwort",
-     "Mitsprechwort",
-     "Nachdenkwort"
+     "🧠 Merkwort",
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort"
     ],
-    "loesung": "Merkwort",
+    "loesung": "🧠 Merkwort",
     "tipps": {
-     "Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-     "Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
+     "🗣️ Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
+     "🤔 Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
     },
     "tipp": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-    "satz": "Vater"
+    "satz": "Vater",
+    "bild": "👨"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Merkwort",
-     "Mitsprechwort",
-     "Nachdenkwort"
+     "🧠 Merkwort",
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort"
     ],
-    "loesung": "Merkwort",
+    "loesung": "🧠 Merkwort",
     "tipps": {
-     "Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-     "Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
+     "🗣️ Mitsprechwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
+     "🤔 Nachdenkwort": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h)."
     },
     "tipp": "Merkwort: Die Schreibung kann man nicht hören oder ableiten – man muss sie sich merken (V, stummes h).",
-    "satz": "Zahn"
+    "satz": "Zahn",
+    "bild": "🦷"
    },
    {
     "typ": "auswahl",
     "frage": "Was für ein Wort ist das?",
     "optionen": [
-     "Mitsprechwort",
-     "Nachdenkwort",
-     "Merkwort"
+     "🗣️ Mitsprechwort",
+     "🤔 Nachdenkwort",
+     "🧠 Merkwort"
     ],
-    "loesung": "Mitsprechwort",
+    "loesung": "🗣️ Mitsprechwort",
     "tipps": {
-     "Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-     "Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
+     "🤔 Nachdenkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
+     "🧠 Merkwort": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se)."
     },
     "tipp": "Mitsprechwort: Du schreibst, was du deutlich sprichst (A-mei-se).",
-    "satz": "Limo"
+    "satz": "Limo",
+    "bild": "🥤"
    }
   ],
   "vertiefen": [
@@ -318,6 +329,97 @@
      "Heuser": "Nachdenkwort: Denk an „Haus“."
     },
     "tipp": "Nachdenkwort: Denk an „Haus“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig? Denk nach!",
+    "optionen": [
+     "Wand",
+     "Want"
+    ],
+    "loesung": "Wand",
+    "tipps": {
+     "Want": "Nachdenkwort: Denk an „Wände“."
+    },
+    "tipp": "Nachdenkwort: Denk an „Wände“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig? Denk nach!",
+    "optionen": [
+     "Zwerg",
+     "Zwerk"
+    ],
+    "loesung": "Zwerg",
+    "tipps": {
+     "Zwerk": "Nachdenkwort: Denk an „Zwerge“."
+    },
+    "tipp": "Nachdenkwort: Denk an „Zwerge“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig? Denk nach!",
+    "optionen": [
+     "Hände",
+     "Hende"
+    ],
+    "loesung": "Hände",
+    "tipps": {
+     "Hende": "Nachdenkwort: Denk an „Hand“."
+    },
+    "tipp": "Nachdenkwort: Denk an „Hand“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig? Denk nach!",
+    "optionen": [
+     "Sieb",
+     "Siep"
+    ],
+    "loesung": "Sieb",
+    "tipps": {
+     "Siep": "Nachdenkwort: Denk an „Siebe“."
+    },
+    "tipp": "Nachdenkwort: Denk an „Siebe“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig? Denk nach!",
+    "optionen": [
+     "Gräser",
+     "Greser"
+    ],
+    "loesung": "Gräser",
+    "tipps": {
+     "Greser": "Nachdenkwort: Denk an „Gras“."
+    },
+    "tipp": "Nachdenkwort: Denk an „Gras“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig? Denk nach!",
+    "optionen": [
+     "rund",
+     "runt"
+    ],
+    "loesung": "rund",
+    "tipps": {
+     "runt": "Nachdenkwort: Denk an „runde“."
+    },
+    "tipp": "Nachdenkwort: Denk an „runde“."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig? Denk nach!",
+    "optionen": [
+     "Träume",
+     "Treume"
+    ],
+    "loesung": "Träume",
+    "tipps": {
+     "Treume": "Nachdenkwort: Denk an „Traum“."
+    },
+    "tipp": "Nachdenkwort: Denk an „Traum“."
    }
   ],
   "anwenden": [
@@ -424,6 +526,97 @@
      "Hun": "„Huhn“ ist ein Merkwort – präg dir das Wortbild ein."
     },
     "tipp": "„Huhn“ ist ein Merkwort – präg dir das Wortbild ein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Merkwort: Welches Wort ist richtig?",
+    "optionen": [
+     "Vulkan",
+     "Fulkan"
+    ],
+    "loesung": "Vulkan",
+    "tipps": {
+     "Fulkan": "„Vulkan“ ist ein Merkwort – präg dir das Wortbild ein."
+    },
+    "tipp": "„Vulkan“ ist ein Merkwort – präg dir das Wortbild ein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Merkwort: Welches Wort ist richtig?",
+    "optionen": [
+     "Mehl",
+     "Mel"
+    ],
+    "loesung": "Mehl",
+    "tipps": {
+     "Mel": "„Mehl“ ist ein Merkwort – präg dir das Wortbild ein."
+    },
+    "tipp": "„Mehl“ ist ein Merkwort – präg dir das Wortbild ein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Merkwort: Welches Wort ist richtig?",
+    "optionen": [
+     "Fohlen",
+     "Folen"
+    ],
+    "loesung": "Fohlen",
+    "tipps": {
+     "Folen": "„Fohlen“ ist ein Merkwort – präg dir das Wortbild ein."
+    },
+    "tipp": "„Fohlen“ ist ein Merkwort – präg dir das Wortbild ein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Merkwort: Welches Wort ist richtig?",
+    "optionen": [
+     "Vogelnest",
+     "Fogelnest"
+    ],
+    "loesung": "Vogelnest",
+    "tipps": {
+     "Fogelnest": "„Vogelnest“ ist ein Merkwort – präg dir das Wortbild ein."
+    },
+    "tipp": "„Vogelnest“ ist ein Merkwort – präg dir das Wortbild ein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Merkwort: Welches Wort ist richtig?",
+    "optionen": [
+     "ohne",
+     "one"
+    ],
+    "loesung": "ohne",
+    "tipps": {
+     "one": "„ohne“ ist ein Merkwort – präg dir das Wortbild ein."
+    },
+    "tipp": "„ohne“ ist ein Merkwort – präg dir das Wortbild ein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Merkwort: Welches Wort ist richtig?",
+    "optionen": [
+     "Bahn",
+     "Ban"
+    ],
+    "loesung": "Bahn",
+    "tipps": {
+     "Ban": "„Bahn“ ist ein Merkwort – präg dir das Wortbild ein."
+    },
+    "tipp": "„Bahn“ ist ein Merkwort – präg dir das Wortbild ein."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Merkwort: Welches Wort ist richtig?",
+    "optionen": [
+     "Veilchen",
+     "Feilchen"
+    ],
+    "loesung": "Veilchen",
+    "tipps": {
+     "Feilchen": "„Veilchen“ ist ein Merkwort – präg dir das Wortbild ein."
+    },
+    "tipp": "„Veilchen“ ist ein Merkwort – präg dir das Wortbild ein."
    }
   ]
  },

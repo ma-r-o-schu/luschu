@@ -34,8 +34,8 @@
      "Bihne": "Das i ist lang – man schreibt ie."
     },
     "tipp": "Das i ist lang – man schreibt ie.",
-    "bild": "🐝",
-    "sprich": "Biene"
+    "sprich": "Biene",
+    "bild": "🐝"
    },
    {
     "typ": "auswahl",
@@ -51,8 +51,8 @@
      "Spihl": "Das i ist lang – man schreibt ie."
     },
     "tipp": "Das i ist lang – man schreibt ie.",
-    "bild": "🎲",
-    "sprich": "Spiel"
+    "sprich": "Spiel",
+    "bild": "🎲"
    },
    {
     "typ": "auswahl",
@@ -68,8 +68,8 @@
      "Brihf": "Das i ist lang – man schreibt ie."
     },
     "tipp": "Das i ist lang – man schreibt ie.",
-    "bild": "✉️",
-    "sprich": "Brief"
+    "sprich": "Brief",
+    "bild": "✉️"
    },
    {
     "typ": "auswahl",
@@ -85,8 +85,8 @@
      "Wihse": "Das i ist lang – man schreibt ie."
     },
     "tipp": "Das i ist lang – man schreibt ie.",
-    "bild": "🌼",
-    "sprich": "Wiese"
+    "sprich": "Wiese",
+    "bild": "🌼"
    },
    {
     "typ": "auswahl",
@@ -118,8 +118,8 @@
      "Kuuh": "Kuh hat ein stummes h am Ende – merk es dir."
     },
     "tipp": "Kuh hat ein stummes h am Ende – merk es dir.",
-    "bild": "🐄",
-    "sprich": "Kuh"
+    "sprich": "Kuh",
+    "bild": "🐄"
    },
    {
     "typ": "auswahl",
@@ -135,8 +135,8 @@
      "Zaan": "Zahn hat ein stummes h – merk es dir."
     },
     "tipp": "Zahn hat ein stummes h – merk es dir.",
-    "bild": "🦷",
-    "sprich": "Zahn"
+    "sprich": "Zahn",
+    "bild": "🦷"
    },
    {
     "typ": "auswahl",
@@ -152,8 +152,8 @@
      "Uur": "Uhr hat ein stummes h – merk es dir."
     },
     "tipp": "Uhr hat ein stummes h – merk es dir.",
-    "bild": "⌚",
-    "sprich": "Uhr"
+    "sprich": "Uhr",
+    "bild": "⌚"
    },
    {
     "typ": "auswahl",
@@ -185,8 +185,109 @@
      "Schuuh": "Schuh hat ein stummes h am Ende – merk es dir."
     },
     "tipp": "Schuh hat ein stummes h am Ende – merk es dir.",
-    "bild": "👟",
-    "sprich": "Schuh"
+    "sprich": "Schuh",
+    "bild": "👟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Tier",
+     "Tir",
+     "Tihr"
+    ],
+    "loesung": "Tier",
+    "tipps": {
+     "Tir": "Das i ist lang – man schreibt ie.",
+     "Tihr": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "sprich": "Tier",
+    "bild": "🐾"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Fieber",
+     "Fiber",
+     "Fihber"
+    ],
+    "loesung": "Fieber",
+    "tipps": {
+     "Fiber": "Das i ist lang – man schreibt ie.",
+     "Fihber": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "sprich": "Fieber"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Ziege",
+     "Zige",
+     "Zihge"
+    ],
+    "loesung": "Ziege",
+    "tipps": {
+     "Zige": "Das i ist lang – man schreibt ie.",
+     "Zihge": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "sprich": "Ziege",
+    "bild": "🐐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Huhn",
+     "Hun",
+     "Huun"
+    ],
+    "loesung": "Huhn",
+    "tipps": {
+     "Hun": "Huhn hat ein stummes h – merk es dir.",
+     "Huun": "Huhn hat ein stummes h – merk es dir."
+    },
+    "tipp": "Huhn hat ein stummes h – merk es dir.",
+    "sprich": "Huhn",
+    "bild": "🐔"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Mehl",
+     "Mel",
+     "Meel"
+    ],
+    "loesung": "Mehl",
+    "tipps": {
+     "Mel": "Mehl hat ein stummes h – merk es dir.",
+     "Meel": "Mehl hat ein stummes h – merk es dir."
+    },
+    "tipp": "Mehl hat ein stummes h – merk es dir.",
+    "sprich": "Mehl",
+    "bild": "🌾"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie schreibt man das Wort richtig?",
+    "optionen": [
+     "Bohne",
+     "Bone",
+     "Boone"
+    ],
+    "loesung": "Bohne",
+    "tipps": {
+     "Bone": "Bohne hat ein stummes h – merk es dir.",
+     "Boone": "Bohne hat ein stummes h – merk es dir."
+    },
+    "tipp": "Bohne hat ein stummes h – merk es dir.",
+    "sprich": "Bohne",
+    "bild": "🫘"
    }
   ],
   "vertiefen": [
@@ -357,6 +458,107 @@
     },
     "tipp": "Schuh hat ein stummes h am Ende – merk es dir.",
     "bild": "👟"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ schläft.",
+    "optionen": [
+     "Tier",
+     "Tir",
+     "Tihr"
+    ],
+    "loesung": "Tier",
+    "tipps": {
+     "Tir": "Das i ist lang – man schreibt ie.",
+     "Tihr": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🐾"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Ich habe ___.",
+    "optionen": [
+     "Fieber",
+     "Fiber",
+     "Fihber"
+    ],
+    "loesung": "Fieber",
+    "tipps": {
+     "Fiber": "Das i ist lang – man schreibt ie.",
+     "Fihber": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ meckert.",
+    "optionen": [
+     "Ziege",
+     "Zige",
+     "Zihge"
+    ],
+    "loesung": "Ziege",
+    "tipps": {
+     "Zige": "Das i ist lang – man schreibt ie.",
+     "Zihge": "Das i ist lang – man schreibt ie."
+    },
+    "tipp": "Das i ist lang – man schreibt ie.",
+    "bild": "🐐"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Das ___ legt ein Ei.",
+    "optionen": [
+     "Huhn",
+     "Hun",
+     "Huun"
+    ],
+    "loesung": "Huhn",
+    "tipps": {
+     "Hun": "Huhn hat ein stummes h – merk es dir.",
+     "Huun": "Huhn hat ein stummes h – merk es dir."
+    },
+    "tipp": "Huhn hat ein stummes h – merk es dir.",
+    "bild": "🐔"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Wir brauchen ___.",
+    "optionen": [
+     "Mehl",
+     "Mel",
+     "Meel"
+    ],
+    "loesung": "Mehl",
+    "tipps": {
+     "Mel": "Mehl hat ein stummes h – merk es dir.",
+     "Meel": "Mehl hat ein stummes h – merk es dir."
+    },
+    "tipp": "Mehl hat ein stummes h – merk es dir.",
+    "bild": "🌾"
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "text": "Die ___ ist grün.",
+    "optionen": [
+     "Bohne",
+     "Bone",
+     "Boone"
+    ],
+    "loesung": "Bohne",
+    "tipps": {
+     "Bone": "Bohne hat ein stummes h – merk es dir.",
+     "Boone": "Bohne hat ein stummes h – merk es dir."
+    },
+    "tipp": "Bohne hat ein stummes h – merk es dir.",
+    "bild": "🫘"
    }
   ],
   "anwenden": [
@@ -457,6 +659,65 @@
     "tipp": "Lies Wort für Wort und denk an die Regel.",
     "erklaerung": "Schuh hat ein stummes h am Ende – merk es dir.",
     "bild": "👟"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Tir schläft.",
+    "fehlerwort": "Tir",
+    "richtig": "Tier",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie.",
+    "bild": "🐾"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Ich habe Fiber.",
+    "fehlerwort": "Fiber",
+    "richtig": "Fieber",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Zige meckert.",
+    "fehlerwort": "Zige",
+    "richtig": "Ziege",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Das i ist lang – man schreibt ie.",
+    "bild": "🐐"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Das Hun legt ein Ei.",
+    "fehlerwort": "Hun",
+    "richtig": "Huhn",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Huhn hat ein stummes h – merk es dir.",
+    "bild": "🐔"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Wir brauchen Mel.",
+    "fehlerwort": "Mel",
+    "richtig": "Mehl",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Mehl hat ein stummes h – merk es dir.",
+    "bild": "🌾"
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+    "text": "Die Bone ist grün.",
+    "fehlerwort": "Bone",
+    "richtig": "Bohne",
+    "tipp": "Lies Wort für Wort und denk an die Regel.",
+    "erklaerung": "Bohne hat ein stummes h – merk es dir.",
+    "bild": "🫘"
    }
   ]
  },

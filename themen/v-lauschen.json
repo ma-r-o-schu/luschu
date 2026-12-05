@@ -27,8 +27,8 @@
     "typ": "auswahl",
     "frage": "Hör gut zu: Tasse – Kasse. Klingen die Wörter gleich oder anders?",
     "optionen": [
-     "👎 anders",
-     "👍 gleich"
+     "👍 gleich",
+     "👎 anders"
     ],
     "loesung": "👎 anders",
     "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
@@ -39,8 +39,8 @@
     "typ": "auswahl",
     "frage": "Hör gut zu: Maus – Maus. Klingen die Wörter gleich oder anders?",
     "optionen": [
-     "👎 anders",
-     "👍 gleich"
+     "👍 gleich",
+     "👎 anders"
     ],
     "loesung": "👍 gleich",
     "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
@@ -87,8 +87,8 @@
     "typ": "auswahl",
     "frage": "Hör gut zu: Kanne – Kanne. Klingen die Wörter gleich oder anders?",
     "optionen": [
-     "👎 anders",
-     "👍 gleich"
+     "👍 gleich",
+     "👎 anders"
     ],
     "loesung": "👍 gleich",
     "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
@@ -99,8 +99,8 @@
     "typ": "auswahl",
     "frage": "Hör gut zu: Bein – Wein. Klingen die Wörter gleich oder anders?",
     "optionen": [
-     "👎 anders",
-     "👍 gleich"
+     "👍 gleich",
+     "👎 anders"
     ],
     "loesung": "👎 anders",
     "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
@@ -123,8 +123,8 @@
     "typ": "auswahl",
     "frage": "Hör gut zu: Sonne – Sonne. Klingen die Wörter gleich oder anders?",
     "optionen": [
-     "👎 anders",
-     "👍 gleich"
+     "👍 gleich",
+     "👎 anders"
     ],
     "loesung": "👍 gleich",
     "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
@@ -147,8 +147,8 @@
     "typ": "auswahl",
     "frage": "Hör gut zu: Kuh – Schuh. Klingen die Wörter gleich oder anders?",
     "optionen": [
-     "👎 anders",
-     "👍 gleich"
+     "👍 gleich",
+     "👎 anders"
     ],
     "loesung": "👎 anders",
     "tipp": "Sprich beide Wörter langsam nach. Hörst du einen Unterschied?",
@@ -173,8 +173,8 @@
     "typ": "auswahl",
     "frage": "Wer macht „Muh“?",
     "optionen": [
+     "🐸 Frosch",
      "🐱 Katze",
-     "🦉 Eule",
      "🐄 Kuh"
     ],
     "loesung": "🐄 Kuh",
@@ -188,7 +188,7 @@
     "optionen": [
      "🐶 Hund",
      "🐷 Schwein",
-     "🐓 Hahn"
+     "🐱 Katze"
     ],
     "loesung": "🐶 Hund",
     "tipp": "Mach das Geräusch selbst: Wau wau. Welches Tier ist das?",
@@ -199,9 +199,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Miau“?",
     "optionen": [
-     "🐸 Frosch",
+     "🐷 Schwein",
      "🐱 Katze",
-     "🐑 Schaf"
+     "🐄 Kuh"
     ],
     "loesung": "🐱 Katze",
     "tipp": "Mach das Geräusch selbst: Miau. Welches Tier ist das?",
@@ -212,9 +212,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Määäh“?",
     "optionen": [
+     "🐱 Katze",
      "🐑 Schaf",
-     "🚂 Zug",
-     "🐱 Katze"
+     "🐸 Frosch"
     ],
     "loesung": "🐑 Schaf",
     "tipp": "Mach das Geräusch selbst: Määäh. Welches Tier ist das?",
@@ -225,9 +225,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Kikeriki“?",
     "optionen": [
-     "🐝 Biene",
      "🐓 Hahn",
-     "🐑 Schaf"
+     "🚂 Zug",
+     "🐝 Biene"
     ],
     "loesung": "🐓 Hahn",
     "tipp": "Mach das Geräusch selbst: Kikeriki. Welches Tier ist das?",
@@ -238,9 +238,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Quak“?",
     "optionen": [
+     "🦉 Eule",
      "🐸 Frosch",
-     "🐱 Katze",
-     "🐓 Hahn"
+     "🚂 Zug"
     ],
     "loesung": "🐸 Frosch",
     "tipp": "Mach das Geräusch selbst: Quak. Welches Tier ist das?",
@@ -251,9 +251,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Summ summ“?",
     "optionen": [
+     "🐷 Schwein",
      "🐝 Biene",
-     "🐑 Schaf",
-     "🦉 Eule"
+     "🐱 Katze"
     ],
     "loesung": "🐝 Biene",
     "tipp": "Mach das Geräusch selbst: Summ summ. Welches Tier ist das?",
@@ -264,9 +264,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Grunz“?",
     "optionen": [
-     "🐶 Hund",
+     "🐑 Schaf",
      "🐷 Schwein",
-     "🦉 Eule"
+     "🐱 Katze"
     ],
     "loesung": "🐷 Schwein",
     "tipp": "Mach das Geräusch selbst: Grunz. Welches Tier ist das?",
@@ -277,9 +277,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Huhu“?",
     "optionen": [
+     "🐱 Katze",
      "🐸 Frosch",
-     "🦉 Eule",
-     "🚂 Zug"
+     "🦉 Eule"
     ],
     "loesung": "🦉 Eule",
     "tipp": "Mach das Geräusch selbst: Huhu. Welches Tier ist das?",
@@ -290,9 +290,9 @@
     "typ": "auswahl",
     "frage": "Wer macht „Tuut tuut“?",
     "optionen": [
-     "🐝 Biene",
-     "🚂 Zug",
-     "🐄 Kuh"
+     "🐓 Hahn",
+     "🐑 Schaf",
+     "🚂 Zug"
     ],
     "loesung": "🚂 Zug",
     "tipp": "Mach das Geräusch selbst: Tuut tuut. Welches Tier ist das?",
@@ -306,8 +306,8 @@
     "frage": "Wie viele Wörter hat der Satz? Ich esse Eis.",
     "optionen": [
      "3",
-     "2",
-     "4"
+     "4",
+     "2"
     ],
     "loesung": "3",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
@@ -318,9 +318,9 @@
     "typ": "auswahl",
     "frage": "Wie viele Wörter hat der Satz? Der Hund bellt.",
     "optionen": [
+     "4",
      "3",
-     "2",
-     "4"
+     "2"
     ],
     "loesung": "3",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
@@ -332,8 +332,8 @@
     "frage": "Wie viele Wörter hat der Satz? Mama lacht.",
     "optionen": [
      "2",
-     "1",
-     "3"
+     "3",
+     "1"
     ],
     "loesung": "2",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
@@ -344,9 +344,9 @@
     "typ": "auswahl",
     "frage": "Wie viele Wörter hat der Satz? Ich spiele mit dem Ball.",
     "optionen": [
+     "6",
      "4",
-     "5",
-     "6"
+     "5"
     ],
     "loesung": "5",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
@@ -357,9 +357,9 @@
     "typ": "auswahl",
     "frage": "Wie viele Wörter hat der Satz? Die Sonne scheint.",
     "optionen": [
+     "2",
      "3",
-     "4",
-     "2"
+     "4"
     ],
     "loesung": "3",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
@@ -370,9 +370,9 @@
     "typ": "auswahl",
     "frage": "Wie viele Wörter hat der Satz? Tim malt ein Haus.",
     "optionen": [
-     "3",
+     "5",
      "4",
-     "5"
+     "3"
     ],
     "loesung": "4",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
@@ -384,8 +384,8 @@
     "frage": "Wie viele Wörter hat der Satz? Wir singen.",
     "optionen": [
      "1",
-     "3",
-     "2"
+     "2",
+     "3"
     ],
     "loesung": "2",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
@@ -396,14 +396,92 @@
     "typ": "auswahl",
     "frage": "Wie viele Wörter hat der Satz? Die Katze trinkt Milch.",
     "optionen": [
-     "3",
      "5",
+     "3",
      "4"
     ],
     "loesung": "4",
     "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
     "bild": "🗣️",
     "satz": "Die Katze trinkt Milch."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Ich bin müde.",
+    "optionen": [
+     "4",
+     "3",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Ich bin müde."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Oma backt einen Kuchen.",
+    "optionen": [
+     "4",
+     "5",
+     "3"
+    ],
+    "loesung": "4",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Oma backt einen Kuchen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Wir fahren mit dem Bus.",
+    "optionen": [
+     "6",
+     "5",
+     "4"
+    ],
+    "loesung": "5",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Wir fahren mit dem Bus."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Komm her.",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Komm her."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Der Ball ist rot.",
+    "optionen": [
+     "3",
+     "4",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Der Ball ist rot."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Wörter hat der Satz? Papa liest mir ein Buch vor.",
+    "optionen": [
+     "5",
+     "7",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Sprich den Satz langsam und klatsch bei jedem Wort.",
+    "bild": "🗣️",
+    "satz": "Papa liest mir ein Buch vor."
    }
   ]
  },
