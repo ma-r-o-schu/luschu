@@ -205,6 +205,8 @@ details.erz summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;
 <div id="print"></div>
 <script src="generatoren.js"></script>
 <script src="i18n-erzieher.js"></script>
+<script src="i18n-ui.js"></script>
+<script src="i18n-erzieher-ru.js"></script>
 <script>
 (() => {
 /* ================= Einstellungen ================= */
@@ -242,7 +244,7 @@ function freschBadge(t){
 }
 
 /* ================= Sprache (Eltern/Erzieher-Hinweise, Glossar) ================= */
-const SPRACHEN = { de: "Deutsch", en: "English", tr: "Türkçe", uk: "Українська" };
+const SPRACHEN = { de: "Deutsch", en: "English", tr: "Türkçe", uk: "Українська", ru: "Русский" };
 const SPRKEY = "luschu_sprache";
 function sprache(){ try { return localStorage.getItem(SPRKEY) || "de"; } catch(e) { return "de"; } }
 function setSprache(s){ try { localStorage.setItem(SPRKEY, s); } catch(e) {} }
@@ -311,7 +313,7 @@ function viewStart(){
   <div class="grid">${KLASSEN.map(([k, name]) => { const n = THEMEN.filter(t => String(t.klasse) === k).length;
     return `<a class="tile${n ? "" : " off"}" href="#k-${k}" style="--c:${["#f2b705","#5fb0e0","#2f6fd6","#d9622b","#2e8b57"][KLASSEN.findIndex(x => x[0] === k)]}"><span class="big">${esc(name)}</span><span class="sub">${n ? n + (n === 1 ? " Thema" : " Themen") : "kommt bald"}</span></a>`; }).join("")}</div>
   <h2 class="fach">Für alle Klassen</h2><div class="grid"><a class="tile" href="#lernwoerter" style="--c:#f2b705"><span class="big" style="font-size:24px">Lernwörter der Woche</span><span class="sub">eigene Wörter eintragen und üben</span></a></div>
-  <h2 class="fach">Für Eltern &amp; Betreuende</h2><div class="grid"><a class="tile eltern-tile" href="#erzieher" style="--c:#5d6b7a"><span class="big" style="font-size:24px">Hinweise und Arbeitsblätter</span><span class="sub">Erklärungen, Lösungen und Druckblätter</span></a></div>
+  <h2 class="fach">${esc(ui("start_titel"))}</h2><div class="grid"><a class="tile eltern-tile" href="#erzieher" style="--c:#5d6b7a"><span class="big" style="font-size:24px">${esc(ui("start_titel"))}</span><span class="sub">${esc(ui("start_sub"))}</span></a></div>
   ${last.length ? `<h2 class="fach">Zuletzt geübt</h2><div class="grid">${last.map(tile).join("")}</div>` : ""}`;
 }
 function tile(t, step){ const f = FACH[t.fach] || FACH.deutsch;
@@ -356,10 +358,10 @@ function paneErklaeren(t){
      <strong>${esc(v.titel || "Erklärvideo")}</strong>${v.kanal ? `<br><span style="opacity:.9">${esc(v.kanal)}</span>` : ""}
      <small>Erst nach dem Tippen wird das Video von YouTube (Google) geladen. Dabei werden Daten an YouTube übertragen. Mehr in der Datenschutzerklärung.</small></div></div>` : ""}
    <button class="go" data-go>Los geht's: Üben →</button>
-   ${t.erzieherHinweis ? `<details class="erz"><summary>Hinweis für Eltern &amp; Betreuende</summary>${langSwitch()}<p data-eh>${esc(hinweisText(t))}</p></details>` : ""}`;
+   ${t.erzieherHinweis ? `<details class="erz"><summary>${esc(ui("eh_label"))}</summary>${langSwitch()}<p data-eh>${esc(hinweisText(t))}</p></details>` : ""}`;
   p.querySelector(".say").onclick = () => speak(t.merksatz + ". " + (t.beispiele || []).join(", "));
   p.querySelector("[data-go]").onclick = () => viewThema(t.id, "ueben");
-  if (t.erzieherHinweis) bindLangSwitch(p, () => { p.querySelector("[data-eh]").textContent = hinweisText(t); p.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === sprache())); });
+  if (t.erzieherHinweis) bindLangSwitch(p, () => route());
   const pl = p.querySelector(".play");
   if (pl) pl.onclick = () => { track("video/" + t.id); $("#vid").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.youtubeId)}?autoplay=1&rel=0" title="${esc(v.titel || "Erklärvideo")}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; };
 }
@@ -582,75 +584,88 @@ function lernstand(){
 }
 /* ================= Für Eltern & Betreuende ================= */
 // Aufbau wie für die Kinder: Start → Klasse → Thema. Jede Zeile zeigt Merksatz, Hinweis und Arbeitsblatt.
+// Alle Oberflächentexte kommen aus LUSCHU_UI (i18n-ui.js) und wechseln mit der Sprache.
 const ELTERN_FARBE = { v: "#f2b705", "1": "#5fb0e0", "2": "#2f6fd6", "3": "#d9622b", "4": "#2e8b57" };
-function sprachWechsel(root){
-  bindLangSwitch(root, () => {
-    root.querySelectorAll("[data-row]").forEach(row => {
-      const t = byId(row.dataset.row), eh = row.querySelector("[data-eh]");
-      if (eh && t) { eh.textContent = hinweisText(t); eh.lang = sprache(); }
-    });
-    root.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === sprache())));
-  });
+function ui(k, vars){
+  const s = sprache(), dict = (window.LUSCHU_UI || {});
+  let x = (dict[s] && dict[s][k] !== undefined) ? dict[s][k] : (dict.de || {})[k];
+  if (vars && typeof x === "string") for (const [a, b] of Object.entries(vars)) x = x.replace("{" + a + "}", b);
+  return x;
 }
+// Pluralform: uk/ru haben drei Formen, die übrigen Sprachen nur Einzahl und Mehrzahl.
+function plural(n, forms){
+  const s = sprache();
+  if (s === "uk" || s === "ru") {
+    const m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return forms[0];
+    if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return forms[1];
+    return forms[2];
+  }
+  return n === 1 ? forms[0] : forms[1];
+}
+const fachName = fk => ui("fach_" + fk);
+const klasseName = k => ui("klasse_" + k);
+// Sprachwechsel baut die Seite neu auf, damit auch Überschriften und Knöpfe umschalten.
+function sprachWechsel(root){ bindLangSwitch(root, () => { const y = window.scrollY; route(); window.scrollTo(0, y); }); }
 function elternRow(t){
   const f = FACH[t.fach] || FACH.deutsch;
   return `<article class="card erow ${f.cls}" data-row="${esc(t.id)}">
     <div class="erow-head">${t.icon ? `<span class="erow-ic" aria-hidden="true">${esc(t.icon)}</span>` : ""}
       <div><h3>${esc(t.titel)}</h3>${freschBadge(t)}${t.passtZu ? `<small>${esc(t.passtZu)}</small>` : ""}</div></div>
-    ${t.merksatz ? `<p class="erow-merk"><b>Merksatz für Ihr Kind:</b> ${esc(t.merksatz)}</p>` : ""}
-    ${t.erzieherHinweis ? `<details class="erz"><summary>Hinweis für Eltern &amp; Betreuende</summary><p data-eh lang="${sprache()}">${esc(hinweisText(t))}</p></details>` : ""}
-    <div class="erow-act"><a class="pill" href="#t-${esc(t.id)}">Thema öffnen</a><button class="pill" data-p="${esc(t.id)}" aria-label="Arbeitsblatt zu ${esc(t.titel)} drucken">${PRINT}Arbeitsblatt drucken</button></div>
+    ${t.merksatz ? `<p class="erow-merk"><b>${esc(ui("merksatz_label"))}</b> ${esc(t.merksatz)}</p>` : ""}
+    ${t.erzieherHinweis ? `<details class="erz"><summary>${esc(ui("eh_label"))}</summary><p data-eh lang="${sprache()}">${esc(hinweisText(t))}</p></details>` : ""}
+    <div class="erow-act"><a class="pill" href="#t-${esc(t.id)}">${esc(ui("oeffnen"))}</a><button class="pill" data-p="${esc(t.id)}" aria-label="${esc(ui("drucken_aria", { t: t.titel }))}">${PRINT}${esc(ui("drucken"))}</button></div>
   </article>`;
 }
 function viewErzieher(){
   setBack("#start"); app.className = "";
   const ls = lernstand();
-  app.innerHTML = `<h1>Für Eltern &amp; Betreuende</h1>
-   <p class="lead">Zu jedem Thema gibt es eine kurze Erklärung, einen Hinweis für Erwachsene und ein Arbeitsblatt mit Lösungen.</p>
-   <h2 class="fach">Sprache der Hinweise</h2>${langSwitch()}
+  app.innerHTML = `<h1>${esc(ui("eltern_titel"))}</h1>
+   <p class="lead">${esc(ui("eltern_lead"))}</p>
+   <h2 class="fach">${esc(ui("sprache_label"))}</h2>${langSwitch()}
    <section class="card eltern-box" aria-labelledby="h-ablauf">
-     <h2 id="h-ablauf">So können Sie helfen</h2>
+     <h2 id="h-ablauf">${esc(ui("helfen_titel"))}</h2>
      <ol>
-       <li>Gemeinsam die Erklärung im Thema lesen.</li>
-       <li>Den Hinweis für Erwachsene lesen. Die Sprache lässt sich oben umschalten.</li>
-       <li>Das Kind üben lassen. Den Weg loben, nicht nur das Ergebnis.</li>
+       <li>${esc(ui("helfen_1"))}</li>
+       <li>${esc(ui("helfen_2"))}</li>
+       <li>${esc(ui("helfen_3"))}</li>
      </ol>
    </section>
    <section aria-labelledby="h-klassen">
-     <h2 class="fach" id="h-klassen">Themen nach Klasse</h2>
-     <div class="grid">${KLASSEN.map(([k, name]) => { const n = THEMEN.filter(t => String(t.klasse) === k).length;
-       return `<a class="tile eltern-tile${n ? "" : " off"}" href="#eltern-${k}" style="--c:${ELTERN_FARBE[k]}"><span class="big">${esc(name)}</span><span class="sub">${n ? n + (n === 1 ? " Thema" : " Themen") : "kommt bald"}</span></a>`; }).join("")}</div>
+     <h2 class="fach" id="h-klassen">${esc(ui("klassen_titel"))}</h2>
+     <div class="grid">${KLASSEN.map(([k]) => { const n = THEMEN.filter(t => String(t.klasse) === k).length;
+       return `<a class="tile eltern-tile${n ? "" : " off"}" href="#eltern-${k}" style="--c:${ELTERN_FARBE[k]}"><span class="big">${esc(klasseName(k))}</span><span class="sub">${n ? n + " " + plural(n, ui("thema")) : esc(ui("kommt_bald"))}</span></a>`; }).join("")}</div>
    </section>
    <section aria-labelledby="h-nachschlagen">
-     <h2 class="fach" id="h-nachschlagen">Nachschlagen</h2>
-     <div class="grid"><a class="tile eltern-tile" href="#glossar" style="--c:#5d6b7a"><span class="big" style="font-size:24px">Glossar</span><span class="sub">alle Begriffe und Merksätze</span></a></div>
+     <h2 class="fach" id="h-nachschlagen">${esc(ui("nachschlagen"))}</h2>
+     <div class="grid"><a class="tile eltern-tile" href="#glossar" style="--c:#5d6b7a"><span class="big" style="font-size:24px">${esc(ui("glossar"))}</span><span class="sub">${esc(ui("glossar_sub"))}</span></a></div>
      <div class="card fresch-box">
-       <h3>Die 5 FRESCH-Strategien</h3>
-       <p class="lead" style="margin:4px 0 10px">So nennt die Schule die Rechtschreibstrategien. Es sind dieselben Begriffe und Symbole wie im Unterricht.</p>
-       <div class="freschlegende">${FRESCH_ORDER.map(k => { const s = FRESCH[k]; return `<div><span class="fi" aria-hidden="true">${s.icon}</span><div><b>${esc(s.name)}</b><span>${esc(s.kurz)}</span></div></div>`; }).join("")}</div>
+       <h3>${esc(ui("fresch_titel"))}</h3>
+       <p class="lead" style="margin:4px 0 10px">${esc(ui("fresch_lead"))}</p>
+       <div class="freschlegende">${FRESCH_ORDER.map(k => { const s = FRESCH[k]; return `<div><span class="fi" aria-hidden="true">${s.icon}</span><div><b>${esc(s.name)}</b><span>${esc(ui("fk_" + k))}</span></div></div>`; }).join("")}</div>
      </div>
    </section>
    <section class="card fortschritt" aria-labelledby="h-fortschritt">
-     <h2 id="h-fortschritt">Fortschritt auf diesem Gerät</h2>
-     <div class="lernstand"><div><b>${ls.started}</b><span>von ${ls.total} Themen begonnen</span></div><div><b>${ls.done}</b><span>vollständig mit 3 Sternen geschafft</span></div>
-     <button class="ghost" id="lsReset" aria-label="Übungsfortschritt auf diesem Gerät zurücksetzen">Fortschritt zurücksetzen</button></div>
+     <h2 id="h-fortschritt">${esc(ui("fortschritt_titel"))}</h2>
+     <div class="lernstand"><div><b>${ls.started}</b><span>${esc(ui("fort_begonnen", { total: ls.total }))}</span></div><div><b>${ls.done}</b><span>${esc(ui("fort_fertig"))}</span></div>
+     <button class="ghost" id="lsReset" aria-label="${esc(ui("reset_aria"))}">${esc(ui("reset_btn"))}</button></div>
    </section>`;
   sprachWechsel(app);
-  $("#lsReset").onclick = () => { if (confirm("Den Übungsfortschritt (Sterne) auf diesem Gerät wirklich löschen? Das kann nicht rückgängig gemacht werden.")) { try { localStorage.removeItem(KEY); } catch(e) {} viewErzieher(); } };
+  $("#lsReset").onclick = () => { if (confirm(ui("reset_confirm"))) { try { localStorage.removeItem(KEY); } catch(e) {} viewErzieher(); } };
 }
 function viewElternKlasse(k){
   setBack("#erzieher"); app.className = "";
-  const name = (KLASSEN.find(x => x[0] === k) || [k, k + ". Klasse"])[1];
+  const name = KLASSEN.some(x => x[0] === k) ? klasseName(k) : k;
   const list = THEMEN.filter(t => String(t.klasse) === k);
   const body = Object.entries(FACH).map(([fk, f]) => {
     const ts = list.filter(t => t.fach === fk).sort((a, b) => (a.reihe || 99) - (b.reihe || 99));
     if (!ts.length) return "";
-    return `<h2 class="fach ${f.cls}">${ICON[fk]}${f.name}</h2><div class="elist">${ts.map(elternRow).join("")}</div>`;
+    return `<h2 class="fach ${f.cls}">${ICON[fk]}${esc(fachName(fk))}</h2><div class="elist">${ts.map(elternRow).join("")}</div>`;
   }).join("");
   app.innerHTML = `<h1>${esc(name)}</h1>
-    <p class="lead">Hinweise für Eltern und Betreuende. Jedes Thema hat ein Arbeitsblatt zum Ausdrucken.</p>
-    <h2 class="fach">Sprache der Hinweise</h2>${langSwitch()}
-    ${body || `<p class="empty">Hier kommen bald Themen dazu.</p>`}`;
+    <p class="lead">${esc(ui("klasse_lead"))}</p>
+    <h2 class="fach">${esc(ui("sprache_label"))}</h2>${langSwitch()}
+    ${body || `<p class="empty">${esc(ui("leer"))}</p>`}`;
   app.querySelectorAll("[data-p]").forEach(b => b.onclick = () => printSheet(byId(b.dataset.p)));
   sprachWechsel(app);
 }
@@ -661,14 +676,14 @@ function viewGlossar(q){
   q = (q || "").toLowerCase();
   const list = THEMEN.slice().sort((a, b) => (a.klasse === "v" ? "0" : a.klasse).localeCompare(b.klasse === "v" ? "0" : b.klasse) || a.titel.localeCompare(b.titel, "de"))
     .filter(t => !q || t.titel.toLowerCase().includes(q) || (t.merksatz || "").toLowerCase().includes(q) || (t.passtZu || "").toLowerCase().includes(q));
-  app.innerHTML = `<h1>Glossar</h1><p class="lead">Alle Begriffe und Merksätze zum Nachschlagen – ohne erst eine Übung zu starten.</p>
+  app.innerHTML = `<h1>${esc(ui("glossar"))}</h1><p class="lead">${esc(ui("glossar_lead"))}</p>
    ${langSwitch()}
-   <input class="glossuche" id="gsuche" type="search" placeholder="Begriff suchen, z. B. Verlängern, Fälle, Stellenwert …" value="${esc(q)}" aria-label="Glossar durchsuchen">
+   <input class="glossuche" id="gsuche" type="search" placeholder="${esc(ui("glossar_suche_ph"))}" value="${esc(q)}" aria-label="${esc(ui("glossar_aria"))}">
    <div class="glosslist">${list.length ? list.map(t => { const f = FACH[t.fach] || FACH.deutsch; return `<div class="card ${f.cls}"><h3>${esc(t.titel)}${freschBadge(t)}</h3>
-     <small>${klName(t.klasse)} · ${f.name}${t.passtZu ? " · " + esc(t.passtZu) : ""}</small>
+     <small>${esc(klasseName(t.klasse))} · ${esc(fachName(t.fach))}${t.passtZu ? " · " + esc(t.passtZu) : ""}</small>
      <p style="margin:0 0 6px">${esc(t.merksatz || "")}</p>
      ${t.erzieherHinweis ? `<p class="lead" style="margin:0" data-eh data-row="${esc(t.id)}">${esc(hinweisText(t))}</p>` : ""}
-     <a class="pill" href="#t-${esc(t.id)}" style="margin-top:8px;display:inline-block">Zur Übung →</a></div>`; }).join("") : `<p class="empty">Kein Treffer. Versuch einen anderen Suchbegriff.</p>`}</div>`;
+     <a class="pill" href="#t-${esc(t.id)}" style="margin-top:8px;display:inline-block">${esc(ui("zur_uebung"))}</a></div>`; }).join("") : `<p class="empty">${esc(ui("kein_treffer"))}</p>`}</div>`;
   $("#gsuche").oninput = e => { const val = e.target.value, pos = e.target.selectionStart; viewGlossar(val); const inp = $("#gsuche"); inp.value = val; inp.focus(); inp.setSelectionRange(pos, pos); };
   bindLangSwitch(app, () => viewGlossar($("#gsuche") ? $("#gsuche").value : q));
 }
