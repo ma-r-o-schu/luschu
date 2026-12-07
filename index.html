@@ -119,6 +119,23 @@ details.erz summary{font-weight:700;cursor:pointer}
 .erzl .card{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-left:8px solid var(--c);padding:16px 18px}
 .erzl .card div{flex:1;min-width:240px}
 .erzl small{color:var(--soft);display:block}
+.fresch{display:inline-flex;align-items:center;gap:6px;background:var(--bg);border-radius:12px;padding:5px 12px;font-size:15px;font-weight:700;margin:10px 0 0}
+.fresch .fi{font-size:18px}
+.freschlegende{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 18px}
+.freschlegende div{flex:1;min-width:190px;background:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start}
+.freschlegende .fi{font-size:22px;line-height:1}
+.freschlegende b{display:block;font-size:15px}
+.freschlegende span{color:var(--soft);font-size:13px}
+.langsw{display:flex;gap:6px;align-items:center;margin:14px 0;flex-wrap:wrap}
+.langsw button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:6px 14px;font-weight:700;font-size:15px;min-height:40px}
+.langsw button[aria-pressed=true]{background:var(--c);color:#fff;border-color:var(--c)}
+.glossuche{width:100%;font:inherit;font-size:19px;border:3px solid var(--line);border-radius:14px;padding:10px 16px;margin-bottom:16px}
+.glosslist{display:flex;flex-direction:column;gap:10px}
+.glosslist .card{border-left:8px solid var(--c);padding:14px 18px}
+.glosslist h3{margin:0 0 4px;font-size:18px}
+.glosslist small{color:var(--soft);display:block;margin-bottom:6px}
+.updbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);color:#fff;padding:12px 18px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;font-weight:700}
+.updbar button{border:0;background:var(--c);color:#fff;border-radius:12px;padding:8px 16px;min-height:44px;font-weight:700}
 footer{max-width:980px;margin:0 auto;padding:10px 18px 30px;color:var(--soft);font-size:14px}
 footer a{color:var(--soft)}
 .empty{color:var(--soft);font-style:italic}
@@ -160,6 +177,7 @@ footer a{color:var(--soft)}
 </footer>
 <div id="print"></div>
 <script src="generatoren.js"></script>
+<script src="i18n-erzieher.js"></script>
 <script>
 (() => {
 /* ================= Einstellungen ================= */
@@ -179,6 +197,41 @@ const ICON = {
 };
 const FACH = {deutsch:{name:"Deutsch",cls:"de"},mathe:{name:"Mathe",cls:"ma"},hsu:{name:"HSU",cls:"hs"},motorik:{name:"Malen und Schreiben",cls:"mo"},englisch:{name:"Englisch",cls:"en"}};
 const BEREICHE = [["erklaeren","Erklären"],["ueben","Üben"],["vertiefen","Vertiefen"],["anwenden","Anwenden"]];
+
+/* ================= FRESCH-Strategien ================= */
+// Freiburger Rechtschreibschule: 5 Strategien, die Kinder auch aus dem Unterricht kennen.
+const FRESCH = {
+  schwingen:   { icon: "👏", name: "Schwingen",            kurz: "Das Wort in Silben sprechen und klatschen – so hört man jeden Baustein." },
+  verlaengern: { icon: "📏", name: "Verlängern",            kurz: "Das Wort länger machen (Mehrzahl, -en, -e) – dann hört man den unklaren Buchstaben." },
+  ableiten:    { icon: "🔗", name: "Ableiten",              kurz: "Ein verwandtes Wort suchen – daraus ergibt sich die richtige Schreibweise." },
+  merken:      { icon: "📌", name: "Merken",                kurz: "Manche Wörter muss man sich einfach einprägen – keine Regel hilft hier." },
+  grossklein:  { icon: "🔠", name: "Groß- und Kleinschreibung", kurz: "Nomen, Satzanfänge und Eigennamen werden großgeschrieben." }
+};
+const FRESCH_ORDER = ["schwingen", "verlaengern", "ableiten", "merken", "grossklein"];
+function freschBadge(t){
+  if (!t.fresch || t.fresch === "uebersicht") return "";
+  const s = FRESCH[t.fresch]; if (!s) return "";
+  return `<div class="fresch" title="FRESCH-Strategie: ${esc(s.name)}"><span class="fi" aria-hidden="true">${s.icon}</span>${esc(s.name)}</div>`;
+}
+
+/* ================= Sprache (Eltern/Erzieher-Hinweise, Glossar) ================= */
+const SPRACHEN = { de: "Deutsch", en: "English", tr: "Türkçe", uk: "Українська" };
+const SPRKEY = "luschu_sprache";
+function sprache(){ try { return localStorage.getItem(SPRKEY) || "de"; } catch(e) { return "de"; } }
+function setSprache(s){ try { localStorage.setItem(SPRKEY, s); } catch(e) {} }
+// Liefert den Eltern/Erzieher-Hinweis in der gewählten Sprache, fällt auf Deutsch zurück.
+function hinweisText(t){
+  const s = sprache(); if (s === "de" || !t.erzieherHinweis) return t.erzieherHinweis || "";
+  const tr = (window.LUSCHU_I18N_EH || {})[t.id];
+  return (tr && tr[s]) || t.erzieherHinweis;
+}
+function langSwitch(onChange){
+  return `<div class="langsw" role="group" aria-label="Sprache für Eltern-Hinweise">${Object.entries(SPRACHEN).map(([k, n]) =>
+    `<button data-lang="${k}" aria-pressed="${k === sprache()}">${esc(n)}</button>`).join("")}</div>`;
+}
+function bindLangSwitch(root, onChange){
+  root.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => { setSprache(b.dataset.lang); onChange(); });
+}
 const STAR = on => `<svg viewBox="0 0 24 24" class="${on?"on":""}"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18.3 5.5 22l1.7-7.4-5.7-5 7.5-.7z"/></svg>`;
 const SAY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
 const PRINT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 9V3h10v6M7 17H4V9h16v8h-3"/><path d="M7 14h10v7H7z"/></svg>';
@@ -269,14 +322,16 @@ function viewThema(id, tab){
 function paneErklaeren(t){
   const p = $("#pane"), v = t.video || {};
   p.innerHTML = `<div class="q"><button class="say" aria-label="Vorlesen">${SAY}</button><div class="merk">${esc(t.merksatz)}</div></div>
+   ${freschBadge(t)}
    ${(t.beispiele || []).length ? `<div class="bsp">${t.beispiele.map(b => `<span>${esc(b)}</span>`).join("")}</div>` : ""}
    ${v.youtubeId ? `<div class="video" id="vid"><div><button class="play" aria-label="Video laden und abspielen"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></button>
      <strong>${esc(v.titel || "Erklärvideo")}</strong>${v.kanal ? `<br><span style="opacity:.9">${esc(v.kanal)}</span>` : ""}
      <small>Erst nach dem Tippen wird das Video von YouTube (Google) geladen. Dabei werden Daten an YouTube übertragen. Mehr in der Datenschutzerklärung.</small></div></div>` : ""}
    <button class="go" data-go>Los geht's: Üben →</button>
-   ${t.erzieherHinweis ? `<details class="erz"><summary>Hinweis für Erzieher</summary><p>${esc(t.erzieherHinweis)}</p></details>` : ""}`;
+   ${t.erzieherHinweis ? `<details class="erz"><summary>Hinweis für Eltern &amp; Betreuende</summary>${langSwitch()}<p data-eh>${esc(hinweisText(t))}</p></details>` : ""}`;
   p.querySelector(".say").onclick = () => speak(t.merksatz + ". " + (t.beispiele || []).join(", "));
   p.querySelector("[data-go]").onclick = () => viewThema(t.id, "ueben");
+  if (t.erzieherHinweis) bindLangSwitch(p, () => { p.querySelector("[data-eh]").textContent = hinweisText(t); p.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === sprache())); });
   const pl = p.querySelector(".play");
   if (pl) pl.onclick = () => { track("video/" + t.id); $("#vid").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.youtubeId)}?autoplay=1&rel=0" title="${esc(v.titel || "Erklärvideo")}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; };
 }
@@ -486,7 +541,7 @@ function printSheet(t){
     ${secs.map(k => `<h2>${BEREICHE.find(x => x[0] === k)[1]}</h2><ol start="${n + 1}">${pick(k).map(x => { n++; return `<li>${paper(x)}</li>`; }).join("")}</ol>`).join("")}
     <div class="fb"><b>Rückmeldung (Erzieher/Eltern):</b></div>
     <div class="lic">© LuSchu Übungsecke · CC BY-NC-SA 4.0 · eigene Aufgaben, frei zur nicht-kommerziellen Nutzung</div>
-    <div class="sol"><h1>Lösungen: ${esc(t.titel)}</h1>${t.erzieherHinweis ? `<p class="meta">${esc(t.erzieherHinweis)}</p>` : ""}
+    <div class="sol"><h1>Lösungen: ${esc(t.titel)}</h1>${t.erzieherHinweis ? `<p class="meta">${esc(hinweisText(t))}</p>` : ""}
     ${secs.map(k => `<h2>${BEREICHE.find(x => x[0] === k)[1]}</h2><ol start="${m + 1}">${pick(k).map(x => { m++; return `<li>${solution(x)}</li>`; }).join("")}</ol>`).join("")}</div></div>`;
   setTimeout(() => window.print(), 50);
 }
@@ -501,14 +556,36 @@ function viewErzieher(){
   setBack("#start"); app.className = "";
   const list = THEMEN.slice().sort((a, b) => (a.klasse === "v" ? "0" : a.klasse).localeCompare(b.klasse === "v" ? "0" : b.klasse) || (a.reihe || 99) - (b.reihe || 99));
   const ls = lernstand();
-  app.innerHTML = `<h1>Für Eltern &amp; Betreuende (KoGa)</h1><p class="lead">Alle Themen mit Hinweis und Arbeitsblatt. Jedes Blatt hat eine Lösungsseite.</p>
+  app.innerHTML = `<h1>Für Eltern &amp; Betreuende (KoGa)</h1><p class="lead">Alle Themen mit Hinweis und Arbeitsblatt. Jedes Blatt hat eine Lösungsseite. <a href="#glossar">Zum Glossar aller Begriffe →</a></p>
    <div class="lernstand"><div><b>${ls.started}</b><span>von ${ls.total} Themen begonnen</span></div><div><b>${ls.done}</b><span>vollständig mit 3 Sternen geschafft</span></div>
    <button class="ghost" id="lsReset" aria-label="Übungsfortschritt auf diesem Gerät zurücksetzen">Fortschritt zurücksetzen</button></div>
-   <div class="erzl">${list.map(t => { const f = FACH[t.fach] || FACH.deutsch; return `<div class="card ${f.cls}"><div><b>${esc(t.titel)}</b>
-     <small>${klName(t.klasse)} · ${f.name}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</small><small>${esc(t.erzieherHinweis || "")}</small></div>
+   <h2 style="margin:0 0 6px">Sprache der Eltern-Hinweise</h2>${langSwitch()}
+   <h2 style="margin:18px 0 6px">Die 5 FRESCH-Strategien</h2><p class="lead" style="margin:0 0 6px">So nennt die Schule die Rechtschreibstrategien – dieselben Begriffe und Symbole wie im Unterricht.</p>
+   <div class="freschlegende">${FRESCH_ORDER.map(k => { const s = FRESCH[k]; return `<div><span class="fi" aria-hidden="true">${s.icon}</span><div><b>${esc(s.name)}</b><span>${esc(s.kurz)}</span></div></div>`; }).join("")}</div>
+   <div class="erzl">${list.map(t => { const f = FACH[t.fach] || FACH.deutsch; return `<div class="card ${f.cls}" data-row="${esc(t.id)}"><div><b>${esc(t.titel)}</b>${freschBadge(t)}
+     <small>${klName(t.klasse)} · ${f.name}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</small><small data-eh>${esc(hinweisText(t))}</small></div>
      <a class="pill" href="#t-${esc(t.id)}">Öffnen</a><button class="pill" data-p="${esc(t.id)}">${PRINT}Drucken</button></div>`; }).join("")}</div>`;
   app.querySelectorAll("[data-p]").forEach(b => b.onclick = () => printSheet(byId(b.dataset.p)));
+  bindLangSwitch(app, () => app.querySelectorAll("[data-row]").forEach(row => { const t = byId(row.dataset.row); const eh = row.querySelector("[data-eh]"); if (eh) eh.textContent = hinweisText(t); app.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === sprache())); }));
   $("#lsReset").onclick = () => { if (confirm("Den Übungsfortschritt (Sterne) auf diesem Gerät wirklich löschen? Das kann nicht rückgängig gemacht werden.")) { try { localStorage.removeItem(KEY); } catch(e) {} viewErzieher(); } };
+}
+
+/* ================= Glossar ================= */
+function viewGlossar(q){
+  setBack("#erzieher"); app.className = "";
+  q = (q || "").toLowerCase();
+  const list = THEMEN.slice().sort((a, b) => (a.klasse === "v" ? "0" : a.klasse).localeCompare(b.klasse === "v" ? "0" : b.klasse) || a.titel.localeCompare(b.titel, "de"))
+    .filter(t => !q || t.titel.toLowerCase().includes(q) || (t.merksatz || "").toLowerCase().includes(q) || (t.passtZu || "").toLowerCase().includes(q));
+  app.innerHTML = `<h1>Glossar</h1><p class="lead">Alle Begriffe und Merksätze zum Nachschlagen – ohne erst eine Übung zu starten.</p>
+   ${langSwitch()}
+   <input class="glossuche" id="gsuche" type="search" placeholder="Begriff suchen, z. B. Verlängern, Fälle, Stellenwert …" value="${esc(q)}" aria-label="Glossar durchsuchen">
+   <div class="glosslist">${list.length ? list.map(t => { const f = FACH[t.fach] || FACH.deutsch; return `<div class="card ${f.cls}"><h3>${esc(t.titel)}${freschBadge(t)}</h3>
+     <small>${klName(t.klasse)} · ${f.name}${t.passtZu ? " · " + esc(t.passtZu) : ""}</small>
+     <p style="margin:0 0 6px">${esc(t.merksatz || "")}</p>
+     ${t.erzieherHinweis ? `<p class="lead" style="margin:0" data-eh data-row="${esc(t.id)}">${esc(hinweisText(t))}</p>` : ""}
+     <a class="pill" href="#t-${esc(t.id)}" style="margin-top:8px;display:inline-block">Zur Übung →</a></div>`; }).join("") : `<p class="empty">Kein Treffer. Versuch einen anderen Suchbegriff.</p>`}</div>`;
+  $("#gsuche").oninput = e => { const val = e.target.value, pos = e.target.selectionStart; viewGlossar(val); const inp = $("#gsuche"); inp.value = val; inp.focus(); inp.setSelectionRange(pos, pos); };
+  bindLangSwitch(app, () => viewGlossar($("#gsuche") ? $("#gsuche").value : q));
 }
 
 
@@ -578,15 +655,39 @@ function route(){
   if (h.startsWith("k-")) viewKlasse(h.slice(2));
   else if (h.startsWith("t-")) viewThema(decodeURIComponent(h.slice(2)));
   else if (h === "erzieher") viewErzieher();
+  else if (h === "glossar") viewGlossar();
   else if (h === "lernwoerter") viewLernwoerter();
   else viewStart();
 }
 window.addEventListener("hashchange", route);
 load().then(route).catch(e => { app.innerHTML = `<p class="empty">Die Übungen konnten nicht geladen werden. Bitte später noch einmal versuchen.</p>`; console.error(e); });
 
-/* ================= Offline ================= */
+/* ================= Offline & Updates ================= */
+// Ein Tablet bleibt oft tagelang geöffnet, ohne dass die Seite neu geladen wird.
+// Damit neue Inhalte/Korrekturen trotzdem ankommen: regelmäßig auf eine neue Version prüfen
+// (beim Sichtbarwerden/Fokussieren und alle 2 Stunden) und bei Fund einen Hinweis zum Neuladen zeigen.
 if ("serviceWorker" in navigator && ((location.protocol === "https:" && location.hostname) || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))) {
-  try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch(e) {}
+  try {
+    const hadControllerAtStart = !!navigator.serviceWorker.controller;
+    function zeigeUpdateHinweis(){
+      if (document.getElementById("updbar")) return;
+      const bar = document.createElement("div");
+      bar.id = "updbar"; bar.className = "updbar"; bar.setAttribute("role", "status");
+      bar.innerHTML = `<span>Neue Inhalte sind verfügbar.</span><button id="updgo">Jetzt neu laden</button>`;
+      document.body.appendChild(bar);
+      document.getElementById("updgo").onclick = () => location.reload();
+    }
+    navigator.serviceWorker.register("sw.js").then(reg => {
+      reg.addEventListener("updatefound", () => {
+        const nw = reg.installing; if (!nw) return;
+        nw.addEventListener("statechange", () => { if (nw.state === "activated" && hadControllerAtStart) zeigeUpdateHinweis(); });
+      });
+      const pruefeUpdate = () => reg.update().catch(() => {});
+      document.addEventListener("visibilitychange", () => { if (!document.hidden) pruefeUpdate(); });
+      window.addEventListener("focus", pruefeUpdate);
+      setInterval(pruefeUpdate, 2 * 60 * 60 * 1000);
+    }).catch(() => {});
+  } catch(e) {}
 }
 })();
 </script>

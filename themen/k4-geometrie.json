@@ -89,9 +89,9 @@
     "typ": "auswahl",
     "frage": "Welche Einheit gehört zum Flächeninhalt?",
     "optionen": [
+     "cm",
      "cm²",
-     "cm³",
-     "cm"
+     "cm³"
     ],
     "loesung": "cm²",
     "tipp": "Eine Fläche wird in Quadratzentimetern (cm²) gemessen."
@@ -111,9 +111,9 @@
     "typ": "auswahl",
     "frage": "Welche Figur ist sicher achsensymmetrisch?",
     "optionen": [
+     "Trapez ohne gleiche Seiten",
      "unregelmäßiges Dreieck",
-     "Kreis",
-     "Trapez ohne gleiche Seiten"
+     "Kreis"
     ],
     "loesung": "Kreis",
     "tipp": "Ein Kreis lässt sich an jeder Linie durch die Mitte falten – beide Seiten passen."
@@ -123,8 +123,8 @@
     "frage": "Ein Quadrat hat eine Seitenlänge von 5 cm. Wie groß ist der Umfang?",
     "optionen": [
      "10 cm",
-     "25 cm",
-     "20 cm"
+     "20 cm",
+     "25 cm"
     ],
     "loesung": "20 cm",
     "tipp": "Umfang = 4 · Seitenlänge = 4 · 5 cm."
@@ -133,9 +133,9 @@
     "typ": "auswahl",
     "frage": "Ein Quadrat hat eine Seitenlänge von 4 cm. Wie groß ist die Fläche?",
     "optionen": [
-     "12 cm²",
      "16 cm²",
-     "8 cm²"
+     "8 cm²",
+     "12 cm²"
     ],
     "loesung": "16 cm²",
     "tipp": "Fläche = Seitenlänge · Seitenlänge = 4 cm · 4 cm."
@@ -143,5 +143,5 @@
   ]
  },
  "gruppe": "Raum und Form",
- "reihe": 84
+ "reihe": 85
 }

@@ -28,8 +28,8 @@
     "frage": "Wie heißt die Landeshauptstadt von Bayern?",
     "optionen": [
      "Nürnberg",
-     "München",
-     "Augsburg"
+     "Augsburg",
+     "München"
     ],
     "loesung": "München",
     "tipp": "München ist Sitz der bayerischen Staatsregierung."
@@ -49,9 +49,9 @@
     "typ": "auswahl",
     "frage": "In welchem Regierungsbezirk liegt München?",
     "optionen": [
-     "Niederbayern",
+     "Oberbayern",
      "Schwaben",
-     "Oberbayern"
+     "Niederbayern"
     ],
     "loesung": "Oberbayern",
     "tipp": "München liegt im Regierungsbezirk Oberbayern."
@@ -71,9 +71,9 @@
     "typ": "auswahl",
     "frage": "Welches Gebirge liegt im Süden Bayerns?",
     "optionen": [
-     "die Alpen",
+     "der Schwarzwald",
      "der Harz",
-     "der Schwarzwald"
+     "die Alpen"
     ],
     "loesung": "die Alpen",
     "tipp": "Die Alpen bilden die Grenze im Süden Bayerns."
@@ -118,9 +118,9 @@
     "typ": "auswahl",
     "frage": "Welches Land grenzt direkt südlich an Bayern?",
     "optionen": [
-     "Schweiz",
      "Tschechien",
-     "Österreich"
+     "Österreich",
+     "Schweiz"
     ],
     "loesung": "Österreich",
     "tipp": "Österreich liegt südlich von Bayern."
@@ -140,9 +140,9 @@
     "typ": "auswahl",
     "frage": "Wie viele Nachbarländer hat Deutschland insgesamt?",
     "optionen": [
+     "6",
      "12",
-     "9",
-     "6"
+     "9"
     ],
     "loesung": "9",
     "tipp": "Deutschland grenzt an neun Länder."
@@ -152,8 +152,8 @@
     "frage": "Welches Bundesland ist der nördliche Nachbar Bayerns?",
     "optionen": [
      "Sachsen",
-     "Hessen",
-     "Thüringen"
+     "Thüringen",
+     "Hessen"
     ],
     "loesung": "Thüringen",
     "tipp": "Thüringen grenzt nördlich an Bayern (neben Sachsen, Hessen und Baden-Württemberg)."
@@ -178,9 +178,9 @@
     "typ": "auswahl",
     "frage": "Welche Stadt ist die größte Stadt Bayerns?",
     "optionen": [
-     "Nürnberg",
+     "Regensburg",
      "München",
-     "Regensburg"
+     "Nürnberg"
     ],
     "loesung": "München",
     "tipp": "München ist sowohl Landeshauptstadt als auch größte Stadt."
@@ -190,8 +190,8 @@
     "frage": "Warum ist die Donau für Bayern wichtig?",
     "optionen": [
      "sie ist nicht wichtig",
-     "für Transport, Trinkwasser und Natur",
-     "nur zum Baden"
+     "nur zum Baden",
+     "für Transport, Trinkwasser und Natur"
     ],
     "loesung": "für Transport, Trinkwasser und Natur",
     "tipp": "Flüsse sind für Verkehr, Wasser und Natur bedeutsam."
@@ -199,5 +199,5 @@
   ]
  },
  "gruppe": "Heimat und Welt",
- "reihe": 86
+ "reihe": 87
 }

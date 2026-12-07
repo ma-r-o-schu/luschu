@@ -99,8 +99,8 @@
     "typ": "auswahl",
     "frage": "Welche Zahl ist die Nachbarzahl (eins mehr) von 199 999?",
     "optionen": [
-     "190 000",
      "199 998",
+     "190 000",
      "200 000"
     ],
     "loesung": "200 000",
@@ -110,9 +110,9 @@
     "typ": "auswahl",
     "frage": "Wie viele Nullen hat eine Million (1 000 000)?",
     "optionen": [
-     "5",
+     "6",
      "7",
-     "6"
+     "5"
     ],
     "loesung": "6",
     "tipp": "1 000 000 hat sechs Nullen."
@@ -134,5 +134,5 @@
   ]
  },
  "gruppe": "Zahlen und Rechnen",
- "reihe": 81
+ "reihe": 82
 }

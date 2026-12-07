@@ -27,9 +27,9 @@
     "typ": "auswahl",
     "frage": "An einer Kreuzung ohne Schilder und Ampel gilt:",
     "optionen": [
-     "rechts vor links",
      "Der Schnellere zuerst",
-     "Der Größere zuerst"
+     "Der Größere zuerst",
+     "rechts vor links"
     ],
     "loesung": "rechts vor links",
     "tipp": "Ohne andere Regelung hat immer das Fahrzeug von rechts Vorfahrt."
@@ -49,9 +49,9 @@
     "typ": "auswahl",
     "frage": "Wann gibst du beim Abbiegen ein Handzeichen?",
     "optionen": [
-     "erst während des Abbiegens",
      "gar nicht",
-     "bevor du abbiegst"
+     "bevor du abbiegst",
+     "erst während des Abbiegens"
     ],
     "loesung": "bevor du abbiegst",
     "tipp": "Andere müssen rechtzeitig sehen, wohin du fährst."
@@ -61,8 +61,8 @@
     "frage": "Was schützt deinen Kopf beim Radfahren?",
     "optionen": [
      "🎧 Kopfhörer",
-     "⛑️ der Fahrradhelm",
-     "🧢 eine Mütze"
+     "🧢 eine Mütze",
+     "⛑️ der Fahrradhelm"
     ],
     "loesung": "⛑️ der Fahrradhelm",
     "tipp": "Der Helm ist beim Radfahren besonders wichtig."
@@ -71,9 +71,9 @@
     "typ": "auswahl",
     "frage": "Wo fährst du mit dem Fahrrad, wenn ein Radweg vorhanden ist?",
     "optionen": [
-     "mitten auf der Straße",
+     "auf dem Radweg",
      "auf dem Gehweg",
-     "auf dem Radweg"
+     "mitten auf der Straße"
     ],
     "loesung": "auf dem Radweg",
     "tipp": "Ein vorhandener Radweg muss benutzt werden."
@@ -95,9 +95,9 @@
     "typ": "auswahl",
     "frage": "Vor dem Abbiegen schaust du zuerst:",
     "optionen": [
-     "über die Schulter nach hinten",
+     "auf dein Handy",
      "nach vorne auf dein Lenkrad",
-     "auf dein Handy"
+     "über die Schulter nach hinten"
     ],
     "loesung": "über die Schulter nach hinten",
     "tipp": "Der Schulterblick zeigt, ob jemand von hinten kommt."
@@ -106,8 +106,8 @@
     "typ": "auswahl",
     "frage": "Wie heißt die Reihenfolge beim Linksabbiegen richtig?",
     "optionen": [
-     "Handzeichen – abbiegen – umschauen",
      "abbiegen – umschauen – Handzeichen",
+     "Handzeichen – abbiegen – umschauen",
      "umschauen – einordnen – Handzeichen – umschauen – abbiegen"
     ],
     "loesung": "umschauen – einordnen – Handzeichen – umschauen – abbiegen",
@@ -117,8 +117,8 @@
     "typ": "auswahl",
     "frage": "Was bedeutet „rechts vor links“ genau?",
     "optionen": [
-     "Fahrzeuge von links dürfen zuerst fahren",
      "Alle fahren gleichzeitig",
+     "Fahrzeuge von links dürfen zuerst fahren",
      "Fahrzeuge von rechts dürfen zuerst fahren"
     ],
     "loesung": "Fahrzeuge von rechts dürfen zuerst fahren",
@@ -129,8 +129,8 @@
     "frage": "Welches Verkehrszeichen hat Vorrang vor der Regel „rechts vor links“?",
     "optionen": [
      "eine Hausnummer",
-     "ein Werbeschild",
-     "ein Vorfahrtsschild oder eine Ampel"
+     "ein Vorfahrtsschild oder eine Ampel",
+     "ein Werbeschild"
     ],
     "loesung": "ein Vorfahrtsschild oder eine Ampel",
     "tipp": "Schilder und Ampeln gehen immer vor der allgemeinen Regel."
@@ -139,9 +139,9 @@
     "typ": "auswahl",
     "frage": "Was gehört zu einem verkehrssicheren Fahrrad?",
     "optionen": [
+     "eine laute Hupe",
      "bunte Aufkleber",
-     "funktionierende Bremsen und Licht",
-     "eine laute Hupe"
+     "funktionierende Bremsen und Licht"
     ],
     "loesung": "funktionierende Bremsen und Licht",
     "tipp": "Bremsen und Licht sind für die Sicherheit entscheidend."
@@ -165,8 +165,8 @@
     "frage": "Zwei Radfahrer kommen gleichzeitig an eine Kreuzung ohne Schilder, einer von rechts, einer von links. Wer hat Vorfahrt?",
     "optionen": [
      "der von links",
-     "wer zuerst da war",
-     "der von rechts"
+     "der von rechts",
+     "wer zuerst da war"
     ],
     "loesung": "der von rechts",
     "tipp": "Rechts vor links gilt auch für Radfahrer."
@@ -185,5 +185,5 @@
   ]
  },
  "gruppe": "Sicher unterwegs",
- "reihe": 85
+ "reihe": 86
 }

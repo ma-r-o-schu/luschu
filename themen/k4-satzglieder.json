@@ -29,7 +29,7 @@
     "optionen": [
      "Prädikat",
      "Subjekt",
-     "Dativobjekt"
+     "Ortsangabe"
     ],
     "loesung": "Subjekt",
     "tipp": "Wer oder was schläft?",
@@ -39,9 +39,9 @@
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Dativobjekt",
+     "Akkusativobjekt",
      "Prädikat",
-     "Subjekt"
+     "Dativobjekt"
     ],
     "loesung": "Prädikat",
     "tipp": "Was tut die Katze?",
@@ -52,8 +52,8 @@
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
      "Dativobjekt",
-     "Subjekt",
-     "Ortsangabe"
+     "Prädikat",
+     "Zeitangabe"
     ],
     "loesung": "Dativobjekt",
     "tipp": "Wem gibt Tim das Buch?",
@@ -63,7 +63,7 @@
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Ortsangabe",
+     "Subjekt",
      "Zeitangabe",
      "Akkusativobjekt"
     ],
@@ -75,8 +75,8 @@
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Prädikat",
-     "Dativobjekt",
+     "Subjekt",
+     "Ortsangabe",
      "Zeitangabe"
     ],
     "loesung": "Zeitangabe",
@@ -88,7 +88,7 @@
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
      "Prädikat",
-     "Dativobjekt",
+     "Zeitangabe",
      "Ortsangabe"
     ],
     "loesung": "Ortsangabe",
@@ -99,7 +99,7 @@
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Ortsangabe",
+     "Prädikat",
      "Dativobjekt",
      "Subjekt"
     ],
@@ -112,8 +112,8 @@
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
      "Akkusativobjekt",
-     "Zeitangabe",
-     "Dativobjekt"
+     "Subjekt",
+     "Prädikat"
     ],
     "loesung": "Akkusativobjekt",
     "tipp": "Was erklärt der Lehrer?",
@@ -124,8 +124,8 @@
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
      "Ortsangabe",
-     "Dativobjekt",
-     "Akkusativobjekt"
+     "Akkusativobjekt",
+     "Subjekt"
     ],
     "loesung": "Ortsangabe",
     "tipp": "Wo schneit es oft?",
@@ -135,7 +135,7 @@
     "typ": "auswahl",
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
-     "Dativobjekt",
+     "Akkusativobjekt",
      "Zeitangabe",
      "Ortsangabe"
     ],
@@ -149,7 +149,7 @@
     "optionen": [
      "Subjekt",
      "Prädikat",
-     "Dativobjekt"
+     "Zeitangabe"
     ],
     "loesung": "Subjekt",
     "tipp": "Wer baut die Sandburg?",
@@ -160,7 +160,7 @@
     "frage": "Welches Satzglied ist markiert?",
     "optionen": [
      "Akkusativobjekt",
-     "Dativobjekt",
+     "Subjekt",
      "Ortsangabe"
     ],
     "loesung": "Akkusativobjekt",

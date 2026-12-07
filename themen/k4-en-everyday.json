@@ -31,8 +31,8 @@
     "lang": "en-GB",
     "bild": "🕒 3:00",
     "optionen": [
-     "six o'clock",
      "three o'clock",
+     "six o'clock",
      "nine o'clock"
     ],
     "loesung": "three o'clock",
@@ -45,9 +45,9 @@
     "lang": "en-GB",
     "bild": "🕒 6:00",
     "optionen": [
-     "six o'clock",
      "three o'clock",
-     "nine o'clock"
+     "nine o'clock",
+     "six o'clock"
     ],
     "loesung": "six o'clock",
     "tipp": "Die Uhr zeigt 6:00: „six o'clock“."
@@ -59,9 +59,9 @@
     "lang": "en-GB",
     "bild": "🕒 9:00",
     "optionen": [
+     "nine o'clock",
      "three o'clock",
-     "six o'clock",
-     "nine o'clock"
+     "six o'clock"
     ],
     "loesung": "nine o'clock",
     "tipp": "Die Uhr zeigt 9:00: „nine o'clock“."
@@ -73,8 +73,8 @@
     "lang": "en-GB",
     "bild": "🕒 4:30",
     "optionen": [
-     "half past four",
      "three o'clock",
+     "half past four",
      "six o'clock"
     ],
     "loesung": "half past four",
@@ -101,9 +101,9 @@
     "lang": "en-GB",
     "bild": "🕒 10:30",
     "optionen": [
-     "three o'clock",
      "half past ten",
-     "six o'clock"
+     "six o'clock",
+     "three o'clock"
     ],
     "loesung": "half past ten",
     "tipp": "Die Uhr zeigt 10:30: „half past ten“."
@@ -114,8 +114,8 @@
     "typ": "auswahl",
     "frage": "Wie heißt „aufstehen“ auf Englisch?",
     "optionen": [
+     "do homework",
      "go to school",
-     "have breakfast",
      "get up"
     ],
     "loesung": "get up",
@@ -129,8 +129,8 @@
     "frage": "Wie heißt „frühstücken“ auf Englisch?",
     "optionen": [
      "have breakfast",
-     "have dinner",
-     "go to bed"
+     "get up",
+     "go to school"
     ],
     "loesung": "have breakfast",
     "tipp": "frühstücken = have breakfast.",
@@ -142,9 +142,9 @@
     "typ": "auswahl",
     "frage": "Wie heißt „zur Schule gehen“ auf Englisch?",
     "optionen": [
-     "get up",
-     "go to school",
-     "do homework"
+     "have dinner",
+     "do homework",
+     "go to school"
     ],
     "loesung": "go to school",
     "tipp": "zur Schule gehen = go to school.",
@@ -171,8 +171,8 @@
     "frage": "Wie heißt „zu Abend essen“ auf Englisch?",
     "optionen": [
      "have dinner",
-     "have breakfast",
-     "do homework"
+     "get up",
+     "go to school"
     ],
     "loesung": "have dinner",
     "tipp": "zu Abend essen = have dinner.",
@@ -184,8 +184,8 @@
     "typ": "auswahl",
     "frage": "Wie heißt „ins Bett gehen“ auf Englisch?",
     "optionen": [
-     "get up",
-     "go to school",
+     "do homework",
+     "have breakfast",
      "go to bed"
     ],
     "loesung": "go to bed",
@@ -203,9 +203,9 @@
     "lang": "en-GB",
     "bild": "🕒 2:15",
     "optionen": [
-     "six o'clock",
      "three o'clock",
-     "quarter past two"
+     "quarter past two",
+     "six o'clock"
     ],
     "loesung": "quarter past two",
     "tipp": "Die Uhr zeigt 2:15: „quarter past two“."
@@ -232,8 +232,8 @@
     "bild": "🕒 8:45",
     "optionen": [
      "three o'clock",
-     "quarter to nine",
-     "six o'clock"
+     "six o'clock",
+     "quarter to nine"
     ],
     "loesung": "quarter to nine",
     "tipp": "Die Uhr zeigt 8:45: „quarter to nine“."
@@ -246,8 +246,8 @@
     "bild": "🕒 11:45",
     "optionen": [
      "three o'clock",
-     "six o'clock",
-     "quarter to twelve"
+     "quarter to twelve",
+     "six o'clock"
     ],
     "loesung": "quarter to twelve",
     "tipp": "Die Uhr zeigt 11:45: „quarter to twelve“."
@@ -256,9 +256,9 @@
     "typ": "auswahl",
     "frage": "Wie heißt „links abbiegen“ auf Englisch?",
     "optionen": [
+     "turn right",
      "go straight on",
-     "turn left",
-     "turn right"
+     "turn left"
     ],
     "loesung": "turn left",
     "tipp": "links abbiegen = turn left.",
@@ -270,8 +270,8 @@
     "typ": "auswahl",
     "frage": "Wie heißt „rechts abbiegen“ auf Englisch?",
     "optionen": [
+     "turn left",
      "turn right",
-     "go straight on",
      "cross the street"
     ],
     "loesung": "turn right",
@@ -284,9 +284,9 @@
     "typ": "auswahl",
     "frage": "Wie heißt „geradeaus gehen“ auf Englisch?",
     "optionen": [
+     "cross the street",
      "go straight on",
-     "turn left",
-     "turn right"
+     "turn left"
     ],
     "loesung": "go straight on",
     "tipp": "geradeaus gehen = go straight on.",
@@ -298,9 +298,9 @@
     "typ": "auswahl",
     "frage": "Wie heißt „die Straße überqueren“ auf Englisch?",
     "optionen": [
-     "cross the street",
-     "go straight on",
-     "turn left"
+     "turn right",
+     "turn left",
+     "cross the street"
     ],
     "loesung": "cross the street",
     "tipp": "die Straße überqueren = cross the street.",
@@ -334,5 +334,5 @@
   ]
  },
  "gruppe": "Englisch",
- "reihe": 88
+ "reihe": 89
 }

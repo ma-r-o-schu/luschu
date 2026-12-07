@@ -1,0 +1,194 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "4",
+ "fach": "deutsch",
+ "id": "k4-gross-klein",
+ "fresch": "grossklein",
+ "titel": "Groß- und Kleinschreibung",
+ "icon": "🔠",
+ "passtZu": "Nomen, Satzanfänge, Eigennamen, nominalisierte Verben",
+ "lehrplan": "D 4 Lernbereich 3: Richtig schreiben",
+ "merksatz": "Großgeschrieben werden: Nomen (Test: passt der/die/das davor?), Satzanfänge, Eigennamen (Menschen, Städte, Länder, Flüsse) und nominalisierte Verben/Adjektive (das Lesen, das Beste).",
+ "beispiele": [
+  "der Hund (Nomen)",
+  "Am Anfang… (Satzanfang)",
+  "München (Eigenname)",
+  "das Lesen (nominalisiertes Verb)"
+ ],
+ "erzieherHinweis": "Die Artikelprobe (passt der/die/das davor?) ist der zuverlässigste Test für Nomen. Bei nominalisierten Verben hilft dieselbe Probe: „das Schwimmen“ – man kann „das“ davorsetzen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "luecke",
+    "frage": "Wie schreibt man das markierte Wort richtig?",
+    "text": "Die ___ hält ein Leben lang.",
+    "optionen": [
+     "Freundschaft",
+     "freundschaft"
+    ],
+    "loesung": "Freundschaft",
+    "tipps": {
+     "freundschaft": "Passt „die/der/das“ davor? „die Freundschaft“ – also ein Nomen, großschreiben."
+    },
+    "tipp": "Passt „die/der/das“ davor? „die Freundschaft“ – also ein Nomen, großschreiben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie schreibt man das markierte Wort richtig?",
+    "text": "Beim ___ wird Tim immer schneller.",
+    "optionen": [
+     "Schwimmen",
+     "schwimmen"
+    ],
+    "loesung": "Schwimmen",
+    "tipps": {
+     "schwimmen": "Nach „beim“ steht ein nominalisiertes Verb: das Schwimmen – großschreiben."
+    },
+    "tipp": "Nach „beim“ steht ein nominalisiertes Verb: das Schwimmen – großschreiben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie schreibt man das markierte Wort richtig?",
+    "text": "Das ___ kommt noch.",
+    "optionen": [
+     "Beste",
+     "beste"
+    ],
+    "loesung": "Beste",
+    "tipps": {
+     "beste": "Nominalisiertes Adjektiv: das Beste – großschreiben."
+    },
+    "tipp": "Nominalisiertes Adjektiv: das Beste – großschreiben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie schreibt man das markierte Wort richtig?",
+    "text": "Lena wohnt in ___ an der Isar.",
+    "optionen": [
+     "München",
+     "münchen"
+    ],
+    "loesung": "München",
+    "tipps": {
+     "münchen": "Eigenname (Stadt) – immer großschreiben."
+    },
+    "tipp": "Eigenname (Stadt) – immer großschreiben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Wie schreibt man das markierte Wort richtig?",
+    "text": "Am ___ beginnen die Ferien.",
+    "optionen": [
+     "Montag",
+     "montag"
+    ],
+    "loesung": "Montag",
+    "tipps": {
+     "montag": "Wochentage sind Nomen – immer großschreiben."
+    },
+    "tipp": "Wochentage sind Nomen – immer großschreiben."
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "„Er geht gern ___.“ Welches Wort passt – groß oder klein?",
+    "optionen": [
+     "schwimmen",
+     "Schwimmen"
+    ],
+    "loesung": "schwimmen",
+    "tipp": "Hier ist schwimmen ein Verb (er geht schwimmen) – kleingeschrieben."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "„___ ist seine liebste Freizeitbeschäftigung.“ Welches Wort passt?",
+    "optionen": [
+     "schwimmen",
+     "Schwimmen"
+    ],
+    "loesung": "Schwimmen",
+    "tipp": "Hier steht das Wort als Nomen am Satzanfang – man kann „das Schwimmen“ sagen, also groß."
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Wortart und Schreibweise.",
+    "paare": [
+     [
+      "Nomen",
+      "immer groß"
+     ],
+     [
+      "Verb (nicht am Satzanfang)",
+      "klein, außer nominalisiert"
+     ],
+     [
+      "Eigenname",
+      "immer groß"
+     ],
+     [
+      "Adjektiv (nicht nominalisiert)",
+      "klein"
+     ]
+    ],
+    "tipp": "Nomen, Satzanfänge, Eigennamen und nominalisierte Wörter werden großgeschrieben."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort passt?",
+    "text": "Die Familie fährt im Sommer an die ___.",
+    "optionen": [
+     "Nordsee",
+     "nordsee"
+    ],
+    "loesung": "Nordsee",
+    "tipps": {
+     "nordsee": "Nordsee ist ein Eigenname (geografischer Name) – großschreiben."
+    },
+    "tipp": "Nordsee ist ein Eigenname (geografischer Name) – großschreiben."
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Rechtschreibfehler:",
+    "text": "Im winter schneit es oft in den Alpen.",
+    "fehlerwort": "winter",
+    "richtig": "Winter",
+    "tipp": "Winter ist hier ein Nomen (der Winter) – großschreiben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Rechtschreibfehler:",
+    "text": "Paul kommt aus Deutschland, seine Freundin aus österreich.",
+    "fehlerwort": "österreich",
+    "richtig": "Österreich",
+    "tipp": "Eigenname (Land) – immer großschreiben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Rechtschreibfehler:",
+    "text": "er fährt jeden Tag mit dem Rad zur Schule.",
+    "fehlerwort": "er",
+    "richtig": "Er",
+    "tipp": "Satzanfänge werden immer großgeschrieben."
+   },
+   {
+    "typ": "fehler_finden",
+    "frage": "Finde den Rechtschreibfehler:",
+    "text": "Mama kauft brot und Milch.",
+    "fehlerwort": "brot",
+    "richtig": "Brot",
+    "tipp": "Passt „das“ davor? „das Brot“ – also ein Nomen, großschreiben."
+   }
+  ]
+ },
+ "gruppe": "Richtig schreiben",
+ "reihe": 81
+}

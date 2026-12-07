@@ -86,8 +86,8 @@
     "frage": "Eine Packung hat 125 Stifte. Wie viele Stifte sind in 4 Packungen?",
     "optionen": [
      "500",
-     "480",
-     "520"
+     "520",
+     "480"
     ],
     "loesung": "500",
     "tipp": "Rechne 125 · 4 schriftlich: Einer, Zehner, Hunderter."
@@ -96,9 +96,9 @@
     "typ": "auswahl",
     "frage": "240 Äpfel werden auf 6 Kisten verteilt. Wie viele Äpfel sind in jeder Kiste?",
     "optionen": [
-     "40",
+     "36",
      "45",
-     "36"
+     "40"
     ],
     "loesung": "40",
     "tipp": "Rechne 240 : 6 schriftlich."
@@ -107,9 +107,9 @@
     "typ": "auswahl",
     "frage": "Ein Bus fährt 365 Tage im Jahr jeweils 3 Fahrten. Wie viele Fahrten sind das im Jahr?",
     "optionen": [
+     "1095",
      "1100",
-     "1085",
-     "1095"
+     "1085"
     ],
     "loesung": "1095",
     "tipp": "Rechne 365 · 3 schriftlich."
@@ -118,9 +118,9 @@
     "typ": "auswahl",
     "frage": "876 Bonbons werden gerecht auf 4 Kinder verteilt. Wie viele bekommt jedes Kind?",
     "optionen": [
-     "219",
      "209",
-     "229"
+     "229",
+     "219"
     ],
     "loesung": "219",
     "tipp": "Rechne 876 : 4 schriftlich."
@@ -128,5 +128,5 @@
   ]
  },
  "gruppe": "Zahlen und Rechnen",
- "reihe": 82
+ "reihe": 83
 }

@@ -28,9 +28,9 @@
     "typ": "auswahl",
     "frage": "Wie heißt der Übergang von flüssigem Wasser zu Wasserdampf?",
     "optionen": [
+     "Verdunsten",
      "Gefrieren",
-     "Schmelzen",
-     "Verdunsten"
+     "Schmelzen"
     ],
     "loesung": "Verdunsten",
     "tipp": "Wasser wird durch Wärme zu Dampf – das heißt Verdunsten."
@@ -39,9 +39,9 @@
     "typ": "auswahl",
     "frage": "Wie heißt der Übergang von Wasserdampf zu Wassertropfen (Wolken)?",
     "optionen": [
-     "Kondensieren",
      "Schmelzen",
-     "Verdunsten"
+     "Verdunsten",
+     "Kondensieren"
     ],
     "loesung": "Kondensieren",
     "tipp": "Beim Abkühlen wird Dampf wieder zu kleinen Tropfen – Kondensieren."
@@ -61,9 +61,9 @@
     "typ": "auswahl",
     "frage": "Welche Energiequelle ist erneuerbar?",
     "optionen": [
-     "Erdöl",
      "Kohle",
-     "Sonnenenergie"
+     "Sonnenenergie",
+     "Erdöl"
     ],
     "loesung": "Sonnenenergie",
     "tipp": "Die Sonne scheint immer weiter – sie geht nicht aus."
@@ -72,9 +72,9 @@
     "typ": "auswahl",
     "frage": "Welche Energiequelle ist NICHT erneuerbar?",
     "optionen": [
+     "Wasserkraft",
      "Windkraft",
-     "Erdgas",
-     "Wasserkraft"
+     "Erdgas"
     ],
     "loesung": "Erdgas",
     "tipp": "Erdgas ist ein fossiler Rohstoff, der zur Neige geht."
@@ -83,8 +83,8 @@
     "typ": "auswahl",
     "frage": "Welche Notrufnummer gilt für Feuerwehr und Rettungsdienst in Deutschland?",
     "optionen": [
-     "116",
      "110",
+     "116",
      "112"
     ],
     "loesung": "112",
@@ -118,9 +118,9 @@
     "typ": "auswahl",
     "frage": "Warum ist Windkraft eine erneuerbare Energie?",
     "optionen": [
+     "weil der Wind nicht ausgeht",
      "weil sie aus der Erde kommt",
-     "weil sie am billigsten ist",
-     "weil der Wind nicht ausgeht"
+     "weil sie am billigsten ist"
     ],
     "loesung": "weil der Wind nicht ausgeht",
     "tipp": "Wind entsteht immer wieder neu, er geht nicht zur Neige."
@@ -129,9 +129,9 @@
     "typ": "auswahl",
     "frage": "Was passiert mit Wasser bei 0 °C?",
     "optionen": [
+     "es wird heiß",
      "es gefriert zu Eis",
-     "es verdunstet",
-     "es wird heiß"
+     "es verdunstet"
     ],
     "loesung": "es gefriert zu Eis",
     "tipp": "Bei 0 °C wird aus flüssigem Wasser Eis."
@@ -143,8 +143,8 @@
     "frage": "Ein Glas kaltes Wasser beschlägt außen. Warum?",
     "optionen": [
      "es ist ein Zaubertrick",
-     "Wasserdampf aus der Luft kondensiert an der kalten Scheibe",
-     "das Glas schwitzt Wasser aus"
+     "das Glas schwitzt Wasser aus",
+     "Wasserdampf aus der Luft kondensiert an der kalten Scheibe"
     ],
     "loesung": "Wasserdampf aus der Luft kondensiert an der kalten Scheibe",
     "tipp": "Die kalte Oberfläche lässt Wasserdampf aus der Luft zu Tropfen werden."
@@ -153,9 +153,9 @@
     "typ": "auswahl",
     "frage": "Bei einem Unfall mit Verletzten rufst du am besten:",
     "optionen": [
-     "die Auskunft",
+     "112",
      "das Wetteramt",
-     "112"
+     "die Auskunft"
     ],
     "loesung": "112",
     "tipp": "112 verbindet dich mit Rettungsdienst und Feuerwehr."
@@ -164,8 +164,8 @@
     "typ": "auswahl",
     "frage": "Warum sollte man Energie sparen, auch wenn sie erneuerbar ist?",
     "optionen": [
-     "weil die Erzeugung trotzdem Aufwand und Technik braucht",
      "weil erneuerbare Energie schädlich ist",
+     "weil die Erzeugung trotzdem Aufwand und Technik braucht",
      "das muss man nicht"
     ],
     "loesung": "weil die Erzeugung trotzdem Aufwand und Technik braucht",
@@ -174,5 +174,5 @@
   ]
  },
  "gruppe": "Natur und Umwelt",
- "reihe": 87
+ "reihe": 88
 }

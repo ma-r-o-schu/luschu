@@ -2,11 +2,13 @@
 // Statische Teile (Schriften, Icons) werden sofort aus dem Cache bedient.
 // Seiten, Skript und Themen-Daten werden zuerst aus dem Netz geholt, damit neue Inhalte sofort erscheinen;
 // nur ohne Netz (offline) wird auf die zuletzt gespeicherte Fassung zurückgegriffen.
-const CACHE = "luschu-v5";
+// Wichtig: Bei jeder inhaltlichen Änderung die Versionsnummer hochzählen (v6 → v7 …).
+// Das lässt den Service Worker eine neue Version erkennen und den Update-Hinweis in index.html auslösen.
+const CACHE = "luschu-v6";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png",
   "fonts/andika-latin-400-normal.woff2", "fonts/andika-latin-700-normal.woff2", "fonts/fredoka-latin-600-normal.woff2",
   "icon-512.png", "einrichtung.html", "impressum.html", "datenschutz.html",
-  "themen/index.json", "generatoren.js"];
+  "themen/index.json", "generatoren.js", "i18n-erzieher.js"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
@@ -17,7 +19,7 @@ self.addEventListener("fetch", e => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin) return; // YouTube & Statistik nie cachen
   const path = url.pathname;
-  const isFresh = /\.(html|json)$/i.test(path) || path === "/" || path.endsWith("/") || path.endsWith("generatoren.js");
+  const isFresh = /\.(html|json)$/i.test(path) || path === "/" || path.endsWith("/") || path.endsWith("generatoren.js") || path.endsWith("i18n-erzieher.js");
 
   e.respondWith(caches.open(CACHE).then(async cache => {
     if (isFresh) {

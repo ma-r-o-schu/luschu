@@ -80,9 +80,9 @@
     "typ": "auswahl",
     "frage": "Wie schreibt man 3 Euro und 5 Cent als Kommazahl?",
     "optionen": [
-     "3,50 €",
      "3,5 €",
-     "3,05 €"
+     "3,05 €",
+     "3,50 €"
     ],
     "loesung": "3,05 €",
     "tipp": "5 Cent sind die Nachkommastelle 05, nicht 5."
@@ -91,9 +91,9 @@
     "typ": "auswahl",
     "frage": "1,25 € = ? ct",
     "optionen": [
-     "12",
      "125",
-     "1250"
+     "1250",
+     "12"
     ],
     "loesung": "125",
     "tipp": "1,25 € sind 1 Euro und 25 Cent, also 125 Cent."
@@ -128,8 +128,8 @@
     "frage": "Ein Saft kostet 1,35 €. Wie viel kosten 2 Flaschen?",
     "optionen": [
      "2,70 €",
-     "2,35 €",
-     "2,60 €"
+     "2,60 €",
+     "2,35 €"
     ],
     "loesung": "2,70 €",
     "tipp": "Rechne 1,35 € + 1,35 €, am besten getrennt nach Euro und Cent."
@@ -139,8 +139,8 @@
     "frage": "Ein Paket wiegt 2,5 kg. Wie viele Gramm sind das?",
     "optionen": [
      "2500 g",
-     "250 g",
-     "25 g"
+     "25 g",
+     "250 g"
     ],
     "loesung": "2500 g",
     "tipp": "1 kg = 1000 g, also 2,5 kg = 2500 g."
@@ -148,5 +148,5 @@
   ]
  },
  "gruppe": "Größen und Messen",
- "reihe": 83
+ "reihe": 84
 }
