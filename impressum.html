@@ -1,9 +1,39 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Impressum – LuSchu Übungsecke</title><link rel="icon" href="icon.svg" type="image/svg+xml">
-<style>body{margin:0;background:#f4f1e8;color:#22303f;font:400 17px/1.55 system-ui,sans-serif}main{max-width:760px;margin:24px auto;background:#fff;border-radius:18px;padding:28px 32px}h1{font-size:26px;margin-top:0}h2{font-size:18px;margin-top:22px}a{color:#2b5fc7}.todo{background:#fff3c4;padding:2px 6px;border-radius:6px}</style></head>
-<body><main>
-<p><a href="./">← Zur Übungsecke</a></p>
+<style>@font-face{font-family:Andika;src:url(fonts/andika-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Andika;src:url(fonts/andika-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--bg:#f4f1e8;--paper:#fffdf7;--ink:#22303f;--soft:#5d6b7a;--line:#e3ddcc;--de:#2f6fd6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Andika,system-ui,sans-serif}
+a{color:#2b5fc7}
+button:focus-visible,a:focus-visible{outline:3px solid var(--de);outline-offset:2px}
+h1,h2,h3{font-family:Fredoka,Andika,sans-serif;font-weight:600;line-height:1.15;margin:0}
+.top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:600 22px Fredoka,sans-serif;margin-right:auto}
+.brand img{width:36px;height:36px}
+.pill{border:0;background:var(--bg);border-radius:999px;padding:8px 16px;min-height:48px;font-weight:700;display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.pill svg{width:22px;height:22px}
+.wrap{max-width:760px;margin:0 auto;padding:22px 18px 40px}
+.card{background:var(--paper);border-radius:22px;padding:24px 26px}
+.legal h1{font-size:30px;margin:0 0 8px}
+.legal h2{font-size:21px;margin:22px 0 6px}
+.legal p,.legal li{font-size:18px;line-height:1.55}
+.todo{background:#fff3c4;padding:2px 6px;border-radius:6px}
+ol{padding-left:22px}li{margin-bottom:6px}
+.foot{max-width:980px;margin:0 auto;padding:18px 18px 34px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+.foot p{margin:0;line-height:1.5}
+.foot a{color:var(--soft)}
+.footnav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.footnav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:700}
+@media print{.top,.foot,.btn,.bar{display:none!important} html,body{background:#fff} .card{box-shadow:none}}</style></head>
+<body>
+<header class="top">
+ <a class="brand" href="./" aria-label="LuSchu Übungsecke – zur Startseite"><img src="icon.svg" alt="" width="36" height="36"><span>LuSchu Übungsecke</span></a>
+ <a class="pill" href="./" aria-label="Zurück zur Übungsecke"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Zurück</a>
+</header>
+<main class="wrap legal"><div class="card">
 <h1>Impressum</h1>
 <h2>Angaben zum Anbieter</h2>
 <p>[Vor- und Nachname]<br>
@@ -20,4 +50,13 @@
 <p>Alle Aufgaben, Texte und Grafiken sind selbst erstellt. Sie stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de">CC BY-NC-SA 4.0</a>: Sie dürfen nicht-kommerziell geteilt und bearbeitet werden, mit Namensnennung „LuSchu Übungsecke“ und unter derselben Lizenz. Eingebettete Erklärvideos gehören den jeweiligen YouTube-Kanälen.</p>
 <h2>Haftung für Links</h2>
 <p>Für die Inhalte verlinkter oder eingebetteter fremder Seiten und Videos sind deren Betreiber verantwortlich. Bei Hinweisen auf rechtswidrige Inhalte werden diese umgehend entfernt.</p>
-</main></body></html>
+</div></main>
+<footer class="foot">
+ <nav class="footnav" aria-label="Weitere Seiten">
+  <a href="einrichtung.html">Tablet einrichten</a>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+ </nav>
+ <p>Privates, kostenloses Übungsangebot eines Elternteils – kein offizielles Angebot der Schule oder der KoGa. Inhalte: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" rel="license">CC BY-NC-SA 4.0</a></p>
+</footer>
+</body></html>

@@ -20,7 +20,7 @@
 @font-face{font-family:Andika;src:url(fonts/andika-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 :root{color-scheme:light;--bg:#f4f1e8;--paper:#fffdf7;--ink:#22303f;--soft:#5d6b7a;--line:#e3ddcc;
---de:#2f6fd6;--ma:#d9622b;--hs:#2e8b57;--ok:#2e9e5b;--x:#d64545;--sun:#f2b705;--c:var(--de)}
+--de:#2f6fd6;--ma:#d9622b;--hs:#287a4d;--ok:#2e9e5b;--x:#d64545;--sun:#f2b705;--c:var(--de)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.45 Andika,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
@@ -74,7 +74,7 @@ main{max-width:980px;margin:0 auto;padding:22px 18px 40px}
 .video .play svg{width:38px;height:38px;fill:var(--c);margin-left:6px}
 .video small{display:block;max-width:520px;margin:8px auto 0;font-size:14px;opacity:.9}
 details.erz{margin-top:18px;background:var(--bg);border-radius:14px;padding:10px 14px;font-size:16px}
-details.erz summary{font-weight:700;cursor:pointer}
+details.erz summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
 .go{border:0;background:var(--c);color:#fff;border-radius:16px;padding:12px 22px;min-height:54px;font-weight:700;font-size:20px;margin-top:18px}
 /* Übung */
 .prog{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:16px}.prog i{display:block;height:100%;background:var(--c);transition:width .3s}
@@ -122,12 +122,14 @@ details.erz summary{font-weight:700;cursor:pointer}
 .fresch{display:inline-flex;align-items:center;gap:6px;background:var(--bg);border-radius:12px;padding:5px 12px;font-size:15px;font-weight:700;margin:10px 0 0}
 .fresch .fi{font-size:18px}
 .freschlegende{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 18px}
-.freschlegende div{flex:1;min-width:190px;background:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start}
+.freschlegende>div{flex:1;min-width:190px;background:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:flex-start}
+.freschlegende>div>div{flex:1;min-width:0;background:none;padding:0;display:block;line-height:1.35}
+.freschlegende>div>div span{font-size:15px;line-height:1.35}
 .freschlegende .fi{font-size:22px;line-height:1}
 .freschlegende b{display:block;font-size:15px}
 .freschlegende span{color:var(--soft);font-size:13px}
 .langsw{display:flex;gap:6px;align-items:center;margin:14px 0;flex-wrap:wrap}
-.langsw button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:6px 14px;font-weight:700;font-size:15px;min-height:40px}
+.langsw button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 16px;font-weight:700;font-size:16px;min-height:48px}
 .langsw button[aria-pressed=true]{background:var(--c);color:#fff;border-color:var(--c)}
 .glossuche{width:100%;font:inherit;font-size:19px;border:3px solid var(--line);border-radius:14px;padding:10px 16px;margin-bottom:16px}
 .glosslist{display:flex;flex-direction:column;gap:10px}
@@ -136,8 +138,30 @@ details.erz summary{font-weight:700;cursor:pointer}
 .glosslist small{color:var(--soft);display:block;margin-bottom:6px}
 .updbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);color:#fff;padding:12px 18px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;font-weight:700}
 .updbar button{border:0;background:var(--c);color:#fff;border-radius:12px;padding:8px 16px;min-height:44px;font-weight:700}
-footer{max-width:980px;margin:0 auto;padding:10px 18px 30px;color:var(--soft);font-size:14px}
-footer a{color:var(--soft)}
+.foot{max-width:980px;margin:0 auto;padding:18px 18px 34px;color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+.foot p{margin:0;line-height:1.5}
+.foot a{color:var(--soft)}
+.footnav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.footnav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:700}
+.eltern-box{margin:18px 0}.eltern-box h2{margin:0 0 6px;font-size:22px}.eltern-box ol{margin:0;padding-left:22px}.eltern-box li{margin-bottom:6px}
+.eltern-tile .big{font:600 26px Fredoka,sans-serif}
+.fresch-box{margin-top:14px}.fresch-box h3{font:600 22px Fredoka,sans-serif;margin:0}
+.fortschritt{margin-top:18px}.fortschritt h2{font-size:22px;margin:0 0 8px}.fortschritt .lernstand{background:var(--bg);margin:0}
+.elist{display:flex;flex-direction:column;gap:14px}
+.erow{border-left:8px solid var(--c);padding:16px 18px}
+.erow-head{display:flex;gap:12px;align-items:flex-start}
+.erow-head h3{font:600 21px Fredoka,sans-serif;margin:0 0 2px}
+.erow-head small{display:block;color:var(--soft);font-size:15px}
+.erow-ic{font-size:30px;line-height:1}
+.erow-merk{margin:10px 0 0;font-size:17px}
+.erow-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.erow details.erz{margin-top:10px}
+.erow details.erz p{margin:8px 0 2px;font-size:17px;line-height:1.5}
+.fresch{margin-top:6px}
+.legal-main{max-width:760px;margin:0 auto;padding:22px 18px 40px}
+.legal-main .card{padding:24px 26px}
+.legal-main h2{font-size:21px;margin:22px 0 6px}
+.legal-main p,.legal-main li{font-size:18px;line-height:1.55}
 .empty{color:var(--soft);font-style:italic}
 #print{display:none}
 @media (max-width:640px){html,body{font-size:17px}.brand span{font-size:18px}.brand svg{width:30px;height:30px}.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs button{justify-content:center;padding:8px}.tabs .stars svg{width:14px;height:14px}.thead{padding:14px}.thead .act{margin-left:0}.grid{grid-template-columns:1fr 1fr;gap:12px}.tile .tt{font-size:17px}.pad{grid-template-columns:repeat(5,1fr)}.satz,.words{font-size:22px}.pairs{gap:10px 14px}}
@@ -170,10 +194,13 @@ footer a{color:var(--soft)}
  <a class="pill" id="back" href="#start" hidden aria-label="Zurück"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Zurück</a>
 </header>
 <main id="app" aria-live="polite"><p class="empty">Lädt …</p></main>
-<footer>
- Privates, kostenloses Übungsangebot eines Elternteils – kein offizielles Angebot der Schule oder der KoGa.
- · <a href="#erzieher">Für Eltern &amp; Betreuende (KoGa)</a> · <a href="einrichtung.html">Tablet einrichten</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
- · Inhalte: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" rel="license">CC BY-NC-SA 4.0</a>
+<footer class="foot">
+ <nav class="footnav" aria-label="Weitere Seiten">
+  <a href="einrichtung.html">Tablet einrichten</a>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+ </nav>
+ <p>Privates, kostenloses Übungsangebot eines Elternteils – kein offizielles Angebot der Schule oder der KoGa. Inhalte: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de" rel="license">CC BY-NC-SA 4.0</a></p>
 </footer>
 <div id="print"></div>
 <script src="generatoren.js"></script>
@@ -284,6 +311,7 @@ function viewStart(){
   <div class="grid">${KLASSEN.map(([k, name]) => { const n = THEMEN.filter(t => String(t.klasse) === k).length;
     return `<a class="tile${n ? "" : " off"}" href="#k-${k}" style="--c:${["#f2b705","#5fb0e0","#2f6fd6","#d9622b","#2e8b57"][KLASSEN.findIndex(x => x[0] === k)]}"><span class="big">${esc(name)}</span><span class="sub">${n ? n + (n === 1 ? " Thema" : " Themen") : "kommt bald"}</span></a>`; }).join("")}</div>
   <h2 class="fach">Für alle Klassen</h2><div class="grid"><a class="tile" href="#lernwoerter" style="--c:#f2b705"><span class="big" style="font-size:24px">Lernwörter der Woche</span><span class="sub">eigene Wörter eintragen und üben</span></a></div>
+  <h2 class="fach">Für Eltern &amp; Betreuende</h2><div class="grid"><a class="tile eltern-tile" href="#erzieher" style="--c:#5d6b7a"><span class="big" style="font-size:24px">Hinweise und Arbeitsblätter</span><span class="sub">Erklärungen, Lösungen und Druckblätter</span></a></div>
   ${last.length ? `<h2 class="fach">Zuletzt geübt</h2><div class="grid">${last.map(tile).join("")}</div>` : ""}`;
 }
 function tile(t, step){ const f = FACH[t.fach] || FACH.deutsch;
@@ -552,22 +580,79 @@ function lernstand(){
   const done = THEMEN.filter(t => { const bs = ["ueben","vertiefen","anwenden"].filter(b => (t.bereiche[b] || []).length); return bs.length && bs.every(b => starsOf(t.id, b) === 3); });
   return { started: started.length, done: done.length, total: THEMEN.length };
 }
+/* ================= Für Eltern & Betreuende ================= */
+// Aufbau wie für die Kinder: Start → Klasse → Thema. Jede Zeile zeigt Merksatz, Hinweis und Arbeitsblatt.
+const ELTERN_FARBE = { v: "#f2b705", "1": "#5fb0e0", "2": "#2f6fd6", "3": "#d9622b", "4": "#2e8b57" };
+function sprachWechsel(root){
+  bindLangSwitch(root, () => {
+    root.querySelectorAll("[data-row]").forEach(row => {
+      const t = byId(row.dataset.row), eh = row.querySelector("[data-eh]");
+      if (eh && t) { eh.textContent = hinweisText(t); eh.lang = sprache(); }
+    });
+    root.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === sprache())));
+  });
+}
+function elternRow(t){
+  const f = FACH[t.fach] || FACH.deutsch;
+  return `<article class="card erow ${f.cls}" data-row="${esc(t.id)}">
+    <div class="erow-head">${t.icon ? `<span class="erow-ic" aria-hidden="true">${esc(t.icon)}</span>` : ""}
+      <div><h3>${esc(t.titel)}</h3>${freschBadge(t)}${t.passtZu ? `<small>${esc(t.passtZu)}</small>` : ""}</div></div>
+    ${t.merksatz ? `<p class="erow-merk"><b>Merksatz für Ihr Kind:</b> ${esc(t.merksatz)}</p>` : ""}
+    ${t.erzieherHinweis ? `<details class="erz"><summary>Hinweis für Eltern &amp; Betreuende</summary><p data-eh lang="${sprache()}">${esc(hinweisText(t))}</p></details>` : ""}
+    <div class="erow-act"><a class="pill" href="#t-${esc(t.id)}">Thema öffnen</a><button class="pill" data-p="${esc(t.id)}" aria-label="Arbeitsblatt zu ${esc(t.titel)} drucken">${PRINT}Arbeitsblatt drucken</button></div>
+  </article>`;
+}
 function viewErzieher(){
   setBack("#start"); app.className = "";
-  const list = THEMEN.slice().sort((a, b) => (a.klasse === "v" ? "0" : a.klasse).localeCompare(b.klasse === "v" ? "0" : b.klasse) || (a.reihe || 99) - (b.reihe || 99));
   const ls = lernstand();
-  app.innerHTML = `<h1>Für Eltern &amp; Betreuende (KoGa)</h1><p class="lead">Alle Themen mit Hinweis und Arbeitsblatt. Jedes Blatt hat eine Lösungsseite. <a href="#glossar">Zum Glossar aller Begriffe →</a></p>
-   <div class="lernstand"><div><b>${ls.started}</b><span>von ${ls.total} Themen begonnen</span></div><div><b>${ls.done}</b><span>vollständig mit 3 Sternen geschafft</span></div>
-   <button class="ghost" id="lsReset" aria-label="Übungsfortschritt auf diesem Gerät zurücksetzen">Fortschritt zurücksetzen</button></div>
-   <h2 style="margin:0 0 6px">Sprache der Eltern-Hinweise</h2>${langSwitch()}
-   <h2 style="margin:18px 0 6px">Die 5 FRESCH-Strategien</h2><p class="lead" style="margin:0 0 6px">So nennt die Schule die Rechtschreibstrategien – dieselben Begriffe und Symbole wie im Unterricht.</p>
-   <div class="freschlegende">${FRESCH_ORDER.map(k => { const s = FRESCH[k]; return `<div><span class="fi" aria-hidden="true">${s.icon}</span><div><b>${esc(s.name)}</b><span>${esc(s.kurz)}</span></div></div>`; }).join("")}</div>
-   <div class="erzl">${list.map(t => { const f = FACH[t.fach] || FACH.deutsch; return `<div class="card ${f.cls}" data-row="${esc(t.id)}"><div><b>${esc(t.titel)}</b>${freschBadge(t)}
-     <small>${klName(t.klasse)} · ${f.name}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</small><small data-eh>${esc(hinweisText(t))}</small></div>
-     <a class="pill" href="#t-${esc(t.id)}">Öffnen</a><button class="pill" data-p="${esc(t.id)}">${PRINT}Drucken</button></div>`; }).join("")}</div>`;
-  app.querySelectorAll("[data-p]").forEach(b => b.onclick = () => printSheet(byId(b.dataset.p)));
-  bindLangSwitch(app, () => app.querySelectorAll("[data-row]").forEach(row => { const t = byId(row.dataset.row); const eh = row.querySelector("[data-eh]"); if (eh) eh.textContent = hinweisText(t); app.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === sprache())); }));
+  app.innerHTML = `<h1>Für Eltern &amp; Betreuende</h1>
+   <p class="lead">Zu jedem Thema gibt es eine kurze Erklärung, einen Hinweis für Erwachsene und ein Arbeitsblatt mit Lösungen.</p>
+   <h2 class="fach">Sprache der Hinweise</h2>${langSwitch()}
+   <section class="card eltern-box" aria-labelledby="h-ablauf">
+     <h2 id="h-ablauf">So können Sie helfen</h2>
+     <ol>
+       <li>Gemeinsam die Erklärung im Thema lesen.</li>
+       <li>Den Hinweis für Erwachsene lesen. Die Sprache lässt sich oben umschalten.</li>
+       <li>Das Kind üben lassen. Den Weg loben, nicht nur das Ergebnis.</li>
+     </ol>
+   </section>
+   <section aria-labelledby="h-klassen">
+     <h2 class="fach" id="h-klassen">Themen nach Klasse</h2>
+     <div class="grid">${KLASSEN.map(([k, name]) => { const n = THEMEN.filter(t => String(t.klasse) === k).length;
+       return `<a class="tile eltern-tile${n ? "" : " off"}" href="#eltern-${k}" style="--c:${ELTERN_FARBE[k]}"><span class="big">${esc(name)}</span><span class="sub">${n ? n + (n === 1 ? " Thema" : " Themen") : "kommt bald"}</span></a>`; }).join("")}</div>
+   </section>
+   <section aria-labelledby="h-nachschlagen">
+     <h2 class="fach" id="h-nachschlagen">Nachschlagen</h2>
+     <div class="grid"><a class="tile eltern-tile" href="#glossar" style="--c:#5d6b7a"><span class="big" style="font-size:24px">Glossar</span><span class="sub">alle Begriffe und Merksätze</span></a></div>
+     <div class="card fresch-box">
+       <h3>Die 5 FRESCH-Strategien</h3>
+       <p class="lead" style="margin:4px 0 10px">So nennt die Schule die Rechtschreibstrategien. Es sind dieselben Begriffe und Symbole wie im Unterricht.</p>
+       <div class="freschlegende">${FRESCH_ORDER.map(k => { const s = FRESCH[k]; return `<div><span class="fi" aria-hidden="true">${s.icon}</span><div><b>${esc(s.name)}</b><span>${esc(s.kurz)}</span></div></div>`; }).join("")}</div>
+     </div>
+   </section>
+   <section class="card fortschritt" aria-labelledby="h-fortschritt">
+     <h2 id="h-fortschritt">Fortschritt auf diesem Gerät</h2>
+     <div class="lernstand"><div><b>${ls.started}</b><span>von ${ls.total} Themen begonnen</span></div><div><b>${ls.done}</b><span>vollständig mit 3 Sternen geschafft</span></div>
+     <button class="ghost" id="lsReset" aria-label="Übungsfortschritt auf diesem Gerät zurücksetzen">Fortschritt zurücksetzen</button></div>
+   </section>`;
+  sprachWechsel(app);
   $("#lsReset").onclick = () => { if (confirm("Den Übungsfortschritt (Sterne) auf diesem Gerät wirklich löschen? Das kann nicht rückgängig gemacht werden.")) { try { localStorage.removeItem(KEY); } catch(e) {} viewErzieher(); } };
+}
+function viewElternKlasse(k){
+  setBack("#erzieher"); app.className = "";
+  const name = (KLASSEN.find(x => x[0] === k) || [k, k + ". Klasse"])[1];
+  const list = THEMEN.filter(t => String(t.klasse) === k);
+  const body = Object.entries(FACH).map(([fk, f]) => {
+    const ts = list.filter(t => t.fach === fk).sort((a, b) => (a.reihe || 99) - (b.reihe || 99));
+    if (!ts.length) return "";
+    return `<h2 class="fach ${f.cls}">${ICON[fk]}${f.name}</h2><div class="elist">${ts.map(elternRow).join("")}</div>`;
+  }).join("");
+  app.innerHTML = `<h1>${esc(name)}</h1>
+    <p class="lead">Hinweise für Eltern und Betreuende. Jedes Thema hat ein Arbeitsblatt zum Ausdrucken.</p>
+    <h2 class="fach">Sprache der Hinweise</h2>${langSwitch()}
+    ${body || `<p class="empty">Hier kommen bald Themen dazu.</p>`}`;
+  app.querySelectorAll("[data-p]").forEach(b => b.onclick = () => printSheet(byId(b.dataset.p)));
+  sprachWechsel(app);
 }
 
 /* ================= Glossar ================= */
@@ -655,6 +740,7 @@ function route(){
   if (h.startsWith("k-")) viewKlasse(h.slice(2));
   else if (h.startsWith("t-")) viewThema(decodeURIComponent(h.slice(2)));
   else if (h === "erzieher") viewErzieher();
+  else if (h.startsWith("eltern-")) viewElternKlasse(h.slice(7));
   else if (h === "glossar") viewGlossar();
   else if (h === "lernwoerter") viewLernwoerter();
   else viewStart();
