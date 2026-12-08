@@ -57,7 +57,7 @@ Eine Probe ist ein eigenes Paket unter `proben/` und erscheint unter „Probe ü
 
 1. `proben/probe-k3-wald.json` kopieren und umbenennen (z. B. `proben/probe-k3-wasser.json`).
 2. Felder: `id` (z. B. `probe-k3-wasser`), `titel`, `klasse`, `fach`, `icon`, `stand`, `quelle`, `merksatz`, `erzieherHinweis`, `themen` (passende Themen-IDs), `kapitel` und `woerter`.
-3. Jedes Kapitel hat `id`, `titel`, `icon`, `merke` (Checkliste „Das musst du können“) und `aufgaben` (dieselben Aufgabentypen wie bei Themen). `bonus: true` markiert ein Zusatzkapitel, das nicht in Plan und Simulation zählt.
+3. Jedes Kapitel hat `id`, `titel`, `icon`, `merke` (Checkliste „Das musst du können“), `aufgaben` (dieselben Aufgabentypen wie bei Themen) und optional `schreib` (Erklär-Fragen mit `frage`, `muster`, `afb`). Jede Aufgabe trägt `afb`: 1 = Grundwissen, 2 = Zusammenhänge, 3 = Transfer. Pro Kapitel mindestens zwei Transferaufgaben. `bonus: true` markiert ein Zusatzkapitel, das nicht in Check, Plan und Simulation zählt. `freiStandard: false` (auf Probe-Ebene) lässt alle Kapitel zunächst gesperrt, bis „Hatten wir schon“ gesetzt ist.
 4. `woerter` sind die Probewörter. Falsche Schreibweisen erzeugt die App automatisch.
 5. Den Dateinamen in `proben/index.json` eintragen.
 6. In `sw.js` die Cache-Version hochzählen.

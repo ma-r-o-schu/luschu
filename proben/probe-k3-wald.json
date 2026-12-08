@@ -34,7 +34,8 @@
       "langweilig"
      ],
      "loesung": "wichtig",
-     "tipp": "Denk an alles, was der Wald für uns tut."
+     "tipp": "Denk an alles, was der Wald für uns tut.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -46,7 +47,8 @@
       "nimmt"
      ],
      "loesung": "schützt",
-     "tipp": "Der Wald ist wie eine Schutzmauer für die Häuser."
+     "tipp": "Der Wald ist wie eine Schutzmauer für die Häuser.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -58,7 +60,8 @@
       "nimmt"
      ],
      "loesung": "gibt",
-     "tipp": "Etwas bekommen wir vom Wald geschenkt."
+     "tipp": "Etwas bekommen wir vom Wald geschenkt.",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -81,7 +84,8 @@
        "zu viel Wasser im Tal"
       ]
      ],
-     "tipp": "Lies genau: Was rutscht oder fällt – Schnee, Steine, Erde oder Wasser?"
+     "tipp": "Lies genau: Was rutscht oder fällt – Schnee, Steine, Erde oder Wasser?",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -108,7 +112,8 @@
        "Förster und Waldarbeiter"
       ]
      ],
-     "tipp": "Überlege bei jedem Wort: Wofür brauchen wir das?"
+     "tipp": "Überlege bei jedem Wort: Wofür brauchen wir das?",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -119,7 +124,8 @@
       "Die Blätter fangen die Steine auf."
      ],
      "loesung": "Die Wurzeln halten den Boden fest.",
-     "tipp": "Denk daran, was unter der Erde passiert."
+     "tipp": "Denk daran, was unter der Erde passiert.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -131,7 +137,8 @@
       "Erholung"
      ],
      "loesung": "Plastik",
-     "tipp": "Plastik wird in Fabriken hergestellt."
+     "tipp": "Plastik wird in Fabriken hergestellt.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -143,7 +150,8 @@
       "vor Hagel"
      ],
      "loesung": "vor Lawinen",
-     "tipp": "Im Winter liegt viel Schnee an den Hängen."
+     "tipp": "Im Winter liegt viel Schnee an den Hängen.",
+     "afb": 1
     },
     {
      "typ": "fehler_finden",
@@ -151,7 +159,59 @@
      "text": "Der Wald schüzt uns vor Lawinen.",
      "fehlerwort": "schüzt",
      "richtig": "schützt",
-     "tipp": "Nach kurzem ü schreibt man tz: schützen."
+     "tipp": "Nach kurzem ü schreibt man tz: schützen.",
+     "afb": 1
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Am Hang über einem Dorf wird der ganze Wald abgeholzt. Was kann danach leichter passieren?",
+     "optionen": [
+      "Erdrutsche und Lawinen erreichen das Dorf.",
+      "Das Dorf bekommt mehr Trinkwasser.",
+      "Die Luft im Dorf wird sauberer.",
+      "Im Dorf regnet es weniger."
+     ],
+     "loesung": "Erdrutsche und Lawinen erreichen das Dorf.",
+     "tipp": "Was hat vorher den Boden und den Schnee am Hang festgehalten?",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Nach dem Fällen pflanzt der Förster junge Bäume. Warum ist das wichtig?",
+     "optionen": [
+      "Damit der Wald uns weiter schützt und Holz gibt.",
+      "Damit es im Wald dunkler wird.",
+      "Damit die Tiere wegziehen.",
+      "Damit weniger Regen fällt."
+     ],
+     "loesung": "Damit der Wald uns weiter schützt und Holz gibt.",
+     "tipp": "Denk an alles, was der Wald für uns tut – auch in vielen Jahren noch.",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Warum ist das Wasser aus einer Quelle im Wald meist sauber?",
+     "optionen": [
+      "Der Waldboden hat das Regenwasser wie ein Filter gereinigt.",
+      "Im Wald regnet es sauberes Wasser.",
+      "Die Tiere putzen das Wasser.",
+      "Die Bäume kochen das Wasser ab."
+     ],
+     "loesung": "Der Waldboden hat das Regenwasser wie ein Filter gereinigt.",
+     "tipp": "Der Waldboden wirkt wie ein Schwamm.",
+     "afb": 3
+    }
+   ],
+   "schreib": [
+    {
+     "frage": "Nenne vier Dinge, die uns der Wald gibt.",
+     "muster": "Der Wald gibt uns saubere Luft, Trinkwasser, Holz und Erholung. Außerdem gibt er Menschen Arbeit.",
+     "afb": 1
+    },
+    {
+     "frage": "Erkläre, wie der Wald ein Dorf am Berg vor einem Erdrutsch schützt.",
+     "muster": "Die Wurzeln der Bäume halten den Boden am Hang fest. Der Waldboden saugt den Regen auf. So rutscht die Erde nicht so leicht ab.",
+     "afb": 3
     }
    ]
   },
@@ -177,7 +237,8 @@
       "Zweig",
       "Blatt"
      ],
-     "tipp": "Fang ganz unten in der Erde an."
+     "tipp": "Fang ganz unten in der Erde an.",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -200,7 +261,8 @@
        "machen Sauerstoff"
       ]
      ],
-     "tipp": "Stell dir den Baum von unten nach oben vor."
+     "tipp": "Stell dir den Baum von unten nach oben vor.",
+     "afb": 2
     },
     {
      "typ": "luecke",
@@ -212,7 +274,8 @@
       "Zweige"
      ],
      "loesung": "Wurzeln",
-     "tipp": "Dieser Teil steckt in der Erde."
+     "tipp": "Dieser Teil steckt in der Erde.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -224,7 +287,8 @@
       "Früchten"
      ],
      "loesung": "Zweigen",
-     "tipp": "Die Äste teilen sich in kleinere Teile."
+     "tipp": "Die Äste teilen sich in kleinere Teile.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -236,7 +300,8 @@
       "Blühen"
      ],
      "loesung": "Austrocknen",
-     "tipp": "Ohne Schutzschicht würde der Baum Wasser verlieren."
+     "tipp": "Ohne Schutzschicht würde der Baum Wasser verlieren.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -248,7 +313,8 @@
       "Rauch"
      ],
      "loesung": "Sauerstoff",
-     "tipp": "Den brauchen wir zum Atmen."
+     "tipp": "Den brauchen wir zum Atmen.",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -260,7 +326,8 @@
       "Borke"
      ],
      "loesung": "Baumkrone",
-     "tipp": "Sie sitzt ganz oben wie eine Krone."
+     "tipp": "Sie sitzt ganz oben wie eine Krone.",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -272,7 +339,8 @@
       "die Früchte"
      ],
      "loesung": "die Wurzeln",
-     "tipp": "Das Wasser ist in der Erde."
+     "tipp": "Das Wasser ist in der Erde.",
+     "afb": 1
     },
     {
      "typ": "fehler_finden",
@@ -280,7 +348,8 @@
      "text": "Der Stam trägt die Äste.",
      "fehlerwort": "Stam",
      "richtig": "Stamm",
-     "tipp": "Nach kurzem a kommt ein doppeltes m: der Stamm."
+     "tipp": "Nach kurzem a kommt ein doppeltes m: der Stamm.",
+     "afb": 1
     },
     {
      "typ": "fehler_finden",
@@ -288,7 +357,59 @@
      "text": "Die Blätter wachsen an den Zweichen.",
      "fehlerwort": "Zweichen",
      "richtig": "Zweigen",
-     "tipp": "Verlängern hilft: der Zweig – die Zweige, mit g."
+     "tipp": "Verlängern hilft: der Zweig – die Zweige, mit g.",
+     "afb": 1
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Ein Reh hat rund um einen jungen Baum die Rinde abgefressen. Was passiert mit dem Baum?",
+     "optionen": [
+      "Er kann austrocknen und krank werden.",
+      "Er wächst schneller.",
+      "Er bekommt mehr Blätter.",
+      "Nichts – die Rinde ist unwichtig."
+     ],
+     "loesung": "Er kann austrocknen und krank werden.",
+     "tipp": "Wovor schützt die Rinde den Baum?",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Bei einem Sturm kippt ein Baum mitsamt dem Erdballen um. Welcher Teil konnte ihn nicht mehr halten?",
+     "optionen": [
+      "die Wurzeln",
+      "die Blätter",
+      "die Rinde",
+      "die Baumkrone"
+     ],
+     "loesung": "die Wurzeln",
+     "tipp": "Welcher Teil hält den Baum in der Erde fest?",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Warum sind viele Bäume in einer Stadt gut für die Menschen?",
+     "optionen": [
+      "Ihre Blätter erzeugen Sauerstoff zum Atmen.",
+      "Ihre Wurzeln machen die Straßen glatter.",
+      "Ihre Rinde wärmt die Häuser.",
+      "Ihre Zweige halten den Verkehr auf."
+     ],
+     "loesung": "Ihre Blätter erzeugen Sauerstoff zum Atmen.",
+     "tipp": "Was machen die Blätter, das wir zum Atmen brauchen?",
+     "afb": 3
+    }
+   ],
+   "schreib": [
+    {
+     "frage": "Nenne die Teile eines Baumes von unten nach oben.",
+     "muster": "Wurzeln, Stamm, Äste, Zweige, Blätter. Äste, Zweige und Blätter zusammen sind die Baumkrone.",
+     "afb": 1
+    },
+    {
+     "frage": "Welche Aufgabe haben Rinde und Borke? Erkläre in einem Satz.",
+     "muster": "Rinde und Borke schützen den Baum vor Austrocknen, Beschädigungen und Krankheiten.",
+     "afb": 2
     }
    ]
   },
@@ -315,13 +436,15 @@
       "Moosschicht",
       "Wurzelschicht"
      ],
-     "tipp": "Fang ganz oben in den Baumkronen an."
+     "tipp": "Fang ganz oben in den Baumkronen an.",
+     "afb": 1
     },
     {
      "typ": "zahl",
      "frage": "Wie viele Stockwerke hat der Wald?",
      "loesung": 5,
-     "tipp": "Baum, Strauch, Kraut, Moos, Wurzel – zähl mit."
+     "tipp": "Baum, Strauch, Kraut, Moos, Wurzel – zähl mit.",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -348,7 +471,8 @@
        "Wurzelschicht"
       ]
      ],
-     "tipp": "Oben in den Bäumen, in den Büschen, im Gras, am Boden oder unter der Erde?"
+     "tipp": "Oben in den Bäumen, in den Büschen, im Gras, am Boden oder unter der Erde?",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -375,7 +499,8 @@
        "Wurzelschicht"
       ]
      ],
-     "tipp": "Oben in den Bäumen, in den Büschen, im Gras, am Boden oder unter der Erde?"
+     "tipp": "Oben in den Bäumen, in den Büschen, im Gras, am Boden oder unter der Erde?",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -387,7 +512,8 @@
       "Baumschicht"
      ],
      "loesung": "Wurzelschicht",
-     "tipp": "Der Maulwurf gräbt Gänge unter der Erde."
+     "tipp": "Der Maulwurf gräbt Gänge unter der Erde.",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -399,7 +525,8 @@
       "Baumschicht"
      ],
      "loesung": "Krautschicht",
-     "tipp": "Von unten nach oben: Wurzel, Moos, Kraut, Strauch, Baum."
+     "tipp": "Von unten nach oben: Wurzel, Moos, Kraut, Strauch, Baum.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -411,7 +538,8 @@
       "Regenwürmer und Wurzeln"
      ],
      "loesung": "Schnecken, Pilze, Flechten",
-     "tipp": "Am Waldboden ist es feucht und schattig."
+     "tipp": "Am Waldboden ist es feucht und schattig.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -423,7 +551,8 @@
       "Baumschicht"
      ],
      "loesung": "Strauchschicht",
-     "tipp": "Beeren wachsen an Büschen."
+     "tipp": "Beeren wachsen an Büschen.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -435,7 +564,8 @@
       "Krautschicht"
      ],
      "loesung": "Baumschicht",
-     "tipp": "Der Specht klopft an Baumstämme."
+     "tipp": "Der Specht klopft an Baumstämme.",
+     "afb": 1
     },
     {
      "typ": "fehler_finden",
@@ -443,7 +573,59 @@
      "text": "In der Moosschicht leben Ameisen und Spinen.",
      "fehlerwort": "Spinen",
      "richtig": "Spinnen",
-     "tipp": "Nach kurzem i kommt ein doppeltes n: die Spinne, die Spinnen."
+     "tipp": "Nach kurzem i kommt ein doppeltes n: die Spinne, die Spinnen.",
+     "afb": 1
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Der Igel sucht nachts Futter. Wo findet er Schnecken und Käfer?",
+     "optionen": [
+      "in der Moosschicht am Boden",
+      "oben in der Baumschicht",
+      "unter der Erde in der Wurzelschicht",
+      "an den Büschen der Strauchschicht"
+     ],
+     "loesung": "in der Moosschicht am Boden",
+     "tipp": "Der Igel kann nicht klettern und gräbt keine Gänge.",
+     "afb": 2
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Im Wald werden alle Büsche entfernt. Welche Tiere finden dann weniger Beeren?",
+     "optionen": [
+      "Reh und Wildschwein",
+      "Maulwurf und Regenwurm",
+      "Specht und Eichhörnchen",
+      "Ameise und Spinne"
+     ],
+     "loesung": "Reh und Wildschwein",
+     "tipp": "In welchem Stockwerk wachsen die Beeren – und wer frisst dort?",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Warum können im Wald so viele verschiedene Tiere leben?",
+     "optionen": [
+      "Jedes Stockwerk bietet anderes Futter und andere Verstecke.",
+      "Im Wald ist es immer warm.",
+      "Alle Tiere fressen das Gleiche.",
+      "Im Wald gibt es keine Feinde."
+     ],
+     "loesung": "Jedes Stockwerk bietet anderes Futter und andere Verstecke.",
+     "tipp": "Denk an die fünf Stockwerke: Was ist in jedem anders?",
+     "afb": 3
+    }
+   ],
+   "schreib": [
+    {
+     "frage": "Nenne die fünf Stockwerke des Waldes von oben nach unten und zu jedem ein Tier.",
+     "muster": "Baumschicht – Eichhörnchen, Strauchschicht – Reh, Krautschicht – Hase, Moosschicht – Igel, Wurzelschicht – Maulwurf.",
+     "afb": 1
+    },
+    {
+     "frage": "Ein Specht wohnt in der Baumschicht. Erkläre, warum er dort gut Futter findet.",
+     "muster": "In der Baumschicht gibt es viele Käfer in der Rinde und an den Stämmen. Der Specht klopft sie mit seinem Schnabel heraus.",
+     "afb": 3
     }
    ]
   },
@@ -484,7 +666,8 @@
        "Kätzchen mit Nüsschen"
       ]
      ],
-     "tipp": "Bei manchen Bäumen steckt der Baumname schon in der Frucht."
+     "tipp": "Bei manchen Bäumen steckt der Baumname schon in der Frucht.",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -507,7 +690,8 @@
        "gesägt"
       ]
      ],
-     "tipp": "Gebuchtet = große runde Einschnitte, gewellt = sanfte Wellen, gezähnt = spitze Zacken, gesägt = feine Zähnchen wie eine Säge."
+     "tipp": "Gebuchtet = große runde Einschnitte, gewellt = sanfte Wellen, gezähnt = spitze Zacken, gesägt = feine Zähnchen wie eine Säge.",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -526,7 +710,8 @@
        "dreieckig"
       ]
      ],
-     "tipp": "Handförmig sieht aus wie eine Hand mit gespreizten Fingern."
+     "tipp": "Handförmig sieht aus wie eine Hand mit gespreizten Fingern.",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -539,7 +724,8 @@
      ],
      "loesung": "Birke",
      "tipp": "Dieser Baum hat eine weiße Rinde.",
-     "satz": "Mein Blatt ist dreieckig. Meine kleinen Früchte sitzen in Kätzchen."
+     "satz": "Mein Blatt ist dreieckig. Meine kleinen Früchte sitzen in Kätzchen.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -552,7 +738,8 @@
      ],
      "loesung": "Buche",
      "tipp": "Buch-eckern.",
-     "satz": "Mein Blatt ist eiförmig und hat einen gewellten Rand. Meine Früchte heißen wie ich."
+     "satz": "Mein Blatt ist eiförmig und hat einen gewellten Rand. Meine Früchte heißen wie ich.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -565,7 +752,8 @@
      ],
      "loesung": "Ahorn",
      "tipp": "Kinder kleben sich diese Früchte gern auf die Nase.",
-     "satz": "Meine Früchte haben Flügel und drehen sich beim Fallen wie ein Propeller."
+     "satz": "Meine Früchte haben Flügel und drehen sich beim Fallen wie ein Propeller.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -578,7 +766,8 @@
      ],
      "loesung": "Eiche",
      "tipp": "Eich-eln.",
-     "satz": "Mein Blattrand ist gebuchtet. Meine Früchte heißen Eicheln."
+     "satz": "Mein Blattrand ist gebuchtet. Meine Früchte heißen Eicheln.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -591,7 +780,8 @@
      ],
      "loesung": "Kastanie",
      "tipp": "Im Herbst sammelst du die glänzenden braunen Früchte.",
-     "satz": "Mein Blatt ist handförmig und gesägt. Meine Frucht steckt in einer stacheligen Hülle."
+     "satz": "Mein Blatt ist handförmig und gesägt. Meine Frucht steckt in einer stacheligen Hülle.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -603,7 +793,8 @@
       "Kiefer"
      ],
      "loesung": "Ahorn",
-     "tipp": "Laubbäume haben breite Blätter, keine Nadeln."
+     "tipp": "Laubbäume haben breite Blätter, keine Nadeln.",
+     "afb": 1
     },
     {
      "typ": "fehler_finden",
@@ -611,7 +802,8 @@
      "text": "Die Buche hat Bucheken als Früchte.",
      "fehlerwort": "Bucheken",
      "richtig": "Bucheckern",
-     "tipp": "Es heißt Buch-eckern – mit ck und er."
+     "tipp": "Es heißt Buch-eckern – mit ck und er.",
+     "afb": 1
     },
     {
      "typ": "fehler_finden",
@@ -619,7 +811,59 @@
      "text": "Das Blatt der Eiche ist eierförmig.",
      "fehlerwort": "eierförmig",
      "richtig": "eiförmig",
-     "tipp": "Es heißt eiförmig – geformt wie ein Ei, ohne -er."
+     "tipp": "Es heißt eiförmig – geformt wie ein Ei, ohne -er.",
+     "afb": 1
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Im Herbst liegen auf dem Weg viele Früchte mit Flügeln. Welcher Baum steht vermutlich in der Nähe?",
+     "optionen": [
+      "Ahorn",
+      "Eiche",
+      "Kastanie",
+      "Buche"
+     ],
+     "loesung": "Ahorn",
+     "tipp": "Welche Früchte drehen sich beim Fallen wie ein Propeller?",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Du hast zwei eiförmige Blätter. Woran erkennst du das Blatt der Buche?",
+     "optionen": [
+      "am gewellten Rand",
+      "am gebuchteten Rand",
+      "an der grünen Farbe",
+      "daran, dass es größer ist"
+     ],
+     "loesung": "am gewellten Rand",
+     "tipp": "Eiche und Buche haben beide eiförmige Blätter – der Rand ist anders.",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Unter einem Baum findest du glänzende braune Früchte und stachelige Hüllen. Wie sehen die Blätter dieses Baumes aus?",
+     "optionen": [
+      "handförmig mit gesägtem Rand",
+      "dreieckig mit gesägtem Rand",
+      "eiförmig mit gewelltem Rand",
+      "eiförmig mit gebuchtetem Rand"
+     ],
+     "loesung": "handförmig mit gesägtem Rand",
+     "tipp": "Erst den Baum an der Frucht erkennen, dann an sein Blatt denken.",
+     "afb": 3
+    }
+   ],
+   "schreib": [
+    {
+     "frage": "Beschreibe die Eiche: Blattform, Blattrand und Frucht.",
+     "muster": "Das Blatt der Eiche ist eiförmig und hat einen gebuchteten Rand. Ihre Früchte heißen Eicheln.",
+     "afb": 1
+    },
+    {
+     "frage": "Wie unterscheidest du ein Ahornblatt von einem Kastanienblatt? Beide sind handförmig.",
+     "muster": "Der Rand ist anders: Das Ahornblatt ist gezähnt, das Kastanienblatt gesägt. Auch die Früchte sind verschieden: Nasenzwicker beim Ahorn, Kastanien in stacheliger Hülle bei der Kastanie.",
+     "afb": 3
     }
    ]
   },
@@ -656,7 +900,8 @@
        "spitz, kantig, rings um den Zweig"
       ]
      ],
-     "tipp": "Denk an den Merkspruch: Die Fichte sticht, die Tanne nicht."
+     "tipp": "Denk an den Merkspruch: Die Fichte sticht, die Tanne nicht.",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -679,7 +924,8 @@
        "lang, schmal, hängend"
       ]
      ],
-     "tipp": "Tannenzapfen stehen, Fichtenzapfen hängen."
+     "tipp": "Tannenzapfen stehen, Fichtenzapfen hängen.",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -691,7 +937,8 @@
       "Kiefer"
      ],
      "loesung": "Lärche",
-     "tipp": "Nur ein Nadelbaum ist im Winter kahl."
+     "tipp": "Nur ein Nadelbaum ist im Winter kahl.",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -703,7 +950,8 @@
       "Lärche"
      ],
      "loesung": "Tanne",
-     "tipp": "Bei diesem Baum blättern die Schuppen einzeln ab."
+     "tipp": "Bei diesem Baum blättern die Schuppen einzeln ab.",
+     "afb": 2
     },
     {
      "typ": "auswahl",
@@ -715,7 +963,8 @@
       "Birke"
      ],
      "loesung": "Fichte",
-     "tipp": "Die Fichte sticht, die Tanne nicht."
+     "tipp": "Die Fichte sticht, die Tanne nicht.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -727,7 +976,8 @@
       "Lärche"
      ],
      "loesung": "Tanne",
-     "tipp": "Das ist der Merkspruch zu zwei Nadelbäumen."
+     "tipp": "Das ist der Merkspruch zu zwei Nadelbäumen.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -739,7 +989,8 @@
       "in Büscheln"
      ],
      "loesung": "paarweise",
-     "tipp": "Immer zwei Nadeln kommen zusammen heraus."
+     "tipp": "Immer zwei Nadeln kommen zusammen heraus.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -751,7 +1002,8 @@
       "wachsen"
      ],
      "loesung": "hängen",
-     "tipp": "Merkspruch: Tannenzapfen stehen, Fichtenzapfen …"
+     "tipp": "Merkspruch: Tannenzapfen stehen, Fichtenzapfen …",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -764,7 +1016,8 @@
      ],
      "loesung": "Lärche",
      "tipp": "Im Herbst werden meine Nadeln gelb.",
-     "satz": "Meine Nadeln sind kurz und weich und wachsen in Büscheln."
+     "satz": "Meine Nadeln sind kurz und weich und wachsen in Büscheln.",
+     "afb": 2
     },
     {
      "typ": "fehler_finden",
@@ -772,7 +1025,59 @@
      "text": "Die Schupen der Tannenzapfen fallen einzeln ab.",
      "fehlerwort": "Schupen",
      "richtig": "Schuppen",
-     "tipp": "Nach kurzem u kommt ein doppeltes p: die Schuppe."
+     "tipp": "Nach kurzem u kommt ein doppeltes p: die Schuppe.",
+     "afb": 1
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Im Januar siehst du einen Nadelbaum ganz ohne Nadeln. Was stimmt?",
+     "optionen": [
+      "Er ist gesund – es ist wahrscheinlich eine Lärche.",
+      "Er ist abgestorben.",
+      "Es ist eine Fichte im Winterschlaf.",
+      "Ein Sturm hat alle Nadeln abgerissen."
+     ],
+     "loesung": "Er ist gesund – es ist wahrscheinlich eine Lärche.",
+     "tipp": "Ein Nadelbaum wirft im Herbst seine Nadeln ab – ganz normal.",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Du fasst einen Zweig an und es piekst. Unter dem Baum liegen ganze, lange Zapfen. Welcher Baum ist es?",
+     "optionen": [
+      "Fichte",
+      "Tanne",
+      "Lärche",
+      "Kiefer"
+     ],
+     "loesung": "Fichte",
+     "tipp": "Die Fichte sticht, die Tanne nicht – und Tannenzapfen fallen nicht als Ganzes ab.",
+     "afb": 3
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Unter einem Baum liegen viele ganze Zapfen. Welcher Baum kann es NICHT sein?",
+     "optionen": [
+      "Tanne",
+      "Fichte",
+      "Kiefer",
+      "Lärche"
+     ],
+     "loesung": "Tanne",
+     "tipp": "Bei welchem Baum bleibt vom Zapfen nur die Spindel am Zweig?",
+     "afb": 3
+    }
+   ],
+   "schreib": [
+    {
+     "frage": "Nenne die vier Nadelbäume und je eine Besonderheit.",
+     "muster": "Lärche: wirft im Herbst die Nadeln ab. Kiefer: Nadeln wachsen paarweise. Tanne: Zapfen stehen aufrecht. Fichte: Nadeln stechen, Zapfen hängen.",
+     "afb": 1
+    },
+    {
+     "frage": "Wie unterscheidest du Fichte und Tanne? Nenne zwei Merkmale.",
+     "muster": "Die Fichte sticht, die Tanne nicht. Fichtenzapfen hängen und fallen als Ganzes ab, Tannenzapfen stehen aufrecht und zerfallen am Baum.",
+     "afb": 2
     }
    ]
   },
@@ -816,7 +1121,8 @@
        "Besonderheiten"
       ]
      ],
-     "tipp": "Frag dich: Geht es um Wohnen, Aussehen, Fressen, Babys oder etwas Besonderes?"
+     "tipp": "Frag dich: Geht es um Wohnen, Aussehen, Fressen, Babys oder etwas Besonderes?",
+     "afb": 1
     },
     {
      "typ": "zuordnen",
@@ -843,7 +1149,8 @@
        "Besonderheiten"
       ]
      ],
-     "tipp": "Säugen heißt: Die Mutter gibt ihren Jungen Milch."
+     "tipp": "Säugen heißt: Die Mutter gibt ihren Jungen Milch.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -855,7 +1162,8 @@
       "wiegt"
      ],
      "loesung": "wohnt",
-     "tipp": "Ein Kobel ist das Nest des Eichhörnchens."
+     "tipp": "Ein Kobel ist das Nest des Eichhörnchens.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -867,7 +1175,8 @@
       "brütet"
      ],
      "loesung": "frisst",
-     "tipp": "Hier geht es um die Nahrung."
+     "tipp": "Hier geht es um die Nahrung.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -879,7 +1188,8 @@
       "pickt"
      ],
      "loesung": "hält",
-     "tipp": "Man sagt: Winterschlaf halten."
+     "tipp": "Man sagt: Winterschlaf halten.",
+     "afb": 1
     },
     {
      "typ": "luecke",
@@ -891,7 +1201,8 @@
       "wohnt"
      ],
      "loesung": "säugt",
-     "tipp": "Junge Säugetiere trinken Milch bei der Mutter."
+     "tipp": "Junge Säugetiere trinken Milch bei der Mutter.",
+     "afb": 1
     },
     {
      "typ": "auswahl",
@@ -903,7 +1214,8 @@
       "Man findet ihn …"
      ],
      "loesung": "Im Frühling bekommt …",
-     "tipp": "Nachwuchs sind die Babys eines Tieres."
+     "tipp": "Nachwuchs sind die Babys eines Tieres.",
+     "afb": 1
     },
     {
      "typ": "ordnen",
@@ -914,7 +1226,8 @@
       "das Eichhörnchen",
       "Nüsse."
      ],
-     "tipp": "Fang mit der Zeitangabe an. Das Verb steht an zweiter Stelle."
+     "tipp": "Fang mit der Zeitangabe an. Das Verb steht an zweiter Stelle.",
+     "afb": 1
     }
    ]
   }

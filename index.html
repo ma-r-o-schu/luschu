@@ -144,6 +144,20 @@ details.erz summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;
 .footnav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
 .footnav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:700}
 .pk-h{font-size:24px;margin:22px 0 8px}
+.pp-heute{background:var(--paper);border:3px solid var(--line);border-left:8px solid #287a4d;border-radius:18px;padding:12px 16px;margin:16px 0}
+.big-go{width:100%;font-size:22px;min-height:60px;margin-top:4px}
+.ex-btn{margin-top:10px}
+.amp-liste{list-style:none;padding:0;margin:12px 0 0}
+.amp-liste li{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line)}
+.amp{display:inline-flex;gap:6px;align-items:center;font-size:15px;font-weight:700;color:var(--a);white-space:nowrap;flex-shrink:0}
+.amp i{width:14px;height:14px;min-width:14px;border-radius:50%;background:var(--a);display:inline-block;flex-shrink:0}
+.pp-datum summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+.pk.zu{opacity:.6}
+.erkl{margin:4px 0 8px}.erkl>summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.erkl-q{border-top:1px solid var(--line);padding:6px 0}.erkl-q p{margin:4px 0}.erkl-q details summary{cursor:pointer;color:var(--soft);font-weight:700;min-height:40px;display:flex;align-items:center}
+.afb{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:999px;background:#e8eef5;color:#33475b;vertical-align:middle}
+.afb2{background:#fdf0d5;color:#7a5300}.afb3{background:#f6dfe9;color:#8a1f4d}
+.afb-l{margin-bottom:6px}
 .pk-now{font-weight:700;color:var(--soft);margin:0 0 8px}
 .pp-datum{background:var(--paper);border:3px solid var(--line);border-radius:18px;padding:14px 16px;margin:16px 0}
 .pp-datum input[type=date]{font:inherit;font-size:20px;min-height:48px;padding:6px 12px;border:3px solid var(--line);border-radius:12px;margin:8px 0 4px;background:#fff;color:var(--ink)}
@@ -373,7 +387,7 @@ function viewThema(id, tab){
    <div class="act"><button class="pill" data-act="print" aria-label="Arbeitsblatt drucken">${PRINT}Drucken</button></div></div>
    <div class="tabs" role="group" aria-label="Bereich wählen">${BEREICHE.map(([k, n]) => { if (k !== "erklaeren" && !(t.bereiche[k] || []).length) return "";
      return `<button data-tab="${k}" aria-pressed="${k === cur.tab}">${esc(bName(t, k))}${k === "erklaeren" ? "" : stars(starsOf(t.id, k))}</button>`; }).join("")}</div>
-   ${cur.tab.startsWith("kap:") ? `<div class="pk-now">Kapitel: ${esc((t.kapitel.find(x => "kap:" + x.id === cur.tab) || {}).titel || "")}</div>` : ""}
+   ${t.probe && probeLabel(t, cur.tab) ? `<div class="pk-now">${esc(probeLabel(t, cur.tab))}</div>` : ""}
    <div class="card" id="pane"></div>`;
   app.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => viewThema(t.id, b.dataset.tab));
   app.querySelector("[data-act=print]").onclick = () => printSheet(t);
@@ -401,7 +415,9 @@ function paneErklaeren(t){
 let R = null;
 function startRound(t, b){
   const pool = t.bereiche[b] || [];
-  R = { t, b, queue: drawRound(t, b, pool), total: 0, done: 0, errors: 0, sim: !!(t.probe && b === "anwenden"), kapFehler: {} };
+  R = { t, b, queue: drawRound(t, b, pool), total: 0, done: 0, errors: 0, sim: !!(t.probe && b === "anwenden"), kapFehler: {}, afbN: {}, afbF: {} };
+  R.kaps = new Set(R.queue.map(a => a && a.kapitel).filter(Boolean));
+  R.queue.forEach(a => { if (a && a.afb) R.afbN[a.afb] = (R.afbN[a.afb] || 0) + 1; });
   R.total = R.queue.length;
   next();
 }
@@ -411,7 +427,7 @@ function lineatur(box){ const vb = (box || "0 0 600 250").split(" ").map(Number)
 const inst = a => a && a.typ === "gen" && window.LUSCHU_GEN ? window.LUSCHU_GEN(a) : a;
 /* Rotation: alle Aufgaben kommen dran, bevor sich eine wiederholt (pro Tablet gespeichert) */
 function drawRound(t, b, pool, laenge){
-  if (t.probe && b === "anwenden" && laenge == null) return drawSimulation(t);
+  if (t.probe && laenge == null) { const d = drawProbe(t, b); if (d) return d; }
   const key = t.id + "/" + b, s = store.get(); s.rot = s.rot || {};
   let q = (s.rot[key] || []).filter(i => i < pool.length);
   const out = [], n = Math.min(laenge || CONFIG.rundenLaenge, pool.length);
@@ -430,6 +446,7 @@ function next(){
   const p = $("#pane");
   p.innerHTML = `<div class="prog"><i style="width:${Math.round(R.done / R.total * 100)}%"></i></div><div id="ex"></div><div class="tip" id="tip" aria-live="polite"></div>`;
   (TYPES[R.task.typ] || TYPES.auswahl)(R.task, $("#ex"));
+  if (R.t.probe && (R.sim || R.b === "check") && R.task.afb && R.task.kapitel !== "woerter") $("#ex").insertAdjacentHTML("afterbegin", `<div class="afb-l"><span class="afb afb${R.task.afb}">${R.sim ? "Teil " + R.task.afb + ": " : ""}${AFB[R.task.afb]}</span></div>`);
   if (R.task.bild) $("#ex").insertAdjacentHTML("afterbegin", `<div class="bild" aria-hidden="true">${esc(R.task.bild)}</div>`);
   if (R.task.schrift) $("#ex").insertAdjacentHTML("afterbegin", `<div class="schriftbild" aria-hidden="true"><svg viewBox="${R.task.schriftBox || "0 0 600 250"}">${lineatur(R.task.schriftBox)}<path d="${esc(R.task.schrift)}" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`);
   { const sb = $("#ex .say"); if (sb) { if (R.task.sprich) sb.dataset.say = R.task.sprich; sb.dataset.lang = R.task.lang || R.t.sprache || "de-DE"; } }
@@ -445,7 +462,7 @@ const SANFT = "Fast! Schau noch einmal genau hin.";
 function hilfe(task, chosen){ return R.sim ? "Nicht ganz. Überleg noch einmal in Ruhe." : R.tries <= 1 ? SANFT : tipFor(task, chosen); }
 function showTip(text, good){ $("#tip").innerHTML = `<span class="ic" style="background:${good ? "var(--ok)" : "var(--sun)"}">${good ? "✓" : "!"}</span><span>${esc(text)}</span>`; }
 function wrong(task, chosen, text){
-  if (!R.wrong) { R.wrong = true; R.errors++; R.total++; R.queue.push(task); if (task.kapitel) R.kapFehler[task.kapitel] = (R.kapFehler[task.kapitel] || 0) + 1; }
+  if (!R.wrong) { R.wrong = true; R.errors++; R.total++; R.queue.push(task); if (task.kapitel) R.kapFehler[task.kapitel] = (R.kapFehler[task.kapitel] || 0) + 1; if (task.afb) R.afbF[task.afb] = (R.afbF[task.afb] || 0) + 1; }
   R.tries = (R.tries || 0) + 1;
   showTip(text || hilfe(task, chosen), false);
 }
@@ -597,17 +614,20 @@ function solution(task){
 }
 function printSheet(t){
   track("gedruckt/" + t.id);
-  const f = FACH[t.fach] || FACH.deutsch, secs = ["ueben","vertiefen","anwenden"].filter(k => (t.bereiche[k] || []).length);
+  const f = FACH[t.fach] || FACH.deutsch, secs = (t.probe ? ["afb1","afb2","afb3","vertiefen"] : ["ueben","vertiefen","anwenden"]).filter(k => (t.bereiche[k] || []).length);
+  const schreibA = t.probe ? hauptKap(t).flatMap(k => k.schreib || []).sort((a, b) => a.afb - b.afb) : [];
   const cache = {}, pick = k => cache[k] || (cache[k] = shuffle(t.bereiche[k]).slice(0, CONFIG.druckProBereich).map(inst));
   let n = 0, m = 0;
   $("#print").innerHTML = `<div class="ws"><h1>${esc(t.titel)}</h1><div class="meta">LuSchu Übungsecke · ${esc(f.name)}${t.klasse ? " · " + klName(t.klasse) : ""}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</div>
     <div class="nd"><span>Name</span><span>Datum</span></div><div class="merk">${esc(t.merksatz)}</div>
     ${t.kapitel ? `<h2>Das musst du können</h2>${t.kapitel.filter(k => !k.bonus).map(k => `<h3>${esc(k.titel)}</h3><ul>${k.merke.map(m => `<li>${esc(m)}</li>`).join("")}</ul>`).join("")}` : ""}
     ${secs.map(k => `<h2>${esc(bName(t, k))}</h2><ol start="${n + 1}">${pick(k).map(x => { n++; return `<li>${paper(x)}</li>`; }).join("")}</ol>`).join("")}
+    ${schreibA.length ? `<h2>Schreib in ganzen Sätzen</h2><ol start="${n + 1}">${schreibA.map(x => `<li>${esc(x.frage)}<span class="ln"></span><span class="ln"></span><span class="ln"></span></li>`).join("")}</ol>` : ""}
     <div class="fb"><b>Rückmeldung (Erzieher/Eltern):</b></div>
     <div class="lic">© LuSchu Übungsecke · CC BY-NC-SA 4.0 · eigene Aufgaben, frei zur nicht-kommerziellen Nutzung</div>
     <div class="sol"><h1>Lösungen: ${esc(t.titel)}</h1>${t.erzieherHinweis ? `<p class="meta">${esc(hinweisText(t))}</p>` : ""}
-    ${secs.map(k => `<h2>${esc(bName(t, k))}</h2><ol start="${m + 1}">${pick(k).map(x => { m++; return `<li>${solution(x)}</li>`; }).join("")}</ol>`).join("")}</div></div>`;
+    ${secs.map(k => `<h2>${esc(bName(t, k))}</h2><ol start="${m + 1}">${pick(k).map(x => { m++; return `<li>${solution(x)}</li>`; }).join("")}</ol>`).join("")}
+    ${schreibA.length ? `<h2>Schreib in ganzen Sätzen (Musterantworten)</h2><ol start="${m + 1}">${schreibA.map(x => `<li>${esc(x.muster)}</li>`).join("")}</ol>` : ""}</div></div>`;
   setTimeout(() => window.print(), 50);
 }
 
@@ -726,37 +746,79 @@ function viewGlossar(q){
 
 /* ================= Probe üben ================= */
 // Eine Probe ist ein Paket aus Kapiteln (Checkliste + Aufgaben), Probewörtern und einer Probe-Simulation.
-// Daten: proben/*.json. Datum und „Das kann ich“ bleiben nur auf diesem Gerät.
+// Proben werden in der 3. Klasse nicht immer angekündigt. Deshalb ist der Normalfall „immer probefit“:
+// Kapitel freischalten, wenn sie im Unterricht dran waren, eine Ampel pro Kapitel (Vergessenskurve) und ein 5-Minuten-Check.
+// Ist der Termin bekannt, kommt zusätzlich ein Endspurt-Plan dazu. Alles bleibt nur auf diesem Gerät.
+// Aufgaben tragen einen Anforderungsbereich (afb): 1 Grundwissen, 2 Zusammenhänge, 3 Transfer.
 const bName = (t, k) => (t.bereichNamen || {})[k] || (BEREICHE.find(x => x[0] === k) || [k, k])[1];
+const AFB = { 1: "Grundwissen", 2: "Zusammenhänge", 3: "Transfer" };
+const AMPEL = { neu: ["noch nicht geübt", "#5d6b7a"], gruen: ["sitzt", "#287a4d"], gelb: ["auffrischen", "#8a6100"], rot: ["üben", "#c0392b"] };
 function probeTopic(p){
-  const kapitel = p.kapitel.map(k => ({ ...k, aufgaben: k.aufgaben.map(a => ({ ...a, kapitel: k.id })) }));
+  const kapitel = p.kapitel.map(k => ({ ...k, aufgaben: k.aufgaben.map(a => ({ afb: 1, ...a, kapitel: k.id })) }));
   const haupt = kapitel.filter(k => !k.bonus).flatMap(k => k.aufgaben);
-  const woerter = (p.woerter || []).map(w => { const f = lwVarianten(w); return f.length ? { typ: "auswahl", frage: "Welches Wort ist richtig geschrieben?", optionen: [w, ...f], loesung: w, kapitel: "woerter", tipp: "Sprich das Wort deutlich in Silben. Achte auf doppelte Buchstaben, ck, tz, ä/äu und Groß- und Kleinschreibung." } : null; }).filter(Boolean);
-  const bereiche = { ueben: haupt, vertiefen: woerter, anwenden: haupt.concat(woerter) };
+  const woerter = (p.woerter || []).map(w => { const f = lwVarianten(w); return f.length ? { typ: "auswahl", frage: "Welches Wort ist richtig geschrieben?", optionen: [w, ...f], loesung: w, kapitel: "woerter", afb: 1, tipp: "Sprich das Wort deutlich in Silben. Achte auf doppelte Buchstaben, ck, tz, ä/äu und Groß- und Kleinschreibung." } : null; }).filter(Boolean);
+  const bereiche = { ueben: haupt, vertiefen: woerter, anwenden: haupt.concat(woerter), check: haupt, ex: haupt,
+    afb1: haupt.filter(a => a.afb === 1), afb2: haupt.filter(a => a.afb === 2), afb3: haupt.filter(a => a.afb === 3) };
   kapitel.forEach(k => bereiche["kap:" + k.id] = k.aufgaben);
   return { ...p, probe: true, kapitel, passtZu: p.passtZu || "Probe-Vorbereitung", video: {}, beispiele: [], bereiche,
-    bereichNamen: { erklaeren: "Überblick", ueben: "Training", vertiefen: "Probewörter", anwenden: "Probe-Simulation" } };
+    bereichNamen: { erklaeren: "Überblick", ueben: "Training", vertiefen: "Probewörter", anwenden: "Probe-Simulation",
+      afb1: "Teil 1: Grundwissen", afb2: "Teil 2: Zusammenhänge", afb3: "Teil 3: Transfer – denk weiter" } };
 }
-// Simulation: aus jedem Kapitel 3 Aufgaben und 2 Probewörter – wie in einer echten Probe gemischt.
-function drawSimulation(t){
-  const parts = t.kapitel.filter(k => !k.bonus).map(k => drawRound(t, "sim:" + k.id, k.aufgaben, 3));
-  parts.push(drawRound(t, "sim:woerter", t.bereiche.vertiefen, 2));
-  return shuffle(parts.flat());
-}
-function probeState(id){ const s = store.get(); return (s.probe && s.probe[id]) || { kann: {} }; }
+function probeState(id){ const s = store.get(); const st = (s.probe && s.probe[id]) || {}; st.frei = st.frei || {}; st.last = st.last || {}; return st; }
 function probeSave(id, st){ const s = store.get(); s.probe = s.probe || {}; s.probe[id] = st; store.set(s); }
+const hauptKap = t => t.kapitel.filter(k => !k.bonus);
+const istFrei = (t, st, k) => k.id in st.frei ? !!st.frei[k.id] : t.freiStandard !== false;
+const freieKap = (t, st) => { const f = hauptKap(t).filter(k => istFrei(t, st, k)); return f.length ? f : hauptKap(t); };
+function zuletztKap(t, st){ const f = freieKap(t, st); return f.find(k => k.id === st.zuletzt) || f[f.length - 1]; }
+// Ampel: Fehler zählen sofort, sonst verblasst „sitzt“ nach 7 Tagen zu „auffrischen“ und nach 14 Tagen zu „üben“.
+function ampel(st, id){
+  const l = st.last[id]; if (!l) return "neu";
+  const tage = (Date.now() - l.t) / 864e5;
+  if (l.f >= 2 || tage >= 14) return "rot";
+  if (l.f === 1 || tage >= 7) return "gelb";
+  return "gruen";
+}
+const ampelDot = (st, id) => { const a = ampel(st, id), [txt, c] = AMPEL[a]; return `<span class="amp amp-${a}" style="--a:${c}"><i aria-hidden="true"></i>${txt}</span>`; };
+const nachAfb = a => a.slice().sort((x, y) => (x.afb || 1) - (y.afb || 1));
+function zufallsKap(ks, st){ const w = { neu: 3, rot: 3, gelb: 2, gruen: 1 }, pool = ks.flatMap(k => Array(w[ampel(st, k.id)]).fill(k)); return pool[Math.floor(Math.random() * pool.length)]; }
+// 5-Minuten-Check: 5 Aufgaben, schwache und lange nicht geübte Kapitel öfter, immer eine Transferfrage, dazu ein Probewort.
+function drawCheck(t){
+  const st = probeState(t.id), ks = freieKap(t, st), out = [];
+  for (let i = 0; i < 5; i++) {
+    const want = i === 4 ? 3 : null;
+    let k = zufallsKap(ks, st), c = k.aufgaben.filter(a => !out.includes(a) && (want ? a.afb === want : a.afb !== 3));
+    if (!c.length && want) { const mit = ks.filter(x => x.aufgaben.some(a => a.afb === want && !out.includes(a))); if (mit.length) { k = zufallsKap(mit, st); c = k.aufgaben.filter(a => a.afb === want && !out.includes(a)); } }
+    if (!c.length) c = k.aufgaben.filter(a => !out.includes(a));
+    if (c.length) out.push(c[Math.floor(Math.random() * c.length)]);
+  }
+  const w = shuffle(t.bereiche.vertiefen)[0];
+  return (w ? [w] : []).concat(nachAfb(out)).map(inst);
+}
+// Simulation: aufgebaut wie eine Probe – erst Grundwissen, dann Zusammenhänge, zum Schluss Transfer.
+function drawSimulation(t){
+  const st = probeState(t.id), ks = freieKap(t, st), alle = ks.flatMap(k => k.aufgaben);
+  const teil1 = ks.map(k => shuffle(k.aufgaben.filter(a => a.afb === 1))[0]).filter(Boolean).concat(shuffle(t.bereiche.vertiefen).slice(0, 2));
+  const teil2 = shuffle(alle.filter(a => a.afb === 2)).slice(0, 4), teil3 = shuffle(alle.filter(a => a.afb === 3)).slice(0, 3);
+  return shuffle(teil1).concat(teil2, teil3).map(inst);
+}
+function drawProbe(t, b){
+  if (b === "anwenden") return drawSimulation(t);
+  if (b === "check") return drawCheck(t);
+  if (b === "ex") { const k = zuletztKap(t, probeState(t.id)); return nachAfb(drawRound(t, "ex:" + k.id, k.aufgaben, 5)); }
+  return null;
+}
 const heute = () => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); };
 const parseDatum = v => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ""); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
 const tageBis = d => Math.round((d - heute()) / 864e5);
 const fmtTag = d => d.toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" });
-function kapFertig(t, st, id){ return id === "woerter" ? starsOf(t.id, "vertiefen") > 0 : id === "sim" ? starsOf(t.id, "anwenden") > 0 : !!(st.kann[id] || starsOf(t.id, "kap:" + id) > 0); }
+function kapFertig(t, st, id){ return id === "woerter" ? starsOf(t.id, "vertiefen") > 0 : id === "sim" ? starsOf(t.id, "anwenden") > 0 : ampel(st, id) === "gruen"; }
 function probePlan(t, st){
   const d = parseDatum(st.datum);
-  if (!d) return `<p class="pp-info">Trag das Datum der Probe ein. Dann bekommst du einen Lernplan.</p>`;
+  if (!d) return "";
   const n = tageBis(d);
-  if (n < 0) return `<p class="pp-info">Die Probe ist schon vorbei. Üben kannst du trotzdem weiter.</p>`;
+  if (n < 0) return `<p class="pp-info">Die Probe ist schon vorbei. Mit dem 5-Minuten-Check bleibst du trotzdem fit.</p>`;
   if (n === 0) return `<p class="pp-info"><b>Heute ist die Probe – viel Erfolg!</b> Schau dir noch einmal die Checkliste an.</p>`;
-  const steps = t.kapitel.filter(k => !k.bonus).map(k => ({ id: k.id, name: k.titel })).concat([{ id: "woerter", name: "Probewörter" }, { id: "sim", name: "Probe-Simulation" }]);
+  const steps = freieKap(t, st).map(k => ({ id: k.id, name: k.titel })).concat([{ id: "woerter", name: "Probewörter" }, { id: "sim", name: "Probe-Simulation" }]);
   const g = Math.min(n, steps.length), groups = Array.from({ length: g }, () => []);
   steps.forEach((x, i) => groups[Math.min(g - 1, Math.floor(i * g / steps.length))].push(x));
   const rows = groups.map((grp, i) => { const day = new Date(d); day.setDate(d.getDate() - (g - i));
@@ -764,54 +826,80 @@ function probePlan(t, st){
     return `<li class="${done ? "ok" : ""}"><span class="pp-tag">${esc(fmtTag(day))}</span><span>${grp.map(x => esc(x.name)).join(", ")}</span>${done ? `<span class="pp-ok" aria-label="erledigt">✓</span>` : ""}</li>`; }).join("");
   return `<p class="pp-info"><b>Noch ${n} ${n === 1 ? "Tag" : "Tage"} bis zur Probe.</b> Jeden Tag ein kleines Stück – das hilft mehr als alles am letzten Abend.</p><ol class="pp-plan">${rows}</ol>`;
 }
-function probeFortschritt(t, st){ const h = t.kapitel.filter(k => !k.bonus); return { ok: h.filter(k => kapFertig(t, st, k.id)).length, n: h.length }; }
 function probeTile(t){
-  const st = probeState(t.id), d = parseDatum(st.datum), f = probeFortschritt(t, st), n = d ? tageBis(d) : null;
-  const sub = d ? (n > 0 ? `Probe am ${fmtTag(d)} · noch ${n} ${n === 1 ? "Tag" : "Tage"}` : n === 0 ? "Probe ist heute!" : "Probe war am " + fmtTag(d)) : (t.passtZu || "Probe-Vorbereitung");
-  return `<a class="tile hs probe-tile" href="#t-${esc(t.id)}">${t.icon ? `<span class="ti" aria-hidden="true">${esc(t.icon)}</span>` : ""}<span class="tt">${esc(t.titel)}</span><span class="sub">${esc(sub)}</span><span class="sub"><b>${f.ok} von ${f.n}</b> Kapiteln geschafft</span></a>`;
+  const st = probeState(t.id), d = parseDatum(st.datum), n = d ? tageBis(d) : null, ks = freieKap(t, st);
+  const g = ks.filter(k => ampel(st, k.id) === "gruen").length;
+  const sub = d && n >= 0 ? (n > 0 ? `Probe am ${fmtTag(d)} · noch ${n} ${n === 1 ? "Tag" : "Tage"}` : "Probe ist heute!") : "Termin offen – immer probefit bleiben";
+  return `<a class="tile hs probe-tile" href="#t-${esc(t.id)}">${t.icon ? `<span class="ti" aria-hidden="true">${esc(t.icon)}</span>` : ""}<span class="tt">${esc(t.titel)}</span><span class="sub">${esc(sub)}</span><span class="sub"><b>${g} von ${ks.length}</b> Kapiteln sitzen</span></a>`;
 }
 function paneProbe(t){
-  const p = $("#pane"), st = probeState(t.id);
+  const p = $("#pane"), st = probeState(t.id), lk = zuletztKap(t, st);
   p.innerHTML = `<div class="q"><button class="say" aria-label="Vorlesen">${SAY}</button><div class="merk">${esc(t.merksatz)}</div></div>
-   <section class="pp-datum" aria-labelledby="h-pdat"><label id="h-pdat" for="pdat"><b>Wann ist die Probe?</b></label>
-     <input type="date" id="pdat" value="${esc(st.datum || "")}"><div id="pplan">${probePlan(t, st)}</div></section>
+   <section class="pp-heute" aria-labelledby="h-heute">
+     <h2 id="h-heute" class="pk-h" style="margin-top:4px">Heute üben</h2>
+     <p class="lead" style="margin-top:0">Proben werden nicht immer vorher angekündigt. Wer jeden Tag kurz übt, ist immer bereit.</p>
+     <button class="go big-go" data-tab2="check">⏱️ 5-Minuten-Check</button>
+     <button class="pill ex-btn" data-tab2="ex">Letzte Stunde: ${esc(lk.titel)} →</button>
+     <ul class="amp-liste" aria-label="Stand pro Kapitel">${freieKap(t, st).map(k => `<li><span>${esc(k.icon || "")} ${esc(k.titel)}</span>${ampelDot(st, k.id)}</li>`).join("")}</ul>
+   </section>
+   <details class="pp-datum"${st.datum ? " open" : ""}><summary><b>Termin der Probe bekannt?</b></summary>
+     <label for="pdat" class="lead" style="display:block;margin-top:8px">Dann trag ihn ein und du bekommst einen Endspurt-Plan.</label>
+     <input type="date" id="pdat" value="${esc(st.datum || "")}">${st.datum ? ` <button class="ghost" id="pdatweg">Termin löschen</button>` : ""}
+     <div id="pplan">${probePlan(t, st)}</div></details>
    <h2 class="pk-h">Das musst du können</h2>
-   <p class="lead" style="margin-top:0">Lies jedes Kapitel durch, erklär es jemandem und übe es. Wenn du es sicher kannst, setz den Haken.</p>
-   ${t.kapitel.map(k => `<section class="pk${k.bonus ? " bonus" : ""}" aria-labelledby="pk-${esc(k.id)}">
-     <div class="pk-head"><span class="pk-ic" aria-hidden="true">${esc(k.icon || "📘")}</span><h3 id="pk-${esc(k.id)}">${esc(k.titel)}</h3>${stars(starsOf(t.id, "kap:" + k.id))}</div>
+   <p class="lead" style="margin-top:0">Setz den Haken bei „Hatten wir schon“, wenn das Kapitel im Unterricht dran war. Nur diese Kapitel kommen im Check und in der Simulation dran.</p>
+   ${t.kapitel.map(k => `<section class="pk${k.bonus ? " bonus" : ""}${!k.bonus && !istFrei(t, st, k) ? " zu" : ""}" aria-labelledby="pk-${esc(k.id)}">
+     <div class="pk-head"><span class="pk-ic" aria-hidden="true">${esc(k.icon || "📘")}</span><h3 id="pk-${esc(k.id)}">${esc(k.titel)}</h3>${k.bonus ? "" : ampelDot(st, k.id)}</div>
      <ul>${k.merke.map(m => `<li>${esc(m)}</li>`).join("")}</ul>
+     ${(k.schreib || []).length ? `<details class="erkl"><summary>Erklär es in ganzen Sätzen</summary>${k.schreib.map(s => `<div class="erkl-q"><p><span class="afb afb${s.afb}">${AFB[s.afb]}</span> ${esc(s.frage)}</p><details><summary>Musterantwort zeigen</summary><p>${esc(s.muster)}</p></details></div>`).join("")}</details>` : ""}
      <div class="pk-act"><button class="pill" data-kap="${esc(k.id)}">Kapitel üben →</button>
-       ${k.bonus ? "" : `<label class="kann"><input type="checkbox" data-kann="${esc(k.id)}"${st.kann[k.id] ? " checked" : ""}> Das kann ich</label>`}</div>
+       ${k.bonus ? "" : `<label class="kann"><input type="checkbox" data-frei="${esc(k.id)}"${istFrei(t, st, k) ? " checked" : ""}> Hatten wir schon</label>`}</div>
    </section>`).join("")}
-   <h2 class="pk-h">Zum Schluss</h2>
+   <h2 class="pk-h">Wie in der echten Probe</h2>
+   <p class="lead" style="margin-top:0">Die Probe-Simulation hat drei Teile: <b>Grundwissen</b> (wissen und nennen), <b>Zusammenhänge</b> (erklären und zuordnen) und <b>Transfer</b> (auf eine neue Situation übertragen). Es gibt keine Tipps – wie in der echten Probe.</p>
    <div class="pk-final">
-     <button class="go" data-tab2="vertiefen" style="margin-top:0">Probewörter üben</button>
      <button class="go" data-tab2="anwenden" style="margin-top:0">Probe-Simulation starten →</button>
+     <button class="ghost" data-tab2="vertiefen">Probewörter üben</button>
    </div>
-   <p class="lead">In der Probe-Simulation kommen alle Kapitel gemischt dran – ohne Tipps, wie in der echten Probe. Am Ende siehst du, was du schon kannst und was du noch üben solltest.</p>
    ${(t.themen || []).map(byId).filter(Boolean).length ? `<h2 class="pk-h">Dazu passt</h2><div class="grid">${t.themen.map(byId).filter(Boolean).map(x => tile(x)).join("")}</div>` : ""}
    <p class="probe-quelle">${esc(t.quelle || "")}${t.stand ? " Stand: " + esc(t.stand) + "." : ""} Im Zweifel gilt, was im Heft steht.</p>
    ${t.erzieherHinweis ? `<details class="erz"><summary>${esc(ui("eh_label"))}</summary>${langSwitch()}<p data-eh>${esc(hinweisText(t))}</p></details>` : ""}`;
   p.querySelector(".say").onclick = () => speak(t.merksatz);
-  $("#pdat").onchange = e => { const s = probeState(t.id); s.datum = e.target.value; probeSave(t.id, s); $("#pplan").innerHTML = probePlan(t, s); };
-  p.querySelectorAll("[data-kann]").forEach(c => c.onchange = () => { const s = probeState(t.id); s.kann[c.dataset.kann] = c.checked; probeSave(t.id, s); $("#pplan").innerHTML = probePlan(t, s); });
+  $("#pdat").onchange = e => { const s = probeState(t.id); s.datum = e.target.value; probeSave(t.id, s); viewThema(t.id, "erklaeren"); };
+  if ($("#pdatweg")) $("#pdatweg").onclick = () => { const s = probeState(t.id); delete s.datum; probeSave(t.id, s); viewThema(t.id, "erklaeren"); };
+  p.querySelectorAll("[data-frei]").forEach(c => c.onchange = () => { const s = probeState(t.id); s.frei[c.dataset.frei] = c.checked; if (c.checked) s.zuletzt = c.dataset.frei; probeSave(t.id, s); const y = window.scrollY; viewThema(t.id, "erklaeren"); window.scrollTo(0, y); });
   p.querySelectorAll("[data-kap]").forEach(b => b.onclick = () => viewThema(t.id, "kap:" + b.dataset.kap));
   p.querySelectorAll("[data-tab2]").forEach(b => b.onclick = () => viewThema(t.id, b.dataset.tab2));
   if (t.erzieherHinweis) bindLangSwitch(p, () => route());
 }
+function probeLabel(t, tab){
+  if (tab.startsWith("kap:")) return "Kapitel: " + ((t.kapitel.find(x => "kap:" + x.id === tab) || {}).titel || "");
+  if (tab === "check") return "5-Minuten-Check";
+  if (tab === "ex") return "Letzte Stunde: " + zuletztKap(t, probeState(t.id)).titel;
+  return "";
+}
+// Nach jeder Runde: Ampel für alle Kapitel aktualisieren, die drankamen.
+function probeMerken(){
+  const st = probeState(R.t.id), t0 = Date.now();
+  R.kaps.forEach(id => { if (id !== "woerter") st.last[id] = { t: t0, f: R.kapFehler[id] || 0 }; });
+  probeSave(R.t.id, st);
+  return st;
+}
 function finishProbe(n){
-  const t = R.t, sim = R.b === "anwenden";
+  const t = R.t, sim = R.b === "anwenden", st = probeMerken();
   let liste = "";
   if (sim) {
-    const kaps = t.kapitel.filter(k => !k.bonus).map(k => ({ id: k.id, name: k.titel })).concat([{ id: "woerter", name: "Probewörter" }]);
-    const gut = kaps.filter(k => !R.kapFehler[k.id]), ueben = kaps.filter(k => R.kapFehler[k.id]);
-    liste = `${gut.length ? `<p style="margin:10px 0 4px"><b>Das kannst du schon:</b></p><ul class="pr-gut">${gut.map(k => `<li>✓ ${esc(k.name)}</li>`).join("")}</ul>` : ""}
-      ${ueben.length ? `<p style="margin:10px 0 4px"><b>Das solltest du noch üben:</b></p><div class="pr-ueben">${ueben.map(k => `<button class="pill" data-ziel="${k.id === "woerter" ? "vertiefen" : "kap:" + k.id}">${esc(k.name)} →</button>`).join("")}</div>` : ""}`;
+    const teile = [1, 2, 3].filter(a => R.afbN[a]).map(a => `<li><b>${AFB[a]}:</b> ${R.afbF[a] ? (R.afbF[a] === 1 ? "fast sicher" : "noch üben") : "sicher ✓"}</li>`).join("");
+    const ueben = hauptKap(t).filter(k => R.kapFehler[k.id]).map(k => ({ id: k.id, name: k.titel })).concat(R.kapFehler.woerter ? [{ id: "woerter", name: "Probewörter" }] : []);
+    liste = `<ul class="pr-gut">${teile}</ul>${ueben.length ? `<p style="margin:10px 0 4px"><b>Das solltest du noch üben:</b></p><div class="pr-ueben">${ueben.map(k => `<button class="pill" data-ziel="${k.id === "woerter" ? "vertiefen" : "kap:" + k.id}">${esc(k.name)} →</button>`).join("")}</div>` : ""}`;
+  } else if (R.kaps.size) {
+    liste = `<ul class="amp-liste" style="text-align:left">${hauptKap(t).filter(k => R.kaps.has(k.id)).map(k => `<li><span>${esc(k.titel)}</span>${ampelDot(st, k.id)}</li>`).join("")}</ul>`;
   }
+  const titel = sim ? "Probe geschafft!" : R.b === "check" ? "Check geschafft!" : "Geschafft!";
+  const text = sim ? (n === 3 ? "Super – du bist gut vorbereitet!" : n === 2 ? "Schon richtig gut. Schau, welcher Teil noch wackelt." : "Gut, dass du jetzt übst. Nimm dir die Kapitel unten noch einmal vor.")
+    : n === 3 ? "Alles beim ersten Mal richtig!" : n === 2 ? "Fast alles gleich richtig – toll!" : "Du hast durchgehalten. Übung macht den Meister!";
   const o = document.createElement("div"); o.className = "done-o";
-  o.innerHTML = `<div class="done-c" role="dialog" aria-label="Runde geschafft"><h2 style="font-size:36px">${sim ? "Probe geschafft!" : "Geschafft!"}</h2>${stars(n)}
-    <p>${sim ? (n === 3 ? "Super – du bist gut vorbereitet!" : n === 2 ? "Schon richtig gut. Übe noch die markierten Kapitel." : "Gut, dass du jetzt übst. Nimm dir die Kapitel unten noch einmal vor.") : n === 3 ? "Alles beim ersten Mal richtig!" : n === 2 ? "Fast alles gleich richtig – toll!" : "Du hast durchgehalten. Übung macht den Meister!"}</p>
-    ${liste}
+  o.innerHTML = `<div class="done-c" role="dialog" aria-label="Runde geschafft"><h2 style="font-size:36px">${titel}</h2>${stars(n)}<p>${text}</p>${liste}
     <div class="row"><button class="ghost" data-a="again">Nochmal</button><button class="go" data-a="home">Zum Überblick</button></div></div>`;
   document.body.appendChild(o);
   o.querySelectorAll("[data-a]").forEach(b => b.onclick = () => { o.remove(); if (b.dataset.a === "again") viewThema(t.id, R.b); else viewThema(t.id, "erklaeren"); });
@@ -821,7 +909,7 @@ function viewProben(){
   setBack("#start"); app.className = "";
   const ks = KLASSEN.map(x => x[0]).filter(k => PROBEN.some(t => String(t.klasse) === k));
   app.innerHTML = `<h1>Probe üben</h1>
-   <p class="lead">So bereitest du dich vor: Datum eintragen, die Checkliste lesen, Kapitel für Kapitel üben und zum Schluss die Probe-Simulation machen.</p>
+   <p class="lead">Proben kommen nicht immer mit Ankündigung. Mach jeden Tag den 5-Minuten-Check, dann bist du immer bereit. Ist der Termin bekannt, gibt es zusätzlich einen Endspurt-Plan.</p>
    ${ks.map(k => `<h2 class="fach">${esc(klName(k))}</h2><div class="grid">${PROBEN.filter(t => String(t.klasse) === k).map(probeTile).join("")}</div>`).join("")
      || `<p class="empty">Hier kommen bald Proben dazu.</p>`}
    <p class="lead" style="margin-top:18px">Neue Proben kommen dazu, sobald die Arbeitsblätter einer Klasse vorliegen.</p>`;
