@@ -4,6 +4,7 @@
 // die Erklärung dazu ist übersetzt. Plural-Formen: [Einzahl, Form für 2–4, Form für Mehrzahl].
 window.LUSCHU_UI = {
 de: {
+  proben_titel: "Probe üben",
   eh_label: "Hinweis für Eltern & Betreuende",
   eltern_titel: "Für Eltern & Betreuende",
   eltern_lead: "Zu jedem Thema gibt es eine kurze Erklärung, einen Hinweis für Erwachsene und ein Arbeitsblatt mit Lösungen.",
@@ -49,6 +50,7 @@ de: {
   fach_deutsch: "Deutsch", fach_mathe: "Mathe", fach_hsu: "HSU", fach_motorik: "Malen und Schreiben", fach_englisch: "Englisch"
 },
 en: {
+  proben_titel: "Test preparation",
   eh_label: "Note for parents & carers",
   eltern_titel: "For parents & carers",
   eltern_lead: "Every topic has a short explanation, a note for adults and a worksheet with solutions.",
@@ -94,6 +96,7 @@ en: {
   fach_deutsch: "German", fach_mathe: "Maths", fach_hsu: "HSU (science & society)", fach_motorik: "Drawing and writing", fach_englisch: "English"
 },
 tr: {
+  proben_titel: "Sınava hazırlık",
   eh_label: "Veliler ve bakıcılar için not",
   eltern_titel: "Veliler ve bakıcılar için",
   eltern_lead: "Her konuda kısa bir açıklama, yetişkinler için bir not ve çözümlü bir çalışma kağıdı bulunur.",
@@ -139,6 +142,7 @@ tr: {
   fach_deutsch: "Almanca", fach_mathe: "Matematik", fach_hsu: "HSU (fen ve toplum bilgisi)", fach_motorik: "Resim ve yazı", fach_englisch: "İngilizce"
 },
 uk: {
+  proben_titel: "Підготовка до контрольної",
   eh_label: "Примітка для батьків і опікунів",
   eltern_titel: "Для батьків і опікунів",
   eltern_lead: "До кожної теми є коротке пояснення, примітка для дорослих і робочий аркуш з розв’язками.",
@@ -184,6 +188,7 @@ uk: {
   fach_deutsch: "Німецька мова", fach_mathe: "Математика", fach_hsu: "HSU (природознавство і суспільствознавство)", fach_motorik: "Малювання і письмо", fach_englisch: "Англійська мова"
 },
 ru: {
+  proben_titel: "Подготовка к контрольной",
   eh_label: "Примечание для родителей и воспитателей",
   eltern_titel: "Для родителей и воспитателей",
   eltern_lead: "К каждой теме есть короткое объяснение, примечание для взрослых и рабочий лист с решениями.",

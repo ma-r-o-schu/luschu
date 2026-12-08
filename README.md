@@ -51,6 +51,19 @@ Wichtig: Nur selbst geschriebene Aufgaben verwenden, keine Sätze, Bilder oder S
 
 Jede Aufgabe kann `tipp` (allgemein) und `tipps` (je falscher Antwort) haben. Der passende Tipp erscheint sofort nach einem Fehler, und die Aufgabe kommt am Rundenende noch einmal.
 
+## Neue Probe ergänzen
+
+Eine Probe ist ein eigenes Paket unter `proben/` und erscheint unter „Probe üben“ (Startseite), in der passenden Klasse und im Eltern-Bereich.
+
+1. `proben/probe-k3-wald.json` kopieren und umbenennen (z. B. `proben/probe-k3-wasser.json`).
+2. Felder: `id` (z. B. `probe-k3-wasser`), `titel`, `klasse`, `fach`, `icon`, `stand`, `quelle`, `merksatz`, `erzieherHinweis`, `themen` (passende Themen-IDs), `kapitel` und `woerter`.
+3. Jedes Kapitel hat `id`, `titel`, `icon`, `merke` (Checkliste „Das musst du können“) und `aufgaben` (dieselben Aufgabentypen wie bei Themen). `bonus: true` markiert ein Zusatzkapitel, das nicht in Plan und Simulation zählt.
+4. `woerter` sind die Probewörter. Falsche Schreibweisen erzeugt die App automatisch.
+5. Den Dateinamen in `proben/index.json` eintragen.
+6. In `sw.js` die Cache-Version hochzählen.
+
+Inhalte aus Arbeitsblättern immer in eigenen Worten neu formulieren, keine Bilder oder Texte aus Verlagsmaterial übernehmen. Datum und „Das kann ich“ speichert die App nur auf dem Gerät.
+
 ## Lizenz
 
 Inhalte: CC BY-NC-SA 4.0 · Schriften Andika und Fredoka: SIL Open Font License.

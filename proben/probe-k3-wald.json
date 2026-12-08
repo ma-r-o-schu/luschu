@@ -1,0 +1,976 @@
+{
+ "id": "probe-k3-wald",
+ "titel": "Probe: Der Wald",
+ "klasse": "3",
+ "fach": "hsu",
+ "icon": "🌲",
+ "stand": "Dezember 2026",
+ "quelle": "Nach den Arbeitsblättern einer 3. Klasse (Grundschule Berg am Laim): Wald und Mensch, Teile eines Baumes, Stockwerke, Laub- und Nadelbäume.",
+ "merksatz": "Für die Probe musst du wissen: warum der Wald wichtig ist, wie ein Baum aufgebaut ist, welche Stockwerke der Wald hat und wie man Laub- und Nadelbäume erkennt.",
+ "erzieherHinweis": "Die Inhalte folgen den Arbeitsblättern einer 3. Klasse. Andere Klassen können andere Schwerpunkte haben – im Zweifel gilt das Heft. Die Zuordnung der Tiere zu den Stockwerken ist wie auf den Blättern; in der Natur leben manche Tiere in mehreren Stockwerken. Gut zum Abfragen: die Checkliste ausdrucken und Punkt für Punkt erklären lassen.",
+ "themen": [
+  "k3-wald",
+  "k3-waldlexikon"
+ ],
+ "kapitel": [
+  {
+   "id": "wichtig",
+   "titel": "Warum der Wald wichtig ist",
+   "icon": "🏔️",
+   "merke": [
+    "Der Wald schützt uns vor Lawinen, Steinschlag, Erdrutsch und Überschwemmungen.",
+    "Die Wurzeln halten den Boden fest. So rutscht der Hang nicht so leicht ab.",
+    "Der Waldboden saugt Regen auf wie ein Schwamm und reinigt das Wasser.",
+    "Der Wald gibt uns saubere Luft, Trinkwasser, Holz, Erholung und Arbeit."
+   ],
+   "aufgaben": [
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Der Wald ist für uns Menschen ___.",
+     "optionen": [
+      "wichtig",
+      "gefährlich",
+      "langweilig"
+     ],
+     "loesung": "wichtig",
+     "tipp": "Denk an alles, was der Wald für uns tut."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Der Wald ___ uns vor Lawinen und Steinschlag.",
+     "optionen": [
+      "schützt",
+      "gibt",
+      "nimmt"
+     ],
+     "loesung": "schützt",
+     "tipp": "Der Wald ist wie eine Schutzmauer für die Häuser."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Der Wald ___ uns saubere Luft und Trinkwasser.",
+     "optionen": [
+      "gibt",
+      "schützt",
+      "nimmt"
+     ],
+     "loesung": "gibt",
+     "tipp": "Etwas bekommen wir vom Wald geschenkt."
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Welche Gefahr ist das? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Lawine",
+       "Schnee rutscht den Berg hinunter"
+      ],
+      [
+       "Steinschlag",
+       "Steine fallen vom Berg"
+      ],
+      [
+       "Erdrutsch",
+       "nasse Erde rutscht ab"
+      ],
+      [
+       "Überschwemmung",
+       "zu viel Wasser im Tal"
+      ]
+     ],
+     "tipp": "Lies genau: Was rutscht oder fällt – Schnee, Steine, Erde oder Wasser?"
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Was gibt uns der Wald? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "saubere Luft",
+       "Blätter machen Sauerstoff"
+      ],
+      [
+       "Trinkwasser",
+       "der Boden reinigt den Regen"
+      ],
+      [
+       "Holz",
+       "für Möbel und Papier"
+      ],
+      [
+       "Erholung",
+       "spazieren gehen und ausruhen"
+      ],
+      [
+       "Arbeit",
+       "Förster und Waldarbeiter"
+      ]
+     ],
+     "tipp": "Überlege bei jedem Wort: Wofür brauchen wir das?"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Warum gibt es weniger Erdrutsche, wo viele Bäume wachsen?",
+     "optionen": [
+      "Die Wurzeln halten den Boden fest.",
+      "Die Bäume trinken den ganzen Regen.",
+      "Die Blätter fangen die Steine auf."
+     ],
+     "loesung": "Die Wurzeln halten den Boden fest.",
+     "tipp": "Denk daran, was unter der Erde passiert."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Was gibt uns der Wald NICHT?",
+     "optionen": [
+      "Plastik",
+      "Holz",
+      "Trinkwasser",
+      "Erholung"
+     ],
+     "loesung": "Plastik",
+     "tipp": "Plastik wird in Fabriken hergestellt."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wovor schützt der Wald die Häuser in den Bergen im Winter?",
+     "optionen": [
+      "vor Lawinen",
+      "vor Blitzen",
+      "vor Kälte",
+      "vor Hagel"
+     ],
+     "loesung": "vor Lawinen",
+     "tipp": "Im Winter liegt viel Schnee an den Hängen."
+    },
+    {
+     "typ": "fehler_finden",
+     "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+     "text": "Der Wald schüzt uns vor Lawinen.",
+     "fehlerwort": "schüzt",
+     "richtig": "schützt",
+     "tipp": "Nach kurzem ü schreibt man tz: schützen."
+    }
+   ]
+  },
+  {
+   "id": "baum",
+   "titel": "Die Teile eines Baumes",
+   "icon": "🌳",
+   "merke": [
+    "Die Wurzeln halten den Baum fest in der Erde und nehmen Wasser und Nahrung auf.",
+    "Der Stamm leitet die Nahrung über die Äste zu den Zweigen bis in die Baumkrone.",
+    "Außen am Stamm ist die Rinde, bei älteren Bäumen oft die dicke Borke. Rinde und Borke schützen den Baum vor Austrocknen, Beschädigungen und Krankheiten.",
+    "Die Blätter erzeugen Sauerstoff, den wir Menschen zum Atmen brauchen.",
+    "Äste, Zweige und Blätter zusammen nennt man Baumkrone. An den Zweigen wachsen die Früchte."
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "Ordne die Teile des Baumes von unten nach oben. Tippe sie der Reihe nach an.",
+     "teile": [
+      "Wurzel",
+      "Stamm",
+      "Ast",
+      "Zweig",
+      "Blatt"
+     ],
+     "tipp": "Fang ganz unten in der Erde an."
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Was macht welcher Teil? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Wurzeln",
+       "halten den Baum fest"
+      ],
+      [
+       "Stamm",
+       "leitet die Nahrung nach oben"
+      ],
+      [
+       "Rinde",
+       "schützt den Baum"
+      ],
+      [
+       "Blätter",
+       "machen Sauerstoff"
+      ]
+     ],
+     "tipp": "Stell dir den Baum von unten nach oben vor."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Die ___ halten den Baum fest in der Erde.",
+     "optionen": [
+      "Wurzeln",
+      "Blätter",
+      "Zweige"
+     ],
+     "loesung": "Wurzeln",
+     "tipp": "Dieser Teil steckt in der Erde."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Der Stamm leitet die Nahrung über die Äste zu den ___ bis in die Baumkrone.",
+     "optionen": [
+      "Zweigen",
+      "Wurzeln",
+      "Früchten"
+     ],
+     "loesung": "Zweigen",
+     "tipp": "Die Äste teilen sich in kleinere Teile."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Borke und Rinde schützen den Baum vor dem ___.",
+     "optionen": [
+      "Austrocknen",
+      "Wachsen",
+      "Blühen"
+     ],
+     "loesung": "Austrocknen",
+     "tipp": "Ohne Schutzschicht würde der Baum Wasser verlieren."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Die Blätter erzeugen den für uns wichtigen ___.",
+     "optionen": [
+      "Sauerstoff",
+      "Staub",
+      "Rauch"
+     ],
+     "loesung": "Sauerstoff",
+     "tipp": "Den brauchen wir zum Atmen."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wie heißen Äste, Zweige und Blätter zusammen?",
+     "optionen": [
+      "Baumkrone",
+      "Baumstamm",
+      "Wurzelwerk",
+      "Borke"
+     ],
+     "loesung": "Baumkrone",
+     "tipp": "Sie sitzt ganz oben wie eine Krone."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Welcher Teil nimmt Wasser aus dem Boden auf?",
+     "optionen": [
+      "die Wurzeln",
+      "der Stamm",
+      "die Blätter",
+      "die Früchte"
+     ],
+     "loesung": "die Wurzeln",
+     "tipp": "Das Wasser ist in der Erde."
+    },
+    {
+     "typ": "fehler_finden",
+     "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+     "text": "Der Stam trägt die Äste.",
+     "fehlerwort": "Stam",
+     "richtig": "Stamm",
+     "tipp": "Nach kurzem a kommt ein doppeltes m: der Stamm."
+    },
+    {
+     "typ": "fehler_finden",
+     "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+     "text": "Die Blätter wachsen an den Zweichen.",
+     "fehlerwort": "Zweichen",
+     "richtig": "Zweigen",
+     "tipp": "Verlängern hilft: der Zweig – die Zweige, mit g."
+    }
+   ]
+  },
+  {
+   "id": "stockwerke",
+   "titel": "Die Stockwerke des Waldes",
+   "icon": "🪜",
+   "merke": [
+    "Der Wald hat fünf Stockwerke: Baumschicht, Strauchschicht, Krautschicht, Moosschicht und Wurzelschicht.",
+    "Baumschicht: Eichhörnchen, Specht, Amsel – Nahrung: Käfer, Früchte, Blätter.",
+    "Strauchschicht: Reh, Wildschwein, Marder – Nahrung: Beeren, kleine Vögel.",
+    "Krautschicht: Fuchs, Hase – Nahrung: Kräuter, Mäuse, Bienen.",
+    "Moosschicht: Igel, Ameise, Spinne – Nahrung: Schnecken, Pilze, Flechten.",
+    "Wurzelschicht: Regenwurm, Maulwurf – Nahrung: Regenwürmer, Wurzeln."
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "Ordne die Stockwerke von oben nach unten. Tippe sie der Reihe nach an.",
+     "teile": [
+      "Baumschicht",
+      "Strauchschicht",
+      "Krautschicht",
+      "Moosschicht",
+      "Wurzelschicht"
+     ],
+     "tipp": "Fang ganz oben in den Baumkronen an."
+    },
+    {
+     "typ": "zahl",
+     "frage": "Wie viele Stockwerke hat der Wald?",
+     "loesung": 5,
+     "tipp": "Baum, Strauch, Kraut, Moos, Wurzel – zähl mit."
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Wo lebt das Tier? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Eichhörnchen",
+       "Baumschicht"
+      ],
+      [
+       "Reh",
+       "Strauchschicht"
+      ],
+      [
+       "Hase",
+       "Krautschicht"
+      ],
+      [
+       "Ameise",
+       "Moosschicht"
+      ],
+      [
+       "Maulwurf",
+       "Wurzelschicht"
+      ]
+     ],
+     "tipp": "Oben in den Bäumen, in den Büschen, im Gras, am Boden oder unter der Erde?"
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Wo lebt das Tier? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Specht",
+       "Baumschicht"
+      ],
+      [
+       "Wildschwein",
+       "Strauchschicht"
+      ],
+      [
+       "Fuchs",
+       "Krautschicht"
+      ],
+      [
+       "Igel",
+       "Moosschicht"
+      ],
+      [
+       "Regenwurm",
+       "Wurzelschicht"
+      ]
+     ],
+     "tipp": "Oben in den Bäumen, in den Büschen, im Gras, am Boden oder unter der Erde?"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "In welchem Stockwerk lebt der Maulwurf?",
+     "optionen": [
+      "Wurzelschicht",
+      "Moosschicht",
+      "Krautschicht",
+      "Baumschicht"
+     ],
+     "loesung": "Wurzelschicht",
+     "tipp": "Der Maulwurf gräbt Gänge unter der Erde."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Welches Stockwerk liegt direkt über der Moosschicht?",
+     "optionen": [
+      "Krautschicht",
+      "Strauchschicht",
+      "Wurzelschicht",
+      "Baumschicht"
+     ],
+     "loesung": "Krautschicht",
+     "tipp": "Von unten nach oben: Wurzel, Moos, Kraut, Strauch, Baum."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Was finden die Tiere in der Moosschicht zu fressen?",
+     "optionen": [
+      "Schnecken, Pilze, Flechten",
+      "Beeren und kleine Vögel",
+      "Käfer, Früchte, Blätter",
+      "Regenwürmer und Wurzeln"
+     ],
+     "loesung": "Schnecken, Pilze, Flechten",
+     "tipp": "Am Waldboden ist es feucht und schattig."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Das Reh frisst Beeren in der ___.",
+     "optionen": [
+      "Strauchschicht",
+      "Wurzelschicht",
+      "Baumschicht"
+     ],
+     "loesung": "Strauchschicht",
+     "tipp": "Beeren wachsen an Büschen."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Der Specht sucht Käfer in der ___.",
+     "optionen": [
+      "Baumschicht",
+      "Moosschicht",
+      "Krautschicht"
+     ],
+     "loesung": "Baumschicht",
+     "tipp": "Der Specht klopft an Baumstämme."
+    },
+    {
+     "typ": "fehler_finden",
+     "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+     "text": "In der Moosschicht leben Ameisen und Spinen.",
+     "fehlerwort": "Spinen",
+     "richtig": "Spinnen",
+     "tipp": "Nach kurzem i kommt ein doppeltes n: die Spinne, die Spinnen."
+    }
+   ]
+  },
+  {
+   "id": "laub",
+   "titel": "Laubbäume erkennen",
+   "icon": "🍂",
+   "merke": [
+    "Kastanie: Blatt handförmig, Rand gesägt. Frucht: Kastanie in einer stacheligen Hülle.",
+    "Eiche: Blatt eiförmig, Rand gebuchtet. Frucht: Eicheln.",
+    "Buche: Blatt eiförmig, Rand gewellt. Frucht: Bucheckern.",
+    "Ahorn: Blatt handförmig, Rand gezähnt. Frucht: Nasenzwicker (Früchte mit Flügeln).",
+    "Birke: Blatt dreieckig, Rand gesägt. Frucht: kleine Nussfrüchte, die in den Kätzchen sitzen."
+   ],
+   "aufgaben": [
+    {
+     "typ": "zuordnen",
+     "frage": "Welche Frucht gehört zu welchem Baum? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Kastanie",
+       "stachelige Hülle"
+      ],
+      [
+       "Eiche",
+       "Eicheln"
+      ],
+      [
+       "Buche",
+       "Bucheckern"
+      ],
+      [
+       "Ahorn",
+       "Nasenzwicker"
+      ],
+      [
+       "Birke",
+       "Kätzchen mit Nüsschen"
+      ]
+     ],
+     "tipp": "Bei manchen Bäumen steckt der Baumname schon in der Frucht."
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Wie sieht der Blattrand aus? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Eiche",
+       "gebuchtet"
+      ],
+      [
+       "Buche",
+       "gewellt"
+      ],
+      [
+       "Ahorn",
+       "gezähnt"
+      ],
+      [
+       "Kastanie",
+       "gesägt"
+      ]
+     ],
+     "tipp": "Gebuchtet = große runde Einschnitte, gewellt = sanfte Wellen, gezähnt = spitze Zacken, gesägt = feine Zähnchen wie eine Säge."
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Welche Blattform hat der Baum? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Ahorn",
+       "handförmig"
+      ],
+      [
+       "Buche",
+       "eiförmig"
+      ],
+      [
+       "Birke",
+       "dreieckig"
+      ]
+     ],
+     "tipp": "Handförmig sieht aus wie eine Hand mit gespreizten Fingern."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wer bin ich?",
+     "optionen": [
+      "Birke",
+      "Buche",
+      "Eiche",
+      "Ahorn"
+     ],
+     "loesung": "Birke",
+     "tipp": "Dieser Baum hat eine weiße Rinde.",
+     "satz": "Mein Blatt ist dreieckig. Meine kleinen Früchte sitzen in Kätzchen."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wer bin ich?",
+     "optionen": [
+      "Buche",
+      "Birke",
+      "Eiche",
+      "Kastanie"
+     ],
+     "loesung": "Buche",
+     "tipp": "Buch-eckern.",
+     "satz": "Mein Blatt ist eiförmig und hat einen gewellten Rand. Meine Früchte heißen wie ich."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wer bin ich?",
+     "optionen": [
+      "Ahorn",
+      "Eiche",
+      "Buche",
+      "Birke"
+     ],
+     "loesung": "Ahorn",
+     "tipp": "Kinder kleben sich diese Früchte gern auf die Nase.",
+     "satz": "Meine Früchte haben Flügel und drehen sich beim Fallen wie ein Propeller."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wer bin ich?",
+     "optionen": [
+      "Eiche",
+      "Buche",
+      "Ahorn",
+      "Kastanie"
+     ],
+     "loesung": "Eiche",
+     "tipp": "Eich-eln.",
+     "satz": "Mein Blattrand ist gebuchtet. Meine Früchte heißen Eicheln."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wer bin ich?",
+     "optionen": [
+      "Kastanie",
+      "Ahorn",
+      "Birke",
+      "Buche"
+     ],
+     "loesung": "Kastanie",
+     "tipp": "Im Herbst sammelst du die glänzenden braunen Früchte.",
+     "satz": "Mein Blatt ist handförmig und gesägt. Meine Frucht steckt in einer stacheligen Hülle."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Welcher Baum ist ein Laubbaum?",
+     "optionen": [
+      "Ahorn",
+      "Fichte",
+      "Tanne",
+      "Kiefer"
+     ],
+     "loesung": "Ahorn",
+     "tipp": "Laubbäume haben breite Blätter, keine Nadeln."
+    },
+    {
+     "typ": "fehler_finden",
+     "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+     "text": "Die Buche hat Bucheken als Früchte.",
+     "fehlerwort": "Bucheken",
+     "richtig": "Bucheckern",
+     "tipp": "Es heißt Buch-eckern – mit ck und er."
+    },
+    {
+     "typ": "fehler_finden",
+     "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+     "text": "Das Blatt der Eiche ist eierförmig.",
+     "fehlerwort": "eierförmig",
+     "richtig": "eiförmig",
+     "tipp": "Es heißt eiförmig – geformt wie ein Ei, ohne -er."
+    }
+   ]
+  },
+  {
+   "id": "nadel",
+   "titel": "Nadelbäume erkennen",
+   "icon": "🌲",
+   "merke": [
+    "Lärche: Nadeln kurz und weich, sie wachsen in Büscheln. Die Lärche wirft als einziger Nadelbaum im Herbst ihre Nadeln ab. Zapfen: klein, eiförmig, aufrecht.",
+    "Kiefer: Nadeln lang und spitz, sie wachsen paarweise (immer zwei zusammen). Aus ihrem Holz wird viel hergestellt. Zapfen: eiförmig, hängend.",
+    "Tanne: Nadeln stumpf und flach, sie stehen einzeln. Zapfen: länglich, aufrecht. Die Zapfen fallen nicht ab – ihre Schuppen blättern einzeln ab.",
+    "Fichte: Nadeln spitz und kantig, sie stehen einzeln rings um den Zweig. Zapfen: lang, schmal, hängend. Der Zapfen fällt als Ganzes ab.",
+    "Merkspruch: Die Fichte sticht, die Tanne nicht. Tannenzapfen stehen, Fichtenzapfen hängen."
+   ],
+   "aufgaben": [
+    {
+     "typ": "zuordnen",
+     "frage": "Wie sehen die Nadeln aus? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Lärche",
+       "kurz, weich, in Büscheln"
+      ],
+      [
+       "Kiefer",
+       "lang, spitz, paarweise"
+      ],
+      [
+       "Tanne",
+       "stumpf, flach, einzeln"
+      ],
+      [
+       "Fichte",
+       "spitz, kantig, rings um den Zweig"
+      ]
+     ],
+     "tipp": "Denk an den Merkspruch: Die Fichte sticht, die Tanne nicht."
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Wie sehen die Zapfen aus? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Lärche",
+       "klein, eiförmig, aufrecht"
+      ],
+      [
+       "Kiefer",
+       "eiförmig, hängend"
+      ],
+      [
+       "Tanne",
+       "länglich, aufrecht"
+      ],
+      [
+       "Fichte",
+       "lang, schmal, hängend"
+      ]
+     ],
+     "tipp": "Tannenzapfen stehen, Fichtenzapfen hängen."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Welcher Nadelbaum wirft im Herbst seine Nadeln ab?",
+     "optionen": [
+      "Lärche",
+      "Fichte",
+      "Tanne",
+      "Kiefer"
+     ],
+     "loesung": "Lärche",
+     "tipp": "Nur ein Nadelbaum ist im Winter kahl."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Unter welchem Baum findest du keine ganzen Zapfen am Boden?",
+     "optionen": [
+      "Tanne",
+      "Fichte",
+      "Kiefer",
+      "Lärche"
+     ],
+     "loesung": "Tanne",
+     "tipp": "Bei diesem Baum blättern die Schuppen einzeln ab."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Welcher Baum hat spitze, stechende Nadeln?",
+     "optionen": [
+      "Fichte",
+      "Tanne",
+      "Lärche",
+      "Birke"
+     ],
+     "loesung": "Fichte",
+     "tipp": "Die Fichte sticht, die Tanne nicht."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Die Fichte sticht, die ___ nicht.",
+     "optionen": [
+      "Tanne",
+      "Kiefer",
+      "Lärche"
+     ],
+     "loesung": "Tanne",
+     "tipp": "Das ist der Merkspruch zu zwei Nadelbäumen."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Bei der Kiefer wachsen die Nadeln ___.",
+     "optionen": [
+      "paarweise",
+      "einzeln",
+      "in Büscheln"
+     ],
+     "loesung": "paarweise",
+     "tipp": "Immer zwei Nadeln kommen zusammen heraus."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Fichtenzapfen ___, Tannenzapfen stehen.",
+     "optionen": [
+      "hängen",
+      "fliegen",
+      "wachsen"
+     ],
+     "loesung": "hängen",
+     "tipp": "Merkspruch: Tannenzapfen stehen, Fichtenzapfen …"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Wer bin ich?",
+     "optionen": [
+      "Lärche",
+      "Fichte",
+      "Tanne",
+      "Kiefer"
+     ],
+     "loesung": "Lärche",
+     "tipp": "Im Herbst werden meine Nadeln gelb.",
+     "satz": "Meine Nadeln sind kurz und weich und wachsen in Büscheln."
+    },
+    {
+     "typ": "fehler_finden",
+     "frage": "Ein Wort ist falsch geschrieben. Tippe es an.",
+     "text": "Die Schupen der Tannenzapfen fallen einzeln ab.",
+     "fehlerwort": "Schupen",
+     "richtig": "Schuppen",
+     "tipp": "Nach kurzem u kommt ein doppeltes p: die Schuppe."
+    }
+   ]
+  },
+  {
+   "id": "steckbrief",
+   "titel": "Bonus Deutsch: Steckbrief über ein Waldtier",
+   "icon": "✍️",
+   "bonus": true,
+   "merke": [
+    "Ein Steckbrief hat fünf Teile: Lebensraum, Aussehen, Nahrung, Nachwuchs und Besonderheiten.",
+    "Lebensraum: lebt, wohnt, hält sich auf, nistet, versteckt sich.",
+    "Aussehen: sieht aus, besitzt, hat, wiegt, misst.",
+    "Nahrung: frisst, jagt, ernährt sich, pickt, sammelt.",
+    "Nachwuchs: legt Eier, brütet, bekommt Junge, säugt, füttert.",
+    "Besonderheiten: hält Winterschlaf, klettert, fliegt, singt, zieht davon.",
+    "Tipp: Beginne nicht jeden Satz gleich! Zum Beispiel: Im Wald …, Sein Fell …, Am liebsten frisst …, Im Frühling …, Im Winter …"
+   ],
+   "aufgaben": [
+    {
+     "typ": "zuordnen",
+     "frage": "Zu welchem Teil passt der Satzanfang? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "Sein Zuhause ist …",
+       "Lebensraum"
+      ],
+      [
+       "Sein Fell …",
+       "Aussehen"
+      ],
+      [
+       "Am liebsten frisst …",
+       "Nahrung"
+      ],
+      [
+       "Die Jungtiere …",
+       "Nachwuchs"
+      ],
+      [
+       "Im Winter …",
+       "Besonderheiten"
+      ]
+     ],
+     "tipp": "Frag dich: Geht es um Wohnen, Aussehen, Fressen, Babys oder etwas Besonderes?"
+    },
+    {
+     "typ": "zuordnen",
+     "frage": "Zu welchem Teil passt das Verb? Tippe links, dann rechts.",
+     "paare": [
+      [
+       "nistet",
+       "Lebensraum"
+      ],
+      [
+       "wiegt",
+       "Aussehen"
+      ],
+      [
+       "jagt",
+       "Nahrung"
+      ],
+      [
+       "säugt",
+       "Nachwuchs"
+      ],
+      [
+       "hält Winterschlaf",
+       "Besonderheiten"
+      ]
+     ],
+     "tipp": "Säugen heißt: Die Mutter gibt ihren Jungen Milch."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Das Eichhörnchen ___ in einem Kobel hoch im Baum.",
+     "optionen": [
+      "wohnt",
+      "frisst",
+      "wiegt"
+     ],
+     "loesung": "wohnt",
+     "tipp": "Ein Kobel ist das Nest des Eichhörnchens."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Der Igel ___ Schnecken, Käfer und Regenwürmer.",
+     "optionen": [
+      "frisst",
+      "nistet",
+      "brütet"
+     ],
+     "loesung": "frisst",
+     "tipp": "Hier geht es um die Nahrung."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Im Winter ___ der Igel Winterschlaf.",
+     "optionen": [
+      "hält",
+      "säugt",
+      "pickt"
+     ],
+     "loesung": "hält",
+     "tipp": "Man sagt: Winterschlaf halten."
+    },
+    {
+     "typ": "luecke",
+     "frage": "Was passt in die Lücke?",
+     "text": "Die Igelmutter ___ ihre Jungen mit Milch.",
+     "optionen": [
+      "säugt",
+      "klettert",
+      "wohnt"
+     ],
+     "loesung": "säugt",
+     "tipp": "Junge Säugetiere trinken Milch bei der Mutter."
+    },
+    {
+     "typ": "auswahl",
+     "frage": "Welcher Satzanfang passt zum Teil „Nachwuchs“?",
+     "optionen": [
+      "Im Frühling bekommt …",
+      "Sein Fell ist …",
+      "Nachts jagt er …",
+      "Man findet ihn …"
+     ],
+     "loesung": "Im Frühling bekommt …",
+     "tipp": "Nachwuchs sind die Babys eines Tieres."
+    },
+    {
+     "typ": "ordnen",
+     "frage": "Bilde einen Satz für den Steckbrief. Tippe die Teile der Reihe nach an.",
+     "teile": [
+      "Im Herbst",
+      "sammelt",
+      "das Eichhörnchen",
+      "Nüsse."
+     ],
+     "tipp": "Fang mit der Zeitangabe an. Das Verb steht an zweiter Stelle."
+    }
+   ]
+  }
+ ],
+ "woerter": [
+  "Wurzel",
+  "Stamm",
+  "Äste",
+  "Zweige",
+  "Baumkrone",
+  "Rinde",
+  "Borke",
+  "Blätter",
+  "Sauerstoff",
+  "Laubbäume",
+  "Nadelbäume",
+  "Kastanie",
+  "Eiche",
+  "Buche",
+  "Ahorn",
+  "Birke",
+  "Eicheln",
+  "Bucheckern",
+  "Lärche",
+  "Kiefer",
+  "Tanne",
+  "Fichte",
+  "Zapfen",
+  "Nadeln",
+  "Schuppen",
+  "Büschel",
+  "paarweise",
+  "eiförmig",
+  "handförmig",
+  "dreieckig",
+  "gesägt",
+  "gezähnt",
+  "gewellt",
+  "gebuchtet",
+  "Baumschicht",
+  "Strauchschicht",
+  "Krautschicht",
+  "Moosschicht",
+  "Wurzelschicht",
+  "Eichhörnchen",
+  "Specht",
+  "Spinnen",
+  "Schnecken",
+  "Pilze",
+  "Flechten",
+  "Lawinen",
+  "Steinschlag",
+  "Erdrutsch",
+  "Überschwemmung",
+  "Trinkwasser",
+  "Erholung",
+  "schützt"
+ ]
+}
