@@ -52,6 +52,7 @@ main{max-width:980px;margin:0 auto;padding:22px 18px 40px}
 .schriftbild{background:var(--bg);border-radius:16px;margin-bottom:14px;padding:6px}.schriftbild svg{display:block;width:100%;max-height:170px}
 .bild{font-size:clamp(56px,9vw,84px);line-height:1.1;text-align:center;margin:0 0 12px;letter-spacing:4px;white-space:pre-line}
 .opt.emo{font-size:26px}
+.opt.emo-only{font-size:46px;min-width:96px;min-height:84px;padding:6px 14px;line-height:1}
 .spur{position:relative;background:var(--bg);border-radius:18px;touch-action:none;user-select:none}
 .spur svg{display:block;width:100%;height:auto}
 .spur .row{display:flex;gap:10px;margin-top:10px}
@@ -450,7 +451,7 @@ function next(){
   if (R.task.bild) $("#ex").insertAdjacentHTML("afterbegin", `<div class="bild" aria-hidden="true">${esc(R.task.bild)}</div>`);
   if (R.task.schrift) $("#ex").insertAdjacentHTML("afterbegin", `<div class="schriftbild" aria-hidden="true"><svg viewBox="${R.task.schriftBox || "0 0 600 250"}">${lineatur(R.task.schriftBox)}<path d="${esc(R.task.schrift)}" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`);
   { const sb = $("#ex .say"); if (sb) { if (R.task.sprich) sb.dataset.say = R.task.sprich; sb.dataset.lang = R.task.lang || R.t.sprache || "de-DE"; } }
-  $("#ex").querySelectorAll(".opt").forEach(b => { if (/^\P{L}/u.test(b.textContent) && /\p{Extended_Pictographic}/u.test(b.textContent)) b.classList.add("emo"); });
+  $("#ex").querySelectorAll(".opt").forEach(b => { if (/^\P{L}/u.test(b.textContent) && /\p{Extended_Pictographic}/u.test(b.textContent)) b.classList.add("emo"); if (!/\p{L}|\d/u.test(b.textContent)) b.classList.add("emo-only"); });
   if (R.t.vorlesen) { const sb = $("#ex .say"); if (sb) setTimeout(() => sb.click(), 250); }
 }
 function sayBtn(text){ return `<button class="say" aria-label="Vorlesen" data-say="${esc(text)}">${SAY}</button>`; }

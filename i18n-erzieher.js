@@ -449,5 +449,40 @@ window.LUSCHU_I18N_EH = {
   en: "When counting, let the child point with a finger (touch each thing exactly once). The last number said is the total count.",
   tr: "Sayarken çocuğun parmakla işaret etmesini sağlayın (her nesneye tam bir kez dokunarak). Söylenen son sayı toplam miktardır.",
   uk: "Під час лічби нехай дитина показує пальцем (торкатися кожного предмета рівно один раз). Останнє назване число — це кількість."
+},
+"v-genau-hinschauen": {
+  en: "Concentration and careful observation are important foundations for reading and maths. Let the child run a finger along the row from left to right so nothing is missed. Short, frequent practice works better than long sessions.",
+  tr: "Dikkat ve dikkatli gözlem, okuma ve matematik için önemli temellerdir. Çocuğun parmağıyla sırayı soldan sağa takip etmesini sağlayın, böylece hiçbir şey gözden kaçmaz. Uzun süre yerine kısa ve sık çalışmak daha iyidir.",
+  uk: "Зосередженість і уважне спостереження — важливі передумови для читання й лічби. Нехай дитина веде пальцем по рядку зліва направо, щоб нічого не пропустити. Краще займатися коротко й часто, ніж довго."
+},
+"v-oberbegriffe": {
+  en: "Category words organise vocabulary and support thinking. Ask: “Why doesn't that fit?” – the reason matters more than the tap. Easy to practise in daily life: while shopping, tidying up or setting the table.",
+  tr: "Üst kavramlar kelime dağarcığını düzenler ve düşünmeyi destekler. “Bu neden uymuyor?” diye sorun – gerekçe, dokunmaktan daha önemlidir. Günlük hayatta kolayca çalışılır: alışverişte, toparlanırken veya sofrayı kurarken.",
+  uk: "Узагальнювальні слова впорядковують словниковий запас і допомагають мисленню. Запитуйте: «Чому це не підходить?» – пояснення важливіше за натискання. Легко тренувати в повсякденні: під час покупок, прибирання чи сервірування столу."
+},
+"v-gegensaetze": {
+  en: "Opposites can be acted out with the whole body: make yourself big – small, speak loudly – quietly, walk fast – slowly. This anchors the words better than pictures alone.",
+  tr: "Zıt anlamlılar tüm vücutla oynanabilir: büyük olmak – küçük olmak, yüksek sesle – alçak sesle konuşmak, hızlı – yavaş yürümek. Bu, kavramları sadece resimlerden daha iyi pekiştirir.",
+  uk: "Протилежності можна показувати всім тілом: стати великим – маленьким, говорити голосно – тихо, йти швидко – повільно. Так слова запам’ятовуються краще, ніж лише з малюнків."
+},
+"v-reihenfolgen": {
+  en: "Sequences train storytelling and logical thinking. Afterwards, let the child retell the story using “first – then – finally”. Tip: lay out your own daily routine with photos.",
+  tr: "Sıralamalar anlatmayı ve mantıksal düşünmeyi geliştirir. Ardından çocuğun hikâyeyi “önce – sonra – en sonunda” diyerek anlatmasını sağlayın. İpucu: Kendi günlük düzeninizi fotoğraflarla sıralayın.",
+  uk: "Послідовності тренують розповідь і логічне мислення. Потім нехай дитина перекаже історію словами «спочатку – потім – наприкінці». Порада: викладіть власний розпорядок дня з фотографій."
+},
+"v-alltag": {
+  en: "Everyday knowledge grows through experience: take your child shopping and let them think about which shop sells what. Talk about jobs in your family and neighbourhood.",
+  tr: "Günlük bilgi yaşayarak gelişir: Çocuğu alışverişe götürün ve hangi dükkânda ne satıldığını düşünmesini sağlayın. Ailedeki ve mahalledeki meslekler hakkında konuşun.",
+  uk: "Побутові знання зростають через досвід: беріть дитину з собою за покупками й нехай вона подумає, у якій крамниці що продають. Говоріть про професії в родині та по сусідству."
+},
+"v-jahreszeiten": {
+  en: "Watch the weather and nature outside the window together. In the morning while getting dressed, ask: “What's the weather like? What shall we wear?” – this makes the knowledge part of everyday life.",
+  tr: "Pencereden havayı ve doğayı birlikte gözlemleyin. Sabah giyinirken sorun: “Hava nasıl? Ne giyelim?” – böylece bilgi günlük hayatın bir parçası olur.",
+  uk: "Разом спостерігайте за погодою та природою за вікном. Уранці, одягаючись, запитуйте: «Яка погода? Що вдягнемо?» – так знання стають частиною повсякдення."
+},
+"v-dazu-weg": {
+  en: "Always act out number stories with real objects (blocks, gummy bears, fingers). Don't ask for plus or minus signs yet – the point is understanding “more” and “fewer”.",
+  tr: "Hesap hikâyelerini her zaman gerçek nesnelerle canlandırın (yapı blokları, jelibonlar, parmaklar). Henüz artı veya eksi işareti istemeyin – amaç “daha çok” ve “daha az”ı anlamaktır.",
+  uk: "Завжди розігруйте задачі-історії зі справжніми предметами (кубики, желейні ведмедики, пальці). Ще не вимагайте знаків плюс і мінус – головне розуміти «більше» і «менше»."
 }
 };

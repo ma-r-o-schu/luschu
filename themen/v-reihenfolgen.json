@@ -1,0 +1,304 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "hsu",
+ "id": "v-reihenfolgen",
+ "titel": "Was passiert zuerst?",
+ "icon": "🔢",
+ "passtZu": "Bildgeschichten, Reihenfolgen, Tagesablauf",
+ "merksatz": "Jede Geschichte hat einen Anfang, eine Mitte und ein Ende. Erst das Ei, dann das Küken, dann das Huhn.",
+ "beispiele": [
+  "🥚 → 🐣 → 🐔",
+  "🌅 Morgen → 🌙 Nacht",
+  "🧦 → 👟"
+ ],
+ "erzieherHinweis": "Reihenfolgen trainieren das Erzählen und das logische Denken. Lassen Sie das Kind die Geschichte danach mit „zuerst – dann – zum Schluss“ erzählen. Tipp: Den eigenen Tagesablauf mit Fotos legen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "ordnen",
+    "frage": "Was passiert zuerst, was danach? Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🥚 Ei",
+     "🐣 Küken schlüpft",
+     "🐔 Huhn"
+    ],
+    "tipp": "Frag dich: Was muss zuerst passieren, damit das Nächste gehen kann?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Was passiert zuerst, was danach? Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🧦 Socken anziehen",
+     "👟 Schuhe anziehen",
+     "🎀 Schleife binden"
+    ],
+    "tipp": "Frag dich: Was muss zuerst passieren, damit das Nächste gehen kann?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Was passiert zuerst, was danach? Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🌧️ Es regnet",
+     "💦 Eine Pfütze entsteht",
+     "🥾 Hineinspringen"
+    ],
+    "tipp": "Frag dich: Was muss zuerst passieren, damit das Nächste gehen kann?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Was passiert zuerst, was danach? Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🎂 Kuchen backen",
+     "🕯️ Kerzen anzünden",
+     "🌬️ Auspusten"
+    ],
+    "tipp": "Frag dich: Was muss zuerst passieren, damit das Nächste gehen kann?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Was passiert zuerst, was danach? Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🌱 Samen in die Erde",
+     "🚿 Gießen",
+     "🌻 Blume blüht"
+    ],
+    "tipp": "Frag dich: Was muss zuerst passieren, damit das Nächste gehen kann?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Was passiert zuerst, was danach? Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🛁 Baden",
+     "🧴 Eincremen",
+     "🛏️ Schlafen gehen"
+    ],
+    "tipp": "Frag dich: Was muss zuerst passieren, damit das Nächste gehen kann?"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Geschichte in die richtige Reihenfolge. Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🥚 Ei",
+     "🐛 Raupe",
+     "🟫 Puppe",
+     "🦋 Schmetterling"
+    ],
+    "tipp": "Fang mit dem Anfang an. Was kommt ganz am Schluss?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Geschichte in die richtige Reihenfolge. Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🌅 Morgen",
+     "☀️ Mittag",
+     "🌇 Abend",
+     "🌙 Nacht"
+    ],
+    "tipp": "Fang mit dem Anfang an. Was kommt ganz am Schluss?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Geschichte in die richtige Reihenfolge. Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "❄️ Es schneit",
+     "⛄ Schneemann bauen",
+     "☀️ Die Sonne scheint",
+     "💧 Der Schneemann schmilzt"
+    ],
+    "tipp": "Fang mit dem Anfang an. Was kommt ganz am Schluss?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Geschichte in die richtige Reihenfolge. Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🛒 Einkaufen",
+     "🍳 Kochen",
+     "🍽️ Essen",
+     "🧽 Abspülen"
+    ],
+    "tipp": "Fang mit dem Anfang an. Was kommt ganz am Schluss?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Geschichte in die richtige Reihenfolge. Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "⏰ Aufwachen",
+     "🥣 Frühstücken",
+     "🎒 Rucksack packen",
+     "🚶 Zum Kindergarten gehen"
+    ],
+    "tipp": "Fang mit dem Anfang an. Was kommt ganz am Schluss?"
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Geschichte in die richtige Reihenfolge. Tippe die Bilder der Reihe nach an.",
+    "teile": [
+     "🌰 Samen",
+     "🌱 Keimling",
+     "🌿 Kleine Pflanze",
+     "🌳 Baum"
+    ],
+    "tipp": "Fang mit dem Anfang an. Was kommt ganz am Schluss?"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert direkt vor „🐣 Küken schlüpft“?",
+    "optionen": [
+     "🥚 Ei",
+     "🕯️ Kerzen anzünden",
+     "🐔 Huhn"
+    ],
+    "loesung": "🥚 Ei",
+    "tipp": "Erzähl die Geschichte von Anfang an.",
+    "bild": "🐣"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert nach „👟 Schuhe anziehen“?",
+    "optionen": [
+     "🎀 Schleife binden",
+     "🧦 Socken anziehen",
+     "🌻 Blume blüht"
+    ],
+    "loesung": "🎀 Schleife binden",
+    "tipp": "Erzähl die Geschichte weiter: Was kommt dann?",
+    "bild": "👟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert direkt vor „💦 Eine Pfütze entsteht“?",
+    "optionen": [
+     "🥾 Hineinspringen",
+     "🌧️ Es regnet",
+     "🧴 Eincremen"
+    ],
+    "loesung": "🌧️ Es regnet",
+    "tipp": "Erzähl die Geschichte von Anfang an.",
+    "bild": "💦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert nach „🕯️ Kerzen anzünden“?",
+    "optionen": [
+     "🎂 Kuchen backen",
+     "🌬️ Auspusten",
+     "🟫 Puppe"
+    ],
+    "loesung": "🌬️ Auspusten",
+    "tipp": "Erzähl die Geschichte weiter: Was kommt dann?",
+    "bild": "🕯️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert direkt vor „🚿 Gießen“?",
+    "optionen": [
+     "🌱 Samen in die Erde",
+     "☀️ Mittag",
+     "🌻 Blume blüht"
+    ],
+    "loesung": "🌱 Samen in die Erde",
+    "tipp": "Erzähl die Geschichte von Anfang an.",
+    "bild": "🚿"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert nach „🧴 Eincremen“?",
+    "optionen": [
+     "☀️ Die Sonne scheint",
+     "🛏️ Schlafen gehen",
+     "🛁 Baden"
+    ],
+    "loesung": "🛏️ Schlafen gehen",
+    "tipp": "Erzähl die Geschichte weiter: Was kommt dann?",
+    "bild": "🧴"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert direkt vor „🐛 Raupe“?",
+    "optionen": [
+     "🦋 Schmetterling",
+     "🥚 Ei",
+     "🟫 Puppe"
+    ],
+    "loesung": "🥚 Ei",
+    "tipp": "Erzähl die Geschichte von Anfang an.",
+    "bild": "🐛"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert nach „☀️ Mittag“?",
+    "optionen": [
+     "🌅 Morgen",
+     "🌙 Nacht",
+     "🌇 Abend"
+    ],
+    "loesung": "🌇 Abend",
+    "tipp": "Erzähl die Geschichte weiter: Was kommt dann?",
+    "bild": "☀️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert direkt vor „💧 Der Schneemann schmilzt“?",
+    "optionen": [
+     "❄️ Es schneit",
+     "☀️ Die Sonne scheint",
+     "⛄ Schneemann bauen"
+    ],
+    "loesung": "☀️ Die Sonne scheint",
+    "tipp": "Erzähl die Geschichte von Anfang an.",
+    "bild": "💧"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert nach „🛒 Einkaufen“?",
+    "optionen": [
+     "🧽 Abspülen",
+     "🍳 Kochen",
+     "🍽️ Essen"
+    ],
+    "loesung": "🍳 Kochen",
+    "tipp": "Erzähl die Geschichte weiter: Was kommt dann?",
+    "bild": "🛒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert direkt vor „🎒 Rucksack packen“?",
+    "optionen": [
+     "🚶 Zum Kindergarten gehen",
+     "🥣 Frühstücken",
+     "⏰ Aufwachen"
+    ],
+    "loesung": "🥣 Frühstücken",
+    "tipp": "Erzähl die Geschichte von Anfang an.",
+    "bild": "🎒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passiert nach „🌿 Kleine Pflanze“?",
+    "optionen": [
+     "🌳 Baum",
+     "🌱 Keimling",
+     "🌰 Samen"
+    ],
+    "loesung": "🌳 Baum",
+    "tipp": "Erzähl die Geschichte weiter: Was kommt dann?",
+    "bild": "🌿"
+   }
+  ]
+ },
+ "gruppe": "Entdecken",
+ "reihe": 15
+}

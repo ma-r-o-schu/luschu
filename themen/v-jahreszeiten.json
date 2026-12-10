@@ -1,0 +1,398 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "hsu",
+ "id": "v-jahreszeiten",
+ "titel": "Jahreszeiten und Wetter",
+ "icon": "🍂",
+ "passtZu": "Jahreszeiten, Wetter, Kleidung",
+ "merksatz": "Es gibt vier Jahreszeiten: Frühling, Sommer, Herbst und Winter. Dann fängt alles wieder von vorne an. Zum Wetter passt die richtige Kleidung.",
+ "beispiele": [
+  "🌷 → ☀️ → 🍂 → ❄️",
+  "⛄ Winter",
+  "🌧️ → Gummistiefel"
+ ],
+ "erzieherHinweis": "Beobachten Sie gemeinsam das Wetter und die Natur vor dem Fenster. Morgens beim Anziehen fragen: „Wie ist das Wetter? Was ziehen wir an?“ – so wird das Wissen alltäglich.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir bauen einen Schneemann.",
+    "optionen": [
+     "🌷 Frühling",
+     "☀️ Sommer",
+     "❄️ Winter"
+    ],
+    "loesung": "❄️ Winter",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "⛄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Die Tulpen blühen.",
+    "optionen": [
+     "❄️ Winter",
+     "🌷 Frühling",
+     "🍂 Herbst"
+    ],
+    "loesung": "🌷 Frühling",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🌷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir baden im See.",
+    "optionen": [
+     "☀️ Sommer",
+     "🍂 Herbst",
+     "❄️ Winter"
+    ],
+    "loesung": "☀️ Sommer",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🏖️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Bunte Blätter fallen von den Bäumen.",
+    "optionen": [
+     "🍂 Herbst",
+     "☀️ Sommer",
+     "🌷 Frühling"
+    ],
+    "loesung": "🍂 Herbst",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🍂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir feiern Weihnachten.",
+    "optionen": [
+     "☀️ Sommer",
+     "🌷 Frühling",
+     "❄️ Winter"
+    ],
+    "loesung": "❄️ Winter",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🎄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir feiern Ostern.",
+    "optionen": [
+     "❄️ Winter",
+     "🌷 Frühling",
+     "🍂 Herbst"
+    ],
+    "loesung": "🌷 Frühling",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🐣"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir essen Eis im Freibad.",
+    "optionen": [
+     "❄️ Winter",
+     "☀️ Sommer",
+     "🍂 Herbst"
+    ],
+    "loesung": "☀️ Sommer",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🍦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir sammeln Kastanien.",
+    "optionen": [
+     "🍂 Herbst",
+     "🌷 Frühling",
+     "☀️ Sommer"
+    ],
+    "loesung": "🍂 Herbst",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🌰"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir fahren Schlitten.",
+    "optionen": [
+     "☀️ Sommer",
+     "🌷 Frühling",
+     "❄️ Winter"
+    ],
+    "loesung": "❄️ Winter",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🛷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir lassen Drachen steigen.",
+    "optionen": [
+     "🍂 Herbst",
+     "☀️ Sommer",
+     "🌷 Frühling"
+    ],
+    "loesung": "🍂 Herbst",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🪁"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Wir pflücken Erdbeeren.",
+    "optionen": [
+     "❄️ Winter",
+     "☀️ Sommer",
+     "🍂 Herbst"
+    ],
+    "loesung": "☀️ Sommer",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🍓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit ist das? Die ersten Bienen fliegen.",
+    "optionen": [
+     "🌷 Frühling",
+     "❄️ Winter",
+     "🍂 Herbst"
+    ],
+    "loesung": "🌷 Frühling",
+    "tipp": "Denk an das Wetter: Ist es warm oder kalt? Blüht etwas oder fällt Laub?",
+    "bild": "🐝"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Es schneit. Was ziehst du an?",
+    "optionen": [
+     "👙 Badesachen",
+     "🧤 Mütze und Handschuhe",
+     "🩳 kurze Hose"
+    ],
+    "loesung": "🧤 Mütze und Handschuhe",
+    "tipp": "Schau aus dem Fenster in Gedanken: Was brauchst du bei diesem Wetter?",
+    "bild": "❄️",
+    "satz": "Es schneit."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Die Sonne scheint heiß. Was ziehst du an?",
+    "optionen": [
+     "🧤 Handschuhe",
+     "👒 Sonnenhut",
+     "🧣 Schal"
+    ],
+    "loesung": "👒 Sonnenhut",
+    "tipp": "Schau aus dem Fenster in Gedanken: Was brauchst du bei diesem Wetter?",
+    "bild": "☀️",
+    "satz": "Die Sonne scheint heiß."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Es regnet. Was ziehst du an?",
+    "optionen": [
+     "🥾 Gummistiefel und Regenjacke",
+     "👒 Sonnenhut",
+     "👡 Sandalen"
+    ],
+    "loesung": "🥾 Gummistiefel und Regenjacke",
+    "tipp": "Schau aus dem Fenster in Gedanken: Was brauchst du bei diesem Wetter?",
+    "bild": "🌧️",
+    "satz": "Es regnet."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Es ist windig und kühl. Was ziehst du an?",
+    "optionen": [
+     "👙 Badesachen",
+     "🩳 kurze Hose",
+     "🧥 eine warme Jacke"
+    ],
+    "loesung": "🧥 eine warme Jacke",
+    "tipp": "Schau aus dem Fenster in Gedanken: Was brauchst du bei diesem Wetter?",
+    "bild": "🌬️",
+    "satz": "Es ist windig und kühl."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Es ist Sommer am See. Was ziehst du an?",
+    "optionen": [
+     "🧥 Winterjacke",
+     "🧤 Handschuhe",
+     "👙 Badesachen"
+    ],
+    "loesung": "👙 Badesachen",
+    "tipp": "Schau aus dem Fenster in Gedanken: Was brauchst du bei diesem Wetter?",
+    "bild": "🏖️",
+    "satz": "Es ist Sommer am See."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Es ist eisig kalt. Was ziehst du an?",
+    "optionen": [
+     "🧣 Schal und Winterjacke",
+     "👕 T-Shirt",
+     "👡 Sandalen"
+    ],
+    "loesung": "🧣 Schal und Winterjacke",
+    "tipp": "Schau aus dem Fenster in Gedanken: Was brauchst du bei diesem Wetter?",
+    "bild": "🥶",
+    "satz": "Es ist eisig kalt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Jahreszeit kommt nach dem Sommer?",
+    "optionen": [
+     "🍂 Herbst",
+     "🌷 Frühling",
+     "❄️ Winter"
+    ],
+    "loesung": "🍂 Herbst",
+    "tipp": "Frühling, Sommer, Herbst, Winter – und dann wieder von vorne.",
+    "bild": "🔄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Jahreszeit kommt nach dem Winter?",
+    "optionen": [
+     "☀️ Sommer",
+     "🌷 Frühling",
+     "🍂 Herbst"
+    ],
+    "loesung": "🌷 Frühling",
+    "tipp": "Frühling, Sommer, Herbst, Winter – und dann wieder von vorne.",
+    "bild": "🔄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Jahreszeit kommt nach dem Frühling?",
+    "optionen": [
+     "☀️ Sommer",
+     "❄️ Winter",
+     "🍂 Herbst"
+    ],
+    "loesung": "☀️ Sommer",
+    "tipp": "Frühling, Sommer, Herbst, Winter – und dann wieder von vorne.",
+    "bild": "🔄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Jahreszeit kommt nach dem Herbst?",
+    "optionen": [
+     "❄️ Winter",
+     "☀️ Sommer",
+     "🌷 Frühling"
+    ],
+    "loesung": "❄️ Winter",
+    "tipp": "Frühling, Sommer, Herbst, Winter – und dann wieder von vorne.",
+    "bild": "🔄"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "ordnen",
+    "frage": "Bring die Jahreszeiten in die richtige Reihenfolge. Fang mit dem Frühling an.",
+    "teile": [
+     "🌷 Frühling",
+     "☀️ Sommer",
+     "🍂 Herbst",
+     "❄️ Winter"
+    ],
+    "tipp": "Nach dem Frühling wird es warm. Danach fallen die Blätter. Dann wird es kalt."
+   },
+   {
+    "typ": "ordnen",
+    "frage": "Was passiert mit dem Baum im Jahr? Fang mit dem Frühling an.",
+    "teile": [
+     "🌸 Der Baum blüht",
+     "🌳 Der Baum ist grün",
+     "🍂 Die Blätter werden bunt",
+     "🌲 Der Baum ist kahl"
+    ],
+    "tipp": "Erst Blüten, dann grüne Blätter, dann bunte Blätter, dann keine Blätter."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Jahreszeiten gibt es?",
+    "optionen": [
+     "4",
+     "5",
+     "3"
+    ],
+    "loesung": "4",
+    "tipp": "Frühling, Sommer, Herbst, Winter – zähl mit.",
+    "bild": "🔄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "In welcher Jahreszeit sind wir im Dezember?",
+    "optionen": [
+     "☀️ Sommer",
+     "🌷 Frühling",
+     "❄️ Winter"
+    ],
+    "loesung": "❄️ Winter",
+    "tipp": "Im Dezember ist Weihnachten.",
+    "bild": "🎄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Jahreszeit kommt vor dem Sommer?",
+    "optionen": [
+     "❄️ Winter",
+     "🍂 Herbst",
+     "🌷 Frühling"
+    ],
+    "loesung": "🌷 Frühling",
+    "tipp": "Frühling, Sommer, Herbst, Winter.",
+    "bild": "🌷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Jahreszeit kommt vor dem Winter?",
+    "optionen": [
+     "🍂 Herbst",
+     "🌷 Frühling",
+     "☀️ Sommer"
+    ],
+    "loesung": "🍂 Herbst",
+    "tipp": "Frühling, Sommer, Herbst, Winter.",
+    "bild": "🍂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann werden die Tage lang und warm?",
+    "optionen": [
+     "☀️ Sommer",
+     "🍂 Herbst",
+     "❄️ Winter"
+    ],
+    "loesung": "☀️ Sommer",
+    "tipp": "Wann gehst du ins Freibad?",
+    "bild": "☀️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wann ziehen viele Vögel in den warmen Süden?",
+    "optionen": [
+     "🌷 Frühling",
+     "🍂 Herbst",
+     "☀️ Sommer"
+    ],
+    "loesung": "🍂 Herbst",
+    "tipp": "Bevor es kalt wird, fliegen sie weg.",
+    "bild": "🐦"
+   }
+  ]
+ },
+ "gruppe": "Entdecken",
+ "reihe": 16
+}

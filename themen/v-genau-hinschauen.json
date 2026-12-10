@@ -1,0 +1,490 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "mathe",
+ "id": "v-genau-hinschauen",
+ "titel": "Genau hinschauen",
+ "icon": "🔍",
+ "passtZu": "Konzentration, Unterschiede finden",
+ "merksatz": "Schau ganz genau hin! Welches Bild ist anders? Welcher Pfeil zeigt in eine andere Richtung? Zähl nur das, was gefragt ist.",
+ "beispiele": [
+  "🐶 🐶 🐱 🐶 → 🐱 ist anders",
+  "⬅️ ⬅️ ➡️ ⬅️ → ➡️",
+  "🔴🔵🔴 → 2 rote Kreise"
+ ],
+ "erzieherHinweis": "Konzentration und genaue Wahrnehmung sind wichtige Voraussetzungen für Lesen und Rechnen. Lassen Sie das Kind mit dem Finger von links nach rechts über die Reihe fahren – so wird nichts übersehen. Lieber kurz und oft üben als lange.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🐶",
+     "🐱",
+     "🐭"
+    ],
+    "loesung": "🐱",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🐶 🐱 🐶 🐶 🐶"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🍎",
+     "🍊",
+     "🍐"
+    ],
+    "loesung": "🍐",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🍎 🍎 🍎 🍎 🍐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🌙",
+     "☀️",
+     "⭐"
+    ],
+    "loesung": "🌙",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "⭐ ⭐ 🌙 ⭐ ⭐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🚗",
+     "🚌",
+     "🚂"
+    ],
+    "loesung": "🚌",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🚌 🚗 🚗 🚗 🚗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🌷",
+     "🌹",
+     "🌻"
+    ],
+    "loesung": "🌻",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🌷 🌷 🌷 🌻 🌷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🐠",
+     "🐳",
+     "🐟"
+    ],
+    "loesung": "🐠",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🐟 🐠 🐟 🐟 🐟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "⚽",
+     "🏀",
+     "🎾"
+    ],
+    "loesung": "🏀",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "⚽ ⚽ ⚽ ⚽ 🏀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🐢",
+     "🐸",
+     "🐍"
+    ],
+    "loesung": "🐢",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🐸 🐸 🐢 🐸 🐸"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🍇",
+     "🍒",
+     "🍓"
+    ],
+    "loesung": "🍒",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🍒 🍓 🍓 🍓 🍓"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🟢",
+     "🔺",
+     "🔷"
+    ],
+    "loesung": "🔷",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🔺 🔺 🔺 🔷 🔺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🦋",
+     "🐝",
+     "🐞"
+    ],
+    "loesung": "🐞",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "🐝 🐞 🐝 🐝 🐝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Bild ist anders als die anderen. Welches?",
+    "optionen": [
+     "🌈",
+     "☀️",
+     "☁️"
+    ],
+    "loesung": "☁️",
+    "tipp": "Fahr mit dem Finger über die Reihe. Welches Bild sieht nicht so aus wie die anderen?",
+    "bild": "☀️ ☀️ ☀️ ☀️ ☁️"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "⬆️",
+     "➡️",
+     "⬅️"
+    ],
+    "loesung": "➡️",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "⬅️ ⬅️ ➡️ ⬅️ ⬅️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "➡️",
+     "⬆️",
+     "⬇️"
+    ],
+    "loesung": "⬇️",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "⬆️ ⬆️ ⬆️ ⬆️ ⬇️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "➡️",
+     "⬇️",
+     "⬅️"
+    ],
+    "loesung": "⬅️",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "➡️ ⬅️ ➡️ ➡️ ➡️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "⬇️",
+     "⬅️",
+     "⬆️"
+    ],
+    "loesung": "⬆️",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "⬇️ ⬇️ ⬇️ ⬆️ ⬇️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "👉",
+     "👆",
+     "👈"
+    ],
+    "loesung": "👈",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "👈 👉 👉 👉 👉"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "👇",
+     "👈",
+     "👉"
+    ],
+    "loesung": "👉",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "👈 👈 👉 👈 👈"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "↖️",
+     "↙️",
+     "↗️"
+    ],
+    "loesung": "↙️",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "↗️ ↗️ ↗️ ↗️ ↙️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ein Pfeil zeigt in eine andere Richtung. Welcher?",
+    "optionen": [
+     "↗️",
+     "↘️",
+     "↖️"
+    ],
+    "loesung": "↘️",
+    "tipp": "Zeig mit deinem Arm in die Richtung jedes Pfeils.",
+    "bild": "↖️ ↘️ ↖️ ↖️ ↖️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "🍎🍌🍐",
+     "🍌🍎🍐",
+     "🍎🍐🍌"
+    ],
+    "loesung": "🍎🍌🍐",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "🍎 🍌 🍐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "🐱🐶🐰",
+     "🐶🐱🐰",
+     "🐶🐰🐱"
+    ],
+    "loesung": "🐶🐱🐰",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "🐶 🐱 🐰"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "🔴🔵🟡",
+     "🔵🔴🟡",
+     "🔴🟡🔵"
+    ],
+    "loesung": "🔴🔵🟡",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "🔴 🔵 🟡"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "🚗🚌🚲",
+     "🚲🚗🚌",
+     "🚗🚲🚌"
+    ],
+    "loesung": "🚗🚲🚌",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "🚗 🚲 🚌"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "🌙⭐☁️",
+     "⭐☁️🌙",
+     "⭐🌙☁️"
+    ],
+    "loesung": "⭐🌙☁️",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "⭐ 🌙 ☁️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "🌷🌻🍀",
+     "🍀🌷🌻",
+     "🌷🍀🌻"
+    ],
+    "loesung": "🌷🍀🌻",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "🌷 🍀 🌻"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "🐟🐸🦆",
+     "🐸🐟🦆",
+     "🐟🦆🐸"
+    ],
+    "loesung": "🐟🐸🦆",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "🐟 🐸 🦆"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Reihe ist genau gleich wie oben?",
+    "optionen": [
+     "⚽🎈🧸",
+     "🎈⚽🧸",
+     "⚽🧸🎈"
+    ],
+    "loesung": "⚽🎈🧸",
+    "tipp": "Vergleiche Bild für Bild: erstes, zweites, drittes.",
+    "bild": "⚽ 🎈 🧸"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele rote Kreise siehst du? Zähl nur die rote Kreise.",
+    "optionen": [
+     "2",
+     "1",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von rote Kreise und zähle mit.",
+    "bild": "🔴 🔴 🔵 🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Sterne siehst du? Zähl nur die Sterne.",
+    "optionen": [
+     "6",
+     "5",
+     "4"
+    ],
+    "loesung": "5",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Sterne und zähle mit.",
+    "bild": "⭐ 🌙 🌙 ⭐ ⭐ 🌙 ⭐ ⭐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Äpfel siehst du? Zähl nur die Äpfel.",
+    "optionen": [
+     "4",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Äpfel und zähle mit.",
+    "bild": "🍐 🍐 🍎 🍎 🍎 🍐 🍐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Marienkäfer siehst du? Zähl nur die Marienkäfer.",
+    "optionen": [
+     "5",
+     "6",
+     "7"
+    ],
+    "loesung": "6",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Marienkäfer und zähle mit.",
+    "bild": "🐞 🐞 🐝 🐞 🐞 🐝 🐞 🐞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Fische siehst du? Zähl nur die Fische.",
+    "optionen": [
+     "3",
+     "4",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Fische und zähle mit.",
+    "bild": "🐟 🐟 🐠 🐠 🐟 🐠 🐟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Luftballons siehst du? Zähl nur die Luftballons.",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Luftballons und zähle mit.",
+    "bild": "🎈 🎁 🎁 🎁 🎁 🎈"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Tulpen siehst du? Zähl nur die Tulpen.",
+    "optionen": [
+     "5",
+     "6",
+     "4"
+    ],
+    "loesung": "5",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Tulpen und zähle mit.",
+    "bild": "🌻 🌻 🌷 🌷 🌷 🌷 🌷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Autos siehst du? Zähl nur die Autos.",
+    "optionen": [
+     "4",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Autos und zähle mit.",
+    "bild": "🚌 🚌 🚗 🚗 🚌 🚗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Hunde siehst du? Zähl nur die Hunde.",
+    "optionen": [
+     "7",
+     "6",
+     "5"
+    ],
+    "loesung": "6",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Hunde und zähle mit.",
+    "bild": "🐶 🐶 🐱 🐱 🐱 🐶 🐶 🐶 🐱 🐶"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie viele Erdbeeren siehst du? Zähl nur die Erdbeeren.",
+    "optionen": [
+     "3",
+     "5",
+     "4"
+    ],
+    "loesung": "4",
+    "tipp": "Tipp mit dem Finger auf jedes Bild von Erdbeeren und zähle mit.",
+    "bild": "🍒 🍓 🍒 🍓 🍓 🍓"
+   }
+  ]
+ },
+ "gruppe": "Knobeln und genau hinschauen",
+ "reihe": 11
+}

@@ -1,0 +1,448 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "hsu",
+ "id": "v-alltag",
+ "titel": "Im Alltag: Wo? Wer? Was?",
+ "icon": "🛒",
+ "passtZu": "Einkaufen, Berufe, Alltagswissen",
+ "merksatz": "Brot gibt es in der Bäckerei, Pflaster in der Apotheke. Jeder Beruf hat sein Werkzeug: Die Friseurin braucht eine Schere.",
+ "beispiele": [
+  "🥨 → 🥖 Bäckerei",
+  "💇 → ✂️",
+  "☂️ bei Regen"
+ ],
+ "erzieherHinweis": "Alltagswissen wächst durch Erleben: Nehmen Sie das Kind zum Einkaufen mit und lassen Sie es überlegen, in welchem Laden es was gibt. Über Berufe in der Familie und im Viertel sprechen.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du eine Brezel?",
+    "optionen": [
+     "🥖 Bäckerei",
+     "💊 Apotheke",
+     "📚 Buchladen"
+    ],
+    "loesung": "🥖 Bäckerei",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "🥨"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du ein Brot?",
+    "optionen": [
+     "🥕 Obst- und Gemüsestand",
+     "📚 Buchladen",
+     "🥖 Bäckerei"
+    ],
+    "loesung": "🥖 Bäckerei",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "🍞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du Pflaster?",
+    "optionen": [
+     "💊 Apotheke",
+     "🥕 Obst- und Gemüsestand",
+     "👟 Schuhgeschäft"
+    ],
+    "loesung": "💊 Apotheke",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "🩹"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du Hustensaft?",
+    "optionen": [
+     "💊 Apotheke",
+     "📚 Buchladen",
+     "👟 Schuhgeschäft"
+    ],
+    "loesung": "💊 Apotheke",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "💊"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du Äpfel?",
+    "optionen": [
+     "🥕 Obst- und Gemüsestand",
+     "💐 Blumenladen",
+     "📚 Buchladen"
+    ],
+    "loesung": "🥕 Obst- und Gemüsestand",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "🍎"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du Karotten?",
+    "optionen": [
+     "💐 Blumenladen",
+     "👟 Schuhgeschäft",
+     "🥕 Obst- und Gemüsestand"
+    ],
+    "loesung": "🥕 Obst- und Gemüsestand",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "🥕"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du ein Bilderbuch?",
+    "optionen": [
+     "🥖 Bäckerei",
+     "👟 Schuhgeschäft",
+     "📚 Buchladen"
+    ],
+    "loesung": "📚 Buchladen",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "📖"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du Gummistiefel?",
+    "optionen": [
+     "👟 Schuhgeschäft",
+     "💊 Apotheke",
+     "🥖 Bäckerei"
+    ],
+    "loesung": "👟 Schuhgeschäft",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "👢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du Tulpen?",
+    "optionen": [
+     "💐 Blumenladen",
+     "🥕 Obst- und Gemüsestand",
+     "🥖 Bäckerei"
+    ],
+    "loesung": "💐 Blumenladen",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "🌷"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo kaufst du ein Hörnchen?",
+    "optionen": [
+     "📚 Buchladen",
+     "🥖 Bäckerei",
+     "🥕 Obst- und Gemüsestand"
+    ],
+    "loesung": "🥖 Bäckerei",
+    "tipp": "Denk an die Läden in deiner Straße. Wo gibt es so etwas?",
+    "bild": "🥐"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zuordnen",
+    "frage": "Wer braucht was? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🚒 Feuerwehrfrau",
+      "🧯 Feuerlöscher"
+     ],
+     [
+      "🩺 Ärztin",
+      "💉 Spritze"
+     ],
+     [
+      "🍳 Koch",
+      "🥄 Kochlöffel"
+     ],
+     [
+      "🚜 Bauer",
+      "🌾 Feld"
+     ]
+    ],
+    "tipp": "Was braucht die Person für ihre Arbeit?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Wer braucht was? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🚓 Polizist",
+      "🚨 Blaulicht"
+     ],
+     [
+      "💇 Friseurin",
+      "✂️ Schere"
+     ],
+     [
+      "🔧 Mechaniker",
+      "🚗 Auto reparieren"
+     ],
+     [
+      "✉️ Briefträgerin",
+      "📮 Briefkasten"
+     ]
+    ],
+    "tipp": "Was braucht die Person für ihre Arbeit?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Wer braucht was? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🩺 Ärztin",
+      "💉 Spritze"
+     ],
+     [
+      "✉️ Briefträgerin",
+      "📮 Briefkasten"
+     ],
+     [
+      "🔧 Mechaniker",
+      "🚗 Auto reparieren"
+     ],
+     [
+      "🚒 Feuerwehrfrau",
+      "🧯 Feuerlöscher"
+     ]
+    ],
+    "tipp": "Was braucht die Person für ihre Arbeit?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Wer braucht was? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🚜 Bauer",
+      "🌾 Feld"
+     ],
+     [
+      "🍳 Koch",
+      "🥄 Kochlöffel"
+     ],
+     [
+      "💇 Friseurin",
+      "✂️ Schere"
+     ],
+     [
+      "🚓 Polizist",
+      "🚨 Blaulicht"
+     ]
+    ],
+    "tipp": "Was braucht die Person für ihre Arbeit?"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer braucht Feuerlöscher?",
+    "optionen": [
+     "🚒 Feuerwehrfrau",
+     "💇 Friseurin",
+     "🍳 Koch"
+    ],
+    "loesung": "🚒 Feuerwehrfrau",
+    "tipp": "Bei welcher Arbeit braucht man das?",
+    "bild": "🧯"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer braucht Spritze?",
+    "optionen": [
+     "🚜 Bauer",
+     "🔧 Mechaniker",
+     "🩺 Ärztin"
+    ],
+    "loesung": "🩺 Ärztin",
+    "tipp": "Bei welcher Arbeit braucht man das?",
+    "bild": "💉"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer braucht Kochlöffel?",
+    "optionen": [
+     "🚓 Polizist",
+     "🍳 Koch",
+     "✉️ Briefträgerin"
+    ],
+    "loesung": "🍳 Koch",
+    "tipp": "Bei welcher Arbeit braucht man das?",
+    "bild": "🥄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer braucht Feld?",
+    "optionen": [
+     "🚒 Feuerwehrfrau",
+     "💇 Friseurin",
+     "🚜 Bauer"
+    ],
+    "loesung": "🚜 Bauer",
+    "tipp": "Bei welcher Arbeit braucht man das?",
+    "bild": "🌾"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer braucht Blaulicht?",
+    "optionen": [
+     "🩺 Ärztin",
+     "🔧 Mechaniker",
+     "🚓 Polizist"
+    ],
+    "loesung": "🚓 Polizist",
+    "tipp": "Bei welcher Arbeit braucht man das?",
+    "bild": "🚨"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wer braucht Schere?",
+    "optionen": [
+     "✉️ Briefträgerin",
+     "🍳 Koch",
+     "💇 Friseurin"
+    ],
+    "loesung": "💇 Friseurin",
+    "tipp": "Bei welcher Arbeit braucht man das?",
+    "bild": "✂️"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Es regnet. Was brauchst du?",
+    "optionen": [
+     "☂️ Regenschirm",
+     "🕶️ Sonnenbrille",
+     "🎈 Luftballon"
+    ],
+    "loesung": "☂️ Regenschirm",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🌧️",
+    "satz": "Es regnet."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Es schneit und ist kalt. Was brauchst du?",
+    "optionen": [
+     "🍦 Eis",
+     "🧤 Handschuhe",
+     "🩳 kurze Hose"
+    ],
+    "loesung": "🧤 Handschuhe",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Es schneit und ist kalt."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du willst ein Bild malen. Was brauchst du?",
+    "optionen": [
+     "🧦 Socken",
+     "🍴 Gabel",
+     "🖍️ Buntstifte"
+    ],
+    "loesung": "🖍️ Buntstifte",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Du willst ein Bild malen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du willst dir die Hände waschen. Was brauchst du?",
+    "optionen": [
+     "📖 Buch",
+     "⚽ Ball",
+     "🧼 Seife"
+    ],
+    "loesung": "🧼 Seife",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Du willst dir die Hände waschen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du fährst Fahrrad. Was brauchst du?",
+    "optionen": [
+     "👒 Sonnenhut",
+     "🧣 Schal",
+     "⛑️ Helm"
+    ],
+    "loesung": "⛑️ Helm",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Du fährst Fahrrad."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Es ist dunkel und du willst etwas sehen. Was brauchst du?",
+    "optionen": [
+     "🥄 Löffel",
+     "🎲 Würfel",
+     "🔦 Taschenlampe"
+    ],
+    "loesung": "🔦 Taschenlampe",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Es ist dunkel und du willst etwas sehen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du willst Suppe essen. Was brauchst du?",
+    "optionen": [
+     "🔪 Messer",
+     "🥄 Löffel",
+     "✏️ Stift"
+    ],
+    "loesung": "🥄 Löffel",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Du willst Suppe essen."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du willst einen Brief schicken. Was brauchst du?",
+    "optionen": [
+     "✉️ Briefmarke",
+     "🧸 Teddy",
+     "🍌 Banane"
+    ],
+    "loesung": "✉️ Briefmarke",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Du willst einen Brief schicken."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Du hast Durst. Was brauchst du?",
+    "optionen": [
+     "🧱 Baustein",
+     "🥤 ein Becher Wasser",
+     "🍪 Keks"
+    ],
+    "loesung": "🥤 ein Becher Wasser",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Du hast Durst."
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Die Sonne scheint sehr stark. Was brauchst du?",
+    "optionen": [
+     "🧴 Sonnencreme",
+     "☂️ Regenschirm",
+     "🧤 Handschuhe"
+    ],
+    "loesung": "🧴 Sonnencreme",
+    "tipp": "Stell dir die Situation vor. Was hilft dir dabei?",
+    "bild": "🤔",
+    "satz": "Die Sonne scheint sehr stark."
+   }
+  ]
+ },
+ "gruppe": "Entdecken",
+ "reihe": 17
+}

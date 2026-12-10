@@ -1,0 +1,474 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "deutsch",
+ "id": "v-gegensaetze",
+ "titel": "Gegensätze",
+ "icon": "↔️",
+ "passtZu": "Gegenteile, Wortschatz",
+ "merksatz": "Manche Wörter sind genau das Gegenteil: groß – klein, heiß – kalt, Tag – Nacht.",
+ "beispiele": [
+  "🐘 groß – 🐭 klein",
+  "🔥 heiß – 🧊 kalt",
+  "☀️ Tag – 🌙 Nacht"
+ ],
+ "erzieherHinweis": "Gegensätze lassen sich mit dem ganzen Körper spielen: groß machen – klein machen, laut – leise sprechen, schnell – langsam gehen. Das festigt die Begriffe besser als nur Bilder.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „groß“?",
+    "optionen": [
+     "dunkel",
+     "klein",
+     "dünn"
+    ],
+    "loesung": "klein",
+    "tipp": "Stell dir groß vor. Was ist ganz anders?",
+    "bild": "🐘",
+    "satz": "groß"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „heiß“?",
+    "optionen": [
+     "sauer",
+     "nass",
+     "kalt"
+    ],
+    "loesung": "kalt",
+    "tipp": "Stell dir heiß vor. Was ist ganz anders?",
+    "bild": "🔥",
+    "satz": "heiß"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „Tag“?",
+    "optionen": [
+     "Nacht",
+     "laut",
+     "klein"
+    ],
+    "loesung": "Nacht",
+    "tipp": "Stell dir Tag vor. Was ist ganz anders?",
+    "bild": "☀️",
+    "satz": "Tag"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „schnell“?",
+    "optionen": [
+     "langsam",
+     "trocken",
+     "lachen"
+    ],
+    "loesung": "langsam",
+    "tipp": "Stell dir schnell vor. Was ist ganz anders?",
+    "bild": "🐆",
+    "satz": "schnell"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „laut“?",
+    "optionen": [
+     "heiß",
+     "leise",
+     "voll"
+    ],
+    "loesung": "leise",
+    "tipp": "Stell dir laut vor. Was ist ganz anders?",
+    "bild": "📢",
+    "satz": "laut"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „voll“?",
+    "optionen": [
+     "leer",
+     "weinen",
+     "Nacht"
+    ],
+    "loesung": "leer",
+    "tipp": "Stell dir voll vor. Was ist ganz anders?",
+    "bild": "🍷",
+    "satz": "voll"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „oben“?",
+    "optionen": [
+     "klein",
+     "unten",
+     "groß"
+    ],
+    "loesung": "unten",
+    "tipp": "Stell dir oben vor. Was ist ganz anders?",
+    "bild": "⬆️",
+    "satz": "oben"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „hell“?",
+    "optionen": [
+     "dunkel",
+     "voll",
+     "oben"
+    ],
+    "loesung": "dunkel",
+    "tipp": "Stell dir hell vor. Was ist ganz anders?",
+    "bild": "💡",
+    "satz": "hell"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „alt“?",
+    "optionen": [
+     "jung",
+     "süß",
+     "nass"
+    ],
+    "loesung": "jung",
+    "tipp": "Stell dir alt vor. Was ist ganz anders?",
+    "bild": "👴",
+    "satz": "alt"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „lachen“?",
+    "optionen": [
+     "weinen",
+     "Tag",
+     "leer"
+    ],
+    "loesung": "weinen",
+    "tipp": "Stell dir lachen vor. Was ist ganz anders?",
+    "bild": "😀",
+    "satz": "lachen"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „süß“?",
+    "optionen": [
+     "sauer",
+     "hart",
+     "langsam"
+    ],
+    "loesung": "sauer",
+    "tipp": "Stell dir süß vor. Was ist ganz anders?",
+    "bild": "🍬",
+    "satz": "süß"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „nass“?",
+    "optionen": [
+     "dunkel",
+     "hart",
+     "trocken"
+    ],
+    "loesung": "trocken",
+    "tipp": "Stell dir nass vor. Was ist ganz anders?",
+    "bild": "💧",
+    "satz": "nass"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „weich“?",
+    "optionen": [
+     "lachen",
+     "hart",
+     "dunkel"
+    ],
+    "loesung": "hart",
+    "tipp": "Stell dir weich vor. Was ist ganz anders?",
+    "bild": "🧸",
+    "satz": "weich"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was ist das Gegenteil von „dick“?",
+    "optionen": [
+     "dünn",
+     "süß",
+     "hart"
+    ],
+    "loesung": "dünn",
+    "tipp": "Stell dir dick vor. Was ist ganz anders?",
+    "bild": "🐷",
+    "satz": "dick"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zuordnen",
+    "frage": "Finde die Gegenteile. Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🐘 groß",
+      "🐭 klein"
+     ],
+     [
+      "🔥 heiß",
+      "🧊 kalt"
+     ],
+     [
+      "☀️ Tag",
+      "🌙 Nacht"
+     ],
+     [
+      "🐆 schnell",
+      "🐌 langsam"
+     ]
+    ],
+    "tipp": "Welche Wörter sind genau das Gegenteil voneinander?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Finde die Gegenteile. Tippe links, dann rechts.",
+    "paare": [
+     [
+      "📢 laut",
+      "🤫 leise"
+     ],
+     [
+      "🍷 voll",
+      "🥛 leer"
+     ],
+     [
+      "⬆️ oben",
+      "⬇️ unten"
+     ],
+     [
+      "💡 hell",
+      "🌑 dunkel"
+     ]
+    ],
+    "tipp": "Welche Wörter sind genau das Gegenteil voneinander?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Finde die Gegenteile. Tippe links, dann rechts.",
+    "paare": [
+     [
+      "👴 alt",
+      "👶 jung"
+     ],
+     [
+      "😀 lachen",
+      "😢 weinen"
+     ],
+     [
+      "🍬 süß",
+      "🍋 sauer"
+     ],
+     [
+      "💧 nass",
+      "🏜️ trocken"
+     ]
+    ],
+    "tipp": "Welche Wörter sind genau das Gegenteil voneinander?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Finde die Gegenteile. Tippe links, dann rechts.",
+    "paare": [
+     [
+      "⬆️ oben",
+      "⬇️ unten"
+     ],
+     [
+      "☀️ Tag",
+      "🌙 Nacht"
+     ],
+     [
+      "💡 hell",
+      "🌑 dunkel"
+     ],
+     [
+      "🍬 süß",
+      "🍋 sauer"
+     ]
+    ],
+    "tipp": "Welche Wörter sind genau das Gegenteil voneinander?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Finde die Gegenteile. Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🐆 schnell",
+      "🐌 langsam"
+     ],
+     [
+      "🐷 dick",
+      "🦒 dünn"
+     ],
+     [
+      "👴 alt",
+      "👶 jung"
+     ],
+     [
+      "📢 laut",
+      "🤫 leise"
+     ]
+    ],
+    "tipp": "Welche Wörter sind genau das Gegenteil voneinander?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Finde die Gegenteile. Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🧸 weich",
+      "🪨 hart"
+     ],
+     [
+      "🐘 groß",
+      "🐭 klein"
+     ],
+     [
+      "🔥 heiß",
+      "🧊 kalt"
+     ],
+     [
+      "💧 nass",
+      "🏜️ trocken"
+     ]
+    ],
+    "tipp": "Welche Wörter sind genau das Gegenteil voneinander?"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Der Elefant ist groß, die Maus ist ___.",
+    "optionen": [
+     "trocken",
+     "weinen",
+     "klein"
+    ],
+    "loesung": "klein",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Das Feuer ist heiß, das Eis ist ___.",
+    "optionen": [
+     "laut",
+     "kalt",
+     "lachen"
+    ],
+    "loesung": "kalt",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Die Schnecke ist langsam, der Gepard ist ___.",
+    "optionen": [
+     "Nacht",
+     "schnell",
+     "leer"
+    ],
+    "loesung": "schnell",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Am Tag scheint die Sonne, in der ___ scheint der Mond.",
+    "optionen": [
+     "Nacht",
+     "voll",
+     "dick"
+    ],
+    "loesung": "Nacht",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Die Zitrone ist sauer, das Bonbon ist ___.",
+    "optionen": [
+     "hart",
+     "dick",
+     "süß"
+    ],
+    "loesung": "süß",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Opa ist alt, das Baby ist ___.",
+    "optionen": [
+     "klein",
+     "hell",
+     "jung"
+    ],
+    "loesung": "jung",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Der Stein ist hart, der Teddy ist ___.",
+    "optionen": [
+     "unten",
+     "nass",
+     "weich"
+    ],
+    "loesung": "weich",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Die Trompete ist laut, das Flüstern ist ___.",
+    "optionen": [
+     "leise",
+     "voll",
+     "heiß"
+    ],
+    "loesung": "leise",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Der Becher ist voll, nach dem Trinken ist er ___.",
+    "optionen": [
+     "leer",
+     "oben",
+     "klein"
+    ],
+    "loesung": "leer",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   },
+   {
+    "typ": "luecke",
+    "frage": "Welches Wort fehlt?",
+    "text": "Im Keller ist es dunkel, draußen in der Sonne ist es ___.",
+    "optionen": [
+     "hell",
+     "groß",
+     "dünn"
+    ],
+    "loesung": "hell",
+    "tipp": "Im Satz steht schon ein Wort. Gesucht ist sein Gegenteil."
+   }
+  ]
+ },
+ "gruppe": "Wörter und Begriffe",
+ "reihe": 13
+}

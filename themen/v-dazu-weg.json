@@ -1,0 +1,418 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "mathe",
+ "id": "v-dazu-weg",
+ "titel": "Dazu und weg",
+ "icon": "➕",
+ "passtZu": "Erste Rechengeschichten bis 10",
+ "merksatz": "Wenn etwas dazukommt, werden es mehr. Wenn etwas weggeht, werden es weniger. 3 Äpfel und 2 dazu sind 5 Äpfel.",
+ "beispiele": [
+  "🍎🍎🍎 + 🍎🍎 = 5",
+  "🐦🐦🐦🐦 − 🐦 = 3",
+  "5 Finger: 2 und 3"
+ ],
+ "erzieherHinweis": "Rechengeschichten immer mit echten Dingen nachspielen (Bausteine, Gummibärchen, Finger). Noch keine Rechenzeichen verlangen – es geht um das Verständnis „mehr“ und „weniger“.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Im Korb liegen 2 Äpfel. Einer kommt dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "3",
+     "4",
+     "2"
+    ],
+    "loesung": "3",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🍎🍎 ➕ 🍎"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Ast sitzen 3 Vögel. 3 fliegen dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "7",
+     "5",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🐦🐦🐦 ➕ 🐦🐦🐦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Im Teich schwimmen 4 Fische. 2 schwimmen dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "7",
+     "6",
+     "5"
+    ],
+    "loesung": "6",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🐟🐟🐟🐟 ➕ 🐟🐟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lea hat 2 Luftballons. Einen bekommt sie dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "2",
+     "3",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🎈🎈 ➕ 🎈"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Blatt sitzen 3 Marienkäfer. 3 krabbeln dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "7",
+     "5",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🐞🐞🐞 ➕ 🐞🐞🐞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Teller liegen 4 Kekse. 2 legt Mama dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "7",
+     "5",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🍪🍪🍪🍪 ➕ 🍪🍪"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Parkplatz stehen 2 Autos. Eins fährt dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "4",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🚗🚗 ➕ 🚗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Am Teich sitzen 3 Frösche. 3 hüpfen dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "5",
+     "6",
+     "7"
+    ],
+    "loesung": "6",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🐸🐸🐸 ➕ 🐸🐸🐸"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Am Himmel leuchten 4 Sterne. 2 kommen dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "7",
+     "5",
+     "6"
+    ],
+    "loesung": "6",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "⭐⭐⭐⭐ ➕ ⭐⭐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Im Regal sitzen 2 Teddys. Einer kommt dazu. Wie viele sind es jetzt?",
+    "optionen": [
+     "2",
+     "3",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Zähl erst die einen, dann zähl weiter. Oder zähl alle Bilder zusammen.",
+    "bild": "🧸🧸 ➕ 🧸"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Im Korb liegen 3 Äpfel. Einer wird gegessen. Wie viele sind noch da?",
+    "optionen": [
+     "2",
+     "3",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🍎🍎🍎 ➖ 🍎"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Ast sitzen 4 Vögel. 2 fliegen weg. Wie viele sind noch da?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🐦🐦🐦🐦 ➖ 🐦🐦"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Im Teich schwimmen 5 Fische. 3 schwimmen weg. Wie viele sind noch da?",
+    "optionen": [
+     "3",
+     "2",
+     "1"
+    ],
+    "loesung": "2",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🐟🐟🐟🐟🐟 ➖ 🐟🐟🐟"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Lea hat 6 Luftballons. Einer platzt. Wie viele sind noch da?",
+    "optionen": [
+     "5",
+     "6",
+     "4"
+    ],
+    "loesung": "5",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🎈🎈🎈🎈🎈🎈 ➖ 🎈"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Blatt sitzen 3 Marienkäfer. 2 fliegen weg. Wie viele sind noch da?",
+    "optionen": [
+     "1",
+     "2",
+     "0"
+    ],
+    "loesung": "1",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🐞🐞🐞 ➖ 🐞🐞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Teller liegen 4 Kekse. 3 werden gegessen. Wie viele sind noch da?",
+    "optionen": [
+     "2",
+     "0",
+     "1"
+    ],
+    "loesung": "1",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🍪🍪🍪🍪 ➖ 🍪🍪🍪"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf dem Parkplatz stehen 5 Autos. Eins fährt weg. Wie viele sind noch da?",
+    "optionen": [
+     "3",
+     "4",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🚗🚗🚗🚗🚗 ➖ 🚗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Am Teich sitzen 6 Frösche. 2 hüpfen weg. Wie viele sind noch da?",
+    "optionen": [
+     "4",
+     "3",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🐸🐸🐸🐸🐸🐸 ➖ 🐸🐸"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Am Himmel leuchten 3 Sterne. 3 verschwinden hinter einer Wolke. Wie viele sind noch da?",
+    "optionen": [
+     "1",
+     "2",
+     "0"
+    ],
+    "loesung": "0",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "⭐⭐⭐ ➖ ⭐⭐⭐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Im Regal sitzen 4 Teddys. Einer wird weggeräumt. Wie viele sind noch da?",
+    "optionen": [
+     "3",
+     "2",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Halte so viele Finger hoch, wie am Anfang da sind. Dann klapp die weg, die weggehen.",
+    "bild": "🧸🧸🧸🧸 ➖ 🧸"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 5 Dinge in zwei Händen. In der einen Hand sind 2. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "2",
+     "3",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🖐️ 🔵🔵🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 4 Dinge in zwei Händen. In der einen Hand sind 1. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "4",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🤲 🔵🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 6 Dinge in zwei Händen. In der einen Hand sind 3. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "2",
+     "3",
+     "4"
+    ],
+    "loesung": "3",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🤲 🔵🔵🔵🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 5 Dinge in zwei Händen. In der einen Hand sind 3. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🖐️ 🔵🔵🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 3 Dinge in zwei Händen. In der einen Hand sind 1. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "3",
+     "1",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🤲 🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 6 Dinge in zwei Händen. In der einen Hand sind 2. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "4",
+     "3",
+     "5"
+    ],
+    "loesung": "4",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🤲 🔵🔵🔵🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 7 Dinge in zwei Händen. In der einen Hand sind 4. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "4",
+     "2",
+     "3"
+    ],
+    "loesung": "3",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🤲 🔵🔵🔵🔵🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Ich habe 4 Dinge in zwei Händen. In der einen Hand sind 2. Wie viele sind in der anderen Hand?",
+    "optionen": [
+     "1",
+     "2",
+     "3"
+    ],
+    "loesung": "2",
+    "tipp": "Leg die Dinge hin und schiebe so viele weg, wie in der einen Hand sind. Was bleibt übrig?",
+    "bild": "🤲 🔵🔵🔵🔵"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 4?",
+    "optionen": [
+     "6",
+     "3",
+     "5"
+    ],
+    "loesung": "5",
+    "tipp": "Zähl von 1 an hoch bis zu der Zahl – und dann eins weiter.",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 6?",
+    "optionen": [
+     "5",
+     "8",
+     "7"
+    ],
+    "loesung": "7",
+    "tipp": "Zähl von 1 an hoch bis zu der Zahl – und dann eins weiter.",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 7?",
+    "optionen": [
+     "9",
+     "8",
+     "6"
+    ],
+    "loesung": "8",
+    "tipp": "Zähl von 1 an hoch bis zu der Zahl – und dann eins weiter.",
+    "bild": "🔢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl kommt nach 9?",
+    "optionen": [
+     "8",
+     "10",
+     "11"
+    ],
+    "loesung": "10",
+    "tipp": "Zähl von 1 an hoch bis zu der Zahl – und dann eins weiter.",
+    "bild": "🔢"
+   }
+  ]
+ },
+ "gruppe": "Zahlen und Mengen",
+ "reihe": 10
+}

@@ -1,0 +1,554 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-05",
+ "klasse": "v",
+ "vorlesen": true,
+ "lehrplan": "Bayerischer Bildungs- und Erziehungsplan (Vorläuferfähigkeiten)",
+ "fach": "deutsch",
+ "id": "v-oberbegriffe",
+ "titel": "Was passt nicht? Was gehört zusammen?",
+ "icon": "🧺",
+ "passtZu": "Oberbegriffe, Zusammenhänge",
+ "merksatz": "Apfel, Banane und Birne sind Obst. Das Auto passt nicht dazu – es ist ein Fahrzeug. Manche Dinge gehören zusammen: Schlüssel und Schloss.",
+ "beispiele": [
+  "🍎 🍌 🍐 🚗 → 🚗 passt nicht",
+  "🍎 🍌 🍐 = Obst",
+  "🔑 + 🔒"
+ ],
+ "erzieherHinweis": "Oberbegriffe ordnen den Wortschatz und helfen beim Denken. Fragen Sie nach: „Warum passt das nicht?“ – die Begründung ist wichtiger als das Antippen. Im Alltag gut übbar: beim Einkaufen, Aufräumen oder Tischdecken.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🍎 Apfel",
+     "🥕 Karotte",
+     "🍌 Banane"
+    ],
+    "loesung": "🥕 Karotte",
+    "tipp": "Drei Dinge sind Obst. Welches gehört zu etwas anderem?",
+    "bild": "🍎 🍌 🥕 🍐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🍒 Kirsche",
+     "🚌 Bus",
+     "🍐 Birne"
+    ],
+    "loesung": "🚌 Bus",
+    "tipp": "Drei Dinge sind Obst. Welches gehört zu etwas anderem?",
+    "bild": "🍐 🍓 🍒 🚌"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🍅 Tomate",
+     "🥕 Karotte",
+     "🐶 Hund"
+    ],
+    "loesung": "🐶 Hund",
+    "tipp": "Drei Dinge sind Gemüse. Welches gehört zu etwas anderem?",
+    "bild": "🐶 🍅 🥒 🥕"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🥒 Gurke",
+     "🧥 Jacke",
+     "🥦 Brokkoli"
+    ],
+    "loesung": "🧥 Jacke",
+    "tipp": "Drei Dinge sind Gemüse. Welches gehört zu etwas anderem?",
+    "bild": "🥒 🥦 🧥 🌽"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🐱 Katze",
+     "🐶 Hund",
+     "🚗 Auto"
+    ],
+    "loesung": "🚗 Auto",
+    "tipp": "Drei Dinge sind Tiere. Welches gehört zu etwas anderem?",
+    "bild": "🚗 🐄 🐶 🐱"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🐴 Pferd",
+     "🥁 Trommel",
+     "🐄 Kuh"
+    ],
+    "loesung": "🥁 Trommel",
+    "tipp": "Drei Dinge sind Tiere. Welches gehört zu etwas anderem?",
+    "bild": "🐑 🐴 🐄 🥁"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "👖 Hose",
+     "🚌 Bus",
+     "🚗 Auto"
+    ],
+    "loesung": "👖 Hose",
+    "tipp": "Drei Dinge sind Fahrzeuge. Welches gehört zu etwas anderem?",
+    "bild": "👖 🚗 🚌 🚂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🚲 Fahrrad",
+     "🚂 Zug",
+     "🧸 Teddy"
+    ],
+    "loesung": "🧸 Teddy",
+    "tipp": "Drei Dinge sind Fahrzeuge. Welches gehört zu etwas anderem?",
+    "bild": "🚂 🧸 🚲 ✈️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🧥 Jacke",
+     "👖 Hose",
+     "🎸 Gitarre"
+    ],
+    "loesung": "🎸 Gitarre",
+    "tipp": "Drei Dinge sind Kleidung. Welches gehört zu etwas anderem?",
+    "bild": "🧢 👖 🎸 🧥"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🧢 Mütze",
+     "🍌 Banane",
+     "👟 Schuh"
+    ],
+    "loesung": "🍌 Banane",
+    "tipp": "Drei Dinge sind Kleidung. Welches gehört zu etwas anderem?",
+    "bild": "🧢 👟 🍌 👗"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🎸 Gitarre",
+     "🥁 Trommel",
+     "⚽ Ball"
+    ],
+    "loesung": "⚽ Ball",
+    "tipp": "Drei Dinge sind Musikinstrumente. Welches gehört zu etwas anderem?",
+    "bild": "🥁 🎺 ⚽ 🎸"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🎺 Trompete",
+     "🍅 Tomate",
+     "🎻 Geige"
+    ],
+    "loesung": "🍅 Tomate",
+    "tipp": "Drei Dinge sind Musikinstrumente. Welches gehört zu etwas anderem?",
+    "bild": "🎻 🍅 🎺 🎹"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🍎 Apfel",
+     "⚽ Ball",
+     "🧸 Teddy"
+    ],
+    "loesung": "🍎 Apfel",
+    "tipp": "Drei Dinge sind Spielzeug. Welches gehört zu etwas anderem?",
+    "bild": "⚽ 🪀 🧸 🍎"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was passt nicht dazu?",
+    "optionen": [
+     "🎲 Würfel",
+     "🪀 Jojo",
+     "🐱 Katze"
+    ],
+    "loesung": "🐱 Katze",
+    "tipp": "Drei Dinge sind Spielzeug. Welches gehört zu etwas anderem?",
+    "bild": "🎈 🎲 🪀 🐱"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "🍎 Apfel, 🍌 Banane, 🍐 Birne – das ist alles …",
+    "optionen": [
+     "Gemüse",
+     "Obst",
+     "Fahrzeuge"
+    ],
+    "loesung": "Obst",
+    "tipp": "Wie nennt man diese Dinge zusammen?",
+    "bild": "🍎 🍌 🍐"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zum Obst?",
+    "optionen": [
+     "🐑 Schaf",
+     "🍒 Kirsche",
+     "🧥 Jacke"
+    ],
+    "loesung": "🍒 Kirsche",
+    "tipp": "Denk an Obst: Was passt dazu?",
+    "bild": "🧺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "🥕 Karotte, 🍅 Tomate, 🥒 Gurke – das ist alles …",
+    "optionen": [
+     "Tiere",
+     "Kleidung",
+     "Gemüse"
+    ],
+    "loesung": "Gemüse",
+    "tipp": "Wie nennt man diese Dinge zusammen?",
+    "bild": "🥕 🍅 🥒"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zum Gemüse?",
+    "optionen": [
+     "🥦 Brokkoli",
+     "✈️ Flugzeug",
+     "🥁 Trommel"
+    ],
+    "loesung": "🥦 Brokkoli",
+    "tipp": "Denk an Gemüse: Was passt dazu?",
+    "bild": "🧺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "🐶 Hund, 🐱 Katze, 🐄 Kuh – das ist alles …",
+    "optionen": [
+     "Fahrzeuge",
+     "Musikinstrumente",
+     "Tiere"
+    ],
+    "loesung": "Tiere",
+    "tipp": "Wie nennt man diese Dinge zusammen?",
+    "bild": "🐶 🐱 🐄"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zu den Tieren?",
+    "optionen": [
+     "🐴 Pferd",
+     "👗 Kleid",
+     "🧸 Teddy"
+    ],
+    "loesung": "🐴 Pferd",
+    "tipp": "Denk an Tiere: Was passt dazu?",
+    "bild": "🧺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "🚗 Auto, 🚌 Bus, 🚂 Zug – das ist alles …",
+    "optionen": [
+     "Spielzeug",
+     "Fahrzeuge",
+     "Kleidung"
+    ],
+    "loesung": "Fahrzeuge",
+    "tipp": "Wie nennt man diese Dinge zusammen?",
+    "bild": "🚗 🚌 🚂"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zu den Fahrzeugen?",
+    "optionen": [
+     "🍌 Banane",
+     "🚲 Fahrrad",
+     "🎹 Klavier"
+    ],
+    "loesung": "🚲 Fahrrad",
+    "tipp": "Denk an Fahrzeuge: Was passt dazu?",
+    "bild": "🧺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "👖 Hose, 🧥 Jacke, 🧢 Mütze – das ist alles …",
+    "optionen": [
+     "Kleidung",
+     "Musikinstrumente",
+     "Obst"
+    ],
+    "loesung": "Kleidung",
+    "tipp": "Wie nennt man diese Dinge zusammen?",
+    "bild": "👖 🧥 🧢"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zur Kleidung?",
+    "optionen": [
+     "🍅 Tomate",
+     "👟 Schuh",
+     "🎈 Luftballon"
+    ],
+    "loesung": "👟 Schuh",
+    "tipp": "Denk an Kleidung: Was passt dazu?",
+    "bild": "🧺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "🎸 Gitarre, 🥁 Trommel, 🎺 Trompete – das ist alles …",
+    "optionen": [
+     "Spielzeug",
+     "Musikinstrumente",
+     "Gemüse"
+    ],
+    "loesung": "Musikinstrumente",
+    "tipp": "Wie nennt man diese Dinge zusammen?",
+    "bild": "🎸 🥁 🎺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zu den Musikinstrumenten?",
+    "optionen": [
+     "🍓 Erdbeere",
+     "🐱 Katze",
+     "🎻 Geige"
+    ],
+    "loesung": "🎻 Geige",
+    "tipp": "Denk an Musikinstrumente: Was passt dazu?",
+    "bild": "🧺"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "⚽ Ball, 🧸 Teddy, 🪀 Jojo – das ist alles …",
+    "optionen": [
+     "Tiere",
+     "Obst",
+     "Spielzeug"
+    ],
+    "loesung": "Spielzeug",
+    "tipp": "Wie nennt man diese Dinge zusammen?",
+    "bild": "⚽ 🧸 🪀"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Was gehört zum Spielzeug?",
+    "optionen": [
+     "🎲 Würfel",
+     "🚌 Bus",
+     "🌽 Mais"
+    ],
+    "loesung": "🎲 Würfel",
+    "tipp": "Denk an Spielzeug: Was passt dazu?",
+    "bild": "🧺"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🔑 Schlüssel",
+      "🔒 Schloss"
+     ],
+     [
+      "🧦 Socke",
+      "👟 Schuh"
+     ],
+     [
+      "✏️ Stift",
+      "📄 Papier"
+     ],
+     [
+      "🐝 Biene",
+      "🍯 Honig"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🐄 Kuh",
+      "🥛 Milch"
+     ],
+     [
+      "🐔 Huhn",
+      "🥚 Ei"
+     ],
+     [
+      "🐑 Schaf",
+      "🧶 Wolle"
+     ],
+     [
+      "⚽ Ball",
+      "🥅 Tor"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "☂️ Schirm",
+      "🌧️ Regen"
+     ],
+     [
+      "🐶 Hund",
+      "🦴 Knochen"
+     ],
+     [
+      "🐰 Hase",
+      "🥕 Karotte"
+     ],
+     [
+      "🐒 Affe",
+      "🍌 Banane"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🍴 Gabel",
+      "🍽️ Teller"
+     ],
+     [
+      "🧤 Handschuh",
+      "✋ Hand"
+     ],
+     [
+      "🕯️ Kerze",
+      "🔥 Feuer"
+     ],
+     [
+      "🐦 Vogel",
+      "🪺 Nest"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🐑 Schaf",
+      "🧶 Wolle"
+     ],
+     [
+      "🧦 Socke",
+      "👟 Schuh"
+     ],
+     [
+      "🧤 Handschuh",
+      "✋ Hand"
+     ],
+     [
+      "🐦 Vogel",
+      "🪺 Nest"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🔑 Schlüssel",
+      "🔒 Schloss"
+     ],
+     [
+      "🕯️ Kerze",
+      "🔥 Feuer"
+     ],
+     [
+      "⚽ Ball",
+      "🥅 Tor"
+     ],
+     [
+      "🐝 Biene",
+      "🍯 Honig"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🐰 Hase",
+      "🥕 Karotte"
+     ],
+     [
+      "☂️ Schirm",
+      "🌧️ Regen"
+     ],
+     [
+      "✏️ Stift",
+      "📄 Papier"
+     ],
+     [
+      "🐔 Huhn",
+      "🥚 Ei"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Was gehört zusammen? Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🍴 Gabel",
+      "🍽️ Teller"
+     ],
+     [
+      "🐄 Kuh",
+      "🥛 Milch"
+     ],
+     [
+      "🐶 Hund",
+      "🦴 Knochen"
+     ],
+     [
+      "🐒 Affe",
+      "🍌 Banane"
+     ]
+    ],
+    "tipp": "Frag dich: Was braucht man zusammen? Wer macht was?"
+   }
+  ]
+ },
+ "gruppe": "Wörter und Begriffe",
+ "reihe": 12
+}
