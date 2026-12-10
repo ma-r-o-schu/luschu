@@ -1,0 +1,485 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-10",
+ "klasse": "1",
+ "vorlesen": true,
+ "nurWerkstatt": true,
+ "fach": "deutsch",
+ "gruppe": "Schreibwerkstatt",
+ "lehrplan": "LehrplanPLUS Deutsch 1/2: Schreiben – Buchstaben und Ziffern formklar schreiben",
+ "id": "w-gross-klein",
+ "titel": "Groß und klein",
+ "icon": "🔠",
+ "passtZu": "Groß- und Kleinbuchstaben zuordnen",
+ "merksatz": "Jeder Buchstabe hat eine große und eine kleine Form: A a, B b, G g. Manche sehen fast gleich aus (O o, S s), andere ganz anders (A a, G g).",
+ "beispiele": [
+  "A a 🐒",
+  "G g 🍴",
+  "R r 🐦"
+ ],
+ "erzieherHinweis": "Viele Kinder kennen zuerst nur die Großbuchstaben, etwa vom eigenen Namen. Besonders verwechselt werden die Paare, die sich nicht ähneln: A–a, B–b, D–d, E–e, G–g, H–h, Q–q, R–r. Buchstabenkarten als Memory (groß und klein) sind eine gute Ergänzung.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu A? A wie Affe.",
+    "optionen": [
+     "d",
+     "o",
+     "a"
+    ],
+    "loesung": "a",
+    "tipp": "Sprich Affe. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🐒 A"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu B? B wie Baum.",
+    "optionen": [
+     "d",
+     "b",
+     "p"
+    ],
+    "loesung": "b",
+    "tipp": "Sprich Baum. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🌳 B"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu C? C wie Computer.",
+    "optionen": [
+     "o",
+     "e",
+     "c"
+    ],
+    "loesung": "c",
+    "tipp": "Sprich Computer. Wie sieht der kleine Buchstabe aus?",
+    "bild": "💻 C"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu D? D wie Dino.",
+    "optionen": [
+     "q",
+     "d",
+     "b"
+    ],
+    "loesung": "d",
+    "tipp": "Sprich Dino. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🦕 D"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu E? E wie Ente.",
+    "optionen": [
+     "o",
+     "e",
+     "c"
+    ],
+    "loesung": "e",
+    "tipp": "Sprich Ente. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🦆 E"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu F? F wie Fisch.",
+    "optionen": [
+     "l",
+     "t",
+     "f"
+    ],
+    "loesung": "f",
+    "tipp": "Sprich Fisch. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🐟 F"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu G? G wie Gabel.",
+    "optionen": [
+     "q",
+     "g",
+     "p"
+    ],
+    "loesung": "g",
+    "tipp": "Sprich Gabel. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🍴 G"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu H? H wie Hut.",
+    "optionen": [
+     "n",
+     "h",
+     "k"
+    ],
+    "loesung": "h",
+    "tipp": "Sprich Hut. Wie sieht der kleine Buchstabe aus?",
+    "bild": "👒 H"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu I? I wie Igel.",
+    "optionen": [
+     "j",
+     "l",
+     "i"
+    ],
+    "loesung": "i",
+    "tipp": "Sprich Igel. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🦔 I"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu J? J wie Jacke.",
+    "optionen": [
+     "j",
+     "i",
+     "g"
+    ],
+    "loesung": "j",
+    "tipp": "Sprich Jacke. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🧥 J"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu K? K wie Känguru.",
+    "optionen": [
+     "h",
+     "x",
+     "k"
+    ],
+    "loesung": "k",
+    "tipp": "Sprich Känguru. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🦘 K"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu L? L wie Löwe.",
+    "optionen": [
+     "l",
+     "t",
+     "i"
+    ],
+    "loesung": "l",
+    "tipp": "Sprich Löwe. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🦁 L"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher kleine Buchstabe gehört zu M? M wie Maus.",
+    "optionen": [
+     "m",
+     "n",
+     "w"
+    ],
+    "loesung": "m",
+    "tipp": "Sprich Maus. Wie sieht der kleine Buchstabe aus?",
+    "bild": "🐭 M"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "zuordnen",
+    "frage": "Groß und klein: Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🐒 A",
+      "a"
+     ],
+     [
+      "🌳 B",
+      "b"
+     ],
+     [
+      "💻 C",
+      "c"
+     ],
+     [
+      "🦕 D",
+      "d"
+     ]
+    ],
+    "tipp": "Sprich das Bild: Mit welchem Laut fängt es an?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Groß und klein: Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🦆 E",
+      "e"
+     ],
+     [
+      "🐟 F",
+      "f"
+     ],
+     [
+      "🍴 G",
+      "g"
+     ],
+     [
+      "👒 H",
+      "h"
+     ]
+    ],
+    "tipp": "Sprich das Bild: Mit welchem Laut fängt es an?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Groß und klein: Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🦔 I",
+      "i"
+     ],
+     [
+      "🧥 J",
+      "j"
+     ],
+     [
+      "🦘 K",
+      "k"
+     ],
+     [
+      "🦁 L",
+      "l"
+     ]
+    ],
+    "tipp": "Sprich das Bild: Mit welchem Laut fängt es an?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Groß und klein: Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🐭 M",
+      "m"
+     ],
+     [
+      "🦏 N",
+      "n"
+     ],
+     [
+      "📁 O",
+      "o"
+     ],
+     [
+      "🐧 P",
+      "p"
+     ]
+    ],
+    "tipp": "Sprich das Bild: Mit welchem Laut fängt es an?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Groß und klein: Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🪼 Q",
+      "q"
+     ],
+     [
+      "🐦 R",
+      "r"
+     ],
+     [
+      "☀️ S",
+      "s"
+     ],
+     [
+      "🐯 T",
+      "t"
+     ]
+    ],
+    "tipp": "Sprich das Bild: Mit welchem Laut fängt es an?"
+   },
+   {
+    "typ": "zuordnen",
+    "frage": "Groß und klein: Tippe links, dann rechts.",
+    "paare": [
+     [
+      "🛸 U",
+      "u"
+     ],
+     [
+      "🏺 V",
+      "v"
+     ],
+     [
+      "🐺 W",
+      "w"
+     ],
+     [
+      "🚕 X",
+      "x"
+     ]
+    ],
+    "tipp": "Sprich das Bild: Mit welchem Laut fängt es an?"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu n?",
+    "optionen": [
+     "M",
+     "N",
+     "H"
+    ],
+    "loesung": "N",
+    "tipp": "Denk an ein Wort mit N: Nashorn.",
+    "bild": "n"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu o?",
+    "optionen": [
+     "O",
+     "A",
+     "C"
+    ],
+    "loesung": "O",
+    "tipp": "Denk an ein Wort mit O: Ordner.",
+    "bild": "o"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu p?",
+    "optionen": [
+     "B",
+     "Q",
+     "P"
+    ],
+    "loesung": "P",
+    "tipp": "Denk an ein Wort mit P: Pinguin.",
+    "bild": "p"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu q?",
+    "optionen": [
+     "G",
+     "Q",
+     "P"
+    ],
+    "loesung": "Q",
+    "tipp": "Denk an ein Wort mit Q: Qualle.",
+    "bild": "q"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu r?",
+    "optionen": [
+     "N",
+     "V",
+     "R"
+    ],
+    "loesung": "R",
+    "tipp": "Denk an ein Wort mit R: Rabe.",
+    "bild": "r"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu s?",
+    "optionen": [
+     "Z",
+     "C",
+     "S"
+    ],
+    "loesung": "S",
+    "tipp": "Denk an ein Wort mit S: Sonne.",
+    "bild": "s"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu t?",
+    "optionen": [
+     "T",
+     "F",
+     "L"
+    ],
+    "loesung": "T",
+    "tipp": "Denk an ein Wort mit T: Tiger.",
+    "bild": "t"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu u?",
+    "optionen": [
+     "V",
+     "N",
+     "U"
+    ],
+    "loesung": "U",
+    "tipp": "Denk an ein Wort mit U: Ufo.",
+    "bild": "u"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu v?",
+    "optionen": [
+     "V",
+     "U",
+     "W"
+    ],
+    "loesung": "V",
+    "tipp": "Denk an ein Wort mit V: Vase.",
+    "bild": "v"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu w?",
+    "optionen": [
+     "V",
+     "W",
+     "M"
+    ],
+    "loesung": "W",
+    "tipp": "Denk an ein Wort mit W: Wolf.",
+    "bild": "w"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu x?",
+    "optionen": [
+     "Y",
+     "X",
+     "K"
+    ],
+    "loesung": "X",
+    "tipp": "Denk an ein Wort mit X: Taxi.",
+    "bild": "x"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu y?",
+    "optionen": [
+     "V",
+     "J",
+     "Y"
+    ],
+    "loesung": "Y",
+    "tipp": "Denk an ein Wort mit Y: Yak.",
+    "bild": "y"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher große Buchstabe gehört zu z?",
+    "optionen": [
+     "Z",
+     "S",
+     "X"
+    ],
+    "loesung": "Z",
+    "tipp": "Denk an ein Wort mit Z: Zirkus.",
+    "bild": "z"
+   }
+  ]
+ },
+ "reihe": 20
+}

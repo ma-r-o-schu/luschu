@@ -1,0 +1,443 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-10",
+ "klasse": "1",
+ "vorlesen": true,
+ "nurWerkstatt": true,
+ "fach": "deutsch",
+ "gruppe": "Schreibwerkstatt",
+ "lehrplan": "LehrplanPLUS Deutsch 1/2: Schreiben – Buchstaben und Ziffern formklar schreiben",
+ "id": "w-haeuschen",
+ "titel": "Wo wohnt der Buchstabe?",
+ "icon": "🏠",
+ "passtZu": "Häuschen: Dach, Erdgeschoss, Keller",
+ "merksatz": "Kleine Buchstaben wohnen im Erdgeschoss. Manche haben einen langen Hals bis ins Dach (b, d, f, h, k, l, t), manche einen Fuß im Keller (g, j, p, q, y). Große Buchstaben und Zahlen reichen vom Dach bis zum Boden.",
+ "beispiele": [
+  "a – Erdgeschoss",
+  "t – Dach",
+  "g – Keller"
+ ],
+ "erzieherHinweis": "Das Häuschen-Bild hilft, Buchstaben in der richtigen Größe zu schreiben. Beim Schreiben im Heft nachfragen: „Wohnt der Buchstabe nur im Erdgeschoss, oder darf er ins Dach oder in den Keller?“",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine a?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "🏠 nur im Erdgeschoss",
+     "⬆️ bis ins Dach"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "a"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine c?",
+    "optionen": [
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "c"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine e?",
+    "optionen": [
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "e"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine m?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "⬇️ bis in den Keller",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "m"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine n?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "n"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine b?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller"
+    ],
+    "loesung": "⬆️ bis ins Dach",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "b"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine d?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller"
+    ],
+    "loesung": "⬆️ bis ins Dach",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "d"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine f?",
+    "optionen": [
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach"
+    ],
+    "loesung": "⬆️ bis ins Dach",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "f"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine h?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "⬇️ bis in den Keller",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "⬆️ bis ins Dach",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "h"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine g?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "⬇️ bis in den Keller",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "g"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine j?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller"
+    ],
+    "loesung": "⬇️ bis in den Keller",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "j"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine p?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "⬇️ bis in den Keller",
+    "tipp": "Stell dir das Häuschen vor: Dach, Erdgeschoss, Keller.",
+    "bild": "p"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe hat einen Fuß im Keller?",
+    "optionen": [
+     "a",
+     "b",
+     "g"
+    ],
+    "loesung": "g",
+    "tipp": "Der Fuß hängt unter die dicke Linie.",
+    "bild": "⬇️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe hat einen Fuß im Keller?",
+    "optionen": [
+     "d",
+     "j",
+     "c"
+    ],
+    "loesung": "j",
+    "tipp": "Der Fuß hängt unter die dicke Linie.",
+    "bild": "⬇️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe hat einen Fuß im Keller?",
+    "optionen": [
+     "p",
+     "e",
+     "f"
+    ],
+    "loesung": "p",
+    "tipp": "Der Fuß hängt unter die dicke Linie.",
+    "bild": "⬇️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe hat einen Fuß im Keller?",
+    "optionen": [
+     "m",
+     "h",
+     "q"
+    ],
+    "loesung": "q",
+    "tipp": "Der Fuß hängt unter die dicke Linie.",
+    "bild": "⬇️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe hat einen Fuß im Keller?",
+    "optionen": [
+     "n",
+     "y",
+     "k"
+    ],
+    "loesung": "y",
+    "tipp": "Der Fuß hängt unter die dicke Linie.",
+    "bild": "⬇️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe geht bis ins Dach?",
+    "optionen": [
+     "o",
+     "g",
+     "b"
+    ],
+    "loesung": "b",
+    "tipp": "Er hat einen langen Hals nach oben.",
+    "bild": "⬆️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe geht bis ins Dach?",
+    "optionen": [
+     "j",
+     "r",
+     "d"
+    ],
+    "loesung": "d",
+    "tipp": "Er hat einen langen Hals nach oben.",
+    "bild": "⬆️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe geht bis ins Dach?",
+    "optionen": [
+     "s",
+     "p",
+     "f"
+    ],
+    "loesung": "f",
+    "tipp": "Er hat einen langen Hals nach oben.",
+    "bild": "⬆️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe geht bis ins Dach?",
+    "optionen": [
+     "u",
+     "q",
+     "h"
+    ],
+    "loesung": "h",
+    "tipp": "Er hat einen langen Hals nach oben.",
+    "bild": "⬆️"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe geht bis ins Dach?",
+    "optionen": [
+     "v",
+     "k",
+     "y"
+    ],
+    "loesung": "k",
+    "tipp": "Er hat einen langen Hals nach oben.",
+    "bild": "⬆️"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Wie hoch ist ein großer Buchstabe?",
+    "optionen": [
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller",
+     "⬆️ vom Dach bis zum Boden"
+    ],
+    "loesung": "⬆️ vom Dach bis zum Boden",
+    "tipp": "Große Buchstaben sind so hoch wie das ganze Haus ohne Keller.",
+    "bild": "A"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Auf welcher Linie stehen alle Buchstaben?",
+    "optionen": [
+     "auf der obersten Linie",
+     "auf der untersten Linie",
+     "auf der dicken Linie"
+    ],
+    "loesung": "auf der dicken Linie",
+    "tipp": "Die dicke Linie ist der Boden vom Erdgeschoss.",
+    "bild": "📏"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wie hoch ist die Zahl 7?",
+    "optionen": [
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller",
+     "⬆️ vom Dach bis zum Boden"
+    ],
+    "loesung": "⬆️ vom Dach bis zum Boden",
+    "tipp": "Zahlen sind so hoch wie große Buchstaben.",
+    "bild": "7"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine o?",
+    "optionen": [
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "o"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine r?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "r"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine s?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "s"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine u?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "u"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine v?",
+    "optionen": [
+     "⬇️ bis in den Keller",
+     "🏠 nur im Erdgeschoss",
+     "⬆️ bis ins Dach"
+    ],
+    "loesung": "🏠 nur im Erdgeschoss",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "v"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine l?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller"
+    ],
+    "loesung": "⬆️ bis ins Dach",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "l"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine t?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller"
+    ],
+    "loesung": "⬆️ bis ins Dach",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "t"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine q?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller"
+    ],
+    "loesung": "⬇️ bis in den Keller",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "q"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Wo wohnt das kleine y?",
+    "optionen": [
+     "⬆️ bis ins Dach",
+     "🏠 nur im Erdgeschoss",
+     "⬇️ bis in den Keller"
+    ],
+    "loesung": "⬇️ bis in den Keller",
+    "tipp": "Hat es einen Hals nach oben oder einen Fuß nach unten?",
+    "bild": "y"
+   }
+  ]
+ },
+ "reihe": 21
+}

@@ -1,0 +1,505 @@
+{
+ "sichtbar": true,
+ "video": {
+  "youtubeId": "",
+  "titel": "",
+  "kanal": ""
+ },
+ "stand": "2026-12-10",
+ "klasse": "1",
+ "vorlesen": true,
+ "nurWerkstatt": true,
+ "fach": "deutsch",
+ "gruppe": "Schreibwerkstatt",
+ "lehrplan": "LehrplanPLUS Deutsch 1/2: Schreiben – Buchstaben und Ziffern formklar schreiben",
+ "id": "w-richtig-herum",
+ "titel": "Richtig herum?",
+ "icon": "🪞",
+ "passtZu": "Spiegelschrift erkennen: b, d, p, q, 3, 5, 7, 9",
+ "merksatz": "Manche Buchstaben und Zahlen sehen gespiegelt fast gleich aus. Schau genau, wohin der Bauch zeigt: Beim b zeigt er nach rechts, beim d nach links.",
+ "beispiele": [
+  "b – d",
+  "p – q",
+  "3 – Ɛ (verdreht)"
+ ],
+ "erzieherHinweis": "Spiegeln ist bis in die 1. Klasse ganz normal und kein Grund zur Sorge. Hilfreich sind Merkbilder: Beim b kommt erst der Strich, dann der Bauch – so wie man „B-auch“ spricht. Den Buchstaben groß in die Luft schreiben und mit dem ganzen Arm nachfahren.",
+ "bereiche": {
+  "ueben": [
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl 2 ist richtig herum?",
+    "optionen": [
+     "«2»",
+     "2"
+    ],
+    "loesung": "2",
+    "tipp": "Denk an die Schreibrichtung: Zahlen schauen meistens nach rechts – außer die 6.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl 3 ist richtig herum?",
+    "optionen": [
+     "3",
+     "«3»"
+    ],
+    "loesung": "3",
+    "tipp": "Denk an die Schreibrichtung: Zahlen schauen meistens nach rechts – außer die 6.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl 4 ist richtig herum?",
+    "optionen": [
+     "«4»",
+     "4"
+    ],
+    "loesung": "4",
+    "tipp": "Denk an die Schreibrichtung: Zahlen schauen meistens nach rechts – außer die 6.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl 5 ist richtig herum?",
+    "optionen": [
+     "5",
+     "«5»"
+    ],
+    "loesung": "5",
+    "tipp": "Denk an die Schreibrichtung: Zahlen schauen meistens nach rechts – außer die 6.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl 6 ist richtig herum?",
+    "optionen": [
+     "6",
+     "«6»"
+    ],
+    "loesung": "6",
+    "tipp": "Denk an die Schreibrichtung: Zahlen schauen meistens nach rechts – außer die 6.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl 7 ist richtig herum?",
+    "optionen": [
+     "7",
+     "«7»"
+    ],
+    "loesung": "7",
+    "tipp": "Denk an die Schreibrichtung: Zahlen schauen meistens nach rechts – außer die 6.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welche Zahl 9 ist richtig herum?",
+    "optionen": [
+     "«9»",
+     "9"
+    ],
+    "loesung": "9",
+    "tipp": "Denk an die Schreibrichtung: Zahlen schauen meistens nach rechts – außer die 6.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe B ist richtig herum?",
+    "optionen": [
+     "«B»",
+     "B"
+    ],
+    "loesung": "B",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe C ist richtig herum?",
+    "optionen": [
+     "«C»",
+     "C"
+    ],
+    "loesung": "C",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe D ist richtig herum?",
+    "optionen": [
+     "D",
+     "«D»"
+    ],
+    "loesung": "D",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe E ist richtig herum?",
+    "optionen": [
+     "E",
+     "«E»"
+    ],
+    "loesung": "E",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe F ist richtig herum?",
+    "optionen": [
+     "«F»",
+     "F"
+    ],
+    "loesung": "F",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe G ist richtig herum?",
+    "optionen": [
+     "«G»",
+     "G"
+    ],
+    "loesung": "G",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe J ist richtig herum?",
+    "optionen": [
+     "J",
+     "«J»"
+    ],
+    "loesung": "J",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe K ist richtig herum?",
+    "optionen": [
+     "K",
+     "«K»"
+    ],
+    "loesung": "K",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe L ist richtig herum?",
+    "optionen": [
+     "«L»",
+     "L"
+    ],
+    "loesung": "L",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe N ist richtig herum?",
+    "optionen": [
+     "N",
+     "«N»"
+    ],
+    "loesung": "N",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe P ist richtig herum?",
+    "optionen": [
+     "«P»",
+     "P"
+    ],
+    "loesung": "P",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe R ist richtig herum?",
+    "optionen": [
+     "R",
+     "«R»"
+    ],
+    "loesung": "R",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe S ist richtig herum?",
+    "optionen": [
+     "«S»",
+     "S"
+    ],
+    "loesung": "S",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welcher Buchstabe Z ist richtig herum?",
+    "optionen": [
+     "«Z»",
+     "Z"
+    ],
+    "loesung": "Z",
+    "tipp": "Schau, wohin der Bauch oder die Arme zeigen.",
+    "bild": "🪞"
+   }
+  ],
+  "vertiefen": [
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine b – b wie Baum.",
+    "optionen": [
+     "d",
+     "q",
+     "p",
+     "b"
+    ],
+    "loesung": "b",
+    "tipp": "Beim b kommt zuerst der Strich, dann der Bauch nach rechts.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine d – d wie Dino.",
+    "optionen": [
+     "b",
+     "p",
+     "q",
+     "d"
+    ],
+    "loesung": "d",
+    "tipp": "Beim d kommt zuerst der Bauch nach links, dann der Strich.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine p – p wie Pinguin.",
+    "optionen": [
+     "p",
+     "q",
+     "b",
+     "d"
+    ],
+    "loesung": "p",
+    "tipp": "Beim p kommt zuerst der Strich, dann der Bauch nach rechts.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine q – q wie Qualle.",
+    "optionen": [
+     "p",
+     "d",
+     "q",
+     "b"
+    ],
+    "loesung": "q",
+    "tipp": "Beim q kommt zuerst der Bauch nach links, dann der Strich.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine b – b wie Ball.",
+    "optionen": [
+     "q",
+     "p",
+     "b",
+     "d"
+    ],
+    "loesung": "b",
+    "tipp": "Beim b kommt zuerst der Strich, dann der Bauch nach rechts.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine d – d wie Dose.",
+    "optionen": [
+     "p",
+     "q",
+     "d",
+     "b"
+    ],
+    "loesung": "d",
+    "tipp": "Beim d kommt zuerst der Bauch nach links, dann der Strich.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine p – p wie Pilz.",
+    "optionen": [
+     "b",
+     "d",
+     "p",
+     "q"
+    ],
+    "loesung": "p",
+    "tipp": "Beim p kommt zuerst der Strich, dann der Bauch nach rechts.",
+    "bild": "🔤"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Tippe auf das kleine q – q wie Quark.",
+    "optionen": [
+     "d",
+     "q",
+     "p",
+     "b"
+    ],
+    "loesung": "q",
+    "tipp": "Beim q kommt zuerst der Bauch nach links, dann der Strich.",
+    "bild": "🔤"
+   }
+  ],
+  "anwenden": [
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "bino",
+     "Dino",
+     "«D»ino"
+    ],
+    "loesung": "Dino",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«B»all",
+     "dall",
+     "Ball"
+    ],
+    "loesung": "Ball",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«E»sel",
+     "Esel"
+    ],
+    "loesung": "Esel",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«Z»ebra",
+     "Zebra"
+    ],
+    "loesung": "Zebra",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "Sonne",
+     "«S»onne"
+    ],
+    "loesung": "Sonne",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«K»uh",
+     "Kuh"
+    ],
+    "loesung": "Kuh",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "Jacke",
+     "«J»acke"
+    ],
+    "loesung": "Jacke",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«N»ase",
+     "Nase"
+    ],
+    "loesung": "Nase",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "Pilz",
+     "«P»ilz",
+     "qilz"
+    ],
+    "loesung": "Pilz",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«G»abel",
+     "Gabel"
+    ],
+    "loesung": "Gabel",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«R»ose",
+     "Rose"
+    ],
+    "loesung": "Rose",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   },
+   {
+    "typ": "auswahl",
+    "frage": "Welches Wort ist richtig geschrieben?",
+    "optionen": [
+     "«F»isch",
+     "Fisch"
+    ],
+    "loesung": "Fisch",
+    "tipp": "Schau dir jeden Buchstaben einzeln an. Ist einer verdreht?",
+    "bild": "📝"
+   }
+  ]
+ },
+ "reihe": 19
+}

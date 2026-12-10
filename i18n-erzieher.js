@@ -484,5 +484,25 @@ window.LUSCHU_I18N_EH = {
   en: "Always act out number stories with real objects (blocks, gummy bears, fingers). Don't ask for plus or minus signs yet – the point is understanding “more” and “fewer”.",
   tr: "Hesap hikâyelerini her zaman gerçek nesnelerle canlandırın (yapı blokları, jelibonlar, parmaklar). Henüz artı veya eksi işareti istemeyin – amaç “daha çok” ve “daha az”ı anlamaktır.",
   uk: "Завжди розігруйте задачі-історії зі справжніми предметами (кубики, желейні ведмедики, пальці). Ще не вимагайте знаків плюс і мінус – головне розуміти «більше» і «менше»."
+},
+"schreibwerkstatt": {
+  en: "The movement sequences (starting point, order, direction) follow the handwriting course of the school reader: capital letters go from the roof down to the baseline, small letters live on the ground floor, some reach into the roof or the cellar. When tracing, the app checks that the child starts at the green dot and moves in the right direction. The pencil matters more than the finger, though: print the writing sheet and pay attention to how the pencil is held. If in doubt, follow the exercise book.",
+  tr: "Hareket sırası (başlangıç noktası, sıra, yön) okul kitabının yazı kursuna göredir: Büyük harfler çatıdan taban çizgisine kadar uzanır, küçük harfler zemin katta oturur, bazıları çatıya veya bodruma uzanır. İz sürerken uygulama, çocuğun yeşil noktadan başlayıp doğru yöne gidip gitmediğini kontrol eder. Ama parmaktan daha önemli olan kalemdir: Yazı kâğıdını yazdırın ve kalem tutuşuna dikkat edin. Şüphe durumunda defterdeki geçerlidir.",
+  uk: "Послідовність рухів (початкова точка, порядок, напрямок) відповідає курсу письма з букваря: великі літери – від «даху» до основної лінії, малі живуть на «першому поверсі», деякі сягають «даху» чи «підвалу». Під час обведення застосунок перевіряє, чи дитина починає із зеленої точки й рухається в правильному напрямку. Але олівець важливіший за палець: роздрукуйте аркуш для письма й стежте за тим, як дитина тримає олівець. У разі сумніву діє те, що в зошиті."
+},
+"w-richtig-herum": {
+  en: "Mirror writing is completely normal up to grade 1 and no cause for concern. Memory aids help: with b, the line comes first and then the belly. Write the letter large in the air and trace it with the whole arm.",
+  tr: "Ayna yazısı 1. sınıfa kadar tamamen normaldir ve endişe sebebi değildir. Hatırlatıcı resimler yardımcı olur: b'de önce çizgi, sonra karın gelir. Harfi havaya büyükçe yazın ve tüm kolla takip edin.",
+  uk: "Дзеркальне письмо до 1-го класу – цілком нормальне явище і не привід для хвилювання. Допомагають асоціації: у b спочатку паличка, потім животик. Напишіть літеру великою в повітрі й обведіть її всією рукою."
+},
+"w-gross-klein": {
+  en: "Many children first know only capital letters, for example from their own name. Pairs that do not look alike are mixed up most often: A–a, B–b, D–d, E–e, G–g, H–h, Q–q, R–r. Letter cards as a memory game (capital and small) are a good addition.",
+  tr: "Birçok çocuk önce yalnızca büyük harfleri tanır, örneğin kendi adından. En çok birbirine benzemeyen çiftler karıştırılır: A–a, B–b, D–d, E–e, G–g, H–h, Q–q, R–r. Hafıza oyunu olarak harf kartları (büyük ve küçük) iyi bir tamamlayıcıdır.",
+  uk: "Багато дітей спочатку знають лише великі літери, наприклад з власного імені. Найчастіше плутають пари, що не схожі між собою: A–a, B–b, D–d, E–e, G–g, H–h, Q–q, R–r. Картки з літерами для гри «мемо» (великі й малі) – гарне доповнення."
+},
+"w-haeuschen": {
+  en: "The little-house picture helps children write letters at the right size. When writing in the exercise book, ask: “Does the letter live only on the ground floor, or may it go into the roof or the cellar?”",
+  tr: "Ev resmi, harfleri doğru büyüklükte yazmaya yardımcı olur. Defterde yazarken sorun: “Bu harf sadece zemin katta mı oturuyor, yoksa çatıya ya da bodruma da gidebilir mi?”",
+  uk: "Образ «будиночка» допомагає писати літери правильного розміру. Під час письма в зошиті запитуйте: «Ця літера живе лише на першому поверсі чи може піднятися на дах або спуститися в підвал?»"
 }
 };
