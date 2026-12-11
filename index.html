@@ -223,6 +223,15 @@ details.erz summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;
 .sw-anl>div{flex:1}
 .sw-big{font:600 64px Fredoka,sans-serif;line-height:1;min-width:110px;text-align:center}
 .sw-wort{font-size:22px}.sw-laut{margin:8px 0 0;color:var(--soft)}
+.lw-wort{font-size:48px;font-weight:800;text-align:center;letter-spacing:.04em;margin:18px 0;word-break:break-word}.lw-wort small{font-size:28px;font-weight:600;color:#5d6b7a}
+#lwok,#lwdeck{display:block;margin:14px auto 0}
+.lw-weg{font-size:64px}.lw-zeig{background:#fff8e1;border-radius:14px;padding:8px}
+.lw-in{display:flex;align-items:center;gap:10px;justify-content:center;margin:14px 0 6px}.lw-art{font-size:30px;font-weight:600;color:#5d6b7a}
+.lw-in input{font:inherit;font-size:34px;font-weight:700;padding:10px 14px;border:3px solid var(--line);border-radius:14px;width:min(100%,420px);text-align:center}.lw-in input.ok{border-color:var(--ok);color:var(--ok)}
+.lw-keys{text-align:center}.lw-keys .chip{min-width:48px;font-size:22px}.lw-hoer{text-align:center;margin-top:6px}
+.lw-diff{display:block;font-size:26px;margin-top:6px}.lw-diff b{color:var(--ok)}.lw-diff s{color:#c0392b;text-decoration-thickness:3px}
+.lw-qr{width:min(260px,70vw);margin:10px auto}.lw-qr svg{width:100%;height:auto}
+button.tile.lw-liste{font:inherit;cursor:pointer;border:none}
 .chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;margin:6px 6px 0 0;font:inherit;font-size:17px;min-height:44px;cursor:pointer}
 .sw-menge{font-size:30px;letter-spacing:2px;margin-top:4px}
 .sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
@@ -359,7 +368,7 @@ function bestVoice(lang){
     const best = vs.filter(v => v.lang.startsWith(base)).sort((a, b) => score(b) - score(a))[0] || null;
     VOICE[lang] = best; return best; } catch(e) { return null; } }
 try { speechSynthesis.onvoiceschanged = () => { for (const k in VOICE) delete VOICE[k]; }; } catch(e) {}
-function speak(text, lang = "de-DE"){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(text).replace(/_{2,}/g, lang.startsWith("de") ? " Lücke " : " blank ").replace(/\*/g, "")); u.lang = lang; const v = bestVoice(lang); if (v) u.voice = v; u.rate = lang.startsWith("en") ? .85 : .9; speechSynthesis.speak(u); } catch(e) {} }
+function speak(text, lang = "de-DE", rate){ try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(text).replace(/_{2,}/g, lang.startsWith("de") ? " Lücke " : " blank ").replace(/\*/g, "")); u.lang = lang; const v = bestVoice(lang); if (v) u.voice = v; u.rate = rate || (lang.startsWith("en") ? .85 : .9); speechSynthesis.speak(u); } catch(e) {} }
 
 /* ================= Statistik (cookielos, nur Zähler) ================= */
 function track(name){ try { if (CONFIG.goatcounter && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: name, title: name, event: true }); } catch(e) {} }
@@ -376,6 +385,7 @@ async function load(){
     const ps = await Promise.all(pidx.proben.map(f => fetch("proben/" + f, {cache:"no-cache"}).then(r => r.json()).catch(() => null)));
     PROBEN = ps.filter(p => p && p.sichtbar !== false).map(probeTopic);
   } catch(e) { PROBEN = []; }
+  try { const lw = await (await fetch("lernwoerter.json", {cache:"no-cache"})).json(); LWLISTEN = lw.listen || []; } catch(e) { LWLISTEN = []; }
 }
 const klName = k => !k ? "" : k === "v" ? "Vorschule" : k + ". Klasse";
 const byId = id => id === "lernwoerter" ? lwTopic() : THEMEN.find(t => t.id === id) || PROBEN.find(t => t.id === id);
@@ -390,13 +400,14 @@ function viewStart(){
   app.innerHTML = `<h1>Hallo! In welche Klasse gehst du?</h1><p class="lead">Tippe auf deine Klasse.</p>
   <div class="grid">${KLASSEN.map(([k, name]) => { const n = THEMEN.filter(t => String(t.klasse) === k && !t.nurWerkstatt).length;
     return `<a class="tile${n ? "" : " off"}" href="#k-${k}" style="--c:${["#f2b705","#5fb0e0","#2f6fd6","#d9622b","#2e8b57"][KLASSEN.findIndex(x => x[0] === k)]}"><span class="big">${esc(name)}</span><span class="sub">${n ? n + (n === 1 ? " Thema" : " Themen") : "kommt bald"}</span></a>`; }).join("")}</div>
-  <h2 class="fach">Für alle Klassen</h2><div class="grid"><a class="tile" href="#lernwoerter" style="--c:#f2b705"><span class="big" style="font-size:24px">Lernwörter der Woche</span><span class="sub">eigene Wörter eintragen und üben</span></a><a class="tile" href="#proben" style="--c:#287a4d"><span class="big" style="font-size:24px">Probe üben</span><span class="sub">${PROBEN.length ? PROBEN.length + (PROBEN.length === 1 ? " Probe" : " Proben") + " zum Vorbereiten" : "kommt bald"}</span></a></div>
+  <h2 class="fach">Für alle Klassen</h2><div class="grid"><a class="tile" href="#lernwoerter" style="--c:#f2b705"><span class="big" style="font-size:24px">Lernwörter der Woche</span><span class="sub">fertige Listen oder eigene Wörter – merken und Diktat</span></a><a class="tile" href="#proben" style="--c:#287a4d"><span class="big" style="font-size:24px">Probe üben</span><span class="sub">${PROBEN.length ? PROBEN.length + (PROBEN.length === 1 ? " Probe" : " Proben") + " zum Vorbereiten" : "kommt bald"}</span></a></div>
   <h2 class="fach">${esc(ui("start_titel"))}</h2><div class="grid"><a class="tile eltern-tile" href="#erzieher" style="--c:#5d6b7a"><span class="big" style="font-size:24px">${esc(ui("start_titel"))}</span><span class="sub">${esc(ui("start_sub"))}</span></a></div>
   ${last.length ? `<h2 class="fach">Zuletzt geübt</h2><div class="grid">${last.map(tile).join("")}</div>` : ""}`;
 }
 function tile(t, step){ const f = FACH[t.fach] || FACH.deutsch;
   return `<a class="tile ${f.cls}" href="#t-${esc(t.id)}">${step ? `<span class="step">Schritt ${step}</span>` : ""}${t.icon ? `<span class="ti" aria-hidden="true">${esc(t.icon)}</span>` : ""}<span class="tt">${esc(t.titel)}</span><span class="sub">${esc(t.passtZu || "")}</span>${stars(topicStars(t))}</a>`; }
 
+const SWTILE = `<a class="tile sw-start-tile" href="#schreiben" style="--c:#8e44ad"><span class="ti" aria-hidden="true">✍️</span><span class="tt">Schreibwerkstatt</span><span class="sub">Buchstaben und Zahlen richtig schreiben – groß und klein, mit Anlautbild</span></a>`;
 function viewKlasse(k){
   setBack("#start");
   const name = (KLASSEN.find(x => x[0] === k) || [k, k + ". Klasse"])[1];
@@ -405,12 +416,12 @@ function viewKlasse(k){
   const sw = k === "v" || k === "1";
   if (sw) try { sessionStorage.setItem("luschu_sw_von", "#k-" + k); } catch(e) {}
   app.innerHTML = `<h1>${esc(name)}</h1><p class="lead">Such dir ein Thema aus.</p>` +
-    (sw ? `<h2 class="fach">✍️ Richtig schreiben</h2><div class="grid"><a class="tile sw-start-tile" href="#schreiben" style="--c:#8e44ad"><span class="ti" aria-hidden="true">✍️</span><span class="tt">Schreibwerkstatt</span><span class="sub">Buchstaben und Zahlen richtig schreiben – groß und klein, mit Anlautbild</span></a></div>` : "") +
+    (k === "1" ? `<h2 class="fach">✍️ Schreibwerkstatt</h2><div class="grid">${SWTILE}</div>` : "") +
     (pr.length ? `<h2 class="fach">📝 Probe üben</h2><div class="grid">${pr.map(probeTile).join("")}</div>` : "") +
     Object.entries(FACH).map(([fk, f]) => { const ts = list.filter(t => t.fach === fk).sort((a, b) => (a.reihe || 99) - (b.reihe || 99)); if (!ts.length) return "";
       const gruppen = [...new Set(ts.map(t => t.gruppe || ""))];
       return `<h2 class="fach ${f.cls}">${ICON[fk]}${f.name}</h2>` + gruppen.map(g => { const gs = ts.filter(t => (t.gruppe || "") === g);
-        return `${g && gruppen.length > 1 ? `<div class="gruppe">${esc(g)}</div>` : ""}<div class="grid">${gs.map(t => tile(t, ts.indexOf(t) + 1)).join("")}</div>`; }).join(""); }).join("") +
+        return `${g && gruppen.length > 1 ? `<div class="gruppe">${esc(g)}</div>` : ""}<div class="grid">${gs.map(t => tile(t, ts.indexOf(t) + 1)).join("")}${k === "v" && fk === "motorik" ? SWTILE.replace('<span class="ti"', `<span class="step">Schritt ${gs.length + 1}</span><span class="ti"`) : ""}</div>`; }).join(""); }).join("") +
     (list.length ? "" : `<p class="empty">Hier kommen bald Themen dazu.</p>`);
 }
 
@@ -618,6 +629,48 @@ const TYPES = {
         if (+val === +task.loesung) { el.querySelectorAll("[data-n]").forEach(x => x.disabled = true); $("#show").style.borderBottomStyle = "solid"; $("#show").style.color = "var(--ok)"; right(); return; }
         wrong(task, String(val)); val = ""; }
       else if (val.length < 7) val += n; show(); });
+  },
+  /* Lernwörter: Merken (anschauen, verdecken, schreiben) und Diktat (hören, schreiben) */
+  schreiben(task, el){
+    const voll = (task.art ? task.art + " " : "") + task.wort, diktat = task.modus === "diktat";
+    const hoer = () => speak(voll), langsam = () => speak((task.art ? task.art + " " : "") + (task.silben || [task.wort]).join(" – "), "de-DE", .55);
+    let phase = diktat ? "schreiben" : "zeigen", zeig = false;
+    const eingabe = () => `<div class="lw-in">${task.art ? `<span class="lw-art">${esc(task.art)}</span>` : ""}<input id="lwin" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Wort schreiben" enterkeyhint="done"></div>
+      <div class="lw-keys">${["ä","ö","ü","ß","Ä","Ö","Ü"].map(k => `<button class="chip" data-k="${k}">${k}</button>`).join("")}</div>
+      <button class="go" id="lwok">Fertig</button>`;
+    const draw = () => {
+      if (phase === "zeigen") {
+        el.innerHTML = `<div class="q">${sayBtn(voll)}<span>Schau dir das Wort genau an. Lies es leise in Silben. Merk es dir!</span></div>
+          <div class="lw-wort">${task.art ? `<small>${esc(task.art)}</small> ` : ""}${esc((task.silben || [task.wort]).length > 1 ? task.silben.join("·") : task.wort)}</div>
+          <button class="go" id="lwdeck">Gemerkt – Wort verdecken</button>`;
+        wireSay(el); $("#lwdeck").onclick = () => { phase = "schreiben"; draw(); };
+        return;
+      }
+      el.innerHTML = `<div class="q">${diktat ? `<button class="say" aria-label="Wort anhören" id="lwhoer">${SAY}</button><span>Hör gut zu und schreib das Wort.</span>` : `<span>Schreib das Wort aus dem Kopf.</span>`}</div>
+        ${diktat ? `<div class="lw-hoer"><button class="ghost" id="lwlangsam">🐢 Langsam in Silben</button></div>` : ""}
+        ${zeig ? `<div class="lw-wort lw-zeig">${task.art ? `<small>${esc(task.art)}</small> ` : ""}${esc(task.wort)}</div><p class="lead" style="text-align:center;margin:0">Schreib es jetzt richtig ab.</p>` : diktat ? "" : `<div class="lw-wort lw-weg" aria-hidden="true">🙈</div>`}
+        ${eingabe()}`;
+      const inp = $("#lwin");
+      if (diktat) { $("#lwhoer").onclick = hoer; $("#lwlangsam").onclick = langsam; }
+      el.querySelectorAll("[data-k]").forEach(b => b.onclick = () => { const p = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, p) + b.dataset.k + inp.value.slice(inp.selectionEnd ?? p); inp.focus(); inp.setSelectionRange(p + 1, p + 1); });
+      const pruef = () => {
+        let v = inp.value.trim().replace(/\s+/g, " "); if (!v) { inp.focus(); return; }
+        if (task.art) v = v.replace(new RegExp("^" + task.art + "\\s+", "i"), "");
+        if (v === task.wort) { inp.disabled = true; inp.classList.add("ok"); el.querySelectorAll("button").forEach(b => b.disabled = true); right(R.tries ? "Jetzt stimmt es!" : undefined); return; }
+        let i = 0; while (i < v.length && i < task.wort.length && v[i] === task.wort[i]) i++;
+        const marke = `<span class="lw-diff"><b>${esc(v.slice(0, i))}</b><s>${esc(v.slice(i)) || "_"}</s></span>`;
+        const nurGross = v.toLowerCase() === task.wort.toLowerCase();
+        wrong(task, v, "x");
+        if (R.tries >= 2 && !zeig) { zeig = true; draw(); showTip("So schreibt man es. Schau genau hin und schreib es ab.", false); return; }
+        showTip(nurGross ? (/^[A-ZÄÖÜ]/.test(task.wort) ? "Fast! Denk an den großen Anfangsbuchstaben – Nomen schreibt man groß." : "Fast! Dieses Wort schreibt man klein.") : i === 0 ? "Schon der Anfang stimmt nicht. " + (diktat ? "Hör noch einmal genau hin." : "Versuch es noch einmal.") : "Bis hier stimmt es: " + v.slice(0, i) + " … " + (diktat ? "Hör noch einmal, langsam in Silben." : "Denk an die Aufpass-Stelle."), false);
+        $("#tip").insertAdjacentHTML("beforeend", marke);
+        inp.value = ""; inp.focus();
+      };
+      $("#lwok").onclick = pruef; inp.onkeydown = e => { if (e.key === "Enter") pruef(); };
+      setTimeout(() => { try { inp.focus(); } catch(e) {} }, 50);
+      if (diktat && !zeig && !R.tries) setTimeout(hoer, 300);
+    };
+    draw();
   }
 };
 
@@ -634,11 +687,12 @@ function paper2(task){
       const lang = task.optionen.some(x => x.length > 28);
       return `${esc(task.frage)}${s ? `<br><b>${s}</b>` : ""}<br>${lang ? shuffle(task.optionen).map(x => `☐ ${esc(x)}`).join("<br>") : o(task.optionen)}`; }
     case "luecke": return `${task.frage ? esc(task.frage) + "<br>" : ""}${esc(task.text).replace("___", "_______________")}<br><span style="font-size:10.5pt">Wähle: ${shuffle(task.optionen).map(esc).join(" / ")}</span>`;
-    case "ordnen": return `Bilde einen Satz: ${shuffle(task.teile).map(esc).join(" / ")}<span class="ln"></span>`;
+    case "ordnen": return `${task.frage && !/Satz/.test(task.frage) ? esc(task.frage.replace(/ Tippe.*$/, "")) : "Bilde einen Satz:"} ${shuffle(task.teile).map(esc).join(" / ")}<span class="ln"></span>`;
     case "fehler_finden": if (task.original) return `Original: ${esc(task.original)}<br>Abgeschrieben: <b>${esc(task.text)}</b><br>Unterstreiche den Fehler und schreibe das Wort richtig:<span class="ln"></span>`;
       return `${esc((task.frage || "Ein Wort ist falsch geschrieben.").replace(" Tippe es an.", ""))} Schreibe es richtig:<br><b>${esc(task.text)}</b><span class="ln"></span>`;
     case "zuordnen": return `${esc(task.frage || "Verbinde, was zusammengehört.")}<div class="two">${(() => { const r = shuffle(task.paare.map(p => p[1])); return task.paare.map((p, i) => `<span>${esc(p[0])} •</span><span>• ${esc(r[i])}</span>`).join(""); })()}</div>`;
     case "zahl": return `${task.text ? esc(task.text) + "<br>" : ""}<b>${esc(task.frage).replace("?", "______")}</b>${task.frage.includes("?") ? "" : " = ______"}`;
+    case "schreiben": return task.modus === "diktat" ? `Diktat – hör zu und schreib das Wort auf (vorlesen: siehe Lösungen):<span class="ln"></span>` : `Schau genau hin, deck das Wort ab und schreib es aus dem Kopf: <b>${esc((task.art ? task.art + " " : "") + task.wort)}</b><span class="ln"></span>`;
     default: return esc(task.frage);
   }
 }
@@ -648,6 +702,7 @@ function solution(task){
     case "ordnen": return esc(task.teile.join(" "));
     case "zuordnen": return task.paare.map(p => `${esc(p[0])} – ${esc(p[1])}`).join(", ");
     case "spuren": return "nachgespurt";
+    case "schreiben": return esc((task.art ? task.art + " " : "") + task.wort);
     default: return esc(task.loesung);
   }
 }
@@ -1161,33 +1216,90 @@ function lwVarianten(w){
 function lwTopic(){
   const W = lwParse(lwLoad());
   if (!W.length) return null;
-  const ueben = W.map(w => { const f = lwVarianten(w.wort); return { typ: "auswahl", frage: "Welches Wort ist richtig geschrieben?", optionen: [w.wort, ...f], loesung: w.wort, tipp: "Schau genau: Achte auf die Aufpass-Stellen (doppelte Buchstaben, ie, h, ä, Groß- und Kleinschreibung)." }; });
-  const vertiefen = [];
+  const voll = w => (w.art ? w.art + " " : "") + w.wort;
+  const ueben = [];
+  W.forEach(w => { const f = lwVarianten(w.wort); if (f.length) ueben.push({ typ: "auswahl", frage: "Welches Wort ist richtig geschrieben?", optionen: [w.wort, ...f], loesung: w.wort, tipp: "Schau genau: Achte auf die Aufpass-Stellen (doppelte Buchstaben, ie, h, ä, Groß- und Kleinschreibung)." }); });
   for (let i = 0; i < W.length; i += 6) {
     const g = W.slice(i, i + 6).map(w => w.wort); if (g.length < 2) continue;
-    vertiefen.push({ typ: "ordnen", frage: "Ordne die Lernwörter nach dem ABC. Tippe sie der Reihe nach an.", teile: g.slice().sort((a, b) => a.localeCompare(b, "de", { sensitivity: "base" })), tipp: "Schau auf den ersten Buchstaben. Ist er gleich, schau auf den zweiten." });
-    const lens = new Map(); g.forEach(x => { if (!lens.has(x.length)) lens.set(x.length, x); });
-    const l = [...lens.values()]; if (l.length >= 3) vertiefen.push({ typ: "ordnen", frage: "Ordne die Lernwörter nach der Länge. Fang mit dem längsten an.", teile: l.sort((a, b) => b.length - a.length), tipp: "Zähle die Buchstaben jedes Wortes." });
+    ueben.push({ typ: "ordnen", frage: "Ordne die Lernwörter nach dem ABC. Tippe sie der Reihe nach an.", teile: g.slice().sort((a, b) => a.localeCompare(b, "de", { sensitivity: "base" })), tipp: "Schau auf den ersten Buchstaben. Ist er gleich, schau auf den zweiten." });
   }
-  const anwenden = [];
   W.forEach(w => {
     const WL = { Nomen: "🔵 Nomen", Verb: "🔴 Verb", "anderes Wort": "⚪ anderes Wort" };
-    anwenden.push({ typ: "auswahl", frage: "Welche Wortart ist das?", satz: (w.art ? w.art + " " : "") + w.wort, optionen: Object.values(WL), loesung: WL[w.wa], tipp: "Nomen: der/die/das passt davor. Verb: Was kann man tun? Alles andere: anderes Wort." });
-    if (w.art) anwenden.push({ typ: "luecke", frage: "Welcher Begleiter passt?", text: "___ " + w.wort, optionen: ["der", "die", "das"], loesung: w.art, tipp: "Sprich laut: der …, die …, das … – was klingt richtig?" });
-    if (w.silben.length > 1) anwenden.push({ typ: "zahl", frage: `„${w.wort}“ hat ? Silben.`, loesung: w.silben.length, tipp: `Klatsch das Wort: ${w.silben.join(" – ")}.` });
+    ueben.push({ typ: "auswahl", frage: "Welche Wortart ist das?", satz: voll(w), optionen: Object.values(WL), loesung: WL[w.wa], tipp: "Nomen: der/die/das passt davor. Verb: Was kann man tun? Alles andere: anderes Wort." });
+    if (w.art) ueben.push({ typ: "luecke", frage: "Welcher Begleiter passt?", text: "___ " + w.wort, optionen: ["der", "die", "das"], loesung: w.art, tipp: "Sprich laut: der …, die …, das … – was klingt richtig?" });
+    if (w.silben.length > 1) ueben.push({ typ: "zahl", frage: `„${w.wort}“ hat ? Silben.`, loesung: w.silben.length, tipp: `Klatsch das Wort: ${w.silben.join(" – ")}.` });
   });
-  return { id: "lernwoerter", titel: "Meine Lernwörter", klasse: "", fach: "deutsch", passtZu: "Lernwörter der Woche", merksatz: "Übe deine Lernwörter: genau anschauen, nach ABC und Länge ordnen, Wortart und Begleiter bestimmen, Silben klatschen.",
-    beispiele: W.slice(0, 6).map(w => (w.art ? w.art + " " : "") + w.silben.join("-")), erzieherHinweis: "Die Übungen entstehen automatisch aus der eingetragenen Wörterliste. Die Wortart wird geschätzt: Nomen mit Begleiter eintragen (die Minute), Verben in der Grundform.",
-    video: {}, bereiche: { ueben, vertiefen, anwenden } };
+  const vertiefen = W.map(w => ({ typ: "schreiben", modus: "merken", wort: w.wort, art: w.art, silben: w.silben }));
+  const anwenden = W.map(w => ({ typ: "schreiben", modus: "diktat", wort: w.wort, art: w.art, silben: w.silben }));
+  return { id: "lernwoerter", titel: "Meine Lernwörter", klasse: "", fach: "deutsch", passtZu: "Lernwörter der Woche",
+    merksatz: "So lernst du deine Wörter: 1. genau anschauen, 2. merken und auswendig schreiben, 3. Diktat – hören und schreiben.",
+    beispiele: W.slice(0, 8).map(w => (w.art ? w.art + " " : "") + w.silben.join("-")),
+    erzieherHinweis: "Die Übungen entstehen automatisch aus der Wörterliste. „Merken“: Das Kind schaut das Wort an, deckt es ab und schreibt es aus dem Kopf. „Diktat“: Die App liest das Wort vor, das Kind tippt es. Bei einem Fehler zeigt die App, ab welcher Stelle es nicht stimmt; beim zweiten Fehler das richtige Wort zum Abschreiben. Am besten zusätzlich mit Stift ins Heft schreiben lassen.",
+    video: {}, bereiche: { ueben, vertiefen, anwenden }, bereichNamen: { ueben: "1 Anschauen", vertiefen: "2 Merken und schreiben", anwenden: "3 Diktat" } };
 }
-function viewLernwoerter(){
+/* Fertige Listen: Probewörter aus den Proben + Klassen-/Wochenlisten aus lernwoerter.json */
+let LWLISTEN = [];
+function kwHeute(d = new Date()){ const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const tag = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - tag);
+  const j = new Date(Date.UTC(t.getUTCFullYear(), 0, 1)); return t.getUTCFullYear() + "-W" + String(Math.ceil(((t - j) / 864e5 + 1) / 7)).padStart(2, "0"); }
+function lwListen(){
+  const pr = PROBEN.filter(p => (p.woerter || []).length).map(p => ({ id: "probe-" + p.id, titel: p.titel, klasse: p.klasse, art: "Probewörter", woerter: p.woerter }));
+  const kw = kwHeute();
+  const eig = LWLISTEN.filter(l => l && (l.woerter || []).length && (!l.woche || l.woche >= kwHeute(new Date(Date.now() - 21 * 864e5))))
+    .map(l => ({ ...l, art: l.woche ? (l.woche === kw ? "Diese Woche" : l.woche > kw ? "Nächste Woche" : "Letzte Wochen") : (l.art || "Wortliste") }));
+  return eig.concat(pr).sort((a, b) => (a.art === "Diese Woche" ? -1 : 0) - (b.art === "Diese Woche" ? -1 : 0));
+}
+function lwText(woerter){ return woerter.join("\n"); }
+function lwLink(text){ return location.origin + location.pathname + "#lernwoerter?l=" + encodeURIComponent(lwParse(text).map(w => (w.art ? w.art + " " : "") + w.silben.join("-")).join("\n")); }
+function lwQR(url, el){
+  const go = () => { try { const q = qrcode(0, "L"); q.addData(url); q.make(); el.innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); }
+    catch(e) { el.innerHTML = `<p class="lead">Die Liste ist zu lang für einen QR-Code. Nutze den Link.</p>`; } };
+  if (window.qrcode) return go();
+  const sc = document.createElement("script"); sc.src = "qrcode.js"; sc.onload = go; sc.onerror = () => { el.innerHTML = `<p class="lead">QR-Code gerade nicht verfügbar. Nutze den Link.</p>`; }; document.head.appendChild(sc);
+}
+function lwTeilen(){
+  const text = $("#lwtext").value; lwSave(text);
+  if (!lwParse(text).length) { $("#lwtext").focus(); return; }
+  const url = lwLink(text);
+  const o = document.createElement("div"); o.className = "done-o";
+  o.innerHTML = `<div class="done-c" role="dialog" aria-label="Liste teilen" style="max-width:520px"><h2>Liste teilen</h2>
+    <p>Mit dem Handy oder Tablet scannen – dann ist die Liste dort sofort da. Es wird nichts im Internet gespeichert, die Wörter stecken im Link.</p>
+    <div id="lwqr" class="lw-qr"></div>
+    <div class="row"><button class="ghost" data-a="copy">Link kopieren</button><button class="go" data-a="zu">Fertig</button></div></div>`;
+  document.body.appendChild(o); lwQR(url, $("#lwqr"));
+  o.querySelector("[data-a=zu]").onclick = () => o.remove();
+  o.querySelector("[data-a=copy]").onclick = e => { const b = e.target;
+    const ok = () => { b.textContent = "Kopiert ✓"; };
+    try { navigator.clipboard.writeText(url).then(ok, () => prompt("Link kopieren:", url)); } catch(x) { prompt("Link kopieren:", url); } };
+}
+function viewLernwoerter(param){
   setBack("#start"); app.className = "";
-  app.innerHTML = `<h1>Lernwörter der Woche</h1><p class="lead">Trag die Lernwörter ein – eins pro Zeile. Nomen mit Begleiter (die Minute), Verben in der Grundform (singen). Silben mit Bindestrich trennen (Ge-mü-se), dann gibt es auch eine Silben-Übung.</p>
-   <div class="card"><textarea id="lwtext" rows="10" style="width:100%;font:inherit;font-size:20px;border:3px solid var(--line);border-radius:14px;padding:12px" placeholder="die Mi-nu-te&#10;das Ge-mü-se&#10;sin-gen&#10;schnell&#10;der Bus">${esc(lwLoad())}</textarea>
-   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="go" id="lwgo" style="margin-top:0">Speichern und üben →</button><button class="ghost" id="lwclr">Liste leeren</button></div>
-   <p class="lead" style="margin-top:14px">Die Liste bleibt nur auf diesem Tablet gespeichert.</p></div>`;
+  const imp = (param || "").startsWith("l=") ? decodeURIComponent(param.slice(2)) : "";
+  if (imp && lwParse(imp).length) {
+    const n = lwParse(imp).length;
+    app.innerHTML = `<h1>Lernwörter übernehmen?</h1><div class="card"><p class="lead">Jemand hat dir eine Liste mit ${n} ${n === 1 ? "Wort" : "Wörtern"} geschickt:</p>
+      <div class="bsp">${lwParse(imp).slice(0, 30).map(w => `<span>${esc((w.art ? w.art + " " : "") + w.wort)}</span>`).join("")}</div>
+      ${lwLoad().trim() ? `<p class="lead" style="margin-top:12px">Die bisherige Liste auf diesem Gerät wird dabei ersetzt.</p>` : ""}
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="go" id="lwja" style="margin-top:0">Übernehmen und üben →</button><button class="ghost" id="lwnein">Abbrechen</button></div></div>`;
+    $("#lwja").onclick = () => { lwSave(imp); track("lernwoerter/link"); location.hash = "#t-lernwoerter"; };
+    $("#lwnein").onclick = () => { location.hash = "#lernwoerter"; };
+    return;
+  }
+  const L = lwListen(), W = lwParse(lwLoad());
+  const kachel = (l, i) => `<button class="tile lw-liste" data-l="${i}" style="--c:${l.art === "Diese Woche" ? "#f2b705" : l.art === "Probewörter" ? "#287a4d" : "#5d6b7a"};text-align:left"><span class="sub">${esc(l.art)}${l.klasse ? " · " + esc(klName(String(l.klasse))) : ""}</span><span class="tt">${esc(l.titel)}</span><span class="sub">${l.woerter.length} Wörter</span></button>`;
+  app.innerHTML = `<h1>Lernwörter</h1>
+   ${W.length ? `<div class="card lw-aktiv"><p class="lead" style="margin:0 0 8px"><b>Deine Liste:</b> ${W.length} ${W.length === 1 ? "Wort" : "Wörter"}</p>
+     <div class="bsp">${W.slice(0, 12).map(w => `<span>${esc((w.art ? w.art + " " : "") + w.wort)}</span>`).join("")}${W.length > 12 ? `<span>…</span>` : ""}</div>
+     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><a class="go" href="#t-lernwoerter" style="margin-top:0;text-decoration:none">Üben →</a></div></div>` : ""}
+   ${L.length ? `<h2 class="fach">Fertige Listen</h2><div class="grid">${L.map(kachel).join("")}</div>` : ""}
+   <h2 class="fach">Eigene Liste</h2>
+   <div class="card"><p class="lead" style="margin-top:0">Eins pro Zeile. Nomen mit Begleiter (die Minute), Verben in der Grundform (singen). Silben mit Bindestrich (Ge-mü-se) – dann gibt es auch eine Silben-Übung.</p>
+   <textarea id="lwtext" rows="8" style="width:100%;font:inherit;font-size:20px;border:3px solid var(--line);border-radius:14px;padding:12px" placeholder="die Mi-nu-te&#10;das Ge-mü-se&#10;sin-gen&#10;schnell&#10;der Bus">${esc(lwLoad())}</textarea>
+   <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="go" id="lwgo" style="margin-top:0">Speichern und üben →</button><button class="ghost" id="lwshare">Teilen (QR-Code)</button><button class="ghost" id="lwclr">Liste leeren</button></div>
+   <p class="lead" style="margin-top:14px">Die Liste bleibt nur auf diesem Gerät. Zum Weitergeben: „Teilen“ – dann den QR-Code mit dem anderen Tablet scannen.</p></div>`;
+  app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { const l = L[+b.dataset.l]; lwSave(lwText(l.woerter)); track("lernwoerter/liste/" + l.id); location.hash = "#t-lernwoerter"; });
   $("#lwgo").onclick = () => { lwSave($("#lwtext").value); if (lwTopic()) location.hash = "#t-lernwoerter"; else $("#lwtext").focus(); };
-  $("#lwclr").onclick = () => { $("#lwtext").value = ""; lwSave(""); };
+  $("#lwshare").onclick = lwTeilen;
+  $("#lwclr").onclick = () => { $("#lwtext").value = ""; lwSave(""); viewLernwoerter(); };
 }
 
 /* ================= Router ================= */
@@ -1201,7 +1313,7 @@ function route(){
   else if (h === "erzieher") viewErzieher();
   else if (h.startsWith("eltern-")) viewElternKlasse(h.slice(7));
   else if (h === "glossar") viewGlossar();
-  else if (h === "lernwoerter") viewLernwoerter();
+  else if (h === "lernwoerter" || h.startsWith("lernwoerter?")) viewLernwoerter(h.split("?")[1]);
   else if (h === "proben") viewProben();
   else if (h === "schreiben") viewSchreiben();
   else if (h.startsWith("s-")) viewZeichen(decodeURIComponent(h.slice(2)));

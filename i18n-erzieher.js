@@ -504,5 +504,10 @@ window.LUSCHU_I18N_EH = {
   en: "The little-house picture helps children write letters at the right size. When writing in the exercise book, ask: “Does the letter live only on the ground floor, or may it go into the roof or the cellar?”",
   tr: "Ev resmi, harfleri doğru büyüklükte yazmaya yardımcı olur. Defterde yazarken sorun: “Bu harf sadece zemin katta mı oturuyor, yoksa çatıya ya da bodruma da gidebilir mi?”",
   uk: "Образ «будиночка» допомагає писати літери правильного розміру. Під час письма в зошиті запитуйте: «Ця літера живе лише на першому поверсі чи може піднятися на дах або спуститися в підвал?»"
+},
+"lernwoerter": {
+  en: "The exercises are created automatically from the word list. “Memorise”: the child looks at the word, covers it and writes it from memory. “Dictation”: the app reads the word aloud and the child types it. After a mistake the app shows from which letter on it is wrong; after the second mistake it shows the correct word to copy. Ideally, also let the child write the words with a pencil in the exercise book.",
+  tr: "Alıştırmalar kelime listesinden otomatik olarak oluşur. “Ezberle”: Çocuk kelimeye bakar, kapatır ve ezberden yazar. “Dikte”: Uygulama kelimeyi sesli okur, çocuk yazar. Hatada uygulama hangi harften itibaren yanlış olduğunu gösterir; ikinci hatada doğru kelimeyi kopyalamak için gösterir. En iyisi kelimeleri ayrıca kalemle deftere de yazdırın.",
+  uk: "Вправи створюються автоматично зі списку слів. «Запам’ятати»: дитина дивиться на слово, закриває його і пише з пам’яті. «Диктант»: застосунок читає слово вголос, дитина його набирає. Після помилки застосунок показує, з якої літери щось не так; після другої помилки — правильне слово, щоб переписати. Найкраще також дати дитині написати слова олівцем у зошиті."
 }
 };

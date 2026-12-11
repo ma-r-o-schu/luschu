@@ -71,3 +71,17 @@ Inhalte: CC BY-NC-SA 4.0 · Schriften Andika und Fredoka: SIL Open Font License.
 ## Lernwörter der Woche
 
 Auf der Startseite unter „Lernwörter der Woche“ trägt man die Wörter ein (eins pro Zeile, Nomen mit Begleiter, Silben mit Bindestrich: `die Mi-nu-te`). Daraus entstehen automatisch Übungen: richtig geschrieben?, ABC und Länge ordnen, Wortart, Begleiter, Silben. Die Liste bleibt nur auf dem jeweiligen Tablet gespeichert.
+
+## Lernwörter-Listen ergänzen
+
+Fertige Listen stehen in `lernwoerter.json` unter `listen`:
+
+```json
+{ "id": "k2-kw51", "titel": "Lernwörter Klasse 2", "klasse": "2", "woche": "2026-W51",
+  "woerter": ["die Mi-nu-te", "der Ap-fel", "sin-gen", "schnell"] }
+```
+
+- `woche` (ISO-Kalenderwoche) ist optional. Mit Woche erscheint die Liste in dieser Woche oben als „Diese Woche“ und bleibt drei Wochen sichtbar; ohne Woche ist sie eine feste Liste.
+- Nomen mit Begleiter, Silben mit Bindestrich – dann gibt es Begleiter- und Silben-Übungen.
+- Probewörter aus `proben/*.json` erscheinen automatisch als fertige Liste.
+- Teilen ohne Server: In der App „Teilen (QR-Code)“ – die Wörter stecken im Link (`#lernwoerter?l=…`). QR-Code: `qrcode.js` (Kazuhiko Arase, MIT-Lizenz).
