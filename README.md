@@ -84,6 +84,7 @@ Fertige Listen stehen in `lernwoerter.json` unter `listen`:
 - `woche` (ISO-Kalenderwoche) ist optional. Mit Woche erscheint die Liste in dieser Woche oben als „Diese Woche“ und bleibt drei Wochen sichtbar; ohne Woche ist sie eine feste Liste.
 - Nomen mit Begleiter, Silben mit Bindestrich – dann gibt es Begleiter- und Silben-Übungen.
 - Probewörter aus `proben/*.json` erscheinen automatisch als fertige Liste.
+- `stufe` ("1/2" oder "3/4") ordnet eine Liste einer Klassenstufe zu; im Regal kann man nach Klasse 1 und 2, Klasse 3 und 4 oder Alle filtern. Der bayerische Grundwortschatz (ISB, LehrplanPLUS) ist nach Übungsschwerpunkten als 20 Listen enthalten.
 - Teilen ohne Server: In der App „Teilen (QR-Code)“ – die Wörter stecken im Link (`#lernwoerter?l=…`). QR-Code: `qrcode.js` (Kazuhiko Arase, MIT-Lizenz).
 
 ### Wörter-Schatzkiste (Aufbau)

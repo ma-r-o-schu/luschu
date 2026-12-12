@@ -241,6 +241,7 @@ button.tile.lw-liste{font:inherit;cursor:pointer;border:none}
 @media (max-width:640px){.sk-kartei{grid-template-columns:1fr 1fr 1fr}.sk-k-t{grid-column:1/-1}}
 .sk-letzt{text-align:center;color:#5d6b7a;margin:10px 0 0}
 .sk-regal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:8px}.sk-liste{font:inherit;text-align:left;background:#fff;border:3px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer;display:flex;flex-direction:column}.sk-liste b{font-size:18px}.sk-liste span{color:#5d6b7a;font-size:14px}.sk-liste.on{border-color:#2f6fd6;background:#eef4ff}
+.sk-stufen{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.sk-stufen .chip{font-size:16px;padding:8px 14px}
 .sk-erw{margin-top:26px;background:#fff;border:2px dashed var(--line);border-radius:16px;padding:12px 16px}.sk-erw summary{font-weight:700;cursor:pointer;font-size:18px}.sk-erw h3{margin:18px 0 6px}
 .sk-in{display:block;width:100%;font:inherit;font-size:18px;border:3px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px;box-sizing:border-box}
 .sk-verw{list-style:none;padding:0;margin:0}.sk-verw li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}.sk-del{padding:6px 12px;font-size:14px}
@@ -1237,7 +1238,7 @@ function lwDevLoad(){ try { return JSON.parse(localStorage.getItem(LWDEV)) || []
 function lwDevAdd(titel, text){ if (!titel) return; try { const L = lwDevLoad().filter(l => l.titel !== titel); L.unshift({ id: "dev-" + Date.now().toString(36), titel, text, zeit: Date.now() }); localStorage.setItem(LWDEV, JSON.stringify(L.slice(0, 40))); } catch(e) {} }
 function lwDevDel(id){ try { localStorage.setItem(LWDEV, JSON.stringify(lwDevLoad().filter(l => l.id !== id))); } catch(e) {} }
 function lwTitel(){ try { return localStorage.getItem(pK(LWKEY + "_titel")) || ""; } catch(e) { return ""; } }
-const LW_KEINVERB = new Set("ihnen sieben morgen gestern oben unten eben hinten neben gegen wegen zusammen innen außen draußen drinnen trocken offen selten golden denen deren einen keinen allen".split(" ")), LW_VERB = new Set(["tun", "sein"]);
+const LW_KEINVERB = new Set("ihnen sieben morgen gestern oben unten eben hinten neben gegen wegen zusammen innen außen draußen drinnen trocken offen selten golden denen deren einen keinen allen gern den wen deinen meinen seinen diesen welchen jeden euren ihren ganzen unseren".split(" ")), LW_VERB = new Set(["tun", "sein"]);
 function lwParse(text){
   const seen = new Set();
   return text.split(/\n|,|;/).map(l => l.trim()).filter(Boolean).map(raw => {
@@ -1293,8 +1294,16 @@ function lwListen(){
   const eig = LWLISTEN.filter(l => l && (l.woerter || []).length && (!l.woche || l.woche >= kwHeute(new Date(Date.now() - 21 * 864e5))))
     .map(l => ({ ...l, art: l.woche ? (l.woche === kw ? "Diese Woche" : l.woche > kw ? "Nächste Woche" : "Letzte Wochen") : (l.art || "Wortliste") }));
   const dev = lwDevLoad().map(l => ({ id: l.id, titel: l.titel, art: "Auf diesem Gerät", woerter: l.text.split("\n").map(x => x.trim()).filter(Boolean), dev: true }));
-  return dev.concat(eig, pr).sort((a, b) => (a.art === "Diese Woche" ? -1 : 0) - (b.art === "Diese Woche" ? -1 : 0));
+  return dev.concat(eig, pr).map(l => ({ ...l, stufe: lwStufe(l) })).sort((a, b) => (a.art === "Diese Woche" ? -1 : 0) - (b.art === "Diese Woche" ? -1 : 0));
 }
+/* Klassenstufe einer Liste: "1/2", "3/4" oder "" (passt zu allen) */
+function lwStufe(l){
+  if (l.stufe) return l.stufe;
+  const k = String(l.klasse || (String(l.titel || "").match(/Klasse\s*(\d)/) || [])[1] || "");
+  return /^[v12]$/.test(k) ? "1/2" : /^[34]$/.test(k) ? "3/4" : "";
+}
+const STUFEN = [["1/2", "Klasse 1 und 2"], ["3/4", "Klasse 3 und 4"], ["alle", "Alle Listen"]];
+function skStufe(v){ try { if (v) localStorage.setItem(pK("luschu_stufe"), v); return localStorage.getItem(pK("luschu_stufe")) || ""; } catch(e) { return v || ""; } }
 function lwText(woerter){ return woerter.join("\n"); }
 function lwLink(text, titel = ""){ return location.origin + location.pathname + "#lernwoerter?" + (titel ? "t=" + encodeURIComponent(titel).replace(/%20/g, "_") + "&" : "") + "l=" + encodeURIComponent(lwParse(text).map(w => ((w.art ? w.art + " " : "") + w.silben.join("-")).replace(/ /g, "_")).join("~")); }
 function lwQR(url, el){
@@ -1332,6 +1341,7 @@ function skGruppen(L){
   L.forEach(l => {
     if (/Woche/.test(l.art)) add("⭐ " + l.art, l, l.titel);
     else if (l.art === "Probewörter") add("📝 Probewörter", l, l.titel.replace(/^Probe:\s*/, ""));
+    else if (l.art === "Grundwortschatz Bayern") add("📘 Grundwortschatz Bayern " + l.stufe, l, l.titel.split(" · ").slice(1).join(" · ") || l.titel);
     else if (l.titel.includes(" · ")) { const [g, lab] = l.titel.split(" · "); add("📚 Wörterliste " + g, l, lab); }
     else add("🗒 Weitere Listen", l, l.titel);
   });
@@ -1354,7 +1364,9 @@ function viewLernwoerter(param){
   pTouch();
   const akt = pAktiv(), L = lwListen(), W = lwParse(lwLoad()), T = lwTitel(), st = dStore.get();
   const nF = Object.keys(st.fehler || {}).length, k3 = kZaehlen(W), letzt = (st.hist || [])[0];
-  const G = skGruppen(L), idx = l => L.indexOf(L.find(x => x.id === l.id));
+  const aktL = L.find(l => T && l.titel === T), stufe = skStufe() || (aktL && aktL.stufe) || "alle";
+  const LS = stufe === "alle" ? L : L.filter(l => !l.stufe || l.stufe === stufe);
+  const G = skGruppen(LS), idx = l => L.indexOf(L.find(x => x.id === l.id));
   const kachel = l => `<button class="sk-liste${T && T === l.titel ? " on" : ""}" data-l="${idx(l)}"><b>${esc(l.lab)}</b><span>${l.woerter.length} Wörter</span></button>`;
   app.innerHTML = `<div class="sk-kopf"><h1>📦 Wörter-Schatzkiste</h1><button class="sk-wer" id="skwer">${akt ? akt[1] + " " + esc(akt[2]) : "👤 Ohne Tier"} · wechseln</button></div>
    <div class="card sk-heute">
@@ -1371,7 +1383,8 @@ function viewLernwoerter(param){
     : `<p class="lead" style="margin:0;text-align:center"><b>Wähle eine Liste aus dem Regal.</b><br>Danach kannst du sofort ein Diktat starten.</p>`}
    </div>
    <h2 class="fach">📚 Regal</h2>
-   ${L.length ? [...G].map(([g, ls]) => `<div class="gruppe">${esc(g)}</div><div class="sk-regal">${ls.map(kachel).join("")}</div>`).join("") : `<div class="card"><p class="lead" style="margin:0">Noch keine Listen. Erwachsene können unten unter „Für Erwachsene“ Listen holen.</p></div>`}
+   <div class="sk-stufen" role="tablist">${STUFEN.map(([v, n]) => `<button class="chip${v === stufe ? " on" : ""}" data-stufe="${v}" role="tab" aria-selected="${v === stufe}">${n}</button>`).join("")}</div>
+   ${LS.length ? [...G].map(([g, ls]) => `<div class="gruppe">${esc(g)}</div><div class="sk-regal">${ls.map(kachel).join("")}</div>`).join("") : `<div class="card"><p class="lead" style="margin:0">Noch keine Listen. Erwachsene können unten unter „Für Erwachsene“ Listen holen.</p></div>`}
    <details class="sk-erw"><summary>🔑 Für Erwachsene</summary>
     <h3>Listen per QR-Code holen</h3>
     <ol class="dk-schritte"><li>Kamera-App des Tablets öffnen und den QR-Code scannen.</li><li>Den Link öffnen und „Übernehmen“ tippen.</li><li>Die Liste liegt dann dauerhaft im Regal – jeder Code muss nur einmal gescannt werden.</li></ol>
@@ -1386,6 +1399,7 @@ function viewLernwoerter(param){
       return `<li><span>${t[1]} ${esc(t[2])}${h.length ? ` · ${h.length} Diktate · zuletzt ${h[0].r}/${h[0].n}` : ""}</span><button class="ghost sk-del" data-tdel="${id}">Daten löschen</button></li>`; }).join("")}</ul>` : ""}
    </details>`;
   $("#skwer").onclick = skWer;
+  app.querySelectorAll("[data-stufe]").forEach(b => b.onclick = () => { skStufe(b.dataset.stufe); viewLernwoerter(); });
   app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { const l = L[+b.dataset.l]; lwSave(lwText(l.woerter), l.titel); track("lernwoerter/liste/" + l.id); viewLernwoerter(); scrollTo(0, 0); });
   const zweimal = (b, f) => { if (b.dataset.sicher) return f(); b.dataset.sicher = 1; b.textContent = "Wirklich?"; };
   app.querySelectorAll("[data-del]").forEach(b => b.onclick = () => zweimal(b, () => { lwDevDel(b.dataset.del); viewLernwoerter(); }));
@@ -1421,7 +1435,7 @@ const dVoll = w => (w.art ? w.art + " " : "") + w.wort;
 function dQuellen(){
   const Q = [], cur = lwParse(lwLoad());
   if (cur.length) Q.push({ id: "aktuell", titel: (lwTitel() || "Deine Liste"), w: cur });
-  lwListen().forEach(l => { const w = lwParse(lwText(l.woerter)); if (w.length && !(lwTitel() && l.titel === lwTitel())) Q.push({ id: l.id, titel: l.titel, w }); });
+  lwListen().forEach(l => { const w = lwParse(lwText(l.woerter)); if (w.length && !(lwTitel() && l.titel === lwTitel())) Q.push({ id: l.id, stufe: l.stufe, titel: l.titel, w }); });
   const dev = lwDevLoad(); if (dev.length > 1) { const w = lwParse(dev.map(l => l.text).join("\n")); Q.push({ id: "alle", titel: `Alle Listen auf diesem Gerät (${w.length} Wörter)`, w }); }
   if (cur.length) { const k = kStore.get(); [1, 2].forEach(f => { const w = cur.filter(x => kFach(k, x) === f); if (w.length) Q.push({ id: "fach" + f, titel: `Lernkartei Fach ${f} – ${f === 1 ? "Noch üben" : "Fast sicher"} (${w.length})`, w }); }); }
   const F = Object.values(dStore.get().fehler || {}); if (F.length) Q.push({ id: "fehler", titel: `Nur meine Fehlerwörter (${F.length})`, w: lwParse(F.map(f => f.v).join("\n")) });
@@ -1463,7 +1477,8 @@ function viewDiktat(param){
   app.innerHTML = `<h1>🎧 Diktat aufs Papier</h1>
    <div class="card dk-setup">
     <ol class="dk-schritte"><li><b>Hören</b> – ich lese dir die Wörter vor.</li><li><b>Schreiben</b> – du schreibst sie auf ein Blatt.</li><li><b>Korrigieren</b> – du vergleichst selbst, Wort für Wort.</li></ol>
-    <label class="dk-l">Welche Wörter?<select id="dkq">${Q.map(q => `<option value="${esc(q.id)}"${q.id === opt.q ? " selected" : ""}>${esc(q.titel)}</option>`).join("")}</select></label>
+    <label class="dk-l">Welche Wörter?<select id="dkq">${(() => { const o = q => `<option value="${esc(q.id)}"${q.id === opt.q ? " selected" : ""}>${esc(q.titel)}</option>`, grp = {}; Q.forEach(q => { const g = q.stufe ? "Klasse " + q.stufe : "Meine Auswahl"; (grp[g] = grp[g] || []).push(q); });
+      return Object.entries(grp).map(([g, qs]) => `<optgroup label="${esc(g)}">${qs.map(o).join("")}</optgroup>`).join(""); })()}</select></label>
     <div class="dk-l">Wie viele Wörter?<div class="dk-chips">${[5, 10, 15, 20].map(n => `<button class="chip${n === opt.n ? " on" : ""}" data-n="${n}">${n}</button>`).join("")}</div></div>
     <label class="dk-c"><input type="checkbox" id="dkart"${opt.art ? " checked" : ""}> Nomen mit Begleiter (der, die, das) vorlesen und aufschreiben</label>
     ${dKannSprechen() ? "" : `<p class="lead dk-warn">Dieses Gerät kann nicht vorlesen. Ein Erwachsener liest die Wörter vor – sie stehen versteckt hinter „👁 Wort für Erwachsene“.</p>`}
