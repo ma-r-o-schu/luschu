@@ -232,6 +232,20 @@ details.erz summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;
 .lw-diff{display:block;font-size:26px;margin-top:6px}.lw-diff b{color:var(--ok)}.lw-diff s{color:#c0392b;text-decoration-thickness:3px}
 .lw-qr{width:min(260px,70vw);margin:10px auto}.lw-qr svg{width:100%;height:auto}
 button.tile.lw-liste{font:inherit;cursor:pointer;border:none}
+.lw-wege{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.lw-weg-btn{display:block;text-decoration:none;color:inherit;background:#fff;border:3px solid var(--line);border-radius:16px;padding:14px 16px}.lw-weg-btn b{display:block;font-size:20px}.lw-weg-btn span{color:#5d6b7a;font-size:15px}.lw-weg-btn:first-child{border-color:#2f6fd6;background:#eef4ff}
+@media (max-width:640px){.lw-wege{grid-template-columns:1fr}}
+.dk-schritte{line-height:1.6;margin:0 0 14px;padding-left:22px}.dk-l{display:block;font-weight:700;margin:12px 0 6px}.dk-l select{display:block;width:100%;font:inherit;font-size:18px;padding:10px;border:3px solid var(--line);border-radius:12px;margin-top:6px;background:#fff}
+.dk-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.chip.on{background:#2f6fd6;color:#fff;border-color:#2f6fd6}.dk-c{display:flex;gap:10px;align-items:center;margin:12px 0}.dk-c input{width:22px;height:22px}
+.dk-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.dk-mitte{justify-content:center}.dk-warn{background:#fff8e1;border-radius:12px;padding:10px}
+.dk-hist{list-style:none;margin:0;padding:0}.dk-hist li{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}.dk-hist li span:nth-child(2){flex:1}
+.dk-karte{max-width:640px;margin:0 auto}.dk-pr{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}.dk-pr i{width:14px;height:14px;border-radius:50%;background:var(--line)}.dk-pr i.jetzt{background:#2f6fd6}.dk-pr i.ok{background:var(--ok)}.dk-pr i.f{background:#e8a33d}
+.dk-nr{text-align:center;font-size:22px;margin:4px 0}.dk-hoer{display:block;margin:12px auto;width:130px;height:130px;border-radius:50%;border:none;background:#2f6fd6;color:#fff;font-size:58px;cursor:pointer;box-shadow:0 6px 0 #1f4fa0}.dk-hoer:active{transform:translateY(4px);box-shadow:0 2px 0 #1f4fa0}
+.dk-geheim{text-align:center;font-size:26px;font-weight:700;color:#5d6b7a}.dk-weiter{display:block;margin:18px auto 0}.dk-link{display:block;margin:12px auto 0;background:none;border:none;color:#5d6b7a;font:inherit;text-decoration:underline;cursor:pointer}
+.dk-wort{font-size:54px;font-weight:800;text-align:center;letter-spacing:.06em;margin:14px 0 4px;word-break:break-word}.dk-wort small{font-size:30px;font-weight:600;color:#5d6b7a;letter-spacing:0}.dk-wort mark,.dk-karte mark{background:#ffe27a;border-radius:6px;padding:0 2px;color:inherit}
+.dk-silben{text-align:center;font-size:22px;color:#5d6b7a;margin:0}.dk-hinw{text-align:center;color:#b45309;font-weight:700;margin:6px 0 0}
+.dk-ja-nein{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.dk-ja,.dk-nein{font:inherit;font-size:21px;font-weight:700;padding:18px 10px;border-radius:16px;cursor:pointer;border:3px solid}.dk-ja{background:#e8f6ee;border-color:var(--ok);color:#1d6b3f}.dk-nein{background:#fff4e5;border-color:#e8a33d;color:#8a5200}
+.dk-score{font-size:30px;margin:6px 0}.dk-score b{font-size:48px}
+@media print{.ws .dk-blatt li{margin:0 0 16pt}.ws .dk-blatt .ln{height:26pt}}
 .chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;margin:6px 6px 0 0;font:inherit;font-size:17px;min-height:44px;cursor:pointer}
 .sw-menge{font-size:30px;letter-spacing:2px;margin-top:4px}
 .sw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
@@ -400,7 +414,7 @@ function viewStart(){
   app.innerHTML = `<h1>Hallo! In welche Klasse gehst du?</h1><p class="lead">Tippe auf deine Klasse.</p>
   <div class="grid">${KLASSEN.map(([k, name]) => { const n = THEMEN.filter(t => String(t.klasse) === k && !t.nurWerkstatt).length;
     return `<a class="tile${n ? "" : " off"}" href="#k-${k}" style="--c:${["#f2b705","#5fb0e0","#2f6fd6","#d9622b","#2e8b57"][KLASSEN.findIndex(x => x[0] === k)]}"><span class="big">${esc(name)}</span><span class="sub">${n ? n + (n === 1 ? " Thema" : " Themen") : "kommt bald"}</span></a>`; }).join("")}</div>
-  <h2 class="fach">Für alle Klassen</h2><div class="grid"><a class="tile" href="#lernwoerter" style="--c:#f2b705"><span class="big" style="font-size:24px">Lernwörter der Woche</span><span class="sub">fertige Listen oder eigene Wörter – merken und Diktat</span></a><a class="tile" href="#proben" style="--c:#287a4d"><span class="big" style="font-size:24px">Probe üben</span><span class="sub">${PROBEN.length ? PROBEN.length + (PROBEN.length === 1 ? " Probe" : " Proben") + " zum Vorbereiten" : "kommt bald"}</span></a></div>
+  <h2 class="fach">Für alle Klassen</h2><div class="grid"><a class="tile" href="#lernwoerter" style="--c:#f2b705"><span class="big" style="font-size:24px">Lernwörter der Woche</span><span class="sub">Diktat aufs Papier, Merken und Üben – mit fertigen oder eigenen Listen</span></a><a class="tile" href="#proben" style="--c:#287a4d"><span class="big" style="font-size:24px">Probe üben</span><span class="sub">${PROBEN.length ? PROBEN.length + (PROBEN.length === 1 ? " Probe" : " Proben") + " zum Vorbereiten" : "kommt bald"}</span></a></div>
   <h2 class="fach">${esc(ui("start_titel"))}</h2><div class="grid"><a class="tile eltern-tile" href="#erzieher" style="--c:#5d6b7a"><span class="big" style="font-size:24px">${esc(ui("start_titel"))}</span><span class="sub">${esc(ui("start_sub"))}</span></a></div>
   ${last.length ? `<h2 class="fach">Zuletzt geübt</h2><div class="grid">${last.map(tile).join("")}</div>` : ""}`;
 }
@@ -1192,6 +1206,10 @@ function swDruck(z, art){
 const LWKEY = "luschu_lernwoerter";
 function lwLoad(){ try { return localStorage.getItem(LWKEY) || ""; } catch(e) { return ""; } }
 function lwSave(v, titel = ""){ try { localStorage.setItem(LWKEY, v); localStorage.setItem(LWKEY + "_titel", titel); } catch(e) {} }
+const LWDEV = "luschu_lw_listen";
+function lwDevLoad(){ try { return JSON.parse(localStorage.getItem(LWDEV)) || []; } catch(e) { return []; } }
+function lwDevAdd(titel, text){ if (!titel) return; try { const L = lwDevLoad().filter(l => l.titel !== titel); L.unshift({ id: "dev-" + Date.now().toString(36), titel, text, zeit: Date.now() }); localStorage.setItem(LWDEV, JSON.stringify(L.slice(0, 40))); } catch(e) {} }
+function lwDevDel(id){ try { localStorage.setItem(LWDEV, JSON.stringify(lwDevLoad().filter(l => l.id !== id))); } catch(e) {} }
 function lwTitel(){ try { return localStorage.getItem(LWKEY + "_titel") || ""; } catch(e) { return ""; } }
 const LW_KEINVERB = new Set("ihnen sieben morgen gestern oben unten eben hinten neben gegen wegen zusammen innen außen draußen drinnen trocken offen selten golden denen deren einen keinen allen".split(" ")), LW_VERB = new Set(["tun", "sein"]);
 function lwParse(text){
@@ -1248,7 +1266,8 @@ function lwListen(){
   const kw = kwHeute();
   const eig = LWLISTEN.filter(l => l && (l.woerter || []).length && (!l.woche || l.woche >= kwHeute(new Date(Date.now() - 21 * 864e5))))
     .map(l => ({ ...l, art: l.woche ? (l.woche === kw ? "Diese Woche" : l.woche > kw ? "Nächste Woche" : "Letzte Wochen") : (l.art || "Wortliste") }));
-  return eig.concat(pr).sort((a, b) => (a.art === "Diese Woche" ? -1 : 0) - (b.art === "Diese Woche" ? -1 : 0));
+  const dev = lwDevLoad().map(l => ({ id: l.id, titel: l.titel, art: "Auf diesem Gerät", woerter: l.text.split("\n").map(x => x.trim()).filter(Boolean), dev: true }));
+  return dev.concat(eig, pr).sort((a, b) => (a.art === "Diese Woche" ? -1 : 0) - (b.art === "Diese Woche" ? -1 : 0));
 }
 function lwText(woerter){ return woerter.join("\n"); }
 function lwLink(text){ return location.origin + location.pathname + "#lernwoerter?l=" + encodeURIComponent(lwParse(text).map(w => ((w.art ? w.art + " " : "") + w.silben.join("-")).replace(/ /g, "_")).join("~")); }
@@ -1282,7 +1301,7 @@ function viewLernwoerter(param){
       <div class="bsp">${lwParse(imp).slice(0, 60).map(w => `<span>${esc((w.art ? w.art + " " : "") + w.wort)}</span>`).join("")}</div>
       ${lwLoad().trim() ? `<p class="lead" style="margin-top:12px">Die bisherige Liste auf diesem Gerät wird dabei ersetzt.</p>` : ""}
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="go" id="lwja" style="margin-top:0">Übernehmen und üben →</button><button class="ghost" id="lwnein">Abbrechen</button></div></div>`;
-    $("#lwja").onclick = () => { lwSave(imp, impT); track("lernwoerter/link"); location.hash = "#t-lernwoerter"; };
+    $("#lwja").onclick = () => { lwSave(imp, impT); lwDevAdd(impT, imp); track("lernwoerter/link"); location.hash = "#t-lernwoerter"; };
     $("#lwnein").onclick = () => { location.hash = "#lernwoerter"; };
     return;
   }
@@ -1291,17 +1310,163 @@ function viewLernwoerter(param){
   app.innerHTML = `<h1>Lernwörter</h1>
    ${W.length ? `<div class="card lw-aktiv"><p class="lead" style="margin:0 0 8px"><b>Deine Liste${lwTitel() ? " „" + esc(lwTitel()) + "“" : ""}:</b> ${W.length} ${W.length === 1 ? "Wort" : "Wörter"}</p>
      <div class="bsp">${W.slice(0, 12).map(w => `<span>${esc((w.art ? w.art + " " : "") + w.wort)}</span>`).join("")}${W.length > 12 ? `<span>…</span>` : ""}</div>
-     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><a class="go" href="#t-lernwoerter" style="margin-top:0;text-decoration:none">Üben →</a></div></div>` : ""}
+     <div class="lw-wege"><a class="lw-weg-btn" href="#diktat"><b>🎧 Diktat aufs Papier</b><span>Hören, auf ein Blatt schreiben, selbst korrigieren</span></a><a class="lw-weg-btn" href="#t-lernwoerter"><b>✍️ Üben am Tablet</b><span>Anschauen, merken, tippen</span></a></div></div>` : ""}
    ${L.length ? `<h2 class="fach">Fertige Listen</h2><div class="grid">${L.map(kachel).join("")}</div>` : ""}
    <h2 class="fach">Eigene Liste</h2>
    <div class="card"><p class="lead" style="margin-top:0">Eins pro Zeile. Nomen mit Begleiter (die Minute), Verben in der Grundform (singen). Silben mit Bindestrich (Ge-mü-se) – dann gibt es auch eine Silben-Übung.</p>
    <textarea id="lwtext" rows="8" style="width:100%;font:inherit;font-size:20px;border:3px solid var(--line);border-radius:14px;padding:12px" placeholder="die Mi-nu-te&#10;das Ge-mü-se&#10;sin-gen&#10;schnell&#10;der Bus">${esc(lwLoad())}</textarea>
    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="go" id="lwgo" style="margin-top:0">Speichern und üben →</button><button class="ghost" id="lwshare">Teilen (QR-Code)</button><button class="ghost" id="lwclr">Liste leeren</button></div>
    <p class="lead" style="margin-top:14px">Die Liste bleibt nur auf diesem Gerät. Zum Weitergeben: „Teilen“ – dann den QR-Code mit dem anderen Tablet scannen.</p></div>`;
-  app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { const l = L[+b.dataset.l]; lwSave(lwText(l.woerter), l.titel); track("lernwoerter/liste/" + l.id); location.hash = "#t-lernwoerter"; });
+  app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { const l = L[+b.dataset.l]; lwSave(lwText(l.woerter), l.titel); track("lernwoerter/liste/" + l.id); viewLernwoerter(); scrollTo(0, 0); });
   $("#lwgo").onclick = () => { lwSave($("#lwtext").value); if (lwTopic()) location.hash = "#t-lernwoerter"; else $("#lwtext").focus(); };
   $("#lwshare").onclick = lwTeilen;
   $("#lwclr").onclick = () => { $("#lwtext").value = ""; lwSave(""); viewLernwoerter(); };
+}
+
+/* ================= Diktat aufs Papier =================
+   Ablauf: Einstellen → Diktieren (App liest vor, Kind schreibt aufs Blatt) → Selbst korrigieren (Wort für Wort) → Ergebnis.
+   Fehlerwörter merkt sich das Gerät und mischt sie ins nächste Diktat, bis sie zweimal hintereinander richtig waren. */
+const DKEY = "luschu_diktat";
+const dStore = { get(){ try { return JSON.parse(localStorage.getItem(DKEY)) || {}; } catch(e) { return {}; } }, set(v){ try { localStorage.setItem(DKEY, JSON.stringify(v)); } catch(e) {} } };
+const dVoll = w => (w.art ? w.art + " " : "") + w.wort;
+function dQuellen(){
+  const Q = [], cur = lwParse(lwLoad());
+  if (cur.length) Q.push({ id: "aktuell", titel: (lwTitel() || "Deine Liste"), w: cur });
+  lwListen().forEach(l => { const w = lwParse(lwText(l.woerter)); if (w.length && !(lwTitel() && l.titel === lwTitel())) Q.push({ id: l.id, titel: l.titel, w }); });
+  const dev = lwDevLoad(); if (dev.length > 1) { const w = lwParse(dev.map(l => l.text).join("\n")); Q.push({ id: "alle", titel: `Alle Listen auf diesem Gerät (${w.length} Wörter)`, w }); }
+  const F = Object.values(dStore.get().fehler || {}); if (F.length) Q.push({ id: "fehler", titel: `Nur meine Fehlerwörter (${F.length})`, w: lwParse(F.map(f => f.v).join("\n")) });
+  return Q;
+}
+function dAuswahl(q, n){
+  const F = dStore.get().fehler || {}, pool = q.w;
+  const fw = q.id === "fehler" ? [] : shuffle(pool.filter(w => F[w.wort])).slice(0, Math.ceil(n / 3));
+  const rest = shuffle(pool.filter(w => !fw.includes(w)));
+  return shuffle(fw.concat(rest).slice(0, n));
+}
+/* Aufpass-Stellen farbig markieren */
+function dMarke(wort){
+  const re = /(ck|tz|ie|ß|äu|eu|qu|chs|pf|ss|ll|mm|nn|tt|pp|ff|rr|bb|dd|gg|[aeiouäöü]h|ä|ö|ü|v|x|y|^sp|^st|^Sp|^St)/g;
+  return esc(wort).replace(re, '<mark>$1</mark>');
+}
+let D = null;
+function dSprich(text, langsam){
+  try { speechSynthesis.cancel(); const v = bestVoice("de-DE");
+    const u = t => { const x = new SpeechSynthesisUtterance(t); x.lang = "de-DE"; if (v) x.voice = v; x.rate = langsam ? .55 : .8; return x; };
+    const a = u(text); a.onend = () => setTimeout(() => { if (D && D.phase === "diktat" && location.hash === "#diktat") speechSynthesis.speak(u(text)); }, 1400);
+    speechSynthesis.speak(a); } catch(e) {}
+}
+const dKannSprechen = () => { try { return "speechSynthesis" in window; } catch(e) { return false; } };
+function viewDiktat(){
+  setBack("#lernwoerter"); app.className = "";
+  const Q = dQuellen(), st = dStore.get(), H = (st.hist || []).slice(0, 5);
+  if (!Q.length) { app.innerHTML = `<h1>Diktat aufs Papier</h1><div class="card"><p class="lead">Es gibt noch keine Wörter. Wähle zuerst eine Liste aus oder trag deine Lernwörter ein.</p><a class="go" href="#lernwoerter" style="text-decoration:none">Zu den Lernwörtern →</a></div>`; return; }
+  const opt = D && D.opt || { q: Q[0].id, n: 10, art: true };
+  if (!Q.find(q => q.id === opt.q)) opt.q = Q[0].id;
+  app.innerHTML = `<h1>🎧 Diktat aufs Papier</h1>
+   <div class="card dk-setup">
+    <ol class="dk-schritte"><li><b>Hören</b> – ich lese dir die Wörter vor.</li><li><b>Schreiben</b> – du schreibst sie auf ein Blatt.</li><li><b>Korrigieren</b> – du vergleichst selbst, Wort für Wort.</li></ol>
+    <label class="dk-l">Welche Wörter?<select id="dkq">${Q.map(q => `<option value="${esc(q.id)}"${q.id === opt.q ? " selected" : ""}>${esc(q.titel)}</option>`).join("")}</select></label>
+    <div class="dk-l">Wie viele Wörter?<div class="dk-chips">${[5, 10, 15, 20].map(n => `<button class="chip${n === opt.n ? " on" : ""}" data-n="${n}">${n}</button>`).join("")}</div></div>
+    <label class="dk-c"><input type="checkbox" id="dkart"${opt.art ? " checked" : ""}> Nomen mit Begleiter (der, die, das) vorlesen und aufschreiben</label>
+    ${dKannSprechen() ? "" : `<p class="lead dk-warn">Dieses Gerät kann nicht vorlesen. Ein Erwachsener liest die Wörter vor – sie stehen versteckt hinter „👁 Wort für Erwachsene“.</p>`}
+    <div class="dk-row"><button class="go" id="dkgo" style="margin-top:0">Los geht's →</button><button class="ghost" id="dkblatt">Schreibblatt drucken</button></div>
+    <p class="lead" style="margin:12px 0 0">Du brauchst: ein Blatt (liniert), einen Bleistift und einen Buntstift zum Korrigieren.</p>
+   </div>
+   ${H.length ? `<h2 class="fach">Letzte Diktate</h2><div class="card"><ul class="dk-hist">${H.map(h => `<li><span>${new Date(h.t).toLocaleDateString("de-DE", { day: "numeric", month: "short" })}</span><span>${esc(h.titel)}</span><b>${h.r} von ${h.n}</b></li>`).join("")}</ul>${Object.keys(st.fehler || {}).length ? `<p class="lead" style="margin:10px 0 0">Fehlerwörter im Speicher: ${Object.keys(st.fehler).length}. Sie kommen in die nächsten Diktate, bis sie zweimal hintereinander richtig sind.</p>` : ""}</div>` : ""}`;
+  const optLesen = () => ({ q: $("#dkq").value, n: +(app.querySelector(".dk-chips .on") || {}).dataset?.n || 10, art: $("#dkart").checked });
+  app.querySelectorAll(".dk-chips .chip").forEach(b => b.onclick = () => { app.querySelectorAll(".dk-chips .chip").forEach(x => x.classList.toggle("on", x === b)); });
+  $("#dkblatt").onclick = () => dBlatt(optLesen().n);
+  $("#dkgo").onclick = () => {
+    const o = optLesen(), q = Q.find(x => x.id === o.q);
+    D = { opt: o, titel: q.titel, w: dAuswahl(q, o.n).map(w => o.art ? w : { ...w, art: "" }), i: 0, phase: "diktat", erg: [] };
+    track("diktat/start"); dZeigen();
+  };
+}
+function dBlatt(n){
+  $("#print").innerHTML = `<div class="ws"><h1>Mein Diktat</h1><div class="nd"><span>Name</span><span>Datum</span></div>
+    <ol class="dk-blatt">${Array.from({ length: n }, () => `<li><span class="ln"></span></li>`).join("")}</ol>
+    <div class="fb">Richtig: ____ von ${n}   ·   Meine Fehlerwörter habe ich richtig daneben geschrieben: ☐</div><div class="lic">LuSchu Übungsecke · Diktat aufs Papier</div></div>`;
+  setTimeout(() => window.print(), 60);
+}
+function dZeigen(){
+  if (!D) return viewDiktat();
+  const n = D.w.length;
+  if (D.phase === "diktat") {
+    const w = D.w[D.i], letzt = D.i === n - 1;
+    app.innerHTML = `<div class="card dk-karte"><div class="dk-pr">${D.w.map((_, k) => `<i class="${k < D.i ? "ok" : k === D.i ? "jetzt" : ""}"></i>`).join("")}</div>
+      <p class="dk-nr">Wort <b>${D.i + 1}</b> von ${n}</p>
+      <button class="dk-hoer" id="dkh" aria-label="Wort anhören">🔊</button>
+      <p class="lead" style="text-align:center">Schreib die Nummer <b>${D.i + 1}</b> und dann das Wort auf dein Blatt.</p>
+      <div class="dk-row dk-mitte"><button class="ghost" id="dkl">🐢 Langsam</button><button class="ghost" id="dkz">👁 Wort für Erwachsene</button></div>
+      <p class="dk-geheim" id="dkg" hidden>${esc(dVoll(w))}</p>
+      <button class="go dk-weiter" id="dkw">${letzt ? "Fertig geschrieben – jetzt korrigieren →" : "Geschrieben – nächstes Wort →"}</button>
+      ${D.i > 0 ? `<button class="dk-link" id="dkb">← ein Wort zurück</button>` : ""}</div>`;
+    const t = dVoll(w);
+    $("#dkh").onclick = () => dSprich(t); $("#dkl").onclick = () => dSprich(t, true);
+    $("#dkz").onclick = () => { const g = $("#dkg"); g.hidden = !g.hidden; };
+    $("#dkw").onclick = () => { try { speechSynthesis.cancel(); } catch(e) {} if (letzt) { D.phase = "start"; D.i = 0; } else D.i++; dZeigen(); };
+    if ($("#dkb")) $("#dkb").onclick = () => { D.i--; dZeigen(); };
+    setTimeout(() => dSprich(t), 350);
+    return;
+  }
+  if (D.phase === "start") {
+    app.innerHTML = `<div class="card dk-karte"><h2 style="margin-top:0">🔍 Jetzt bist du der Wörter-Detektiv</h2>
+      <ol class="dk-schritte"><li>Leg dein Blatt neben das Tablet.</li><li>Ich zeige dir jedes Wort. Fahr mit dem Finger unter deinem Wort entlang und vergleiche <b>Buchstabe für Buchstabe</b>.</li><li>Die <mark>gelben Stellen</mark> sind Aufpass-Stellen – schau dort besonders genau.</li><li>Ehrlich sein lohnt sich: Fehlerwörter übst du später noch einmal.</li></ol>
+      <button class="go dk-weiter" id="dkk">Korrigieren starten →</button></div>`;
+    $("#dkk").onclick = () => { D.phase = "korr"; D.i = 0; dZeigen(); };
+    return;
+  }
+  if (D.phase === "korr") {
+    const w = D.w[D.i];
+    app.innerHTML = `<div class="card dk-karte"><div class="dk-pr">${D.w.map((_, k) => `<i class="${k < D.i ? (D.erg[k] ? "ok" : "f") : k === D.i ? "jetzt" : ""}"></i>`).join("")}</div>
+      <p class="dk-nr">Nummer <b>${D.i + 1}</b> auf deinem Blatt</p>
+      <div class="dk-wort">${w.art ? `<small>${esc(w.art)}</small> ` : ""}${dMarke(w.wort)}</div>
+      ${w.silben.length > 1 ? `<p class="dk-silben">${esc(w.silben.join(" · "))}</p>` : ""}
+      ${/^[A-ZÄÖÜ]/.test(w.wort) ? `<p class="dk-hinw">Großer Anfangsbuchstabe!</p>` : ""}
+      <div class="dk-row dk-mitte"><button class="ghost" id="dkh2">🔊 Anhören</button></div>
+      <p class="lead" style="text-align:center;margin-top:14px">Hast du das Wort genau so geschrieben?</p>
+      <div class="dk-ja-nein"><button class="dk-ja" id="dkja">✅ Ja, richtig</button><button class="dk-nein" id="dknein">✏️ Nein, ein Fehler</button></div></div>`;
+    $("#dkh2").onclick = () => speak(dVoll(w), "de-DE", .8);
+    $("#dkja").onclick = () => { D.erg[D.i] = true; dNaechstes(); };
+    $("#dknein").onclick = () => { D.erg[D.i] = false; D.phase = "fehler"; dZeigen(); };
+    return;
+  }
+  if (D.phase === "fehler") {
+    const w = D.w[D.i];
+    app.innerHTML = `<div class="card dk-karte"><p class="dk-nr">Nummer <b>${D.i + 1}</b></p>
+      <div class="dk-wort">${w.art ? `<small>${esc(w.art)}</small> ` : ""}${dMarke(w.wort)}</div>
+      <p class="lead" style="text-align:center"><b>Streich dein Wort mit dem Buntstift durch und schreib es richtig daneben.</b><br>Ich merke es mir für das nächste Diktat.</p>
+      <p class="dk-l" style="text-align:center;margin-top:10px">Was war los? <span style="font-weight:400">(wenn du magst)</span></p>
+      <div class="dk-chips dk-mitte">${["Groß oder klein", "Buchstabe vergessen", "Buchstabe zu viel", "Aufpass-Stelle", "Anders"].map(g => `<button class="chip" data-g="${g}">${g}</button>`).join("")}</div>
+      <button class="go dk-weiter" id="dkw2">Richtig daneben geschrieben →</button></div>`;
+    app.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { app.querySelectorAll("[data-g]").forEach(x => x.classList.toggle("on", x === b)); D.grund = D.grund || {}; D.grund[D.i] = b.dataset.g; });
+    $("#dkw2").onclick = () => { D.phase = "korr"; dNaechstes(); };
+    return;
+  }
+  dErgebnis();
+}
+function dNaechstes(){ if (D.i < D.w.length - 1) { D.i++; D.phase = "korr"; dZeigen(); } else { D.phase = "fertig"; dSpeichern(); dErgebnis(); } }
+function dSpeichern(){
+  const st = dStore.get(); st.fehler = st.fehler || {};
+  D.w.forEach((w, k) => { const key = w.wort;
+    if (!D.erg[k]) st.fehler[key] = { v: (w.art ? w.art + " " : "") + w.silben.join("-"), ok: 0, n: ((st.fehler[key] || {}).n || 0) + 1, grund: (D.grund || {})[k] || "" };
+    else if (st.fehler[key]) { st.fehler[key].ok = (st.fehler[key].ok || 0) + 1; if (st.fehler[key].ok >= 2) delete st.fehler[key]; } });
+  const r = D.erg.filter(Boolean).length;
+  st.hist = [{ t: Date.now(), titel: D.titel, n: D.w.length, r }, ...(st.hist || [])].slice(0, 20);
+  dStore.set(st); track("diktat/fertig");
+}
+function dErgebnis(){
+  const n = D.w.length, r = D.erg.filter(Boolean).length, F = D.w.filter((_, k) => !D.erg[k]);
+  const sterne = r === n ? 3 : r >= n * .8 ? 2 : r >= n * .5 ? 1 : 0;
+  const G = {}; Object.values(D.grund || {}).forEach(g => G[g] = (G[g] || 0) + 1);
+  app.innerHTML = `<div class="card dk-karte" style="text-align:center"><h2 style="margin-top:0">${r === n ? "Alles richtig! 🎉" : "Gut gemacht, Wörter-Detektiv!"}</h2>
+    <p class="dk-score"><b>${r}</b> von ${n} richtig</p>${stars(sterne)}
+    ${F.length ? `<div style="text-align:left;margin-top:16px"><p class="lead"><b>Diese Wörter üben wir noch:</b></p><div class="bsp">${F.map(w => `<span>${esc(dVoll(w))}</span>`).join("")}</div>
+      ${Object.keys(G).length ? `<p class="lead" style="margin-top:10px">Häufigster Stolperstein: <b>${esc(Object.entries(G).sort((a, b) => b[1] - a[1])[0][0])}</b></p>` : ""}
+      <p class="lead">Sie kommen im nächsten Diktat wieder dran – bis du sie zweimal hintereinander richtig hast.</p></div>` : ""}
+    <div class="dk-row dk-mitte" style="margin-top:16px">${F.length ? `<button class="go" id="dkfw" style="margin-top:0">Fehlerwörter gleich nochmal</button>` : ""}<button class="${F.length ? "ghost" : "go"}" id="dkneu" style="margin-top:0">Neues Diktat</button></div></div>`;
+  if ($("#dkfw")) $("#dkfw").onclick = () => { D = { opt: { ...D.opt, q: "fehler" }, titel: "Fehlerwörter", w: shuffle(F), i: 0, phase: "diktat", erg: [] }; dZeigen(); };
+  $("#dkneu").onclick = () => { D.phase = "setup"; viewDiktat(); };
 }
 
 /* ================= Router ================= */
@@ -1316,6 +1481,7 @@ function route(){
   else if (h.startsWith("eltern-")) viewElternKlasse(h.slice(7));
   else if (h === "glossar") viewGlossar();
   else if (h === "lernwoerter" || h.startsWith("lernwoerter?")) viewLernwoerter(h.split("?")[1]);
+  else if (h === "diktat") viewDiktat();
   else if (h === "proben") viewProben();
   else if (h === "schreiben") viewSchreiben();
   else if (h.startsWith("s-")) viewZeichen(decodeURIComponent(h.slice(2)));
