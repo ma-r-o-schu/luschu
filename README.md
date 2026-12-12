@@ -85,3 +85,10 @@ Fertige Listen stehen in `lernwoerter.json` unter `listen`:
 - Nomen mit Begleiter, Silben mit Bindestrich – dann gibt es Begleiter- und Silben-Übungen.
 - Probewörter aus `proben/*.json` erscheinen automatisch als fertige Liste.
 - Teilen ohne Server: In der App „Teilen (QR-Code)“ – die Wörter stecken im Link (`#lernwoerter?l=…`). QR-Code: `qrcode.js` (Kazuhiko Arase, MIT-Lizenz).
+
+### Wörter-Schatzkiste (Aufbau)
+
+- **Wer übt?** Tier-Profile pro Tablet (keine Namen). Liste, Fehlerwörter, Diktat-Verlauf und Lernkartei werden je Tier gespeichert (`…@<tier>` in localStorage). Nach 20 Minuten ohne Nutzung fragt die App wieder.
+- **Heute üben:** großer Knopf „Diktat starten“ (`#diktat?los=aktuell`, letzte Einstellung), Fehlerwörter (`#diktat?los=fehler`), Üben am Tablet, Lernkartei (`#kartei`, 3 Fächer).
+- **Regal:** gescannte Listen (Titel „Gruppe · Name“ werden gruppiert), Wochenlisten aus `lernwoerter.json`, Probewörter.
+- **Für Erwachsene:** QR-Anleitung, eigene Liste anlegen und als QR teilen, Listen und Tiere verwalten.
