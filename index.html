@@ -1191,7 +1191,9 @@ function swDruck(z, art){
 /* ================= Lernwörter der Woche ================= */
 const LWKEY = "luschu_lernwoerter";
 function lwLoad(){ try { return localStorage.getItem(LWKEY) || ""; } catch(e) { return ""; } }
-function lwSave(v){ try { localStorage.setItem(LWKEY, v); } catch(e) {} }
+function lwSave(v, titel = ""){ try { localStorage.setItem(LWKEY, v); localStorage.setItem(LWKEY + "_titel", titel); } catch(e) {} }
+function lwTitel(){ try { return localStorage.getItem(LWKEY + "_titel") || ""; } catch(e) { return ""; } }
+const LW_KEINVERB = new Set("ihnen sieben morgen gestern oben unten eben hinten neben gegen wegen zusammen innen außen draußen drinnen trocken offen selten golden denen deren einen keinen allen".split(" ")), LW_VERB = new Set(["tun", "sein"]);
 function lwParse(text){
   const seen = new Set();
   return text.split(/\n|,|;/).map(l => l.trim()).filter(Boolean).map(raw => {
@@ -1199,7 +1201,7 @@ function lwParse(text){
     const art = m ? m[1].toLowerCase() : "";
     const silben = (m ? m[2] : raw).trim().split("-").map(x => x.trim()).filter(Boolean);
     const wort = silben.join("");
-    let wa = art ? "Nomen" : /^[A-ZÄÖÜ]/.test(wort) ? "Nomen" : /(en|ern|eln)$/.test(wort) ? "Verb" : "anderes Wort";
+    let wa = art ? "Nomen" : /^[A-ZÄÖÜ]/.test(wort) ? "Nomen" : LW_VERB.has(wort) ? "Verb" : LW_KEINVERB.has(wort) ? "anderes Wort" : /(en|ern|eln)$/.test(wort) ? "Verb" : "anderes Wort";
     return { art, wort, silben, wa };
   }).filter(w => w.wort.length > 1 && !seen.has(w.wort) && seen.add(w.wort));
 }
@@ -1249,7 +1251,7 @@ function lwListen(){
   return eig.concat(pr).sort((a, b) => (a.art === "Diese Woche" ? -1 : 0) - (b.art === "Diese Woche" ? -1 : 0));
 }
 function lwText(woerter){ return woerter.join("\n"); }
-function lwLink(text){ return location.origin + location.pathname + "#lernwoerter?l=" + encodeURIComponent(lwParse(text).map(w => (w.art ? w.art + " " : "") + w.silben.join("-")).join("\n")); }
+function lwLink(text){ return location.origin + location.pathname + "#lernwoerter?l=" + encodeURIComponent(lwParse(text).map(w => ((w.art ? w.art + " " : "") + w.silben.join("-")).replace(/ /g, "_")).join("~")); }
 function lwQR(url, el){
   const go = () => { try { const q = qrcode(0, "L"); q.addData(url); q.make(); el.innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); }
     catch(e) { el.innerHTML = `<p class="lead">Die Liste ist zu lang für einen QR-Code. Nutze den Link.</p>`; } };
@@ -1273,21 +1275,21 @@ function lwTeilen(){
 }
 function viewLernwoerter(param){
   setBack("#start"); app.className = "";
-  const imp = (param || "").startsWith("l=") ? decodeURIComponent(param.slice(2)) : "";
+  let imp = "", impT = ""; try { const q = new URLSearchParams(param || ""); imp = (q.get("l") || "").replace(/~/g, "\n").replace(/_/g, " "); impT = (q.get("t") || "").replace(/_/g, " ").slice(0, 60); } catch(e) {}
   if (imp && lwParse(imp).length) {
     const n = lwParse(imp).length;
-    app.innerHTML = `<h1>Lernwörter übernehmen?</h1><div class="card"><p class="lead">Jemand hat dir eine Liste mit ${n} ${n === 1 ? "Wort" : "Wörtern"} geschickt:</p>
-      <div class="bsp">${lwParse(imp).slice(0, 30).map(w => `<span>${esc((w.art ? w.art + " " : "") + w.wort)}</span>`).join("")}</div>
+    app.innerHTML = `<h1>Lernwörter übernehmen?</h1><div class="card"><p class="lead">${impT ? `<b>${esc(impT)}</b> – ` : ""}eine Liste mit ${n} ${n === 1 ? "Wort" : "Wörtern"}:</p>
+      <div class="bsp">${lwParse(imp).slice(0, 60).map(w => `<span>${esc((w.art ? w.art + " " : "") + w.wort)}</span>`).join("")}</div>
       ${lwLoad().trim() ? `<p class="lead" style="margin-top:12px">Die bisherige Liste auf diesem Gerät wird dabei ersetzt.</p>` : ""}
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button class="go" id="lwja" style="margin-top:0">Übernehmen und üben →</button><button class="ghost" id="lwnein">Abbrechen</button></div></div>`;
-    $("#lwja").onclick = () => { lwSave(imp); track("lernwoerter/link"); location.hash = "#t-lernwoerter"; };
+    $("#lwja").onclick = () => { lwSave(imp, impT); track("lernwoerter/link"); location.hash = "#t-lernwoerter"; };
     $("#lwnein").onclick = () => { location.hash = "#lernwoerter"; };
     return;
   }
   const L = lwListen(), W = lwParse(lwLoad());
   const kachel = (l, i) => `<button class="tile lw-liste" data-l="${i}" style="--c:${l.art === "Diese Woche" ? "#f2b705" : l.art === "Probewörter" ? "#287a4d" : "#5d6b7a"};text-align:left"><span class="sub">${esc(l.art)}${l.klasse ? " · " + esc(klName(String(l.klasse))) : ""}</span><span class="tt">${esc(l.titel)}</span><span class="sub">${l.woerter.length} Wörter</span></button>`;
   app.innerHTML = `<h1>Lernwörter</h1>
-   ${W.length ? `<div class="card lw-aktiv"><p class="lead" style="margin:0 0 8px"><b>Deine Liste:</b> ${W.length} ${W.length === 1 ? "Wort" : "Wörter"}</p>
+   ${W.length ? `<div class="card lw-aktiv"><p class="lead" style="margin:0 0 8px"><b>Deine Liste${lwTitel() ? " „" + esc(lwTitel()) + "“" : ""}:</b> ${W.length} ${W.length === 1 ? "Wort" : "Wörter"}</p>
      <div class="bsp">${W.slice(0, 12).map(w => `<span>${esc((w.art ? w.art + " " : "") + w.wort)}</span>`).join("")}${W.length > 12 ? `<span>…</span>` : ""}</div>
      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><a class="go" href="#t-lernwoerter" style="margin-top:0;text-decoration:none">Üben →</a></div></div>` : ""}
    ${L.length ? `<h2 class="fach">Fertige Listen</h2><div class="grid">${L.map(kachel).join("")}</div>` : ""}
@@ -1296,7 +1298,7 @@ function viewLernwoerter(param){
    <textarea id="lwtext" rows="8" style="width:100%;font:inherit;font-size:20px;border:3px solid var(--line);border-radius:14px;padding:12px" placeholder="die Mi-nu-te&#10;das Ge-mü-se&#10;sin-gen&#10;schnell&#10;der Bus">${esc(lwLoad())}</textarea>
    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="go" id="lwgo" style="margin-top:0">Speichern und üben →</button><button class="ghost" id="lwshare">Teilen (QR-Code)</button><button class="ghost" id="lwclr">Liste leeren</button></div>
    <p class="lead" style="margin-top:14px">Die Liste bleibt nur auf diesem Gerät. Zum Weitergeben: „Teilen“ – dann den QR-Code mit dem anderen Tablet scannen.</p></div>`;
-  app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { const l = L[+b.dataset.l]; lwSave(lwText(l.woerter)); track("lernwoerter/liste/" + l.id); location.hash = "#t-lernwoerter"; });
+  app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => { const l = L[+b.dataset.l]; lwSave(lwText(l.woerter), l.titel); track("lernwoerter/liste/" + l.id); location.hash = "#t-lernwoerter"; });
   $("#lwgo").onclick = () => { lwSave($("#lwtext").value); if (lwTopic()) location.hash = "#t-lernwoerter"; else $("#lwtext").focus(); };
   $("#lwshare").onclick = lwTeilen;
   $("#lwclr").onclick = () => { $("#lwtext").value = ""; lwSave(""); viewLernwoerter(); };

@@ -4,7 +4,7 @@
 // nur ohne Netz (offline) wird auf die zuletzt gespeicherte Fassung zurückgegriffen.
 // Wichtig: Bei jeder inhaltlichen Änderung die Versionsnummer hochzählen (v6 → v7 …).
 // Das lässt den Service Worker eine neue Version erkennen und den Update-Hinweis in index.html auslösen.
-const CACHE = "luschu-v13";
+const CACHE = "luschu-v14";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png",
   "fonts/andika-latin-400-normal.woff2", "fonts/andika-latin-700-normal.woff2", "fonts/fredoka-latin-600-normal.woff2",
   "icon-512.png", "einrichtung.html", "impressum.html", "datenschutz.html",
