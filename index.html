@@ -241,6 +241,11 @@ button.tile.lw-liste{font:inherit;cursor:pointer;border:none}
 @media (max-width:640px){.sk-kartei{grid-template-columns:1fr 1fr 1fr}.sk-k-t{grid-column:1/-1}}
 .sk-letzt{text-align:center;color:#5d6b7a;margin:10px 0 0}
 .sk-regal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:8px}.sk-liste{font:inherit;text-align:left;background:#fff;border:3px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer;display:flex;flex-direction:column}.sk-liste b{font-size:18px}.sk-liste span{color:#5d6b7a;font-size:14px}.sk-liste.on{border-color:#2f6fd6;background:#eef4ff}
+.lernen-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media (max-width:700px){.lernen-2{grid-template-columns:1fr}}.lernen-ja,.lernen-nein{border-radius:14px;padding:12px 14px}.lernen-ja{background:#e8f6ee}.lernen-nein{background:#fff4e5}.lernen-2 h3{margin:0 0 6px}.lernen-2 ul{margin:0;padding-left:20px}.lernen-2 li{margin-bottom:6px}
+.mix-von{display:inline-block;font-size:14px;font-weight:700;color:#5b3aa6;background:#f1ebfb;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.raten{background:#fff8e1;border:3px solid #f2b705;border-radius:18px;padding:14px 16px;margin-bottom:16px}.raten h2{margin:0 0 4px}.raten .opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.raten .opt:disabled{opacity:1;color:var(--ink)}.raten .opt.ok{background:#e8f6ee;border-color:var(--ok)}.raten .opt.no{background:#fdecea;border-color:#d9534f}.raten-nr{font-weight:700;color:#8a6d00;margin:6px 0}.raten-satz{font-size:22px;font-weight:700;margin:6px 0}.raten-fb{font-size:19px;margin:10px 0 0}.raten-fazit{font-size:20px;font-weight:700;margin:0}
+.erk-zu{display:none}
 .sk-stufen{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.sk-stufen .chip{font-size:16px;padding:8px 14px}
 .sk-erw{margin-top:26px;background:#fff;border:2px dashed var(--line);border-radius:16px;padding:12px 16px}.sk-erw summary{font-weight:700;cursor:pointer;font-size:18px}.sk-erw h3{margin:18px 0 6px}
 .sk-in{display:block;width:100%;font:inherit;font-size:18px;border:3px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px;box-sizing:border-box}
@@ -417,7 +422,25 @@ async function load(){
   try { const lw = await (await fetch("lernwoerter.json", {cache:"no-cache"})).json(); LWLISTEN = lw.listen || []; } catch(e) { LWLISTEN = []; }
 }
 const klName = k => !k ? "" : k === "v" ? "Vorschule" : k + ". Klasse";
-const byId = id => id === "lernwoerter" ? lwTopic() : THEMEN.find(t => t.id === id) || PROBEN.find(t => t.id === id);
+const byId = id => id === "lernwoerter" ? lwTopic() : id.startsWith("mix-") ? mixTopic(id.slice(4)) : THEMEN.find(t => t.id === id) || PROBEN.find(t => t.id === id);
+/* Bunt gemischt: verschachteltes Wiederholen aus Themen, die schon geübt wurden (Interleaving + verteiltes Üben) */
+function mixThemen(k){ return THEMEN.filter(t => String(t.klasse) === String(k) && !t.nurWerkstatt && ["ueben", "vertiefen", "anwenden"].some(b => starsOf(t.id, b) > 0)); }
+const MIXCACHE = {};
+function mixTopic(k){
+  const ts = mixThemen(k); if (ts.length < 2) return null;
+  if (MIXCACHE[k] && MIXCACHE[k].n === ts.length && Date.now() - MIXCACHE[k].zeit < 5 * 60e3) return MIXCACHE[k].t;
+  const pool = [];
+  shuffle(ts).slice(0, 8).forEach(t => {
+    const kand = ["ueben", "vertiefen"].flatMap(b => t.bereiche[b] || []).filter(a => a && a.typ !== "spuren");
+    shuffle(kand).slice(0, 3).forEach(a => pool.push({ ...a, _von: (t.icon ? t.icon + " " : "") + t.titel, lang: a.lang || t.sprache }));
+  });
+  const t = { id: "mix-" + k, titel: "Bunt gemischt", klasse: k, fach: "deutsch", icon: "🔀",
+    merksatz: "Bunt gemischt: Aufgaben aus Themen, die du schon geübt hast – durcheinander. So übt dein Kopf, selbst zu erkennen, was gerade gefragt ist. Das hilft beim Merken mehr, als alles vom Gleichen hintereinander zu machen.",
+    beispiele: ts.slice(0, 8).map(x => (x.icon ? x.icon + " " : "") + x.titel), video: {},
+    bereiche: { ueben: shuffle(pool) }, bereichNamen: { ueben: "Los geht's" }, mix: true };
+  MIXCACHE[k] = { t, n: ts.length, zeit: Date.now() };
+  return t;
+}
 
 /* ================= Ansichten ================= */
 const app = $("#app");
@@ -444,7 +467,9 @@ function viewKlasse(k){
   const pr = PROBEN.filter(t => String(t.klasse) === k);
   const sw = k === "v" || k === "1";
   if (sw) try { sessionStorage.setItem("luschu_sw_von", "#k-" + k); } catch(e) {}
+  const mixN = mixThemen(k).length;
   app.innerHTML = `<h1>${esc(name)}</h1><p class="lead">Such dir ein Thema aus.</p>` +
+    (mixN >= 2 ? `<h2 class="fach">🔁 Wiederholen</h2><div class="grid"><a class="tile mix-tile" href="#t-mix-${k}" style="--c:#7c4dcc"><span class="ti">🔀</span><span class="tt">Bunt gemischt</span><span class="sub">Aufgaben aus ${mixN} Themen, die du schon geübt hast – durcheinander</span></a></div>` : "") +
     (k === "1" ? `<h2 class="fach">✍️ Schreibwerkstatt</h2><div class="grid">${SWTILE}</div>` : "") +
     (pr.length ? `<h2 class="fach">📝 Probe üben</h2><div class="grid">${pr.map(probeTile).join("")}</div>` : "") +
     Object.entries(FACH).map(([fk, f]) => { const ts = list.filter(t => t.fach === fk).sort((a, b) => (a.reihe || 99) - (b.reihe || 99)); if (!ts.length) return "";
@@ -458,8 +483,8 @@ let cur = { t: null, tab: "erklaeren" };
 function viewThema(id, tab){
   const t = byId(id); if (!t) { location.hash = "#start"; return; }
   if (cur.t !== t) track("thema-geoeffnet/" + t.id);
-  cur = { t, tab: tab || "erklaeren" };
-  const f = FACH[t.fach] || FACH.deutsch;
+  cur = { t, tab: tab || (t.mix ? "ueben" : "erklaeren") };
+  const f = t.mix ? { ...FACH.deutsch, name: "Wiederholung" } : FACH[t.fach] || FACH.deutsch;
   setBack(t.probe ? "#proben" : t.nurWerkstatt ? "#schreiben" : t.klasse ? "#k-" + t.klasse : "#lernwoerter");
   app.className = f.cls;
   app.innerHTML = `<div class="thead">${t.icon ? `<div class="hi" aria-hidden="true">${esc(t.icon)}</div>` : ""}<div style="flex:1;min-width:200px"><h1>${esc(t.titel)}</h1><div class="meta">${esc(f.name)}${t.klasse ? " · " + (t.klasse === "v" ? "Vorschule" : t.klasse + ". Klasse") : ""}${t.passtZu ? " · passt zu: " + esc(t.passtZu) : ""}</div></div>
@@ -473,16 +498,43 @@ function viewThema(id, tab){
   if (cur.tab === "erklaeren") (t.probe ? paneProbe(t) : paneErklaeren(t)); else startRound(t, cur.tab);
 }
 
+/* Erst raten, dann erklären: Wer vorher eine Antwort wagt, merkt sich die Erklärung danach besser – auch wenn das Raten falsch war. */
+function ratenAufgaben(t){
+  const s = store.get(); if ((s.raten || {})[t.id] || t.probe || t.mix || t.id === "lernwoerter" || topicStars(t) > 0 || ["ueben", "vertiefen", "anwenden"].some(b => starsOf(t.id, b) > 0)) return [];
+  return shuffle((t.bereiche.ueben || []).filter(a => a && (a.typ === "auswahl" || a.typ === "luecke") && Array.isArray(a.optionen) && a.optionen.length >= 2 && a.optionen.length <= 4 && a.optionen.includes(a.loesung))).slice(0, 2);
+}
+function ratenFertig(t){ const s = store.get(); s.raten = s.raten || {}; s.raten[t.id] = 1; store.set(s); }
 function paneErklaeren(t){
-  const p = $("#pane"), v = t.video || {};
-  p.innerHTML = `<div class="q"><button class="say" aria-label="Vorlesen">${SAY}</button><div class="merk">${esc(t.merksatz)}</div></div>
+  const p = $("#pane"), v = t.video || {}, RA = ratenAufgaben(t);
+  p.innerHTML = `${RA.length ? `<div class="raten" id="raten"><h2>🤔 Erst raten!</h2><p class="lead">Bevor du die Erklärung liest: Was glaubst du? Falsch raten ist erlaubt – so merkt sich dein Kopf die Erklärung danach besser.</p><div id="ratq"></div><button class="dk-link" id="ratskip">Überspringen</button></div>` : ""}
+   <div id="erk"${RA.length ? ' class="erk-zu"' : ""}>
+   <div class="q"><button class="say" aria-label="Vorlesen">${SAY}</button><div class="merk">${esc(t.merksatz)}</div></div>
    ${freschBadge(t)}
    ${(t.beispiele || []).length ? `<div class="bsp">${t.beispiele.map(b => `<span>${esc(b)}</span>`).join("")}</div>` : ""}
    ${v.youtubeId ? `<div class="video" id="vid"><div><button class="play" aria-label="Video laden und abspielen"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></button>
      <strong>${esc(v.titel || "Erklärvideo")}</strong>${v.kanal ? `<br><span style="opacity:.9">${esc(v.kanal)}</span>` : ""}
      <small>Erst nach dem Tippen wird das Video von YouTube (Google) geladen. Dabei werden Daten an YouTube übertragen. Mehr in der Datenschutzerklärung.</small></div></div>` : ""}
    <button class="go" data-go>Los geht's: Üben →</button>
-   ${t.erzieherHinweis ? `<details class="erz"><summary>${esc(ui("eh_label"))}</summary>${langSwitch()}<p data-eh>${esc(hinweisText(t))}</p></details>` : ""}`;
+   ${t.erzieherHinweis ? `<details class="erz"><summary>${esc(ui("eh_label"))}</summary>${langSwitch()}<p data-eh>${esc(hinweisText(t))}</p></details>` : ""}</div>`;
+  if (RA.length) {
+    let i = 0, treffer = 0;
+    const auf = () => { const e = $("#erk"); e.classList.remove("erk-zu"); e.classList.add("erk-auf"); ratenFertig(t); track("raten/" + t.id);
+      $("#raten").innerHTML = `<p class="raten-fazit">${treffer === RA.length ? "Stark geraten! 🎯" : treffer ? "Gut geraten – eins hat schon gepasst!" : "Mutig geraten! 💪"} Jetzt lies, warum:</p>`; };
+    const zeig = () => {
+      const a = RA[i], sp = a.sprich ? `<button class="say" aria-label="Anhören" data-say="${esc(a.sprich)}" data-lang="${esc(a.lang || t.sprache || "de-DE")}">${SAY}</button>` : "";
+      $("#ratq").innerHTML = `<p class="raten-nr">Frage ${i + 1} von ${RA.length}</p>${a.bild ? `<div class="bild" aria-hidden="true">${esc(a.bild)}</div>` : ""}
+        <div class="q">${sp}<span>${esc(a.frage)}</span></div>${a.satz ? `<p class="raten-satz">${esc(a.satz)}</p>` : ""}${a.text ? `<p class="raten-satz">${esc(a.text)}</p>` : ""}
+        <div class="opts">${a.optionen.map(o => `<button class="opt" data-r="${esc(o)}">${esc(o)}</button>`).join("")}</div><div id="ratfb" aria-live="polite"></div>`;
+      wireSay($("#ratq"));
+      $("#ratq").querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
+        const ok = b.dataset.r === a.loesung; if (ok) treffer++;
+        $("#ratq").querySelectorAll("[data-r]").forEach(x => { x.disabled = true; if (x.dataset.r === a.loesung) x.classList.add("ok"); else if (x === b) x.classList.add("no"); });
+        $("#ratfb").innerHTML = `<p class="raten-fb">${ok ? "Richtig geraten!" : "Nicht ganz – richtig ist: <b>" + esc(a.loesung) + "</b>"}</p><button class="go" id="ratweiter" style="margin-top:6px">${i < RA.length - 1 ? "Nächste Frage →" : "Zur Erklärung →"}</button>`;
+        $("#ratweiter").onclick = () => { i++; if (i < RA.length) zeig(); else auf(); };
+      });
+    };
+    zeig(); $("#ratskip").onclick = auf;
+  }
   p.querySelector(".say").onclick = () => speak(t.merksatz + ". " + (t.beispiele || []).join(", "));
   p.querySelector("[data-go]").onclick = () => viewThema(t.id, "ueben");
   if (t.erzieherHinweis) bindLangSwitch(p, () => route());
@@ -503,7 +555,7 @@ function startRound(t, b){
 /* Lineatur wie im Schulheft: Oberlinie, Mittellinie, Grundlinie, Unterlinie */
 function lineatur(box){ const vb = (box || "0 0 600 250").split(" ").map(Number), w = vb[2], x0 = vb[0];
   return [30, 100, 170, 235].map((y, i) => `<line x1="${x0}" x2="${x0 + w}" y1="${y}" y2="${y}" stroke="${i === 1 || i === 2 ? "#8fb3e0" : "#c9d7ea"}" stroke-width="${i === 2 ? 2.5 : 1.5}"/>`).join(""); }
-const inst = a => a && a.typ === "gen" && window.LUSCHU_GEN ? window.LUSCHU_GEN(a) : a;
+const inst = a => { if (a && a.typ === "gen" && window.LUSCHU_GEN) { const r = window.LUSCHU_GEN(a); if (r && a._von) { r._von = a._von; r.lang = r.lang || a.lang; } return r; } return a; };
 /* Rotation: alle Aufgaben kommen dran, bevor sich eine wiederholt (pro Tablet gespeichert) */
 function drawRound(t, b, pool, laenge){
   if (t.probe && laenge == null) { const d = drawProbe(t, b); if (d) return d; }
@@ -527,6 +579,7 @@ function next(){
   (TYPES[R.task.typ] || TYPES.auswahl)(R.task, $("#ex"));
   if (R.t.probe && (R.sim || R.b === "check") && R.task.afb && R.task.kapitel !== "woerter") $("#ex").insertAdjacentHTML("afterbegin", `<div class="afb-l"><span class="afb afb${R.task.afb}">${R.sim ? "Teil " + R.task.afb + ": " : ""}${AFB[R.task.afb]}</span></div>`);
   if (R.task.bild) $("#ex").insertAdjacentHTML("afterbegin", `<div class="bild" aria-hidden="true">${esc(R.task.bild)}</div>`);
+  if (R.task._von) $("#ex").insertAdjacentHTML("afterbegin", `<div class="mix-von">🔀 aus: ${esc(R.task._von)}</div>`);
   if (R.task.schrift) $("#ex").insertAdjacentHTML("afterbegin", `<div class="schriftbild" aria-hidden="true"><svg viewBox="${R.task.schriftBox || "0 0 600 250"}">${lineatur(R.task.schriftBox)}<path d="${esc(R.task.schrift)}" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`);
   { const sb = $("#ex .say"); if (sb) { if (R.task.sprich) sb.dataset.say = R.task.sprich; sb.dataset.lang = R.task.lang || R.t.sprache || "de-DE"; } }
   $("#ex").querySelectorAll(".opt").forEach(b => { if (/^\P{L}/u.test(b.textContent) && /\p{Extended_Pictographic}/u.test(b.textContent)) b.classList.add("emo"); if (!/\p{L}|\d/u.test(b.textContent)) b.classList.add("emo-only"); else if (b.textContent.trim().length <= 2) b.classList.add("kurz"); });
@@ -808,6 +861,15 @@ function viewErzieher(){
        <li>${esc(ui("helfen_2"))}</li>
        <li>${esc(ui("helfen_3"))}</li>
      </ol>
+   </section>
+   <section class="card eltern-box lernen-box" aria-labelledby="h-lernen">
+     <h2 id="h-lernen">${esc(ui("lernen_titel"))}</h2>
+     <p class="lead" style="margin:0 0 12px">${esc(ui("lernen_lead"))}</p>
+     <div class="lernen-2">
+       <div class="lernen-ja"><h3>✅ ${esc(ui("lernen_wirkt"))}</h3><ul>${["lw1", "lw2", "lw3", "lw4"].map(k => `<li>${esc(ui(k))}</li>`).join("")}</ul></div>
+       <div class="lernen-nein"><h3>⚠️ ${esc(ui("lernen_mythos"))}</h3><ul>${["lm1", "lm2", "lm3", "lm4"].map(k => `<li>${esc(ui(k))}</li>`).join("")}</ul></div>
+     </div>
+     <p class="lead" style="margin:12px 0 0">${esc(ui("lernen_app"))}</p>
    </section>
    <section aria-labelledby="h-klassen">
      <h2 class="fach" id="h-klassen">${esc(ui("klassen_titel"))}</h2>
